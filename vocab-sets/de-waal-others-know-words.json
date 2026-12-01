@@ -1,0 +1,446 @@
+{
+  "topic": "Knowing What Others Know",
+  "level": "B2",
+  "modes": [
+    "multipleChoice",
+    "multipleChoiceReverse",
+    "matchingDef",
+    "fillLetters",
+    "phraseBuilder",
+    "phraseMatch"
+  ],
+  "antonymPairs": [],
+  "items": [
+    {
+      "id": "item_1",
+      "type": "phrase",
+      "text": "theory of mind",
+      "definition": "The ability to understand that other people have their own thoughts, knowledge and feelings, which may be different from yours.",
+      "example": "Most children develop a theory of mind by the age of four or five.",
+      "phonetic": "",
+      "chunks": [
+        "theory",
+        "of",
+        "mind"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_2",
+      "type": "phrase",
+      "text": "perspective taking",
+      "definition": "The ability to see a situation from another person's point of view.",
+      "example": "Good teachers rely on perspective taking to understand why a student is confused.",
+      "phonetic": "",
+      "chunks": [
+        "perspective",
+        "taking"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_3",
+      "type": "phrase",
+      "text": "body language",
+      "definition": "The messages we send without words, through our posture, gestures and facial expressions.",
+      "example": "Her body language showed that she was nervous, even though she kept smiling.",
+      "phonetic": "",
+      "chunks": [
+        "body",
+        "language"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_4",
+      "type": "phrase",
+      "text": "pick up on",
+      "definition": "To notice or understand something that nobody has said directly.",
+      "example": "He picked up on the tension in the room as soon as he walked in.",
+      "phonetic": "",
+      "chunks": [
+        "pick",
+        "up",
+        "on"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_5",
+      "type": "word",
+      "text": "gaze",
+      "definition": "A long, steady look; also, the direction in which someone is looking.",
+      "example": "She followed his gaze and saw the keys on the shelf.",
+      "phonetic": "ɡeɪz",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "gaze",
+          "pos": "noun"
+        },
+        {
+          "form": "gaze",
+          "pos": "verb"
+        }
+      ],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_6",
+      "type": "word",
+      "text": "conceal",
+      "definition": "To hide something so that other people cannot see or find it.",
+      "example": "He tried to conceal his disappointment behind a smile.",
+      "phonetic": "kənˈsiːl",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "conceal",
+          "pos": "verb"
+        },
+        {
+          "form": "concealment",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": true,
+      "pastSimple": "concealed",
+      "pastParticiple": "concealed",
+      "verbSentence": "She had ___ the truth from her family for months.",
+      "verbAnswer": "concealed"
+    },
+    {
+      "id": "item_7",
+      "type": "word",
+      "text": "dominant",
+      "definition": "Having more power or influence than the others in a group.",
+      "example": "In many animal groups, the dominant male eats first.",
+      "phonetic": "ˈdɒmɪnənt",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "dominant",
+          "pos": "adjective"
+        },
+        {
+          "form": "dominate",
+          "pos": "verb"
+        },
+        {
+          "form": "dominance",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_8",
+      "type": "word",
+      "text": "deduce",
+      "definition": "To reach a conclusion by thinking about the facts or clues you have.",
+      "example": "From the muddy boots, she deduced that he had walked across the field.",
+      "phonetic": "dɪˈdjuːs",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "deduce",
+          "pos": "verb"
+        },
+        {
+          "form": "deduction",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": true,
+      "pastSimple": "deduced",
+      "pastParticiple": "deduced",
+      "verbSentence": "From his tone of voice, I ___ that he was angry.",
+      "verbAnswer": "deduced"
+    },
+    {
+      "id": "item_9",
+      "type": "word",
+      "text": "empathy",
+      "definition": "The ability to understand and share another person's feelings.",
+      "example": "A good nurse shows empathy for frightened patients.",
+      "phonetic": "ˈempəθi",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "empathy",
+          "pos": "noun"
+        },
+        {
+          "form": "empathise",
+          "pos": "verb"
+        },
+        {
+          "form": "empathetic",
+          "pos": "adjective"
+        }
+      ],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_10",
+      "type": "word",
+      "text": "cue",
+      "definition": "A signal, such as a word, a look or a movement, that tells someone how to react or what to do next.",
+      "example": "The teacher's raised eyebrow was my cue to stop talking.",
+      "phonetic": "kjuː",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "builder",
+          "label": "Fill each gap with the right word",
+          "strip": [],
+          "text": "Last week I watched my manager lead a tense meeting. Her {1} stayed fixed on the door, and I could {2} her stress at once. She tried to {3} it, but her {4} gave her away: crossed arms and a stiff smile. From these signs I could {5} that the big client had cancelled. When she said nothing, it was the {6} for the whole team to stay quiet, because she is the {7} person in the room. I felt a wave of {8} for her. Seeing the meeting through her eyes takes {9}, and psychologists would say I was using my {10}.",
+          "gaps": [
+            {
+              "a": "gaze",
+              "b": "gaze"
+            },
+            {
+              "a": "pick up on",
+              "b": "pick up on"
+            },
+            {
+              "a": "conceal",
+              "b": "conceal"
+            },
+            {
+              "a": "body language",
+              "b": "body language"
+            },
+            {
+              "a": "deduce",
+              "b": "deduce"
+            },
+            {
+              "a": "cue",
+              "b": "cue"
+            },
+            {
+              "a": "dominant",
+              "b": "dominant"
+            },
+            {
+              "a": "empathy",
+              "b": "empathy"
+            },
+            {
+              "a": "perspective taking",
+              "b": "perspective taking"
+            },
+            {
+              "a": "theory of mind",
+              "b": "theory of mind"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
