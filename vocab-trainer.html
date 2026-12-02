@@ -1849,7 +1849,7 @@ function speakText(text) {
     lastSpokenAt = Date.now();
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = 'en-GB';
+    utterance.lang = (typeof setData !== 'undefined' && setData && setData.lang) || 'en-GB';
     utterance.rate = 0.85;
     window.speechSynthesis.speak(utterance);
   }
@@ -3231,7 +3231,7 @@ function setupReadingPlayer(text) {
     playing = true;
     update();
     const u = new SpeechSynthesisUtterance(sents[idx]);
-    u.lang = 'en-GB';
+    u.lang = (typeof setData !== 'undefined' && setData && setData.lang) || 'en-GB';
     u.rate = 0.85;
     const advance = () => {
       if (mine !== token) return;
