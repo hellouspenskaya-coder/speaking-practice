@@ -1491,7 +1491,8 @@ function buildSession(data) {
     // (they stay exclusive); phrasal verbs ("take off") are phrases, so these two are just one more option among the others.
     const specialized = pool.filter(m => SPECIALIZED_MODES.includes(m)
       && !(item.type === 'phrase' && (m === 'verbFormsTyping' || m === 'verbFormsDictation')));
-    let finalPool = specialized.length ? specialized : pool;
+    // data.mixModes (set-level switch): the exercise types are rotated evenly instead of the special ones taking over
+    let finalPool = (specialized.length && !data.mixModes) ? specialized : pool;
     // Verb items (irregular forms, confusing verbs) would otherwise only ever get the verb-form exercises;
     // when they also have a gap sentence, "choose the word in context" joins the rotation (twice for phrases,
     // whose pool is otherwise wide).
