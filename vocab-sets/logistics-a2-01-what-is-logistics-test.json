@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics A2 · 1/10 · What Is Logistics?",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 1 of the Logistics series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Ships bring ___ from other countries to our shops.",
+          "options": [
+            "goods",
+            "factory",
+            "customer"
+          ],
+          "answer": 0,
+          "why": "goods = things that people make and sell."
+        },
+        {
+          "q": "They make cars in a big ___ near the city.",
+          "options": [
+            "port",
+            "factory",
+            "customer"
+          ],
+          "answer": 1,
+          "why": "a factory is where workers make things with machines."
+        },
+        {
+          "q": "Our ___ is a big building where we keep boxes before delivery.",
+          "options": [
+            "warehouse",
+            "supply chain",
+            "port"
+          ],
+          "answer": 0,
+          "why": "a warehouse is a big building where goods are kept."
+        },
+        {
+          "q": "The ship stops at the ___ in the morning.",
+          "options": [
+            "port",
+            "customer",
+            "goods"
+          ],
+          "answer": 0,
+          "why": "a port is a place by the sea where ships load and unload."
+        },
+        {
+          "q": "The ___ pays for the product and takes it home.",
+          "options": [
+            "factory",
+            "customer",
+            "warehouse"
+          ],
+          "answer": 1,
+          "why": "a customer is a person who buys things."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "We",
+          "hint": "d…",
+          "post": "our goods to shops every day.",
+          "answer": "deliver",
+          "why": "deliver = take something to a place (we + base form)."
+        },
+        {
+          "pre": "The",
+          "hint": "s…",
+          "post": "is all the steps from the factory to the customer.",
+          "answer": "supply chain",
+          "why": "supply chain = all the steps from the factory to the customer."
+        },
+        {
+          "pre": "",
+          "hint": "L…",
+          "post": "helps companies move and store goods.",
+          "answer": "Logistics",
+          "why": "logistics is the work of moving and storing goods."
+        },
+        {
+          "pre": "A good",
+          "hint": "c…",
+          "post": "always gets a fast answer.",
+          "answer": "customer",
+          "why": "customer = a person who buys things."
+        },
+        {
+          "pre": "The workers keep the boxes in the",
+          "hint": "w…",
+          "post": "until Monday.",
+          "answer": "warehouse",
+          "why": "warehouse = a big building where goods are kept."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "She work in a factory near the port.",
+          "corrected": "She works in a factory near the port.",
+          "why": "With she/he/it the verb takes -s: she works."
+        },
+        {
+          "sentence": "The warehouse deliver goods to customers.",
+          "corrected": "The warehouse delivers goods to customers.",
+          "why": "The warehouse = it, so the verb needs -s: delivers."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about a warehouse or a port.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "about a warehouse or a port.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "The port is near our warehouse. Ships bring goods every day."
+        }
+      ]
+    }
+  ]
+}

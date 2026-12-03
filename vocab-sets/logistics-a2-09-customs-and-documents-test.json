@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics A2 · 9/10 · Customs and Documents",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 9 of the Logistics series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "You need a passport to cross the ___.",
+          "options": [
+            "border",
+            "invoice",
+            "duty"
+          ],
+          "answer": 0,
+          "why": "a border = the line between two countries."
+        },
+        {
+          "q": "The ___ shows what you must pay for the goods.",
+          "options": [
+            "invoice",
+            "officer",
+            "border"
+          ],
+          "answer": 0,
+          "why": "an invoice shows what you must pay."
+        },
+        {
+          "q": "The ___ checks goods that enter a country.",
+          "options": [
+            "customs",
+            "specialist",
+            "document"
+          ],
+          "answer": 0,
+          "why": "customs = the office that checks goods."
+        },
+        {
+          "q": "You pay ___ on goods from another country.",
+          "options": [
+            "duty",
+            "declaration",
+            "border"
+          ],
+          "answer": 0,
+          "why": "duty = a tax on goods from another country."
+        },
+        {
+          "q": "A customs ___ asks me some questions.",
+          "options": [
+            "officer",
+            "invoice",
+            "duty"
+          ],
+          "answer": 0,
+          "why": "an officer is a person with an official job."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "We need all the",
+          "hint": "d…",
+          "post": "before the truck goes.",
+          "answer": "documents",
+          "why": "documents = papers with official information (plural)."
+        },
+        {
+          "pre": "I fill in a",
+          "hint": "d…",
+          "post": "for the goods.",
+          "answer": "declaration",
+          "why": "declaration = an official statement about goods."
+        },
+        {
+          "pre": "A customs",
+          "hint": "s…",
+          "post": "knows all the rules.",
+          "answer": "specialist",
+          "why": "specialist = person with a lot of knowledge."
+        },
+        {
+          "pre": "The",
+          "hint": "o…",
+          "post": "asks for my passport.",
+          "answer": "officer",
+          "why": "officer = person with an official job."
+        },
+        {
+          "pre": "We pay",
+          "hint": "d…",
+          "post": "at the border.",
+          "answer": "duty",
+          "why": "duty = tax on goods."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The customs officer ask for the invoice.",
+          "corrected": "The customs officer asks for the invoice.",
+          "why": "He/she + verb -s: asks."
+        },
+        {
+          "sentence": "This is a invoice for the goods.",
+          "corrected": "This is an invoice for the goods.",
+          "why": "an before a vowel sound: an invoice."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about a border.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "about a border.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "The truck waits at the border. An officer checks the documents."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics A2 · 7/10 · Working with Suppliers",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 7 of the Logistics series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "This supplier is ___. The goods always arrive on time.",
+          "options": [
+            "reliable",
+            "expensive",
+            "damaged"
+          ],
+          "answer": 0,
+          "why": "reliable = doing what you say."
+        },
+        {
+          "q": "The ___ buys goods for our company.",
+          "options": [
+            "buyer",
+            "driver",
+            "officer"
+          ],
+          "answer": 0,
+          "why": "a buyer's job is to buy goods for a company."
+        },
+        {
+          "q": "Please send me a ___ for 500 boxes.",
+          "options": [
+            "quote",
+            "quality",
+            "contract"
+          ],
+          "answer": 0,
+          "why": "a quote is a written price for goods or work."
+        },
+        {
+          "q": "We want to ___ a lower price.",
+          "options": [
+            "negotiate",
+            "agree",
+            "compare"
+          ],
+          "answer": 0,
+          "why": "negotiate = talk to reach an agreement."
+        },
+        {
+          "q": "We have a good ___ with this company.",
+          "options": [
+            "relationship",
+            "contract",
+            "quote"
+          ],
+          "answer": 0,
+          "why": "a relationship = the way two companies work together."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The",
+          "hint": "q…",
+          "post": "of these boxes is very good.",
+          "answer": "quality",
+          "why": "quality = how good or bad something is."
+        },
+        {
+          "pre": "We sign the",
+          "hint": "c…",
+          "post": "today.",
+          "answer": "contract",
+          "why": "a contract is a written agreement."
+        },
+        {
+          "pre": "I",
+          "hint": "a…",
+          "post": "with you. That is a good price.",
+          "answer": "agree",
+          "why": "agree = say yes to the same idea."
+        },
+        {
+          "pre": "They",
+          "hint": "n…",
+          "post": "the price for two hours.",
+          "answer": "negotiated",
+          "why": "Past Simple: negotiated."
+        },
+        {
+          "pre": "He is a",
+          "hint": "r…",
+          "post": "supplier. He never has delays.",
+          "answer": "reliable",
+          "why": "reliable = you can trust it."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "I am agree with the price.",
+          "corrected": "I agree with the price.",
+          "why": "agree is a verb: I agree (no 'am')."
+        },
+        {
+          "sentence": "The buyer negotiate a better price.",
+          "corrected": "The buyer negotiates a better price.",
+          "why": "The buyer = he/she, so the verb needs -s."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about a good supplier.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "about a good supplier.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "A good supplier is reliable. The quality is always high."
+        }
+      ]
+    }
+  ]
+}

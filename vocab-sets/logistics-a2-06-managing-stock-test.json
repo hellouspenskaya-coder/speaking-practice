@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics A2 · 6/10 · Managing Stock",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 6 of the Logistics series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Sorry, this product is ___. We have none.",
+          "options": [
+            "out of stock",
+            "overstock",
+            "in demand"
+          ],
+          "answer": 0,
+          "why": "out of stock = with none left to sell."
+        },
+        {
+          "q": "We have too many boxes. It is ___.",
+          "options": [
+            "overstock",
+            "demand",
+            "space"
+          ],
+          "answer": 0,
+          "why": "overstock = too many goods in the warehouse."
+        },
+        {
+          "q": "The ___ is a list of all the goods we have.",
+          "options": [
+            "inventory",
+            "order",
+            "demand"
+          ],
+          "answer": 0,
+          "why": "inventory = a list of all goods a company has."
+        },
+        {
+          "q": "There is high ___ for winter coats in December.",
+          "options": [
+            "demand",
+            "space",
+            "supplier"
+          ],
+          "answer": 0,
+          "why": "demand = the amount that people want to buy."
+        },
+        {
+          "q": "We need more ___ for new boxes.",
+          "options": [
+            "space",
+            "demand",
+            "order"
+          ],
+          "answer": 0,
+          "why": "space = an empty area for things."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "A big",
+          "hint": "o…",
+          "post": "of 100 boxes arrives on Monday.",
+          "answer": "order",
+          "why": "order = a request to buy goods."
+        },
+        {
+          "pre": "We",
+          "hint": "s…",
+          "post": "money when we buy more boxes at once.",
+          "answer": "save",
+          "why": "save = keep money instead of spending it."
+        },
+        {
+          "pre": "The",
+          "hint": "s…",
+          "post": "sends us goods every week.",
+          "answer": "supplier",
+          "why": "supplier = company that sells goods to other companies."
+        },
+        {
+          "pre": "Check the",
+          "hint": "i…",
+          "post": "before you make a new order.",
+          "answer": "inventory",
+          "why": "inventory = list of goods."
+        },
+        {
+          "pre": "The warehouse is full. We have no",
+          "hint": "s…",
+          "post": "for more boxes.",
+          "answer": "space",
+          "why": "space = empty area."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "We have a lot of boxes. It is a overstock.",
+          "corrected": "We have a lot of boxes. It is an overstock.",
+          "why": "an before a vowel sound: an overstock."
+        },
+        {
+          "sentence": "There is not many space.",
+          "corrected": "There is not much space.",
+          "why": "space is uncountable: much, not many."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about stock in a shop.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "about stock in a shop.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "The red coats are out of stock. Demand is high in winter."
+        }
+      ]
+    }
+  ]
+}

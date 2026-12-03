@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics A2 · 10/10 · Managing a Team",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 10 of the Logistics series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The ___ helps the workers and gives them tasks.",
+          "options": [
+            "team leader",
+            "buyer",
+            "officer"
+          ],
+          "answer": 0,
+          "why": "a team leader is in charge of a small group."
+        },
+        {
+          "q": "I work the night ___ from 10 to 6.",
+          "options": [
+            "shift",
+            "training",
+            "result"
+          ],
+          "answer": 0,
+          "why": "a shift is a period of work, e.g. morning or night."
+        },
+        {
+          "q": "New workers have ___ in the first week.",
+          "options": [
+            "training",
+            "meeting",
+            "result"
+          ],
+          "answer": 0,
+          "why": "training = lessons that teach you a job."
+        },
+        {
+          "q": "Read the ___: always wear a helmet.",
+          "options": [
+            "safety rules",
+            "results",
+            "shifts"
+          ],
+          "answer": 0,
+          "why": "safety rules keep people safe at work."
+        },
+        {
+          "q": "We have a ___ at 9 o'clock to talk about the plan.",
+          "options": [
+            "meeting",
+            "shift",
+            "result"
+          ],
+          "answer": 0,
+          "why": "a meeting = an event where people talk together."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Please",
+          "hint": "m…",
+          "post": "how many boxes we pack each day.",
+          "answer": "measure",
+          "why": "measure = find out the size or amount."
+        },
+        {
+          "pre": "The",
+          "hint": "r…",
+          "post": "of the work is good: no mistakes.",
+          "answer": "result",
+          "why": "result = the final outcome."
+        },
+        {
+          "pre": "She",
+          "hint": "o…",
+          "post": "the work for the whole team.",
+          "answer": "organizes",
+          "why": "she + verb -s: organizes."
+        },
+        {
+          "pre": "The team leader gives",
+          "hint": "t…",
+          "post": "on Monday.",
+          "answer": "training",
+          "why": "training is uncountable."
+        },
+        {
+          "pre": "We have a short",
+          "hint": "m…",
+          "post": "every morning.",
+          "answer": "meeting",
+          "why": "meeting = event where people talk."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The team leader organize the shifts.",
+          "corrected": "The team leader organizes the shifts.",
+          "why": "He/she + verb -s: organizes."
+        },
+        {
+          "sentence": "We must to read the safety rules.",
+          "corrected": "We must read the safety rules.",
+          "why": "After must we use the base verb without to."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about your work team.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "about your work team.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "Our team leader organizes the shifts. We have a meeting on Monday."
+        }
+      ]
+    }
+  ]
+}

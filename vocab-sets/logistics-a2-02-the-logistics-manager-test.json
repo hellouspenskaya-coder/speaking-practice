@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics A2 · 2/10 · The Logistics Manager",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 2 of the Logistics series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The ___ is in charge of the workers.",
+          "options": [
+            "manager",
+            "supplier",
+            "budget"
+          ],
+          "answer": 0,
+          "why": "a manager is in charge of people and work."
+        },
+        {
+          "q": "Our ___ has ten people and we work together.",
+          "options": [
+            "decision",
+            "team",
+            "schedule"
+          ],
+          "answer": 1,
+          "why": "a team is a group of people who work together."
+        },
+        {
+          "q": "Check the ___ to see when the truck arrives.",
+          "options": [
+            "schedule",
+            "budget",
+            "control"
+          ],
+          "answer": 0,
+          "why": "a schedule shows when things will happen."
+        },
+        {
+          "q": "We cannot buy new trucks. The ___ is too small.",
+          "options": [
+            "budget",
+            "supplier",
+            "team"
+          ],
+          "answer": 0,
+          "why": "a budget is the plan for how much money you can spend."
+        },
+        {
+          "q": "She is ___ the drivers and the trucks.",
+          "options": [
+            "responsible for",
+            "a supplier of",
+            "a decision of"
+          ],
+          "answer": 0,
+          "why": "be responsible for = have the job of taking care of something."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "A",
+          "hint": "s…",
+          "post": "sells us boxes and tape.",
+          "answer": "supplier",
+          "why": "a supplier is a company that sells goods to other companies."
+        },
+        {
+          "pre": "It is a big",
+          "hint": "d…",
+          "post": "and I need time to think.",
+          "answer": "decision",
+          "why": "decision = a choice you make after thinking."
+        },
+        {
+          "pre": "The manager wants to",
+          "hint": "c…",
+          "post": "the costs every week.",
+          "answer": "control",
+          "why": "control = check and decide how something is done."
+        },
+        {
+          "pre": "The",
+          "hint": "b…",
+          "post": "for this year is 5,000 euros.",
+          "answer": "budget",
+          "why": "budget = money you can spend."
+        },
+        {
+          "pre": "I am",
+          "hint": "r…",
+          "post": "the warehouse team.",
+          "answer": "responsible for",
+          "why": "be responsible for + noun/-ing."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The manager make a decision today.",
+          "corrected": "The manager makes a decision today.",
+          "why": "The manager = he/she, so the verb needs -s: makes."
+        },
+        {
+          "sentence": "I am responsible of the team.",
+          "corrected": "I am responsible for the team.",
+          "why": "We say responsible for, not responsible of."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about a good manager.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "about a good manager.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "A good manager makes clear decisions. She is responsible for her team."
+        }
+      ]
+    }
+  ]
+}

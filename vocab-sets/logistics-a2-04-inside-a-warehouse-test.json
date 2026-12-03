@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics A2 · 4/10 · Inside a Warehouse",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 4 of the Logistics series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The boxes are on the ___ at the back of the room.",
+          "options": [
+            "shelf",
+            "barcode",
+            "label"
+          ],
+          "answer": 0,
+          "why": "a shelf is a flat board where you keep things."
+        },
+        {
+          "q": "The ___ shows the name of the product.",
+          "options": [
+            "label",
+            "pallet",
+            "forklift"
+          ],
+          "answer": 0,
+          "why": "a label is a small piece of paper with information."
+        },
+        {
+          "q": "The worker uses a ___ to lift a heavy pallet.",
+          "options": [
+            "forklift",
+            "barcode",
+            "shelf"
+          ],
+          "answer": 0,
+          "why": "a forklift is a small vehicle that lifts heavy things."
+        },
+        {
+          "q": "Workers ___ products from the shelves for each order.",
+          "options": [
+            "pick",
+            "scan",
+            "pack"
+          ],
+          "answer": 0,
+          "why": "to pick = take products from the shelves."
+        },
+        {
+          "q": "Please ___ the barcode with this machine.",
+          "options": [
+            "scan",
+            "pack",
+            "pick"
+          ],
+          "answer": 0,
+          "why": "to scan = read a barcode with a machine."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Many boxes are on one",
+          "hint": "p…",
+          "post": "in the warehouse.",
+          "answer": "pallet",
+          "why": "a pallet is a flat wooden base for many boxes."
+        },
+        {
+          "pre": "The machine reads the",
+          "hint": "b…",
+          "post": "on the box.",
+          "answer": "barcode",
+          "why": "a barcode is black lines a machine can read."
+        },
+        {
+          "pre": "We",
+          "hint": "p…",
+          "post": "the goods in boxes before delivery.",
+          "answer": "pack",
+          "why": "pack = put goods into boxes or bags."
+        },
+        {
+          "pre": "He drives a",
+          "hint": "f…",
+          "post": "in the warehouse.",
+          "answer": "forklift",
+          "why": "forklift = vehicle that lifts heavy things."
+        },
+        {
+          "pre": "She",
+          "hint": "s…",
+          "post": "the barcode and checks the product.",
+          "answer": "scans",
+          "why": "she + verb -s: scans."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The worker pick products every day.",
+          "corrected": "The worker picks products every day.",
+          "why": "He/she + verb -s: picks."
+        },
+        {
+          "sentence": "There is two pallets near the door.",
+          "corrected": "There are two pallets near the door.",
+          "why": "two pallets = plural, so there are."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about work in a warehouse.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "about work in a warehouse.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "Workers pick products from the shelves. They scan every barcode."
+        }
+      ]
+    }
+  ]
+}

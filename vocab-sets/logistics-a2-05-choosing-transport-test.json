@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics A2 · 5/10 · Choosing Transport",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 5 of the Logistics series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The ship carries a lot of ___ to Europe.",
+          "options": [
+            "cargo",
+            "speed",
+            "cost"
+          ],
+          "answer": 0,
+          "why": "cargo = goods that a ship, plane or truck carries."
+        },
+        {
+          "q": "The goods are inside a big metal ___.",
+          "options": [
+            "container",
+            "distance",
+            "port"
+          ],
+          "answer": 0,
+          "why": "a container is a very big metal box for goods."
+        },
+        {
+          "q": "Air transport is fast but very ___.",
+          "options": [
+            "expensive",
+            "cheap",
+            "slow"
+          ],
+          "answer": 0,
+          "why": "expensive = costing a lot of money."
+        },
+        {
+          "q": "The ___ from Kaunas to Klaipeda is 300 kilometres.",
+          "options": [
+            "distance",
+            "speed",
+            "cost"
+          ],
+          "answer": 0,
+          "why": "distance = the amount of space between two places."
+        },
+        {
+          "q": "Let's ___ the price of train and truck.",
+          "options": [
+            "compare",
+            "carry",
+            "cost"
+          ],
+          "answer": 0,
+          "why": "to compare = look at two things to see how they are different."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The",
+          "hint": "c…",
+          "post": "of this transport is 500 euros.",
+          "answer": "cost",
+          "why": "cost = the amount of money you must pay."
+        },
+        {
+          "pre": "A plane has more",
+          "hint": "s…",
+          "post": "than a ship.",
+          "answer": "speed",
+          "why": "speed = how fast something moves."
+        },
+        {
+          "pre": "The ship is in the",
+          "hint": "p…",
+          "post": "now.",
+          "answer": "port",
+          "why": "a port is a place by the sea."
+        },
+        {
+          "pre": "Trucks are not as",
+          "hint": "c…",
+          "post": "as trains for long trips.",
+          "answer": "cheap",
+          "why": "not as cheap as: A2 comparison."
+        },
+        {
+          "pre": "We must",
+          "hint": "c…",
+          "post": "the options before we decide.",
+          "answer": "compare",
+          "why": "compare = look at two things."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Planes are more fast than ships.",
+          "corrected": "Planes are faster than ships.",
+          "why": "Short adjective: faster, not more fast."
+        },
+        {
+          "sentence": "The cargo are in the container.",
+          "corrected": "The cargo is in the container.",
+          "why": "cargo is singular, so is."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences: ship or plane?",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "ship or plane?",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "A ship is cheaper than a plane. A plane is faster."
+        }
+      ]
+    }
+  ]
+}

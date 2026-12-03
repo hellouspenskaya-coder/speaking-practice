@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics A2 · 8/10 · When Things Go Wrong",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 8 of the Logistics series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The box is ___. The glass is broken.",
+          "options": [
+            "damaged",
+            "reliable",
+            "expensive"
+          ],
+          "answer": 0,
+          "why": "damaged = broken or hurt."
+        },
+        {
+          "q": "The customer sends a ___ about the late delivery.",
+          "options": [
+            "complaint",
+            "solution",
+            "rule"
+          ],
+          "answer": 0,
+          "why": "a complaint = a statement that you are not happy."
+        },
+        {
+          "q": "We must ___ for the mistake.",
+          "options": [
+            "apologize",
+            "blame",
+            "brake"
+          ],
+          "answer": 0,
+          "why": "apologize = say that you are sorry."
+        },
+        {
+          "q": "The driver must ___ when the light is red.",
+          "options": [
+            "brake",
+            "blame",
+            "apologize"
+          ],
+          "answer": 0,
+          "why": "brake = make a vehicle stop or go slower."
+        },
+        {
+          "q": "We need a ___ to this problem.",
+          "options": [
+            "solution",
+            "reason",
+            "rule"
+          ],
+          "answer": 0,
+          "why": "a solution = a way to solve a problem."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "What is the",
+          "hint": "r…",
+          "post": "for the delay?",
+          "answer": "reason",
+          "why": "reason = the cause of something."
+        },
+        {
+          "pre": "There is a",
+          "hint": "r…",
+          "post": ": wear a helmet.",
+          "answer": "rule",
+          "why": "rule = an official instruction."
+        },
+        {
+          "pre": "Please do not",
+          "hint": "b…",
+          "post": "the driver. It was not his mistake.",
+          "answer": "blame",
+          "why": "blame = say a person is responsible for something bad."
+        },
+        {
+          "pre": "We",
+          "hint": "a…",
+          "post": "for the late delivery yesterday.",
+          "answer": "apologized",
+          "why": "Past Simple: apologized."
+        },
+        {
+          "pre": "The customer has a",
+          "hint": "c…",
+          "post": "about the damaged box.",
+          "answer": "complaint",
+          "why": "complaint = a statement you are not happy."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "We apologize you for the delay.",
+          "corrected": "We apologize for the delay.",
+          "why": "apologize for + noun (no object directly after it)."
+        },
+        {
+          "sentence": "The boxes was damaged.",
+          "corrected": "The boxes were damaged.",
+          "why": "boxes = plural, so were."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences: a problem and a solution.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "a problem and a solution.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "The box was damaged. We sent a new one."
+        }
+      ]
+    }
+  ]
+}

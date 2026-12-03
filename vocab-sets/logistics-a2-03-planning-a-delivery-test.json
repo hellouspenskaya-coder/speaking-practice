@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics A2 · 3/10 · Planning a Delivery",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 3 of the Logistics series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "We need to ___ ten boxes of paper from the supplier.",
+          "options": [
+            "order",
+            "load",
+            "deliver"
+          ],
+          "answer": 0,
+          "why": "to order = ask a company to send you goods."
+        },
+        {
+          "q": "The driver knows the best ___ to the city.",
+          "options": [
+            "route",
+            "deadline",
+            "delay"
+          ],
+          "answer": 0,
+          "why": "a route is the road from one place to another."
+        },
+        {
+          "q": "The ___ is Friday, so we must finish by then.",
+          "options": [
+            "driver",
+            "deadline",
+            "shipment"
+          ],
+          "answer": 1,
+          "why": "a deadline is the last day or time to finish something."
+        },
+        {
+          "q": "There is a ___ because of the snow, so the truck is late.",
+          "options": [
+            "delay",
+            "route",
+            "order"
+          ],
+          "answer": 0,
+          "why": "a delay is a situation when something is late."
+        },
+        {
+          "q": "The workers ___ the truck in the morning.",
+          "options": [
+            "load",
+            "schedule",
+            "order"
+          ],
+          "answer": 0,
+          "why": "to load = put goods into a truck or a ship."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The",
+          "hint": "s…",
+          "post": "arrives at the port on Monday.",
+          "answer": "shipment",
+          "why": "a shipment is a group of goods sent together."
+        },
+        {
+          "pre": "The",
+          "hint": "d…",
+          "post": "drives a truck every day.",
+          "answer": "driver",
+          "why": "a driver drives a truck or a car."
+        },
+        {
+          "pre": "Please check the delivery",
+          "hint": "s…",
+          "post": "for next week.",
+          "answer": "schedule",
+          "why": "a schedule shows when things will happen."
+        },
+        {
+          "pre": "We",
+          "hint": "o…",
+          "post": "ten boxes yesterday.",
+          "answer": "ordered",
+          "why": "Past Simple of order: ordered."
+        },
+        {
+          "pre": "There is a",
+          "hint": "d…",
+          "post": "of two hours on the road.",
+          "answer": "delay",
+          "why": "delay = a situation when something is late."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The driver have a long route.",
+          "corrected": "The driver has a long route.",
+          "why": "He/she/it + has, not have."
+        },
+        {
+          "sentence": "We load the truck yesterday.",
+          "corrected": "We loaded the truck yesterday.",
+          "why": "yesterday = Past Simple: loaded."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about a delivery.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "about a delivery.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "The shipment is late because of a delay. The driver knows another route."
+        }
+      ]
+    }
+  ]
+}
