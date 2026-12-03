@@ -76,11 +76,11 @@
           "why": "cost = the amount of money you must pay."
         },
         {
-          "pre": "A plane has more",
+          "pre": "A plane has a high",
           "hint": "s…",
-          "post": "than a ship.",
+          "post": ", but a ship is slow.",
           "answer": "speed",
-          "why": "speed = how fast something moves."
+          "why": "speed = how fast something moves. \"A plane has a high speed.\""
         },
         {
           "pre": "The ship is in the",
