@@ -43,6 +43,8 @@ KNOWN={
  # Case Files
  "Dr Hale": dict(skin='a',hair='curly',hcol='#9AA0A6',shirt='md',extra=('glasses','beard','tie')),
  "Experimenter": dict(skin='a',hair='short',hcol='#3A3028',shirt='k',extra=('glasses','tie')),
+ "Dr Lind": dict(skin='a',hair='bun',hcol='#8C8C94',shirt='md',extra=('glasses',)),
+ "Daniel": dict(skin='a',hair='short',hcol='#4A3A2C',shirt='k',extra=()),
  "Learner": dict(skin='b',hair='short',hcol='#7A6A5A',shirt='o',extra=('mustache',)),
 }
 NO_AVATAR={'Announcement'}   # voices without a face

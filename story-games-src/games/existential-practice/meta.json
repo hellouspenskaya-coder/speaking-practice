@@ -1,0 +1,934 @@
+{
+  "slug": "existential-practice",
+  "title": "Existential Practice",
+  "shortTitle": "Existential Practice",
+  "level": "B2",
+  "minutes": 10,
+  "lead": "Light clinical cases in existential practice, in short parts of about ten minutes. In each part you meet a client, say what you would say, and then discuss the session with your supervisor, Dr Lind.",
+  "how": [
+    "Each part takes about ten minutes. You are a trainee therapist: you meet a client, then talk the session through with your supervisor, Dr Lind.",
+    "Some choices are your own judgement, with no right or wrong. Some check how carefully you read or write. A red ✕ shows a slip and a better sentence.",
+    "Tap an underlined word to see what it means. Open \"Sources\" at the end of each part to see where the ideas come from."
+  ],
+  "sayLabel": "Better",
+  "noteTitle": "Not quite",
+  "noStars": true,
+  "player": {
+    "noStars": true,
+    "choicePrompt": "Your move",
+    "totalParts": 5,
+    "endOfDayText": "Well done. The next part will arrive in your email."
+  },
+  "decisions": [
+    {
+      "neutral": true,
+      "options": [
+        "What his nights are like.",
+        "What his father's death changed.",
+        "What he hopes to get from therapy."
+      ],
+      "day": 1
+    },
+    {
+      "q": "Which sentence describes the problem most carefully?",
+      "good": [
+        "Daniel reports waking at four in the morning and thinking about how little time is left.",
+        "According to the referral, Daniel has slept badly for about three months and describes himself as \"stuck\"."
+      ],
+      "wrong": [
+        "Daniel suffers from a fear of death.",
+        "Daniel report that he is waking up early since three months."
+      ],
+      "day": 1
+    },
+    {
+      "q": "Which sentence describes the problem most carefully?",
+      "good": [
+        "That sounds exhausting. What is it like when you do the sums at four o'clock?",
+        "It sounds as if the counting has become a kind of night routine. What do you notice while you do it?"
+      ],
+      "wrong": [
+        "Thirty years is a long time. You really should not worry.",
+        "What you feel when you doing these sums?"
+      ],
+      "day": 1
+    },
+    {
+      "q": "Say: What do you feel when you do these sums?",
+      "good": [
+        "It sounds as if his death has made you question your own plans.",
+        "You are saying that his life ended before he could enjoy what he had saved for. What does that say to you about your own?"
+      ],
+      "wrong": [
+        "At least he did not suffer for long.",
+        "So you are thinking about this since he died?"
+      ],
+      "day": 1
+    },
+    {
+      "neutral": true,
+      "options": [
+        "The cancelled trip.",
+        "The question \"What is the point?\"",
+        "The idea that we all end up in the same place."
+      ],
+      "day": 1
+    },
+    {
+      "q": "What do you explore?",
+      "good": [
+        "You are not wasting my time. It sounds hard to say these things aloud, and I want to hear them.",
+        "It sounds as if you have been carrying this alone. I am glad you said it here."
+      ],
+      "wrong": [
+        "Let us not get gloomy. Tell me about something positive.",
+        "You are not wasting nothing of my time."
+      ],
+      "day": 1
+    },
+    {
+      "q": "What do you explore?",
+      "good": [
+        "Part of you sees how small a deadline looks next to death, and another part misses caring. Do I have that right?",
+        "So when you see everything from far away, you lose the interest you used to feel. Is that it?"
+      ],
+      "wrong": [
+        "That is a common symptom of depression.",
+        "I think you are feeling like nothing matters and that make you sad."
+      ],
+      "day": 1
+    },
+    {
+      "neutral": true,
+      "options": [
+        "Thank him and suggest meeting again next week.",
+        "Ask him what he would like to think about before next time.",
+        "Ask him what it was like to say all this aloud."
+      ],
+      "day": 1
+    },
+    {
+      "q": "Which sentence reports Yalom's view correctly?",
+      "good": [
+        "Yalom argues that death is one of four ultimate concerns, and that awareness of it can also act as an awakening experience.",
+        "According to Yalom (1980), awareness of death may cause anxiety, but it may also lead people to reconsider how they live."
+      ],
+      "wrong": [
+        "Yalom proved that everyone is afraid of death.",
+        "Yalom say that death awareness can be useful for the clients."
+      ],
+      "day": 1
+    },
+    {
+      "neutral": true,
+      "options": [
+        "\"What is the point? We all end up in the same place.\"",
+        "\"None of this matters. And then I feel worse, because I cannot care.\"",
+        "\"I am doing the same. Saving everything for later.\""
+      ],
+      "day": 1
+    },
+    {
+      "q": "Which sentence is the most cautious?",
+      "good": [
+        "Daniel's thoughts about time seem to have begun after his father's death, and they may be connected to a question about meaning.",
+        "It may be useful to explore whether the night-time sums are a way of facing, or of ‹avoiding=avoid›, the fact that time is limited."
+      ],
+      "wrong": [
+        "Daniel's problem is caused by a hidden fear of death after the loss of his father.",
+        "Daniel's sleep is worse since his father died, so it have caused his anxiety."
+      ],
+      "day": 1
+    },
+    {
+      "neutral": true,
+      "options": [
+        "Explore his father's life, and what Daniel learned from it.",
+        "Ask what he would do differently if the time were not counted.",
+        "Look at the nights themselves: the routine, the sleep, the thoughts."
+      ],
+      "day": 1
+    },
+    {
+      "q": "What will you do in the next session?",
+      "good": [
+        "bereavement"
+      ],
+      "wrong": [
+        "referral",
+        "formulation",
+        "awareness"
+      ],
+      "day": 1
+    },
+    {
+      "q": "A quick ___, such as \"do not worry\", can close the topic too early.",
+      "good": [
+        "reassurance"
+      ],
+      "wrong": [
+        "anxiety",
+        "supervisor",
+        "proportion"
+      ],
+      "day": 1
+    },
+    {
+      "q": "Anxiety that is out of ___ to the threat can block growth.",
+      "good": [
+        "proportion"
+      ],
+      "wrong": [
+        "awareness",
+        "referral",
+        "reassurance"
+      ],
+      "day": 1
+    },
+    {
+      "q": "Death is one of four ___ concerns in Yalom's approach.",
+      "good": [
+        "ultimate"
+      ],
+      "wrong": [
+        "constructive",
+        "cautious",
+        "accurate"
+      ],
+      "day": 1
+    },
+    {
+      "q": "A good therapist will ___ the loss before looking for a solution.",
+      "good": [
+        "acknowledge"
+      ],
+      "wrong": [
+        "avoid",
+        "reassure",
+        "refer"
+      ],
+      "day": 1
+    },
+    {
+      "q": "Your case ___ should stay cautious: it is a first idea, not a proven fact.",
+      "good": [
+        "formulation"
+      ],
+      "wrong": [
+        "referral",
+        "bereavement",
+        "supervisor"
+      ],
+      "day": 1
+    },
+    {
+      "q": "Which sentence describes the situation most carefully?",
+      "good": [
+        "Maya reports that she has wanted to leave her job for two years and that, each time, something comes up.",
+        "According to her message, Maya has wanted to retrain as a teacher for two years but has not yet resigned."
+      ],
+      "wrong": [
+        "Maya is afraid of change and avoids every decision.",
+        "Maya want to retrain as a teacher since two years."
+      ],
+      "day": 2
+    },
+    {
+      "q": "Which sentence describes the situation most carefully?",
+      "good": [
+        "It sounds as if there is always something in the way. What is it like to wait for the right moment?",
+        "You have wanted this for two years, and each time something has come up. How does that feel?"
+      ],
+      "wrong": [
+        "You should just hand in your notice. Life is short.",
+        "What is stopping you from the leaving?"
+      ],
+      "day": 2
+    },
+    {
+      "q": "So which is it?",
+      "good": [
+        "You have two messages, and you would like one clear answer. What would you decide if nobody else were involved?",
+        "It sounds as if you are looking for someone else to settle the question. Is that close?"
+      ],
+      "wrong": [
+        "Your partner is part of the problem.",
+        "How long you have been together with your partner?"
+      ],
+      "day": 2
+    },
+    {
+      "neutral": true,
+      "options": [
+        "What she is afraid of.",
+        "The dream of teaching.",
+        "What she does with the waiting time."
+      ],
+      "day": 2
+    },
+    {
+      "q": "What do you explore?",
+      "good": [
+        "That is a harsh word. What does \"coward\" tell you about what you are afraid of?",
+        "I hear a lot of criticism in that word. What would you say to a friend in your place?"
+      ],
+      "wrong": [
+        "No, you are not a coward!",
+        "You are feeling yourself as a coward?"
+      ],
+      "day": 2
+    },
+    {
+      "q": "Why is it different for me?",
+      "good": [
+        "So staying feels like it is not a decision at all, while leaving would be yours alone. Is that right?",
+        "It sounds as if staying is a way of not being responsible for how things turn out. How does that fit?"
+      ],
+      "wrong": [
+        "That is called bad faith. You are lying to yourself.",
+        "So you are afraid of be blamed by yourself."
+      ],
+      "day": 2
+    },
+    {
+      "neutral": true,
+      "options": [
+        "Ask her to notice, before next time, when she says \"I cannot\".",
+        "Ask her to write down what she would lose by staying and what she would lose by leaving.",
+        "Thank her, and leave the question open."
+      ],
+      "day": 2
+    },
+    {
+      "q": "Which sentence reports Yalom's view correctly?",
+      "good": [
+        "Yalom argues that awareness of responsibility can cause anxiety, and that many people try to evade it.",
+        "According to Yalom (1980), willing moves from wish to decision to action, and clients can get stuck at either step."
+      ],
+      "wrong": [
+        "Yalom proved that people never want to be free.",
+        "Yalom say that willing begin with a wish and end with action."
+      ],
+      "day": 2
+    },
+    {
+      "neutral": true,
+      "options": [
+        "At the wish: she is not sure what she wants.",
+        "At the decision: she knows the wish, but she does not commit.",
+        "At the action: she has decided in her head but does not act."
+      ],
+      "day": 2
+    },
+    {
+      "q": "Which sentence is the most cautious?",
+      "good": [
+        "Maya describes several reasons for waiting, and she seems to ‹postpone› the decision each time a new one appears. This may be connected to a fear of being responsible for the outcome.",
+        "It may be useful to explore what Maya would lose, and what she would gain, if she stayed, and also if she left."
+      ],
+      "wrong": [
+        "Maya blames her partner and her job for her own lack of ‹commitment›.",
+        "Maya's problem are that she is afraid of freedom."
+      ],
+      "day": 2
+    },
+    {
+      "neutral": true,
+      "options": [
+        "Look at her two lists, and the words she uses: \"cannot\", \"have to\", \"should\".",
+        "Explore the tutoring story: what she felt when the boy understood.",
+        "Ask what the first small step would be, and what she would feel after taking it."
+      ],
+      "day": 2
+    },
+    {
+      "q": "She tends to ___ the decision until the next problem appears.",
+      "good": [
+        "postpone"
+      ],
+      "wrong": [
+        "evade",
+        "resign",
+        "blame"
+      ],
+      "day": 2
+    },
+    {
+      "q": "He felt ___: he wanted to go, and he also wanted to stay.",
+      "good": [
+        "ambivalent"
+      ],
+      "wrong": [
+        "accountable",
+        "reluctant",
+        "constructive"
+      ],
+      "day": 2
+    },
+    {
+      "q": "Existential freedom means that we are ___ for our choices.",
+      "good": [
+        "accountable"
+      ],
+      "wrong": [
+        "ambivalent",
+        "reluctant",
+        "constructive"
+      ],
+      "day": 2
+    },
+    {
+      "q": "A mortgage is a financial ___: it limits the choices that are possible.",
+      "good": [
+        "constraint"
+      ],
+      "wrong": [
+        "autonomy",
+        "obligation",
+        "dilemma"
+      ],
+      "day": 2
+    },
+    {
+      "q": "Many people want more ___ at work, which means more freedom to decide how they do the job.",
+      "good": [
+        "autonomy"
+      ],
+      "wrong": [
+        "commitment",
+        "dilemma",
+        "constraint"
+      ],
+      "day": 2
+    },
+    {
+      "q": "Which sentence describes the situation most carefully?",
+      "good": [
+        "Leo reports that he has many contacts but nobody who really knows him.",
+        "According to the referral, Leo has a busy social week, but he says that nobody knows him well."
+      ],
+      "wrong": [
+        "Leo is lonely because he is not good at making friends.",
+        "Leo have a lot of colleagues, but he is feel alone since two years."
+      ],
+      "day": 3
+    },
+    {
+      "q": "How do you know that?",
+      "good": [
+        "It sounds as if there is plenty of contact, and still something is missing on Sundays. What is missing?",
+        "You have contact with people all week, and Sundays are different. What happens on a Sunday?"
+      ],
+      "wrong": [
+        "You should join a club or a language class.",
+        "Since when you feel alone like this?"
+      ],
+      "day": 3
+    },
+    {
+      "q": "Say: Since when have you felt alone like this?",
+      "good": [
+        "It sounds as if you are carrying the blame as well as the loneliness. Is that right?",
+        "You are looking for a reason in yourself. What would you say if a friend described this to you?"
+      ],
+      "wrong": [
+        "Loneliness is never your fault.",
+        "Maybe you are too shy to meeting people?"
+      ],
+      "day": 3
+    },
+    {
+      "neutral": true,
+      "options": [
+        "The Sundays.",
+        "The sentence \"nobody who knows me\".",
+        "The move, and the people he left."
+      ],
+      "day": 3
+    },
+    {
+      "q": "What do you explore?",
+      "good": [
+        "So \"fine\" keeps the conversation going, but it keeps you hidden, too. Is that close?",
+        "It sounds exhausting to start from zero each time. What do you lose when you just say \"fine\"?"
+      ],
+      "wrong": [
+        "Everybody says \"fine\". That is normal.",
+        "When you say fine, you feel like nobody understand you?"
+      ],
+      "day": 3
+    },
+    {
+      "q": "Is that too personal?",
+      "good": [
+        "You are welcome to ask. What made you want to know just now?",
+        "I will keep the session about you, but I am interested in what the question means to you."
+      ],
+      "wrong": [
+        "Yes, all the time. It is part of being human, so do not worry.",
+        "Why you want to know it?"
+      ],
+      "day": 3
+    },
+    {
+      "q": "Say: What made you want to ask?",
+      "good": [
+        "What is it like for you to say true things aloud?",
+        "It sounds as if being listened to, without \"nice\", is new. What do you notice?"
+      ],
+      "wrong": [
+        "I am glad that you feel good here. That is the main thing.",
+        "You are saying you are feeling better here than in the party?"
+      ],
+      "day": 3
+    },
+    {
+      "neutral": true,
+      "options": [
+        "Ask him to notice, before next time, a moment when he says \"fine\" but means something else.",
+        "Ask whether there is one person at home he could call this Sunday.",
+        "Thank him, and leave the question open."
+      ],
+      "day": 3
+    },
+    {
+      "q": "Which sentence reports Yalom's view correctly?",
+      "good": [
+        "Yalom distinguishes interpersonal, intrapersonal and existential isolation, and argues that the existential kind can be shared but not removed.",
+        "According to Yalom (1980), a real meeting between two people can bring a feeling of intimacy, even if the basic gap remains."
+      ],
+      "wrong": [
+        "Yalom proved that existential isolation can be cured by friends.",
+        "Yalom say that there is three kinds of isolation."
+      ],
+      "day": 3
+    },
+    {
+      "neutral": true,
+      "options": [
+        "Interpersonal: he has contacts, but nobody close.",
+        "Intrapersonal: he hides behind \"fine\".",
+        "Existential: nobody can fully know another person."
+      ],
+      "day": 3
+    },
+    {
+      "q": "Which sentence is the most cautious?",
+      "good": [
+        "Leo describes many contacts but little closeness, and \"fine\" seems to protect him. This may be connected to a fear of seeming ‹vulnerable›.",
+        "It may be useful to explore what Leo could ‹disclose› about himself, and what would feel risky about it."
+      ],
+      "wrong": [
+        "Leo ‹withdraws=withdraw› from people because he is afraid of being rejected.",
+        "Leo's problem are that he do not feel belong here."
+      ],
+      "day": 3
+    },
+    {
+      "neutral": true,
+      "options": [
+        "Explore the \"fine\" in more detail: when it is true, and when it hides something.",
+        "Ask about the sister, and what he fears about calling.",
+        "Return to his question, \"Is it possible to feel this and still be normal?\""
+      ],
+      "day": 3
+    },
+    {
+      "q": "Leo has many ___, but few people who know him well.",
+      "good": [
+        "acquaintances"
+      ],
+      "wrong": [
+        "intimacy",
+        "belonging",
+        "isolation"
+      ],
+      "day": 3
+    },
+    {
+      "q": "When he says \"fine\" every time, his answers stay ___.",
+      "good": [
+        "superficial"
+      ],
+      "wrong": [
+        "genuine",
+        "vulnerable",
+        "constructive"
+      ],
+      "day": 3
+    },
+    {
+      "q": "To feel close to someone, you have to be willing to look ___ and show what hurts.",
+      "good": [
+        "vulnerable"
+      ],
+      "wrong": [
+        "superficial",
+        "genuine",
+        "ambivalent"
+      ],
+      "day": 3
+    },
+    {
+      "q": "Therapy asks him to ___ things that he has not told anyone.",
+      "good": [
+        "disclose"
+      ],
+      "wrong": [
+        "withdraw",
+        "postpone",
+        "evade"
+      ],
+      "day": 3
+    },
+    {
+      "q": "Under stress, some people ___ from others instead of asking for help.",
+      "good": [
+        "withdraw"
+      ],
+      "wrong": [
+        "disclose",
+        "retrain",
+        "acknowledge"
+      ],
+      "day": 3
+    },
+    {
+      "q": "Which sentence describes the situation most carefully?",
+      "good": [
+        "Sofia reports that her work goes well, but that it feels pointless to her.",
+        "According to the referral, Sofia has returned to work after a burnout, and she describes her life as pointless although everything works."
+      ],
+      "wrong": [
+        "Sofia is depressed and does not realise it.",
+        "Sofia are back at work and she say it is pointless."
+      ],
+      "day": 4
+    },
+    {
+      "q": "And every morning I think: what for?",
+      "good": [
+        "It sounds as if everything works, and the question \"what for?\" comes anyway. When does it come?",
+        "You have everything you are supposed to be grateful for, and it still feels hollow. What would the question \"what for?\" want as an answer?"
+      ],
+      "wrong": [
+        "You should be grateful. Many people have it much worse.",
+        "When it started you to feel like this?"
+      ],
+      "day": 4
+    },
+    {
+      "q": "Say: When did you start to feel like this?",
+      "good": [
+        "So work used to answer the question before it was asked. What did it give you?",
+        "It sounds as if the burnout took the answer as well as your energy. Is that close?"
+      ],
+      "wrong": [
+        "Maybe you just need a holiday.",
+        "What work was giving you to feel?"
+      ],
+      "day": 4
+    },
+    {
+      "neutral": true,
+      "options": [
+        "What work gave her.",
+        "The question \"what for?\" itself.",
+        "What she would do on a free Saturday."
+      ],
+      "day": 4
+    },
+    {
+      "q": "What do you explore?",
+      "good": [
+        "It sounds as if \"passion\" is one more thing you should have and do not. How does that feel?",
+        "Maybe the word asks too much. What matters to you a little, even on a small scale?"
+      ],
+      "wrong": [
+        "Everybody has a passion. You just have to look for it.",
+        "Do you have never had a passion?"
+      ],
+      "day": 4
+    },
+    {
+      "q": "Say: Have you never had a passion?",
+      "good": [
+        "What made that hour count?",
+        "It sounds as if being with her mattered more than the meeting. What did you notice in yourself?"
+      ],
+      "wrong": [
+        "That is called altruism. It is a normal source of meaning.",
+        "So you are feeling good when you help the others?"
+      ],
+      "day": 4
+    },
+    {
+      "neutral": true,
+      "options": [
+        "Ask her to notice, before next time, one moment when something feels like it counts.",
+        "Ask what she would like to know about \"what for?\" by the end of the year.",
+        "Thank her, and leave the question open."
+      ],
+      "day": 4
+    },
+    {
+      "q": "Which sentence reports the textbook correctly?",
+      "good": [
+        "Frankl argued that meaning is discovered, not invented, and he named three main ways to find it.",
+        "According to Yalom (1980), meaning tends to appear as a by-product of engagement rather than as the result of a direct search."
+      ],
+      "wrong": [
+        "Frankl proved that suffering always gives life a meaning.",
+        "Yalom suggest that meaning come from get involved in life."
+      ],
+      "day": 4
+    },
+    {
+      "neutral": true,
+      "options": [
+        "Through what we create or do: she built something.",
+        "Through what we experience: the hour with her colleague.",
+        "Through the attitude we take: she can decide how to live with the question."
+      ],
+      "day": 4
+    },
+    {
+      "q": "Which sentence is the most cautious?",
+      "good": [
+        "Sofia describes a job that works well but feels pointless since the burnout, and she says that one hour of helping a colleague felt as if it counted. This may point towards the value of being useful to others.",
+        "It may be useful to explore what Sofia values, and what made the hour with her colleague different from her other hours."
+      ],
+      "wrong": [
+        "Sofia's ‹fulfilling› job has lost its meaning because of the burnout.",
+        "Sofia's problem are that she have no purpose."
+      ],
+      "day": 4
+    },
+    {
+      "neutral": true,
+      "options": [
+        "Explore the hour with her colleague in more detail.",
+        "Explore what work used to mean, and what she misses and does not miss.",
+        "Ask her what she would like to know about \"what for?\" by the end of the year."
+      ],
+      "day": 4
+    },
+    {
+      "q": "After a long ___, she went back to work with very little energy.",
+      "good": [
+        "burnout"
+      ],
+      "wrong": [
+        "ambition",
+        "routine",
+        "purpose"
+      ],
+      "day": 4
+    },
+    {
+      "q": "Her days are a ___ of meetings, emails and deadlines.",
+      "good": [
+        "routine"
+      ],
+      "wrong": [
+        "burnout",
+        "value",
+        "dilemma"
+      ],
+      "day": 4
+    },
+    {
+      "q": "Meaning often appears when we ___ fully in something, not when we search for it directly.",
+      "good": [
+        "engage"
+      ],
+      "wrong": [
+        "withdraw",
+        "postpone",
+        "disclose"
+      ],
+      "day": 4
+    },
+    {
+      "q": "For her, only the hour with her colleague felt ___.",
+      "good": [
+        "worthwhile"
+      ],
+      "wrong": [
+        "empty",
+        "vulnerable",
+        "superficial"
+      ],
+      "day": 4
+    },
+    {
+      "q": "Some people ___ a sense of purpose from their work, and others find it elsewhere.",
+      "good": [
+        "derive"
+      ],
+      "wrong": [
+        "evade",
+        "resign",
+        "blame"
+      ],
+      "day": 4
+    },
+    {
+      "neutral": true,
+      "options": [
+        "Daniel, and the sums at four o'clock.",
+        "Maya, and the bag that she left behind.",
+        "Leo, and the word \"fine\".",
+        "Sofia, and the hour that counted."
+      ],
+      "day": 5
+    },
+    {
+      "q": "What was it?",
+      "good": [
+        "The weak replies came too fast, as reassurance, advice or a label, and they closed the topic before the client could say more.",
+        "In all four sessions the weaker replies skipped the client's own words and went straight to a solution or a label."
+      ],
+      "wrong": [
+        "The weak replies were too negative, and a therapist should always stay positive.",
+        "The weak replies was the ones that was giving advice."
+      ],
+      "day": 5
+    },
+    {
+      "q": "Which sentence compares the four concerns most carefully?",
+      "good": [
+        "Yalom (1980) names four ultimate concerns, and in practice they often ‹overlap›: Sofia's question about meaning, for example, was connected to isolation and to responsibility.",
+        "Although each case centred on one concern, the cases suggest that the concerns often appear together, and a careful formulation should allow for that."
+      ],
+      "wrong": [
+        "Yalom proved that death is the deepest concern and that the other three come from it.",
+        "The four concerns is separate and never meets."
+      ],
+      "day": 5
+    },
+    {
+      "neutral": true,
+      "options": [
+        "I start from the client's own words and keep my ideas as questions.",
+        "I use theory as a map, and I check it against the client at every step.",
+        "I stay with the open question and let the client find the direction."
+      ],
+      "day": 5
+    },
+    {
+      "neutral": true,
+      "options": [
+        "I do not have an answer, but I can stay with the question with you.",
+        "Which answer would you like me to have?",
+        "Let us look at what the question means to you."
+      ],
+      "day": 5
+    },
+    {
+      "q": "Which sentence is the most cautious?",
+      "good": [
+        "The four clients described different worries, and each of them may be connected to an existential question. A cautious formulation treats this as a ‹hypothesis› to test with each client.",
+        "Each case suggests a link between the client's difficulty and one of the four concerns, but a link in four cases does not prove a cause."
+      ],
+      "wrong": [
+        "All four clients suffer from the same existential crisis.",
+        "In all four cases, the clients feels their problem is connect to the death, freedom, isolation or meaning."
+      ],
+      "day": 5
+    },
+    {
+      "q": "What do you do?",
+      "good": [
+        "I ask calmly and directly, I stay with the client, I follow the service's safety procedure, and I tell my supervisor straight away.",
+        "I do not leave it unspoken. I ask directly what he means, I check how safe he is, and I contact my supervisor as the service requires."
+      ],
+      "wrong": [
+        "Keep exploring the question of meaning, because that is the existential approach.",
+        "I tell him that it is only a ‹phase›, and I continue as planned."
+      ],
+      "day": 5
+    },
+    {
+      "q": "The four concerns ___: a question about meaning can also be a question about isolation.",
+      "good": [
+        "overlap"
+      ],
+      "wrong": [
+        "withdraw",
+        "derive",
+        "disclose"
+      ],
+      "day": 5
+    },
+    {
+      "q": "A therapist's ___ is her basic attitude towards the client and the work.",
+      "good": [
+        "stance"
+      ],
+      "wrong": [
+        "boundary",
+        "hypothesis",
+        "routine"
+      ],
+      "day": 5
+    },
+    {
+      "q": "A ___ answer such as \"do not worry\" can close a topic too early.",
+      "good": [
+        "premature"
+      ],
+      "wrong": [
+        "flexible",
+        "genuine",
+        "worthwhile"
+      ],
+      "day": 5
+    },
+    {
+      "q": "A ___ is a limit that protects both the client and the therapist.",
+      "good": [
+        "boundary"
+      ],
+      "wrong": [
+        "hypothesis",
+        "stance",
+        "phase"
+      ],
+      "day": 5
+    },
+    {
+      "q": "Your first idea about a client is a ___: you test it, and you may have to change it.",
+      "good": [
+        "hypothesis"
+      ],
+      "wrong": [
+        "boundary",
+        "overlap",
+        "stance"
+      ],
+      "day": 5
+    }
+  ],
+  "reviews": [
+    {
+      "afterDay": 5,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "label": "Four cases · review"
+    }
+  ],
+  "preview": {
+    "noContinue": false,
+    "noNextText": "This is the end of the preview."
+  },
+  "real": {
+    "noContinue": true,
+    "noNextText": "The next part will arrive in your email."
+  }
+}

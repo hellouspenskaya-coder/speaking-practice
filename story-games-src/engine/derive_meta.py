@@ -16,7 +16,7 @@ for i, ln in enumerate(lines):
         day = int(m.group(1))
     t = re.sub(r'\s*#.*$', '', ln).strip()
     t = re.sub(r'^- ', '', t)
-    t = re.sub(r'^(Dr Hale|Experimenter|Learner):\s*', '', t)
+    t = re.sub(r'^([A-Z][A-Za-z.]*(?: [A-Z][A-Za-z.]*)?):\s*', '', t)
     if t.endswith('?') and not ln.lstrip().startswith('*'):
         lastq = plain(re.split(r'(?<=[.?!])\s+', t)[-1])   # only the question itself, not the sentences before it
     if label.match(ln):

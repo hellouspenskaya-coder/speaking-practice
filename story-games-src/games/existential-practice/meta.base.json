@@ -1,0 +1,44 @@
+{
+  "slug": "existential-practice",
+  "title": "Existential Practice",
+  "shortTitle": "Existential Practice",
+  "level": "B2",
+  "minutes": 10,
+  "lead": "Light clinical cases in existential practice, in short parts of about ten minutes. In each part you meet a client, say what you would say, and then discuss the session with your supervisor, Dr Lind.",
+  "how": [
+    "Each part takes about ten minutes. You are a trainee therapist: you meet a client, then talk the session through with your supervisor, Dr Lind.",
+    "Some choices are your own judgement, with no right or wrong. Some check how carefully you read or write. A red ✕ shows a slip and a better sentence.",
+    "Tap an underlined word to see what it means. Open \"Sources\" at the end of each part to see where the ideas come from."
+  ],
+  "sayLabel": "Better",
+  "noteTitle": "Not quite",
+  "noStars": true,
+  "player": {
+    "noStars": true,
+    "choicePrompt": "Your move",
+    "totalParts": 5,
+    "endOfDayText": "Well done. The next part will arrive in your email."
+  },
+  "decisions": [],
+  "reviews": [
+    {
+      "afterDay": 5,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "label": "Four cases · review"
+    }
+  ],
+  "preview": {
+    "noContinue": false,
+    "noNextText": "This is the end of the preview."
+  },
+  "real": {
+    "noContinue": true,
+    "noNextText": "The next part will arrive in your email."
+  }
+}
