@@ -11,14 +11,14 @@
       "pointsLabel": "1 point each",
       "items": [
         {
-          "q": "After the marathon I was ___. I slept for ten hours.",
+          "q": "After the marathon I was absolutely ___. I slept for ten hours.",
           "options": [
             "tired",
             "exhausted",
-            "very exhausted"
+            "very"
           ],
           "answer": 1,
-          "why": "exhausted = very tired. Extreme adjectives do not take 'very'."
+          "why": "Absolutely goes with extreme adjectives: absolutely exhausted (= very tired)."
         },
         {
           "q": "It was ___ this morning: minus ten degrees!",
@@ -129,9 +129,9 @@
       "pointsLabel": "1 point each",
       "items": [
         {
-          "sentence": "I was very exhausted after the long flight.",
-          "corrected": "I was exhausted after the long flight. (or: I was really tired / absolutely exhausted)",
-          "why": "exhausted already means very tired, so we do not use 'very'."
+          "sentence": "The soup was very boiling when they brought it.",
+          "corrected": "The soup was boiling when they brought it. (or: really hot / absolutely boiling)",
+          "why": "boiling already means very hot, so we avoid 'very' (we say really hot or absolutely boiling)."
         },
         {
           "sentence": "Their house is very huge. It has seven bedrooms.",
