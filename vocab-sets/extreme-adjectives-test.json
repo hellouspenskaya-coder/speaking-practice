@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Extreme Adjectives",
+  "level": "B1",
+  "intro": "Extreme adjectives: furious, tiny, terrified, fascinating, starving, huge, boiling, filthy, delighted, hilarious, positive, amazed, exhausted, freezing. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct option.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "After the marathon I was ___. I slept for ten hours.",
+          "options": [
+            "tired",
+            "exhausted",
+            "very exhausted"
+          ],
+          "answer": 1,
+          "why": "exhausted = very tired. Extreme adjectives do not take 'very'."
+        },
+        {
+          "q": "It was ___ this morning: minus ten degrees!",
+          "options": [
+            "freezing",
+            "cold",
+            "very freezing"
+          ],
+          "answer": 0,
+          "why": "freezing = very cold; with minus ten degrees the extreme adjective fits best."
+        },
+        {
+          "q": "The film was ___. We laughed the whole way through.",
+          "options": [
+            "funny",
+            "hilarious",
+            "very hilarious"
+          ],
+          "answer": 1,
+          "why": "hilarious = very funny."
+        },
+        {
+          "q": "I'm ___ I locked the door. I remember turning the key.",
+          "options": [
+            "positive",
+            "furious",
+            "tiny"
+          ],
+          "answer": 0,
+          "why": "positive = very sure."
+        },
+        {
+          "q": "We can say 'very big', but we cannot say 'very ___'.",
+          "options": [
+            "huge",
+            "large",
+            "heavy"
+          ],
+          "answer": 0,
+          "why": "huge is an extreme adjective (very big), so it does not take 'very'. We say really big or absolutely huge."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": [
+            "I'm absolutely starving.",
+            "I'm absolutely hungry.",
+            "I'm very starving."
+          ],
+          "answer": 0,
+          "why": "Absolutely goes with extreme adjectives (starving); very goes with normal ones (hungry)."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing extreme adjective. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Oliver's flat is",
+          "hint": "t…",
+          "post": "— just a bedroom and a sitting room.",
+          "answer": "tiny",
+          "why": "tiny = very small."
+        },
+        {
+          "pre": "When Lisa's father saw the car, he was absolutely",
+          "hint": "f…",
+          "post": "and shouted at everyone.",
+          "answer": "furious",
+          "why": "furious = very angry."
+        },
+        {
+          "pre": "I'm",
+          "hint": "t…",
+          "post": "of flying, so I never fly anywhere.",
+          "answer": "terrified",
+          "why": "terrified = very frightened (terrified of + -ing/noun)."
+        },
+        {
+          "pre": "It was",
+          "hint": "b…",
+          "post": "in Dubai: 45 degrees.",
+          "answer": "boiling",
+          "why": "boiling = very hot."
+        },
+        {
+          "pre": "Jack's kitchen was",
+          "hint": "f…",
+          "post": "— it took us three hours to clean it.",
+          "answer": "filthy",
+          "why": "filthy = very dirty."
+        },
+        {
+          "pre": "I loved the documentary about whales. It was really",
+          "hint": "f…",
+          "post": ".",
+          "answer": "fascinating",
+          "why": "fascinating = very interesting."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "I was very exhausted after the long flight.",
+          "corrected": "I was exhausted after the long flight. (or: I was really tired / absolutely exhausted)",
+          "why": "exhausted already means very tired, so we do not use 'very'."
+        },
+        {
+          "sentence": "Their house is very huge. It has seven bedrooms.",
+          "corrected": "Their house is huge. It has seven bedrooms. (or: really big / absolutely huge)",
+          "why": "huge already means very big, so we do not use 'very'."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct form, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences with extreme adjectives about yourself or your day.",
+          "criteria": "Accept any two sentences with correct extreme adjectives from the set (delighted, amazed, starving, etc.); no 'very' before an extreme adjective. 1 point for correct adjectives/form, 1 for meaning.",
+          "example": "Yesterday I was exhausted after work. This morning I was absolutely starving."
+        }
+      ]
+    }
+  ]
+}
