@@ -31,14 +31,14 @@
           "why": "Either...or presents two positive alternatives."
         },
         {
-          "q": "I don't like ___ tea nor coffee in the morning.",
+          "q": "I like ___ tea nor coffee in the morning.",
           "options": [
             "both",
             "neither",
             "either"
           ],
           "answer": 1,
-          "why": "Neither...nor is the correct negative correlative pair."
+          "why": "Neither...nor already has a negative meaning, so the verb stays positive: I like neither tea nor coffee. (With don't: I don't like either tea or coffee.)"
         },
         {
           "q": "Either you apologise ___ I am leaving this conversation.",
