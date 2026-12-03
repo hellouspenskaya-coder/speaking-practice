@@ -97,11 +97,11 @@
           "why": "Past Simple for a single completed event in the past"
         },
         {
-          "pre": "She",
+          "pre": "Every morning, she",
           "hint": "(check)",
-          "post": "her email first thing every morning — it's just what she does.",
+          "post": "her email before breakfast.",
           "answer": "checks",
-          "why": "Present Simple for a current repeated habit"
+          "why": "Present Simple for a current regular habit (every morning): she checks"
         },
         {
           "pre": "I",
