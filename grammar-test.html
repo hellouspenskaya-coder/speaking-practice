@@ -368,7 +368,7 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
       } else if (part.type === 'fix') {
         part.items.forEach(function (it, j) {
           var n = counter++, v = String(given[j] || '');
-          var ok = v !== '' && norm(v) === norm(it.corrected);
+          var ok = v !== '' && [it.corrected].concat(it.alt || []).some(function (a) { return norm(v) === norm(a); });
           total++; if (ok) right++;
           row(sec, n, v, ok);
         });

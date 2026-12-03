@@ -130,13 +130,25 @@
       "items": [
         {
           "sentence": "The soup was very boiling when they brought it.",
-          "corrected": "The soup was boiling when they brought it. (or: really hot / absolutely boiling)",
-          "why": "boiling already means very hot, so we avoid 'very' (we say really hot or absolutely boiling)."
+          "corrected": "The soup was boiling when they brought it.",
+          "why": "boiling already means very hot, so we avoid 'very' (we say really hot or absolutely boiling).",
+          "alt": [
+            "The soup was absolutely boiling when they brought it.",
+            "The soup was really hot when they brought it.",
+            "The soup was very hot when they brought it.",
+            "The soup was really boiling when they brought it."
+          ]
         },
         {
           "sentence": "Their house is very huge. It has seven bedrooms.",
-          "corrected": "Their house is huge. It has seven bedrooms. (or: really big / absolutely huge)",
-          "why": "huge already means very big, so we do not use 'very'."
+          "corrected": "Their house is huge. It has seven bedrooms.",
+          "why": "huge already means very big, so we do not use 'very'.",
+          "alt": [
+            "Their house is absolutely huge. It has seven bedrooms.",
+            "Their house is really big. It has seven bedrooms.",
+            "Their house is very big. It has seven bedrooms.",
+            "Their house is really huge. It has seven bedrooms."
+          ]
         }
       ]
     },
