@@ -1138,20 +1138,20 @@ Dr Lind: Now the question that matters most for a trainee. Not what Yalom thinks
     -> d86
 * [§Each case suggests a link between the client's difficulty and one of the four concerns, but a link in four cases does not prove a cause.]
     Dr Lind: Good. The second half is the discipline of a clinician.
-- Dr Lind: One last decision, and the most important one. During a session, a client says something that suggests that he may harm himself, or that he does not want to live. What do you do?
+- Dr Lind: One last decision, and an important one. At the end of a session, a client says: "Could I have your private number? You are the only one who listens to me." What do you do?
 - (d87)
-* [Keep exploring the question of meaning, because that is the existential approach.]
+* [Give him the number "just this once", because he really needs someone.]
     Dr Lind: Stop here.
-    Safety comes before exploration. Say: I would ask about it calmly and directly, and take it to my supervisor immediately. # note
+    It comes from kindness, but it removes the frame that protects him and you. Say: I would keep my ‹boundary› kindly and take the question to my supervisor. # note
     -> d87
-* [§I ask calmly and directly, I stay with the client, I follow the service's safety procedure, and I tell my supervisor straight away.]
-    Dr Lind: Good. Asking does not put the idea in a client's head. Silence leaves him alone with it. And you never carry this alone: the supervisor is for exactly this.
-* [I tell him that it is only a ‹phase›, and I continue as planned.]
+* [§I keep my ‹boundary› kindly: I say that our work happens in the sessions, I ask what the contact would give him, and I take the question to my supervisor.]
+    Dr Lind: Good. A boundary is not a refusal of warmth. And you do not decide such things alone: the supervisor is for exactly this.
+* [I tell him that wanting more contact is only a ‹phase›, and I change the subject.]
     Dr Lind: Stop here.
-    This is a ‹premature› reassurance on the most serious question. Say: I would ask about it calmly and directly, and take it to my supervisor immediately. # note
+    This is a ‹premature› reassurance, and it closes a topic that the client has just opened. Say: I would keep my ‹boundary› kindly and take the question to my supervisor. # note
     -> d87
-* [§I do not leave it unspoken. I ask directly what he means, I check how safe he is, and I contact my supervisor as the service requires.]
-    Dr Lind: Good. The four cases in this course were light. A real practice is not always light, and this is the rule that does not change.
+* [§I do not change the subject. I thank him for the trust, I name the limit warmly, and I discuss the situation with my supervisor afterwards.]
+    Dr Lind: Good. The four cases in this course were light. In a real practice, a request like this is common, and the rule stays the same: you keep the frame, and you do not carry the decision alone.
 - Dr Lind: A short word check to finish. Choose the word that completes each sentence. First sentence: "The four concerns ___: a question about meaning can also be a question about isolation."
 // q: The four concerns ___: a question about meaning can also be a question about isolation.
 - (d88)
@@ -1238,7 +1238,7 @@ Dr Lind: Now the question that matters most for a trainee. Not what Yalom thinks
     Your first idea about a client is a hypothesis: you test it, and you may have to change it. # note
     -> d92
 - Dr Lind: Let us close the way a final report closes: with a conclusion and a look at further research.
-Conclusion. Four light cases touched four old questions: death, freedom, isolation and meaning. In each case the weaker replies came too early, and the stronger ones stayed close to the client's own words. A cautious formulation treats its first idea as a ‹hypothesis›. Behind all of this stands one rule that does not change: when a client may be in danger, you ask directly and you tell your supervisor. # card: Conclusion and further research
+Conclusion. Four light cases touched four old questions: death, freedom, isolation and meaning. In each case the weaker replies came too early, and the stronger ones stayed close to the client's own words. A cautious formulation treats its first idea as a ‹hypothesis›. Behind all of this stands one rule that does not change: you keep the frame of the work, and you do not carry hard decisions alone, because that is what a supervisor is for. # card: Conclusion and further research
 Further research. A meta-analysis of existential therapies (Vos, Craig and Cooper, 2015) found that, despite the small number and low quality of the studies, some existential therapies appear beneficial for certain groups of clients. The authors call for more research on which approach works best for which person. This is a young evidence base, so a good trainee holds the ideas of Yalom, May and Frankl as helpful maps, and not as proven rules. # card: Conclusion and further research
 Dr Lind: That is the end of the four cases. Keep the questions, and take them into your own practice.
 Five questions to take with you. 1) What did the client actually say? 2) Which of the four concerns is closest, and what else is present? 3) Am I answering too quickly? 4) Where is the risk, and who knows about it? 5) What does this case teach me about myself? # card: Questions to keep

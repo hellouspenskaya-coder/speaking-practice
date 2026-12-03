@@ -838,14 +838,14 @@
       "day": 5
     },
     {
-      "q": "What do you do?",
+      "q": "You are the only one who listens to me.\" What do you do?",
       "good": [
-        "I ask calmly and directly, I stay with the client, I follow the service's safety procedure, and I tell my supervisor straight away.",
-        "I do not leave it unspoken. I ask directly what he means, I check how safe he is, and I contact my supervisor as the service requires."
+        "I keep my ‹boundary› kindly: I say that our work happens in the sessions, I ask what the contact would give him, and I take the question to my supervisor.",
+        "I do not change the subject. I thank him for the trust, I name the limit warmly, and I discuss the situation with my supervisor afterwards."
       ],
       "wrong": [
-        "Keep exploring the question of meaning, because that is the existential approach.",
-        "I tell him that it is only a ‹phase›, and I continue as planned."
+        "Give him the number \"just this once\", because he really needs someone.",
+        "I tell him that wanting more contact is only a ‹phase›, and I change the subject."
       ],
       "day": 5
     },
