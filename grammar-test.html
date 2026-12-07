@@ -163,7 +163,7 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
           inp.setAttribute('aria-label', 'Answer ' + n);
           inp.autocapitalize = 'off'; inp.spellcheck = false;
           q.appendChild(inp);
-          if (it.hint) q.appendChild(el('span', 'hint', ' (' + it.hint + ')'));
+          if (it.hint) q.appendChild(el('span', 'hint', ' (' + String(it.hint).replace(/^\s*\(\s*|\s*\)\s*$/g, '') + ')'));
           if (it.post) q.appendChild(document.createTextNode(' ' + it.post));
           sec.appendChild(q);
           it.n = n;
@@ -320,7 +320,7 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
 
   // --- Teacher's view: read-only, tick or cross, never the right answers.
   function norm(v) {
-    return String(v || '').toLowerCase().replace(/[‘’]/g, "'").replace(/n't\b/g, ' not')
+    return String(v || '').toLowerCase().replace(/[‘’]/g, "'").replace(/n't\b/g, ' not').replace(/'ve\b/g, ' have')
       .replace(/\s+/g, ' ').replace(/[.!?\s]+$/, '').trim();
   }
   async function renderResults(code) {

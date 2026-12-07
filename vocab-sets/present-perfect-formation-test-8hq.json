@@ -11,7 +11,7 @@
       "pointsLabel": "1 point each",
       "items": [
         {
-          "q": "I ___ my lunch already.",
+          "q": "I ___ my lunch today.",
           "options": [
             "have eaten",
             "has eaten",
@@ -31,14 +31,14 @@
           "why": "She + has + past participle; the participle of 'write' is 'written'."
         },
         {
-          "q": "They ___ not seen this film.",
+          "q": "They ___ seen this film.",
           "options": [
-            "has",
-            "did",
-            "have"
+            "hasn't",
+            "didn't",
+            "haven't"
           ],
           "answer": 2,
-          "why": "Negative: they + have not + past participle."
+          "why": "Negative: they + haven't (have not) + past participle."
         },
         {
           "q": "___ you ever been to London?",
@@ -70,42 +70,42 @@
       "items": [
         {
           "pre": "I",
-          "hint": "(see)",
+          "hint": "see",
           "post": "this film three times.",
           "answer": "have seen",
           "why": "I + have + seen (irregular participle)."
         },
         {
           "pre": "He",
-          "hint": "(not / do)",
+          "hint": "not / do",
           "post": "his homework.",
-          "answer": "has not done",
-          "why": "He + has not (hasn't) + done."
+          "answer": "hasn't done",
+          "why": "He + hasn't (has not) + done."
         },
         {
           "pre": "",
-          "hint": "(you / eat)",
+          "hint": "you / eat",
           "post": "breakfast today?",
           "answer": "Have you eaten",
           "why": "Question: Have + subject + past participle."
         },
         {
           "pre": "She",
-          "hint": "(buy)",
+          "hint": "buy",
           "post": "a new bag.",
           "answer": "has bought",
           "why": "She + has + bought (irregular participle)."
         },
         {
           "pre": "They",
-          "hint": "(not / arrive)",
+          "hint": "not / arrive",
           "post": "yet.",
-          "answer": "have not arrived",
-          "why": "They + have not (haven't) + arrived (regular: -ed)."
+          "answer": "haven't arrived",
+          "why": "They + haven't (have not) + arrived (regular: -ed)."
         },
         {
           "pre": "",
-          "hint": "(Tom / call)",
+          "hint": "Tom / call",
           "post": "you?",
           "answer": "Has Tom called",
           "why": "Question: Has + Tom + called (regular: -ed)."
