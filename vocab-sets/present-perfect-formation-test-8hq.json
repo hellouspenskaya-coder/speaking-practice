@@ -1,0 +1,161 @@
+{
+  "kind": "grammarTest",
+  "topic": "Present Perfect formation",
+  "level": "A1",
+  "intro": "Present Perfect: have / has + past participle (affirmative, negative and questions; regular and irregular verbs).",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct option.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "I ___ my lunch already.",
+          "options": [
+            "have eaten",
+            "has eaten",
+            "eaten"
+          ],
+          "answer": 0,
+          "why": "I + have + past participle (eaten)."
+        },
+        {
+          "q": "She ___ a letter to her friend.",
+          "options": [
+            "have written",
+            "has written",
+            "has wrote"
+          ],
+          "answer": 1,
+          "why": "She + has + past participle; the participle of 'write' is 'written'."
+        },
+        {
+          "q": "They ___ not seen this film.",
+          "options": [
+            "has",
+            "did",
+            "have"
+          ],
+          "answer": 2,
+          "why": "Negative: they + have not + past participle."
+        },
+        {
+          "q": "___ you ever been to London?",
+          "options": [
+            "Are",
+            "Have",
+            "Has"
+          ],
+          "answer": 1,
+          "why": "Question: Have + you + past participle."
+        },
+        {
+          "q": "My brother has ___ his phone.",
+          "options": [
+            "lose",
+            "losed",
+            "lost"
+          ],
+          "answer": 2,
+          "why": "The past participle of 'lose' is 'lost' (irregular)."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Complete the sentences with the Present Perfect of the verb in brackets.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "I",
+          "hint": "(see)",
+          "post": "this film three times.",
+          "answer": "have seen",
+          "why": "I + have + seen (irregular participle)."
+        },
+        {
+          "pre": "He",
+          "hint": "(not / do)",
+          "post": "his homework.",
+          "answer": "has not done",
+          "why": "He + has not (hasn't) + done."
+        },
+        {
+          "pre": "",
+          "hint": "(you / eat)",
+          "post": "breakfast today?",
+          "answer": "Have you eaten",
+          "why": "Question: Have + subject + past participle."
+        },
+        {
+          "pre": "She",
+          "hint": "(buy)",
+          "post": "a new bag.",
+          "answer": "has bought",
+          "why": "She + has + bought (irregular participle)."
+        },
+        {
+          "pre": "They",
+          "hint": "(not / arrive)",
+          "post": "yet.",
+          "answer": "have not arrived",
+          "why": "They + have not (haven't) + arrived (regular: -ed)."
+        },
+        {
+          "pre": "",
+          "hint": "(Tom / call)",
+          "post": "you?",
+          "answer": "Has Tom called",
+          "why": "Question: Has + Tom + called (regular: -ed)."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "She have finished her work.",
+          "corrected": "She has finished her work.",
+          "why": "With he / she / it we use 'has', not 'have'."
+        },
+        {
+          "sentence": "He has not clean his room.",
+          "corrected": "He has not cleaned his room.",
+          "why": "After has / have we need the past participle (cleaned), not the base form.",
+          "alt": [
+            "He hasn't cleaned his room."
+          ]
+        },
+        {
+          "sentence": "Has you seen my keys?",
+          "corrected": "Have you seen my keys?",
+          "why": "With 'you' we use 'have', not 'has'."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct form, 1 for meaning and use",
+      "prompt": "Write two sentences:",
+      "items": [
+        {
+          "prompt": "Write one sentence about something you have done today.",
+          "criteria": "Accept any correct affirmative Present Perfect sentence: have / has + a correct past participle (regular or irregular).",
+          "example": "I have drunk two cups of coffee today."
+        },
+        {
+          "prompt": "Write one question starting with Have or Has.",
+          "criteria": "Accept any correct Present Perfect question: Have / Has + subject + past participle.",
+          "example": "Have you ever eaten sushi?"
+        }
+      ]
+    }
+  ]
+}
