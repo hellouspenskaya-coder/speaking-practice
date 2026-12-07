@@ -1,0 +1,167 @@
+{
+  "kind": "grammarTest",
+  "topic": "Second conditional",
+  "level": "B1",
+  "intro": "Second conditional: if + Past Simple, would + base verb (unreal or unlikely situations in the present or future).",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct option.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "If I ___ more free time, I would study a new language.",
+          "options": [
+            "have",
+            "would have",
+            "had"
+          ],
+          "answer": 2,
+          "why": "if + Past Simple (had) in the if-clause."
+        },
+        {
+          "q": "She would travel around the world if she ___ enough money.",
+          "options": [
+            "has",
+            "had",
+            "would have"
+          ],
+          "answer": 1,
+          "why": "if + Past Simple, not the present or 'would'."
+        },
+        {
+          "q": "If I ___ you, I would talk to the manager.",
+          "options": [
+            "were",
+            "am",
+            "will be"
+          ],
+          "answer": 0,
+          "why": "In advice, we use 'were' after 'if I' (was is also used in informal speech)."
+        },
+        {
+          "q": "He ___ the police if he saw someone breaking into the car.",
+          "options": [
+            "called",
+            "will call",
+            "would call"
+          ],
+          "answer": 2,
+          "why": "would + base verb in the result clause."
+        },
+        {
+          "q": "We ___ to the beach every weekend if we lived closer to the coast.",
+          "options": [
+            "would go",
+            "went",
+            "will go"
+          ],
+          "answer": 0,
+          "why": "would + base verb in the result clause."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Put the verb in brackets into the correct form.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "If they",
+          "hint": "live",
+          "post": "closer to the city centre, they would not need to drive to work.",
+          "answer": "lived",
+          "why": "if + Past Simple."
+        },
+        {
+          "pre": "I",
+          "hint": "buy",
+          "post": "a dog if my apartment allowed pets.",
+          "answer": "would buy",
+          "why": "would + base verb (result clause)."
+        },
+        {
+          "pre": "If he",
+          "hint": "speak",
+          "post": "a second language fluently, he would apply for that job.",
+          "answer": "spoke",
+          "why": "if + Past Simple."
+        },
+        {
+          "pre": "We",
+          "hint": "tell",
+          "post": "you the answer right away if we knew it.",
+          "answer": "would tell",
+          "why": "would + base verb (result clause)."
+        },
+        {
+          "pre": "If I",
+          "hint": "win",
+          "post": "a lot of money, I would give half of it to charity.",
+          "answer": "won",
+          "why": "if + Past Simple."
+        },
+        {
+          "pre": "",
+          "hint": "you / quit",
+          "post": "your job if you had enough money saved?",
+          "answer": "Would you quit",
+          "why": "Question in the result clause: Would + subject + base verb."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "If I would have more time, I would learn Japanese.",
+          "corrected": "If I had more time, I would learn Japanese.",
+          "why": "No 'would' in the if-clause: use Past Simple (had).",
+          "alt": [
+            "If I had more time, I'd learn Japanese."
+          ]
+        },
+        {
+          "sentence": "If she knew the answer, she will tell you.",
+          "corrected": "If she knew the answer, she would tell you.",
+          "why": "The result clause needs 'would', not 'will'.",
+          "alt": [
+            "If she knew the answer, she'd tell you."
+          ]
+        },
+        {
+          "sentence": "He would move to another country if he finds a better job.",
+          "corrected": "He would move to another country if he found a better job.",
+          "why": "The if-clause needs Past Simple (found), not the present.",
+          "alt": [
+            "He'd move to another country if he found a better job."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct form, 1 for meaning and use",
+      "prompt": "Write two sentences:",
+      "items": [
+        {
+          "prompt": "What would you do if you won a lot of money? Write one sentence with 'If I ...'.",
+          "criteria": "Accept any correct second conditional: if + Past Simple, would / 'd + base verb.",
+          "example": "If I won a lot of money, I would buy a house by the sea."
+        },
+        {
+          "prompt": "Give advice to a friend who is always tired. Start with: If I were you, ...",
+          "criteria": "Accept 'If I were you, I would / I'd + base verb' (or 'was' in informal English) with sensible advice.",
+          "example": "If I were you, I would go to bed earlier."
+        }
+      ]
+    }
+  ]
+}
