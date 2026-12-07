@@ -319,9 +319,13 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
   }
 
   // --- Teacher's view: read-only, tick or cross, never the right answers.
-  function norm(v) {
-    return String(v || '').toLowerCase().replace(/[‘’]/g, "'").replace(/n't\b/g, ' not').replace(/'ve\b/g, ' have')
-      .replace(/\s+/g, ' ').replace(/[.!?\s]+$/, '').trim();
+  function norm(v, rep) {
+    var t = String(v || '').toLowerCase().replace(/[‘’]/g, "'").replace(/n't\b/g, ' not').replace(/'ve\b/g, ' have');
+    if (rep) t = t.replace(/'s\b/g, rep);
+    return t.replace(/\s+/g, ' ').replace(/[.!?\s]+$/, '').trim();
+  }
+  function same(a, b) {
+    return [undefined, ' has', ' is'].some(function (r) { return norm(a, r) === norm(b, r); });
   }
   async function renderResults(code) {
     var data;
@@ -361,14 +365,14 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
       } else if (part.type === 'gap') {
         part.items.forEach(function (it, j) {
           var n = counter++, v = String(given[j] || '');
-          var ok = v !== '' && norm(v) === norm(it.answer);
+          var ok = v !== '' && same(v, it.answer);
           total++; if (ok) right++;
           row(sec, n, [it.pre, v ? '[' + v + ']' : '[ — ]', it.post].filter(Boolean).join(' '), ok);
         });
       } else if (part.type === 'fix') {
         part.items.forEach(function (it, j) {
           var n = counter++, v = String(given[j] || '');
-          var ok = v !== '' && [it.corrected].concat(it.alt || []).some(function (a) { return norm(v) === norm(a); });
+          var ok = v !== '' && [it.corrected].concat(it.alt || []).some(function (a) { return same(v, a); });
           total++; if (ok) right++;
           row(sec, n, v, ok);
         });
