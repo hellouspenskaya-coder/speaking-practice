@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Articles",
+  "level": "B1",
+  "intro": "Articles: a / an / the / no article (zero article).",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct option.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "She works as ___ engineer in a big company.",
+          "options": [
+            "an",
+            "a",
+            "the"
+          ],
+          "answer": 0,
+          "why": "engineer starts with a vowel sound, and it is a job (first mention): an."
+        },
+        {
+          "q": "___ moon goes around the Earth.",
+          "options": [
+            "A",
+            "The",
+            "–"
+          ],
+          "answer": 1,
+          "why": "there is only one moon, so we use the."
+        },
+        {
+          "q": "I love ___ music, especially jazz.",
+          "options": [
+            "the",
+            "a",
+            "–"
+          ],
+          "answer": 2,
+          "why": "music in general: no article."
+        },
+        {
+          "q": "We stayed at a hotel near the station. ___ hotel was very clean.",
+          "options": [
+            "The",
+            "A",
+            "–"
+          ],
+          "answer": 0,
+          "why": "second mention of the same hotel: the."
+        },
+        {
+          "q": "He plays ___ guitar in a band.",
+          "options": [
+            "a",
+            "the",
+            "–"
+          ],
+          "answer": 1,
+          "why": "with musical instruments we usually say the guitar, the piano."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write a, an, the or – (no article).",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Can you close",
+          "hint": "a / an / the / –",
+          "post": "window, please? It's cold.",
+          "answer": "the",
+          "why": "a particular window that both people can see: the."
+        },
+        {
+          "pre": "My brother is",
+          "hint": "a / an / the / –",
+          "post": "university student in Vilnius.",
+          "answer": "a",
+          "why": "university starts with the sound /j/, so we say a, not an."
+        },
+        {
+          "pre": "",
+          "hint": "a / an / the / –",
+          "post": "Alps are very popular for skiing in winter.",
+          "answer": "The",
+          "why": "names of mountain ranges take the: the Alps."
+        },
+        {
+          "pre": "She has",
+          "hint": "a / an / the / –",
+          "post": "lunch at one o'clock every day.",
+          "answer": "-",
+          "why": "meals (breakfast, lunch, dinner) usually have no article."
+        },
+        {
+          "pre": "What",
+          "hint": "a / an / the / –",
+          "post": "beautiful day!",
+          "answer": "a",
+          "why": "What + a + singular noun in exclamations."
+        },
+        {
+          "pre": "She is",
+          "hint": "a / an / the / –",
+          "post": "tallest girl in her class.",
+          "answer": "the",
+          "why": "superlatives take the: the tallest."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "I have a breakfast at seven every morning.",
+          "corrected": "I have breakfast at seven every morning.",
+          "why": "meals usually have no article."
+        },
+        {
+          "sentence": "Can you pass me salt, please?",
+          "corrected": "Can you pass me the salt, please?",
+          "why": "a particular thing on the table that both people know: the salt."
+        },
+        {
+          "sentence": "He is an university professor.",
+          "corrected": "He is a university professor.",
+          "why": "university starts with the sound /j/: a university."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct form, 1 for meaning and use",
+      "prompt": "Write two sentences:",
+      "items": [
+        {
+          "prompt": "Write one sentence about your job or studies. Use a or an.",
+          "criteria": "Accept any correct sentence with a / an used correctly (for example, a job or a first mention).",
+          "example": "I work as a teacher in a small school."
+        },
+        {
+          "prompt": "Write one sentence about a place in your town. Use the.",
+          "criteria": "Accept any correct sentence with the used correctly (a known or unique place or thing).",
+          "example": "The station is next to the river."
+        }
+      ]
+    }
+  ]
+}

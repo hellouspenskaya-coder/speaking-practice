@@ -320,7 +320,7 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
 
   // --- Teacher's view: read-only, tick or cross, never the right answers.
   function norm(v, rep) {
-    var t = String(v || '').toLowerCase().replace(/[‘’]/g, "'").replace(/n't\b/g, ' not').replace(/'ve\b/g, ' have');
+    var t = String(v || '').toLowerCase().replace(/[‘’]/g, "'").replace(/[–—−]/g, '-').replace(/n't\b/g, ' not').replace(/'ve\b/g, ' have');
     if (rep) t = t.replace(/'s\b/g, rep);
     return t.replace(/\s+/g, ' ').replace(/[.!?\s]+$/, '').trim();
   }
