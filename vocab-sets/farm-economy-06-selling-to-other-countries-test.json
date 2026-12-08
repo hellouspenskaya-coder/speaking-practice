@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Farm Economy · 6/10 · Selling to Other Countries",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 6 of the Farm Economy series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Milk and wheat are ___ products.",
+          "options": [
+            "agricultural",
+            "abroad",
+            "rural"
+          ],
+          "answer": 0,
+          "why": "agricultural = connected with farming."
+        },
+        {
+          "q": "Bananas cannot grow in our ___ because it is cold.",
+          "options": [
+            "border",
+            "climate",
+            "standards"
+          ],
+          "answer": 1,
+          "why": "climate = the usual weather in a place over many years."
+        },
+        {
+          "q": "The truck waited at the ___ between two countries.",
+          "options": [
+            "market",
+            "climate",
+            "border"
+          ],
+          "answer": 2,
+          "why": "border = the line between two countries."
+        },
+        {
+          "q": "Every country has its own ___ for food: rules about how good it must be.",
+          "options": [
+            "standards",
+            "customers",
+            "borders"
+          ],
+          "answer": 0,
+          "why": "standards = rules about how good something must be."
+        },
+        {
+          "q": "We buy bananas from other countries. They come from ___.",
+          "options": [
+            "climate",
+            "abroad",
+            "standards"
+          ],
+          "answer": 1,
+          "why": "abroad = in or to another country."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Export is good because farmers find more",
+          "hint": "c…",
+          "post": "in other countries.",
+          "answer": "customers",
+          "why": "customer = a person who buys things."
+        },
+        {
+          "pre": "Lithuania exports milk and cheese to many",
+          "hint": "m…",
+          "post": "in Europe.",
+          "answer": "markets",
+          "why": "market = a place or system where people buy and sell things."
+        },
+        {
+          "pre": "We",
+          "hint": "i…",
+          "post": "oranges because they cannot grow in Lithuania.",
+          "answer": "import",
+          "why": "import = to bring goods from another country."
+        },
+        {
+          "pre": "Farmers want simpler",
+          "hint": "t…",
+          "post": "rules.",
+          "answer": "trade",
+          "why": "trade rules = laws about buying and selling between countries."
+        },
+        {
+          "pre": "Lithuania",
+          "hint": "e…",
+          "post": "wheat and cheese to other countries.",
+          "answer": "exports",
+          "why": "export = to send goods to another country; Lithuania = it, so exports."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Last week a truck wait at the border for two days.",
+          "corrected": "Last week a truck waited at the border for two days.",
+          "why": "Last week = Past Simple: waited."
+        },
+        {
+          "sentence": "Lithuania export milk and cheese.",
+          "corrected": "Lithuania exports milk and cheese.",
+          "why": "Lithuania = it, so the verb takes -s."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about export or import.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about export or import. Use market, border or abroad.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "Lithuania exports cheese abroad. A truck waited at the border for two days."
+        }
+      ]
+    }
+  ]
+}

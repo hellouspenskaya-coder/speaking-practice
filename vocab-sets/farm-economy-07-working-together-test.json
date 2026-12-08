@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Farm Economy · 7/10 · Working Together",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 7 of the Farm Economy series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "A ___ is a business owned and run by the farmers who use it.",
+          "options": [
+            "cooperative",
+            "resource",
+            "member"
+          ],
+          "answer": 0,
+          "why": "cooperative = a business owned and run by the people who use it."
+        },
+        {
+          "q": "Every ___ of the group can vote at the meetings.",
+          "options": [
+            "supplies",
+            "member",
+            "resources"
+          ],
+          "answer": 1,
+          "why": "member = a person who belongs to a group."
+        },
+        {
+          "q": "The farmers want to ___ a cooperative in their village.",
+          "options": [
+            "vote",
+            "repay",
+            "found"
+          ],
+          "answer": 2,
+          "why": "found = to start a new organization."
+        },
+        {
+          "q": "Seeds and fertilizer are farm ___.",
+          "options": [
+            "supplies",
+            "members",
+            "votes"
+          ],
+          "answer": 0,
+          "why": "supplies = things that you need for work or for a business."
+        },
+        {
+          "q": "A farmer is a ___ of milk or crops.",
+          "options": [
+            "member",
+            "producer",
+            "cooperative"
+          ],
+          "answer": 1,
+          "why": "producer = a person or company that grows or makes goods."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "At the meeting every member can",
+          "hint": "v…",
+          "post": "for the new plan.",
+          "answer": "vote",
+          "why": "vote = to choose by raising a hand or marking a paper."
+        },
+        {
+          "pre": "They share their",
+          "hint": "r…",
+          "post": "like money and tools.",
+          "answer": "resources",
+          "why": "resources = things that a group can use, like money and tools."
+        },
+        {
+          "pre": "They are going to build a new",
+          "hint": "s…",
+          "post": "facility.",
+          "answer": "storage",
+          "why": "storage facility = a building where you keep things."
+        },
+        {
+          "pre": "They buy",
+          "hint": "s…",
+          "post": "together, so the prices are lower.",
+          "answer": "supplies",
+          "why": "supplies = things that you need for work."
+        },
+        {
+          "pre": "A small",
+          "hint": "p…",
+          "post": "is weak alone.",
+          "answer": "producer",
+          "why": "producer = a person who grows or makes goods."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The farmers in the village decides to work together.",
+          "corrected": "The farmers in the village decide to work together.",
+          "why": "farmers is plural, so decide (no -s)."
+        },
+        {
+          "sentence": "Every member can votes at the meetings.",
+          "corrected": "Every member can vote at the meetings.",
+          "why": "After can we use the base verb: vote."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about a cooperative.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about a cooperative. Use member, supplies or vote.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "Farmers in a cooperative buy supplies together. Every member can vote."
+        }
+      ]
+    }
+  ]
+}

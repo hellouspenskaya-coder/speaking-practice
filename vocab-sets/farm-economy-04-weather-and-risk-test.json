@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Farm Economy · 4/10 · Weather and Risk",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 4 of the Farm Economy series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Farming is ___ because the weather can be bad.",
+          "options": [
+            "risky",
+            "fair",
+            "rural"
+          ],
+          "answer": 0,
+          "why": "risky = not safe, with a chance of something bad."
+        },
+        {
+          "q": "There was no rain for six weeks. It was a ___.",
+          "options": [
+            "yield",
+            "drought",
+            "insurance"
+          ],
+          "answer": 1,
+          "why": "drought = a long time with no rain."
+        },
+        {
+          "q": "The ___ is the amount of crops that you get from the land.",
+          "options": [
+            "disaster",
+            "compensation",
+            "yield"
+          ],
+          "answer": 2,
+          "why": "yield = the amount of crops that you get from the land."
+        },
+        {
+          "q": "After the storm, the company paid the farmer ___ for his loss.",
+          "options": [
+            "compensation",
+            "drought",
+            "disaster"
+          ],
+          "answer": 0,
+          "why": "compensation = money that you get for a loss or damage."
+        },
+        {
+          "q": "Too much rain can ___ the crops.",
+          "options": [
+            "fail",
+            "damage",
+            "repay"
+          ],
+          "answer": 1,
+          "why": "damage = to hurt or break something."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Some farmers buy",
+          "hint": "i…",
+          "post": "so a company pays them if something bad happens.",
+          "answer": "insurance",
+          "why": "insurance = an agreement: a company pays you when something bad happens."
+        },
+        {
+          "pre": "A flood is a big",
+          "hint": "d…",
+          "post": "for a village.",
+          "answer": "disaster",
+          "why": "disaster = a sudden event that causes great harm."
+        },
+        {
+          "pre": "If one crop",
+          "hint": "f…",
+          "post": "the farmer still has other crops.",
+          "answer": "fails",
+          "why": "fail = to not work or not grow well; one crop = it, so fails."
+        },
+        {
+          "pre": "Last summer the",
+          "hint": "y…",
+          "post": "was small because there was no rain.",
+          "answer": "yield",
+          "why": "yield = the amount of crops you get."
+        },
+        {
+          "pre": "Farming is a",
+          "hint": "r…",
+          "post": "business.",
+          "answer": "risky",
+          "why": "risky = not safe."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Last summer it didn't rained for six weeks.",
+          "corrected": "Last summer it didn't rain for six weeks.",
+          "why": "After didn't we use the base verb: rain."
+        },
+        {
+          "sentence": "The crops was damaged by the rain.",
+          "corrected": "The crops were damaged by the rain.",
+          "why": "crops is plural, so we use were."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about weather and farming.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about weather and farming. Use drought, damage or insurance.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "A drought can damage the crops. Some farmers buy insurance."
+        }
+      ]
+    }
+  ]
+}

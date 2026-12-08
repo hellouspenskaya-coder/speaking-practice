@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Farm Economy · 10/10 · The Chamber of Agriculture",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 10 of the Farm Economy series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The Chamber ___ farmers in talks with the government.",
+          "options": [
+            "represents",
+            "founds",
+            "receives"
+          ],
+          "answer": 0,
+          "why": "represent = to speak or act for a group of people."
+        },
+        {
+          "q": "A lawyer gives us ___ about the new law.",
+          "options": [
+            "region",
+            "advice",
+            "minister"
+          ],
+          "answer": 1,
+          "why": "advice = a helpful suggestion about what to do."
+        },
+        {
+          "q": "Farmers want ___ prices: the same rules for everybody.",
+          "options": [
+            "rural",
+            "fixed",
+            "fair"
+          ],
+          "answer": 2,
+          "why": "fair = right and the same for everybody."
+        },
+        {
+          "q": "The government decides the ___ for farmers.",
+          "options": [
+            "policy",
+            "drought",
+            "border"
+          ],
+          "answer": 0,
+          "why": "policy = a plan or rule that a government decides."
+        },
+        {
+          "q": "A ___ is a large part of a country.",
+          "options": [
+            "border",
+            "region",
+            "market"
+          ],
+          "answer": 1,
+          "why": "region = a large part of a country."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The chamber wants to",
+          "hint": "n…",
+          "post": "with the government.",
+          "answer": "negotiate",
+          "why": "negotiate = to talk to reach an agreement."
+        },
+        {
+          "pre": "Every",
+          "hint": "m…",
+          "post": "in the government is in charge of one area.",
+          "answer": "minister",
+          "why": "minister = a member of the government who is in charge of one area."
+        },
+        {
+          "pre": "Farmers can",
+          "hint": "i…",
+          "post": "policy when they speak with one voice.",
+          "answer": "influence",
+          "why": "influence = to change what people think or do."
+        },
+        {
+          "pre": "The chamber gives farmers",
+          "hint": "a…",
+          "post": "about laws and taxes.",
+          "answer": "advice",
+          "why": "advice = a helpful suggestion."
+        },
+        {
+          "pre": "The chamber is going to hold a meeting with farmers from all the",
+          "hint": "r…",
+          "post": "of the country.",
+          "answer": "regions",
+          "why": "region = a large part of a country."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The chamber represent farmers.",
+          "corrected": "The chamber represents farmers.",
+          "why": "The chamber = it, so the verb takes -s."
+        },
+        {
+          "sentence": "Last month the president go to the capital.",
+          "corrected": "Last month the president went to the capital.",
+          "why": "Last month = Past Simple; go is irregular: went."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about an organization for farmers.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about an organization for farmers. Use policy, advice or represent.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "The Chamber gives farmers advice about taxes. It represents them in talks with the government."
+        }
+      ]
+    }
+  ]
+}

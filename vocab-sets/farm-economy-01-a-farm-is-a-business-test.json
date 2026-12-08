@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Farm Economy · 1/10 · A Farm Is a Business",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 1 of the Farm Economy series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Maria sells her ___, like potatoes and wheat.",
+          "options": [
+            "crops",
+            "costs",
+            "fertilizer"
+          ],
+          "answer": 0,
+          "why": "crops = plants that farmers grow for food."
+        },
+        {
+          "q": "Farmers put ___ on the soil to help plants grow.",
+          "options": [
+            "income",
+            "fertilizer",
+            "profit"
+          ],
+          "answer": 1,
+          "why": "fertilizer = something you put on the soil to help plants grow."
+        },
+        {
+          "q": "The money Maria has left after she pays for everything is her ___.",
+          "options": [
+            "income",
+            "costs",
+            "profit"
+          ],
+          "answer": 2,
+          "why": "profit = the money you have left after you pay for everything."
+        },
+        {
+          "q": "Fuel and animal feed are ___ for a farm.",
+          "options": [
+            "costs",
+            "crops",
+            "profit"
+          ],
+          "answer": 0,
+          "why": "costs = the money that you spend on something."
+        },
+        {
+          "q": "Maria ___ a small farm near Kaunas.",
+          "options": [
+            "grows",
+            "owns",
+            "milks"
+          ],
+          "answer": 1,
+          "why": "own = to have something that is yours."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Maria keeps ten",
+          "hint": "d…",
+          "post": "cows. They give milk.",
+          "answer": "dairy",
+          "why": "dairy cows = animals that give milk."
+        },
+        {
+          "pre": "Her",
+          "hint": "i…",
+          "post": "is the money she gets from selling crops and milk.",
+          "answer": "income",
+          "why": "income = the money that you get from work or from selling things."
+        },
+        {
+          "pre": "This year the farm has a bigger",
+          "hint": "p…",
+          "post": "than last year.",
+          "answer": "profit",
+          "why": "profit = the money left after you pay for everything."
+        },
+        {
+          "pre": "Fuel and feed are farm",
+          "hint": "c…",
+          "post": "every month.",
+          "answer": "costs",
+          "why": "costs = the money that you spend."
+        },
+        {
+          "pre": "She keeps her cows in the",
+          "hint": "b…",
+          "post": "at night.",
+          "answer": "barn",
+          "why": "a barn is a building on a farm for animals."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Maria own a small farm near Kaunas.",
+          "corrected": "Maria owns a small farm near Kaunas.",
+          "why": "With she/he/it/Maria the verb takes -s: owns."
+        },
+        {
+          "sentence": "Yesterday she gets up at five and milked the cows.",
+          "corrected": "Yesterday she got up at five and milked the cows.",
+          "why": "Yesterday = Past Simple: got up."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about a farm.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about a farm. Use income, costs or profit.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "A farm has costs, for example fuel and feed. The farmer wants a big profit."
+        }
+      ]
+    }
+  ]
+}

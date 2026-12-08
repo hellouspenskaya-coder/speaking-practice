@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Farm Economy · 2/10 · Costs on the Farm",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 2 of the Farm Economy series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Farmers keep cows, pigs and sheep. They are ___.",
+          "options": [
+            "livestock",
+            "machinery",
+            "harvest"
+          ],
+          "answer": 0,
+          "why": "livestock = animals that farmers keep, like cows and pigs."
+        },
+        {
+          "q": "A tractor is a kind of farm ___.",
+          "options": [
+            "livestock",
+            "machinery",
+            "wages"
+          ],
+          "answer": 1,
+          "why": "machinery = machines, especially big ones that are used for work."
+        },
+        {
+          "q": "The workers get their ___ every Friday.",
+          "options": [
+            "rent",
+            "harvest",
+            "wages"
+          ],
+          "answer": 2,
+          "why": "wages = the money that workers get for their work."
+        },
+        {
+          "q": "The rent for the land is a ___ cost: it is the same every month.",
+          "options": [
+            "fixed",
+            "fresh",
+            "wide"
+          ],
+          "answer": 0,
+          "why": "fixed = staying the same and not changing."
+        },
+        {
+          "q": "The ___ is the time when farmers collect the crops.",
+          "options": [
+            "rent",
+            "harvest",
+            "wages"
+          ],
+          "answer": 1,
+          "why": "harvest = the time when farmers collect the crops."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Farmers pay",
+          "hint": "r…",
+          "post": "for the land they use.",
+          "answer": "rent",
+          "why": "rent = money that you pay to use land or a building."
+        },
+        {
+          "pre": "Tomas writes down all his",
+          "hint": "e…",
+          "post": "in a notebook.",
+          "answer": "expenses",
+          "why": "expenses = money that you spend."
+        },
+        {
+          "pre": "Tomas wants to",
+          "hint": "k…",
+          "post": "a record of his costs.",
+          "answer": "keep",
+          "why": "keep a record = to write down information so you can check it later."
+        },
+        {
+          "pre": "Big",
+          "hint": "m…",
+          "post": "is very expensive, for example tractors.",
+          "answer": "machinery",
+          "why": "machinery = big machines used for work."
+        },
+        {
+          "pre": "They give the workers good",
+          "hint": "w…",
+          "post": "every month.",
+          "answer": "wages",
+          "why": "wages = the money that workers get for their work."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "A new tractor is more expensive that an old one.",
+          "corrected": "A new tractor is more expensive than an old one.",
+          "why": "We use than to compare two things."
+        },
+        {
+          "sentence": "Tomas buyed a used machine last year.",
+          "corrected": "Tomas bought a used machine last year.",
+          "why": "buy is irregular: bought."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about the costs of a farm.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about the costs of a farm. Use fixed, rent, wages or expenses.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "The rent for the land is a fixed cost. Farmers also pay wages every month."
+        }
+      ]
+    }
+  ]
+}

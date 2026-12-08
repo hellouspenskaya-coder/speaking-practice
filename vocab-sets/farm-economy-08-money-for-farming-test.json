@@ -1,0 +1,144 @@
+{
+  "kind": "grammarTest",
+  "topic": "Farm Economy · 8/10 · Money for Farming",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 8 of the Farm Economy series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Farmers need ___ to start or run a business.",
+          "options": [
+            "capital",
+            "interest",
+            "environment"
+          ],
+          "answer": 0,
+          "why": "capital = money that you use to start or run a business."
+        },
+        {
+          "q": "The bank gave Anna a ___, and she must pay it back.",
+          "options": [
+            "subsidy",
+            "loan",
+            "climate"
+          ],
+          "answer": 1,
+          "why": "loan = money that a bank gives you and you must pay back."
+        },
+        {
+          "q": "She must ___ the money in two years.",
+          "options": [
+            "found",
+            "harvest",
+            "repay"
+          ],
+          "answer": 2,
+          "why": "repay = to give back money that you borrowed."
+        },
+        {
+          "q": "The government pays a ___ to farmers who protect nature.",
+          "options": [
+            "subsidy",
+            "loan",
+            "harvest"
+          ],
+          "answer": 0,
+          "why": "subsidy = money from the government to help a business or an industry."
+        },
+        {
+          "q": "Clean air, water and land are part of the ___.",
+          "options": [
+            "interest",
+            "environment",
+            "capital"
+          ],
+          "answer": 1,
+          "why": "environment = the air, water and land around us."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "A farmer must pay",
+          "hint": "i…",
+          "post": "to the bank for a loan.",
+          "answer": "interest",
+          "why": "interest = extra money that you pay when you borrow money."
+        },
+        {
+          "pre": "Farmers get a",
+          "hint": "s…",
+          "post": "from the government for planting flowers.",
+          "answer": "subsidy",
+          "why": "subsidy = money from the government to help a business or an industry."
+        },
+        {
+          "pre": "Farmers",
+          "hint": "r…",
+          "post": "their income only in autumn.",
+          "answer": "receive",
+          "why": "receive = to get something; farmers = plural, so no -s."
+        },
+        {
+          "pre": "Some",
+          "hint": "e…",
+          "post": "say that farmers should earn money only from the market.",
+          "answer": "economists",
+          "why": "economists = people who study how money and business work."
+        },
+        {
+          "pre": "The bank gave her a",
+          "hint": "l…",
+          "post": "to buy a tractor.",
+          "answer": "loan",
+          "why": "loan = money that a bank gives you."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Farmers needs capital in spring.",
+          "corrected": "Farmers need capital in spring.",
+          "why": "farmers is plural, so need (no -s)."
+        },
+        {
+          "sentence": "A loan is money what you must repay.",
+          "corrected": "A loan is money that you must repay.",
+          "why": "We use that for things: money that you must repay.",
+          "alt": [
+            "A loan is money which you must repay."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about money for farmers.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about money for farmers. Use loan, interest or subsidy.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "A farmer can get a loan from a bank. He must repay it with interest."
+        }
+      ]
+    }
+  ]
+}

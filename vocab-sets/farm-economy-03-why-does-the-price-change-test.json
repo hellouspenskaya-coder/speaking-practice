@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Farm Economy · 3/10 · Why Does the Price Change?",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 3 of the Farm Economy series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "When farmers ___ a lot of milk, the supply is big.",
+          "options": [
+            "produce",
+            "control",
+            "depend"
+          ],
+          "answer": 0,
+          "why": "produce = to grow or make something."
+        },
+        {
+          "q": "___ is the amount of milk that people want to buy.",
+          "options": [
+            "Supply",
+            "Demand",
+            "Shortage"
+          ],
+          "answer": 1,
+          "why": "demand = the amount of something that people want to buy."
+        },
+        {
+          "q": "There is a ___ of milk, so the price rises.",
+          "options": [
+            "consumers",
+            "interest",
+            "shortage"
+          ],
+          "answer": 2,
+          "why": "shortage = a situation when there is not enough of something."
+        },
+        {
+          "q": "People who buy milk in shops are ___.",
+          "options": [
+            "consumers",
+            "farmers",
+            "wholesalers"
+          ],
+          "answer": 0,
+          "why": "consumers = people who buy things to use them."
+        },
+        {
+          "q": "The price of milk ___ the weather and the season.",
+          "options": [
+            "depends of",
+            "depends on",
+            "depend on"
+          ],
+          "answer": 1,
+          "why": "depend on = to be decided by something else; with he/she/it: depends on."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The",
+          "hint": "m…",
+          "post": "price is the price people pay now.",
+          "answer": "market",
+          "why": "market price = the amount of money people pay for something now."
+        },
+        {
+          "pre": "Farmers cannot",
+          "hint": "c…",
+          "post": "the price of milk.",
+          "answer": "control",
+          "why": "control = to have the power to decide or change something."
+        },
+        {
+          "pre": "When there is a lot of milk, the",
+          "hint": "s…",
+          "post": "is big.",
+          "answer": "supply",
+          "why": "supply = the amount of something that is ready to sell."
+        },
+        {
+          "pre": "Many people want to buy milk, so the",
+          "hint": "d…",
+          "post": "is high.",
+          "answer": "demand",
+          "why": "demand = the amount that people want to buy."
+        },
+        {
+          "pre": "Last month the price was high, but this month it is",
+          "hint": "l…",
+          "post": "than before.",
+          "answer": "lower",
+          "why": "lower = the opposite of higher."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The price of milk are high today.",
+          "corrected": "The price of milk is high today.",
+          "why": "The price (singular) takes is."
+        },
+        {
+          "sentence": "Farmers cannot to control the price.",
+          "corrected": "Farmers cannot control the price.",
+          "why": "After cannot we use the base verb without to."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about the price of a product.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about the price of a product. Use supply, demand or shortage.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "When there is a shortage of milk, the price rises. When demand is low, the price falls."
+        }
+      ]
+    }
+  ]
+}

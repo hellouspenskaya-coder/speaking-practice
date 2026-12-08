@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Farm Economy · 9/10 · Life in the Village",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 9 of the Farm Economy series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Fifty years ago, most people in the village worked in ___.",
+          "options": [
+            "agriculture",
+            "opportunity",
+            "interest"
+          ],
+          "answer": 0,
+          "why": "agriculture = the work of growing crops and keeping animals."
+        },
+        {
+          "q": "Young people wanted a better ___ every month.",
+          "options": [
+            "countryside",
+            "salary",
+            "tourism"
+          ],
+          "answer": 1,
+          "why": "salary = the money that a worker gets every month."
+        },
+        {
+          "q": "A village is part of the ___, not the city.",
+          "options": [
+            "salary",
+            "opportunity",
+            "countryside"
+          ],
+          "answer": 2,
+          "why": "countryside = land outside towns and cities, with farms and villages."
+        },
+        {
+          "q": "We can ___ in better roads and fast internet.",
+          "options": [
+            "invest",
+            "repay",
+            "damage"
+          ],
+          "answer": 0,
+          "why": "invest = to spend money on something to make it better in the future."
+        },
+        {
+          "q": "Farm ___ brings visitors to the villages.",
+          "options": [
+            "salary",
+            "tourism",
+            "agriculture"
+          ],
+          "answer": 1,
+          "why": "tourism = the business of looking after people who travel for fun."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Many young people want more",
+          "hint": "o…",
+          "post": "in the city.",
+          "answer": "opportunities",
+          "why": "opportunity = a chance to do something good."
+        },
+        {
+          "pre": "A",
+          "hint": "r…",
+          "post": "community is a group of people in the countryside.",
+          "answer": "rural",
+          "why": "rural community = people who live together in the countryside."
+        },
+        {
+          "pre": "A worker gets his",
+          "hint": "s…",
+          "post": "every month.",
+          "answer": "salary",
+          "why": "salary = the money that a worker gets every month."
+        },
+        {
+          "pre": "The state wants to",
+          "hint": "i…",
+          "post": "in fast internet.",
+          "answer": "invest",
+          "why": "invest = to spend money on something to make it better; wants to + base form."
+        },
+        {
+          "pre": "Many villages are in the",
+          "hint": "c…",
+          "post": "far from big cities.",
+          "answer": "countryside",
+          "why": "countryside = land outside towns and cities."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Many young people moves to the city.",
+          "corrected": "Many young people move to the city.",
+          "why": "people is plural, so move (no -s)."
+        },
+        {
+          "sentence": "The school and the shop closes last year.",
+          "corrected": "The school and the shop closed last year.",
+          "why": "Last year = Past Simple: closed."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about life in a village.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about life in a village. Use countryside, salary or opportunity.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "Many young people leave the countryside. They want a better salary."
+        }
+      ]
+    }
+  ]
+}

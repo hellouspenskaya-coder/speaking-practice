@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Farm Economy · 5/10 · From the Farm to the Shop",
+  "level": "A2",
+  "intro": "Vocabulary and simple grammar from set 5 of the Farm Economy series. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Apple trees grow in an ___.",
+          "options": [
+            "orchard",
+            "warehouse",
+            "harvest"
+          ],
+          "answer": 0,
+          "why": "orchard = a field with fruit trees."
+        },
+        {
+          "q": "The truck takes the apples to a big ___.",
+          "options": [
+            "orchard",
+            "warehouse",
+            "wholesaler"
+          ],
+          "answer": 1,
+          "why": "warehouse = a big building where goods are kept."
+        },
+        {
+          "q": "A ___ buys goods in large amounts and sells them to shops.",
+          "options": [
+            "customer",
+            "farmer",
+            "wholesaler"
+          ],
+          "answer": 2,
+          "why": "wholesaler = a person or company that sells goods in large amounts to shops."
+        },
+        {
+          "q": "Trucks ___ the boxes to the supermarkets.",
+          "options": [
+            "deliver",
+            "harvest",
+            "own"
+          ],
+          "answer": 0,
+          "why": "deliver = to take something to a person or a place."
+        },
+        {
+          "q": "The ___ is what customers pay in the shop.",
+          "options": [
+            "supply chain",
+            "retail price",
+            "orchard"
+          ],
+          "answer": 1,
+          "why": "retail price = what customers pay for something in a shop."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "In autumn farmers",
+          "hint": "h…",
+          "post": "the apples.",
+          "answer": "harvest",
+          "why": "harvest = to pick or collect crops when they are ready."
+        },
+        {
+          "pre": "Some farmers sell",
+          "hint": "d…",
+          "post": "to customers, without a shop between.",
+          "answer": "directly",
+          "why": "directly = without anyone between you and the other person."
+        },
+        {
+          "pre": "The",
+          "hint": "s…",
+          "post": "chain has many steps from the farm to the customer.",
+          "answer": "supply",
+          "why": "supply chain = all the steps from the farm to the customer."
+        },
+        {
+          "pre": "The truck will",
+          "hint": "d…",
+          "post": "the boxes tomorrow.",
+          "answer": "deliver",
+          "why": "deliver = to take something to a place; will + base form."
+        },
+        {
+          "pre": "The wholesaler keeps the boxes in a",
+          "hint": "w…",
+          "post": "before the trucks come.",
+          "answer": "warehouse",
+          "why": "warehouse = a big building where goods are kept."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The farmer harvest the apples in October.",
+          "corrected": "The farmer harvests the apples in October.",
+          "why": "With he/she/it/the farmer the verb takes -s."
+        },
+        {
+          "sentence": "The retail price is more high than the price the farmer gets.",
+          "corrected": "The retail price is higher than the price the farmer gets.",
+          "why": "Short adjectives take -er: higher."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about how food gets to the shop.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about how food gets to the shop. Use warehouse, wholesaler or deliver.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "A truck takes the apples to a warehouse. Then other trucks deliver them to the shops."
+        }
+      ]
+    }
+  ]
+}
