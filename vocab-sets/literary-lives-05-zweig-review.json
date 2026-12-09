@@ -13,7 +13,7 @@
  ],
  "antonymPairs": [],
  "passage": {
-  "text": "Stefan Zweig was a cosmopolitan writer and a pacifist who lived his last years in exile. His memoir recalls the lost world of his youth. In his last novella, Czentovic, the destitute boatman's son who was taken in by a priest, is one of Zweig's monomaniacs, a man who thinks of nothing but chess. Dr B. survives confinement by learning chess games by heart, but his mind split in two.",
+  "text": "Stefan Zweig (1881-1942) was a cosmopolitan writer from Vienna and a convinced pacifist. When the Nazis came to power he lived his last years in exile, and in his memoir he recalls the lost world of his youth. His last novella, Chess Story, is set on a ship and has two main characters who could hardly be more different. Czentovic, the destitute boatman's son who was taken in by a village priest, is one of Zweig's monomaniacs. He seems dull and stared at letters he could not read, yet he thinks of nothing but chess and becomes world champion. Dr B. is an educated lawyer. Alone in confinement, with no books, he learned chess games by heart and played against himself until his mind split in two. Together the two men show how differently a human mind can break, or shine, under pressure.",
   "cloze": true,
   "source": {
    "title": "Stefan Zweig — recap",
@@ -83,7 +83,9 @@
    }
   ],
   "discuss": [
-   "Which of the two men, Czentovic or Dr B., would you rather be? Why?"
+   "Which of the two men, Czentovic or Dr B., would you rather be? Why?",
+   "Zweig shows two ways in which a mind can break or shine under pressure. Which seems more realistic to you?",
+   "Is it fair to call Czentovic 'dull'? What does the word say about the person who uses it?"
   ],
   "figures": [
    {
@@ -325,6 +327,70 @@
   {
    "id": "item_8",
    "type": "word",
+   "text": "dull",
+   "definition": "not clever or quick to understand; or not interesting",
+   "example": "The teacher thought he was dull, but he was just bored.",
+   "phonetic": "",
+   "chunks": [],
+   "phraseSplitIndex": 1,
+   "image": null,
+   "audio": null,
+   "imageHint": "",
+   "imageQuery": "",
+   "illustrable": false,
+   "wantsImage": false,
+   "requiresPreposition": false,
+   "correctPreposition": "",
+   "prepositionSentence": "",
+   "wordFamily": [],
+   "wordFormationSentence": "",
+   "wordFormationAnswer": "",
+   "isCollocation": false,
+   "collocationSentence": "",
+   "collocationAnswer": "",
+   "collocationDistractors": [],
+   "isVerb": false,
+   "pastSimple": "",
+   "pastParticiple": "",
+   "verbSentence": "",
+   "verbAnswer": "",
+   "passageForm": "dull"
+  },
+  {
+   "id": "item_9",
+   "type": "word",
+   "text": "stare",
+   "definition": "to look at something for a long time without moving your eyes",
+   "example": "The children stared at the magician in silence.",
+   "phonetic": "",
+   "chunks": [],
+   "phraseSplitIndex": 1,
+   "image": null,
+   "audio": null,
+   "imageHint": "",
+   "imageQuery": "",
+   "illustrable": false,
+   "wantsImage": false,
+   "requiresPreposition": false,
+   "correctPreposition": "",
+   "prepositionSentence": "",
+   "wordFamily": [],
+   "wordFormationSentence": "",
+   "wordFormationAnswer": "",
+   "isCollocation": false,
+   "collocationSentence": "",
+   "collocationAnswer": "",
+   "collocationDistractors": [],
+   "isVerb": false,
+   "pastSimple": "",
+   "pastParticiple": "",
+   "verbSentence": "",
+   "verbAnswer": "",
+   "passageForm": "stared"
+  },
+  {
+   "id": "item_10",
+   "type": "word",
    "text": "confinement",
    "definition": "the state of being kept in a closed place, often as a punishment",
    "example": "Months of solitary confinement damaged his health.",
@@ -355,7 +421,7 @@
    "passageForm": "confinement"
   },
   {
-   "id": "item_9",
+   "id": "item_11",
    "type": "phrase",
    "text": "by heart",
    "definition": "so well that you can say it without looking at the text",
@@ -390,7 +456,7 @@
    "passageForm": "by heart"
   },
   {
-   "id": "item_10",
+   "id": "item_12",
    "type": "word",
    "text": "split",
    "definition": "to divide into two or more parts",
