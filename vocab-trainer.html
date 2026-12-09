@@ -193,6 +193,7 @@
 const params = new URLSearchParams(window.location.search);
 const setSlug = params.get('set');
 const isWorksheet = params.get('worksheet') === '1';
+function canWordTest() { try { const it = setData.items || []; return !!(buildWorksheetItems(it).length || buildVerbWorksheetItems(it).length); } catch (e) { return false; } }
 function openWordTest() { stopAllSpeech(); const u = new URL(location.href); u.searchParams.set('worksheet','1'); u.searchParams.delete('r'); location.href = u.href; }
 const app = document.getElementById('app');
 
@@ -305,7 +306,8 @@ function renderGallery() {
       <div style="display:flex;gap:8px;">
         ${setData.passage && setData.passage.text ? `<button id="backToText" style="padding:10px 14px;font-size:14px;">&lsaquo; Text</button>` : ''}
         ${verbItems.length ? `<button id="printBtn" style="padding:10px 14px;font-size:14px;">Print list</button>` : ''}
-        ${setData.passage && setData.passage.text ? `<button id="wordTestBtn" style="padding:10px 14px;font-size:14px;">&#9998; Word test</button><button id="printTextBtn" style="padding:10px 14px;font-size:14px;">&#128424; Print</button>` : `<button id="printWordsBtn" style="padding:10px 14px;font-size:14px;">&#128424; Print worksheet</button>`}
+        ${canWordTest() ? `<button id="wordTestBtn" style="padding:10px 14px;font-size:14px;">&#9998; Word test</button>` : ''}
+        ${setData.passage && setData.passage.text ? `<button id="printTextBtn" style="padding:10px 14px;font-size:14px;">&#128424; Print</button>` : `<button id="printWordsBtn" style="padding:10px 14px;font-size:14px;">&#128424; Print worksheet</button>`}
         <button class="primary" id="startBtn" style="padding:10px 18px;font-size:14px;">Start practice</button>
       </div>
     </div>
@@ -3216,7 +3218,7 @@ function renderReading() {
       <button id="readListen">&#128266; Listen</button>
       <button id="readPrevS" title="Previous sentence">&lsaquo; Sentence</button>
       <button id="readNextS" title="Next sentence">Sentence &rsaquo;</button>
-      <button id="readTest" title="Online test on the words">&#9998; Word test</button>
+      ${canWordTest() ? `<button id="readTest" title="Online test on the words">&#9998; Word test</button>` : ''}
       <button id="readPrint" title="Print this set">&#128424; Print</button>
       <button class="primary" id="readNext" style="flex:1;">Continue</button>
     </div>
@@ -3234,7 +3236,7 @@ function renderReading() {
     });
   });
   setupReadingPlayer(passage.text);
-  document.getElementById('readTest').addEventListener('click', openWordTest);
+  const readTest = document.getElementById('readTest'); if (readTest) readTest.addEventListener('click', openWordTest);
   document.getElementById('readPrint').addEventListener('click', () => printTextSet());
   document.getElementById('readNext').addEventListener('click', () => {
     stopAllSpeech();
