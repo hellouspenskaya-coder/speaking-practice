@@ -13,7 +13,7 @@
  ],
  "antonymPairs": [],
  "passage": {
-  "text": "During the voyage, passengers play against Czentovic and are about to lose. A stranger calls out a clever move, and the game ends in a draw. The stranger is Dr B., an Austrian lawyer who left Vienna after the Nazis took power. He explains why he has avoided chess since his imprisonment. The Gestapo held him in a hotel room in strict confinement, with no books, no work and no one to talk to. They did not beat him; they simply left him alone with nothing, hoping he would break under the pressure. By chance he stole a book from an officer's coat, and it turned out to be a collection of chess games. He learned them by heart and then played against himself, as both black and white. His mind split in two, and he fell ill with a fever. Doctors rescued him, but they warned him never to play chess again.",
+  "text": "A stranger stands behind the players. When the champion's opponents are about to lose, he calls out a single move, and the game ends in a draw. Later the narrator learns who he is: Dr B., an Austrian lawyer who has not touched a chess piece for years. The Gestapo, he explains, did not beat him. They did something worse. They held him in a bare hotel room in strict confinement, with no books, no work, and nobody to talk to. Between the interrogations there was only silence, and they hoped he would crack under the pressure. By chance he stole a book from an officer's coat. He hoped for a novel, but it was a collection of chess games. He learned every game by heart and then played against himself, white against black, until his mind split in two. In the end he collapsed with a fever, and the doctors warned him never to play again.",
   "cloze": false,
   "source": {
    "title": "Stefan Zweig, Schachnovelle (The Royal Game), 1942",
@@ -21,7 +21,7 @@
    "authors": "",
    "journal": "",
    "license": "",
-   "adaptedFor": "B2 learners; retold in simpler words"
+   "adaptedFor": "B2 learners; retold, close to the original"
   },
   "taps": [
    {
@@ -44,7 +44,7 @@
     "wrong": [
      "True"
     ],
-    "explain": "They did not beat him; they left him alone with nothing."
+    "explain": "They did not beat him; they left him alone in silence."
    },
    {
     "kind": "trueFalse",
@@ -55,36 +55,37 @@
     "wrong": [
      "False"
     ],
-    "explain": "The text says he learned the games from the book by heart."
+    "explain": "The text says he learned every game by heart."
    },
    {
     "kind": "reference",
-    "prompt": "What does \"them\" refer to?",
-    "context": "By chance he stole a book from an officer's coat, and it turned out to be a collection of chess games. He learned them by heart and then played against himself.",
-    "mark": "them",
-    "correct": "the chess games",
+    "prompt": "What does \"He\" refer to?",
+    "context": "By chance he stole a book from an officer's coat. He hoped for a novel, but it was a collection of chess games. He learned every game by heart and then played against himself.",
+    "mark": "He",
+    "correct": "Dr B.",
     "wrong": [
-     "the officers",
-     "the passengers"
+     "the officer",
+     "the champion"
     ],
-    "explain": "\"Them\" refers to the chess games in the book."
+    "explain": "\"He\" is Dr B., who stole the book."
    },
    {
     "kind": "paraphrase",
     "prompt": "Which sentence means the same as the marked part?",
-    "context": "They simply left him alone with nothing, hoping he would break under the pressure.",
-    "mark": "break under the pressure",
-    "correct": "give up because the stress was too great",
+    "context": "They hoped he would crack under the pressure.",
+    "mark": "crack under the pressure",
+    "correct": "give way because of the stress",
     "wrong": [
-     "become a stronger player",
-     "escape through the window"
+     "become famous because of the stress",
+     "enjoy the stress"
     ],
-    "explain": "\"Break under the pressure\" means to be destroyed by stress."
+    "explain": "\"Crack under the pressure\" means to break down because of stress."
    }
   ],
   "discuss": [
    "Could you survive weeks of total isolation? What would you do to keep your mind busy?",
-   "Is Dr B. a victim of the Nazis, of chess, or of himself?"
+   "Is Dr B. a victim of the Nazis, of chess, or of himself?",
+   "Why do you think Zweig made the champion and Dr B. so different?"
   ]
  },
  "items": [
