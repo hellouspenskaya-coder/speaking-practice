@@ -13,7 +13,7 @@
  ],
  "antonymPairs": [],
  "passage": {
-  "text": "It is a Sunday afternoon in a public garden in Paris. Miss Brill, a lonely English woman who gives lessons, has put on her fur for the occasion, and she is glad she did: the air is cold and sharp. She takes her usual seat on a bench and listens to the band. She likes to overhear the conversations of the other people. Suddenly she has a wonderful idea: all of them, she thinks, are actors in a play, and she is one of them, too. That is why she comes every Sunday. Then a young couple sits down beside her. The girl mocks the old woman in the funny fur: \"Why does she come here at all?\" Miss Brill goes home without her usual honey-cake. In her small room she puts the fur back into its box. As she closes the lid, she thinks she hears something crying. A cruel remark has destroyed the illusion that kept her happy.",
+  "text": "It is a Sunday afternoon in a public garden in France. Miss Brill, a lonely English woman who gives lessons, has put on her fur for the occasion, and she is glad she did: the air is cold and sharp. She takes her usual seat on a bench and listens to the band. She likes to overhear the conversations of the other people. Suddenly she has a wonderful idea: all of them, she thinks, are actors in a play, and she is one of them, too. That is why she comes every Sunday. Then a young couple sits down beside her. The young man says of her, \"Why does she come here at all?\", and the girl mocks the old woman's fur Miss Brill goes home without her usual honey-cake. In her small room she puts the fur back into its box. As she closes the lid, she thinks she hears something crying. A cruel remark has destroyed the illusion that kept her happy.",
   "cloze": false,
   "source": {
    "title": "Katherine Mansfield, Miss Brill (1920)",
@@ -55,12 +55,12 @@
     "wrong": [
      "True"
     ],
-    "explain": "The girl mocks the old woman in the funny fur."
+    "explain": "The young man and the girl mock the old woman and her fur."
    },
    {
     "kind": "reference",
     "prompt": "What does \"her\" refer to?",
-    "context": "Then a young couple sits down beside her. The girl mocks the old woman in the funny fur.",
+    "context": "Then a young couple sits down beside her. The young man says of her, \"Why does she come here at all?\", and the girl mocks the old woman's fur.",
     "mark": "her",
     "correct": "Miss Brill",
     "wrong": [

@@ -13,7 +13,7 @@
  ],
  "antonymPairs": [],
  "passage": {
-  "text": "Six-year-old James has one wish: to go to the lighthouse across the bay tomorrow. His mother, Mrs Ramsay, comforts him: \"Yes, of course, if it's fine.\" But his father, Mr Ramsay, says flatly that the weather will not be fine, and James, furious, would happily destroy him with an axe if one were handy. In a few lines Woolf shows two ways of loving a child: the mother protects hope, the father insists on facts. The expedition does not take place. Then the book moves forward in a short, strange section, \"Time Passes\", in which a decade goes by in an empty house, and the war and Mrs Ramsay's death are told almost in brackets. In the last part, the grown-up children finally sail to the lighthouse with their father. The silent trip brings a kind of reconciliation, and the long-awaited arrival matters less than the changes that the years have made inside them.",
+  "text": "Six-year-old James has one wish: to go to the lighthouse across the bay tomorrow. His mother, Mrs Ramsay, comforts him: \"Yes, of course, if it's fine tomorrow.\" But his father, Mr Ramsay, says flatly that the weather will not be fine, and James, furious, would happily destroy him with an axe if one were handy. In a few lines Woolf shows two ways of loving a child: the mother protects hope, the father insists on facts. The expedition does not take place. Then the book moves forward in a short, strange section, \"Time Passes\", in which a decade goes by in an empty house, and the war and Mrs Ramsay's death are told almost in brackets. In the last part, the grown-up children finally sail to the lighthouse with their father. The silent trip brings a kind of reconciliation, and the long-awaited arrival matters less than the changes that the years have made inside them.",
   "cloze": false,
   "source": {
    "title": "Virginia Woolf, To the Lighthouse (1927)",
@@ -44,7 +44,7 @@
     "wrong": [
      "False"
     ],
-    "explain": "She comforts him with the words \"Yes, of course, if it's fine.\""
+    "explain": "She comforts him with the words \"Yes, of course, if it's fine tomorrow.\""
    },
    {
     "kind": "trueFalse",
