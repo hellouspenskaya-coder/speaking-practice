@@ -13,7 +13,7 @@
  ],
  "antonymPairs": [],
  "passage": {
-  "text": "Aboard a large steamer sailing from New York to Buenos Aires, the narrator discovers that the world chess champion, Mirko Czentovic, is among the passengers. The narrator has always been fascinated by obsessive people, and he is eager to understand how such a famous mind works. He learns that Czentovic is the son of a poor boatman on the Danube, who was killed in an accident. A village priest took in the silent, slow boy, but could teach him nothing: he seemed dull and could barely read or write. Then the priest noticed something strange. Playing chess, the boy defeated him without effort. Within a few years he was beating the finest players in the country, and by the age of twenty-one he was world champion. Yet outside the game he remained narrow-minded and, once famous, became vain and greedy. He demanded high fees for every match and never read a book. For the narrator, this contrast between brilliance and ignorance is almost incredible.",
+  "text": "The world champion, Mirko Czentovic, was the son of a destitute Danube boatman, whose tiny barge was crushed one night by a freighter. After his father's death, the twelve-year-old was taken in out of pity by the priest of a remote village. The good man tried everything to teach the dull, silent boy what he could not learn at school. It was useless. Mirko stared at letters he had been shown a hundred times as if they were foreign signs. He did nothing unless he was told to, and he never asked a question. But on winter evenings the priest played chess with the local police sergeant, and the boy sat in the corner, heavy and sleepy, with his eyes on the board. One evening he was allowed to try. After fourteen moves the sergeant was beaten. The narrator has met many monomaniacs in his life, but this one fascinates him most: how can such an empty-looking head hold one single thing so completely?",
   "cloze": false,
   "source": {
    "title": "Stefan Zweig, Schachnovelle (The Royal Game), 1942",
@@ -21,75 +21,80 @@
    "authors": "",
    "journal": "",
    "license": "",
-   "adaptedFor": "B2 learners; retold in simpler words"
+   "adaptedFor": "B2 learners; retold, close to the original"
   },
   "taps": [
    {
     "kind": "trueFalse",
     "prompt": "True or false?",
-    "context": "Czentovic grew up in a rich family.",
+    "context": "Czentovic's father was a rich shipowner.",
     "mark": null,
     "correct": "False",
     "wrong": [
      "True"
     ],
-    "explain": "He was the son of a poor boatman."
+    "explain": "He was a destitute boatman."
    },
    {
     "kind": "trueFalse",
     "prompt": "True or false?",
-    "context": "A priest discovered Czentovic's talent for chess.",
+    "context": "Mirko learned to read quickly at school.",
+    "mark": null,
+    "correct": "False",
+    "wrong": [
+     "True"
+    ],
+    "explain": "He stared at letters as if they were foreign signs."
+   },
+   {
+    "kind": "trueFalse",
+    "prompt": "True or false?",
+    "context": "Mirko beat the police sergeant at chess.",
     "mark": null,
     "correct": "True",
     "wrong": [
      "False"
     ],
-    "explain": "The priest noticed that the boy defeated him without effort."
-   },
-   {
-    "kind": "trueFalse",
-    "prompt": "True or false?",
-    "context": "Czentovic became more modest after he became famous.",
-    "mark": null,
-    "correct": "False",
-    "wrong": [
-     "True"
-    ],
-    "explain": "The text says he became vain and greedy."
+    "explain": "After fourteen moves the sergeant was beaten."
    },
    {
     "kind": "reference",
-    "prompt": "What does \"him\" refer to?",
-    "context": "A village priest took in the silent, slow boy, but could teach him nothing: he seemed dull and could barely read or write.",
-    "mark": "him",
-    "correct": "the boy",
+    "prompt": "What does \"The good man\" refer to?",
+    "context": "The good man tried everything to teach the dull, silent boy what he could not learn at school. It was useless.",
+    "mark": "The good man",
+    "correct": "the village priest",
     "wrong": [
-     "the priest",
-     "the boatman"
+     "Mirko's father",
+     "the police sergeant"
     ],
-    "explain": "\"Him\" is the boy who was taken in by the priest."
+    "explain": "The priest took Mirko in and tried to teach him."
    },
    {
     "kind": "paraphrase",
     "prompt": "Which sentence means the same as the marked part?",
-    "context": "Yet outside the game he remained narrow-minded.",
-    "mark": "outside the game",
-    "correct": "away from the chessboard",
+    "context": "How can such an empty-looking head hold one single thing so completely?",
+    "mark": "such an empty-looking head",
+    "correct": "a mind that seems to contain nothing",
     "wrong": [
-     "during the world championship",
-     "at the end of the match"
+     "a head that is always full of ideas",
+     "a very expensive hat"
     ],
-    "explain": "\"Outside the game\" means in everyday life, not in chess."
+    "explain": "\"Empty-looking head\" means a mind that appears to have nothing in it."
    }
+  ],
+  "discuss": [
+   "Can a person be a genius at one thing and 'dull' at everything else? Do you know anyone like that?",
+   "Why does the narrator find Czentovic so fascinating? Would you?",
+   "What does the story suggest about the way people judge talent and intelligence?"
   ]
  },
  "items": [
   {
    "id": "item_1",
    "type": "word",
-   "text": "obsessive",
-   "definition": "thinking about one thing too much and unable to stop",
-   "example": "He is obsessive about cleaning and washes the floor three times a day.",
+   "text": "destitute",
+   "definition": "extremely poor, without money, food or a home",
+   "example": "The destitute family slept in a doorway.",
    "phonetic": "",
    "chunks": [],
    "phraseSplitIndex": 1,
@@ -114,7 +119,7 @@
    "pastParticiple": "",
    "verbSentence": "",
    "verbAnswer": "",
-   "passageForm": "obsessive"
+   "passageForm": "destitute"
   },
   {
    "id": "item_2",
@@ -150,13 +155,80 @@
   },
   {
    "id": "item_3",
+   "type": "word",
+   "text": "remote",
+   "definition": "far away from towns and other people",
+   "example": "They lived in a remote village with no shops.",
+   "phonetic": "",
+   "chunks": [],
+   "phraseSplitIndex": 1,
+   "image": null,
+   "audio": null,
+   "imageHint": "",
+   "imageQuery": "",
+   "illustrable": false,
+   "wantsImage": false,
+   "requiresPreposition": false,
+   "correctPreposition": "",
+   "prepositionSentence": "",
+   "wordFamily": [],
+   "wordFormationSentence": "",
+   "wordFormationAnswer": "",
+   "isCollocation": false,
+   "collocationSentence": "",
+   "collocationAnswer": "",
+   "collocationDistractors": [],
+   "isVerb": false,
+   "pastSimple": "",
+   "pastParticiple": "",
+   "verbSentence": "",
+   "verbAnswer": "",
+   "passageForm": "remote"
+  },
+  {
+   "id": "item_4",
+   "type": "phrase",
+   "text": "out of pity",
+   "definition": "because you feel sorry for someone",
+   "example": "She gave him her seat out of pity.",
+   "phonetic": "",
+   "chunks": [
+    "out of",
+    "pity"
+   ],
+   "phraseSplitIndex": 1,
+   "image": null,
+   "audio": null,
+   "imageHint": "",
+   "imageQuery": "",
+   "illustrable": false,
+   "wantsImage": false,
+   "requiresPreposition": false,
+   "correctPreposition": "",
+   "prepositionSentence": "",
+   "wordFamily": [],
+   "wordFormationSentence": "",
+   "wordFormationAnswer": "",
+   "isCollocation": false,
+   "collocationSentence": "",
+   "collocationAnswer": "",
+   "collocationDistractors": [],
+   "isVerb": false,
+   "pastSimple": "",
+   "pastParticiple": "",
+   "verbSentence": "",
+   "verbAnswer": "",
+   "passageForm": "out of pity"
+  },
+  {
+   "id": "item_5",
    "type": "phrase",
    "text": "take in",
    "definition": "to give a home to someone who needs help",
-   "example": "The neighbours took in the lost dog for the night.",
+   "example": "The orphan was taken in by an aunt in the north.",
    "phonetic": "",
    "chunks": [
-    "took",
+    "taken",
     "in"
    ],
    "phraseSplitIndex": 1,
@@ -181,10 +253,10 @@
    "pastParticiple": "",
    "verbSentence": "",
    "verbAnswer": "",
-   "passageForm": "took in"
+   "passageForm": "taken in"
   },
   {
-   "id": "item_4",
+   "id": "item_6",
    "type": "word",
    "text": "dull",
    "definition": "not clever or quick to understand; or not interesting",
@@ -216,75 +288,11 @@
    "passageForm": "dull"
   },
   {
-   "id": "item_5",
-   "type": "word",
-   "text": "barely",
-   "definition": "only just; almost not",
-   "example": "She was barely awake when the phone rang.",
-   "phonetic": "",
-   "chunks": [],
-   "phraseSplitIndex": 1,
-   "image": null,
-   "audio": null,
-   "imageHint": "",
-   "imageQuery": "",
-   "illustrable": false,
-   "wantsImage": false,
-   "requiresPreposition": false,
-   "correctPreposition": "",
-   "prepositionSentence": "",
-   "wordFamily": [],
-   "wordFormationSentence": "",
-   "wordFormationAnswer": "",
-   "isCollocation": false,
-   "collocationSentence": "",
-   "collocationAnswer": "",
-   "collocationDistractors": [],
-   "isVerb": false,
-   "pastSimple": "",
-   "pastParticiple": "",
-   "verbSentence": "",
-   "verbAnswer": "",
-   "passageForm": "barely"
-  },
-  {
-   "id": "item_6",
-   "type": "word",
-   "text": "vain",
-   "definition": "too proud of your own appearance or abilities",
-   "example": "He is so vain that he checks every mirror he passes.",
-   "phonetic": "",
-   "chunks": [],
-   "phraseSplitIndex": 1,
-   "image": null,
-   "audio": null,
-   "imageHint": "",
-   "imageQuery": "",
-   "illustrable": false,
-   "wantsImage": false,
-   "requiresPreposition": false,
-   "correctPreposition": "",
-   "prepositionSentence": "",
-   "wordFamily": [],
-   "wordFormationSentence": "",
-   "wordFormationAnswer": "",
-   "isCollocation": false,
-   "collocationSentence": "",
-   "collocationAnswer": "",
-   "collocationDistractors": [],
-   "isVerb": false,
-   "pastSimple": "",
-   "pastParticiple": "",
-   "verbSentence": "",
-   "verbAnswer": "",
-   "passageForm": "vain"
-  },
-  {
    "id": "item_7",
    "type": "word",
-   "text": "greedy",
-   "definition": "wanting more money, food or power than you need",
-   "example": "The greedy owner raised the rent again.",
+   "text": "stare",
+   "definition": "to look at something for a long time without moving your eyes",
+   "example": "The children stared at the magician in silence.",
    "phonetic": "",
    "chunks": [],
    "phraseSplitIndex": 1,
@@ -309,14 +317,14 @@
    "pastParticiple": "",
    "verbSentence": "",
    "verbAnswer": "",
-   "passageForm": "greedy"
+   "passageForm": "stared"
   },
   {
    "id": "item_8",
    "type": "word",
-   "text": "fee",
-   "definition": "money that you pay for a professional service or a right",
-   "example": "The lawyer's fees were higher than we expected.",
+   "text": "crush",
+   "definition": "to press something so hard that it is broken or destroyed",
+   "example": "The little boat was crushed between two ships.",
    "phonetic": "",
    "chunks": [],
    "phraseSplitIndex": 1,
@@ -341,14 +349,14 @@
    "pastParticiple": "",
    "verbSentence": "",
    "verbAnswer": "",
-   "passageForm": "fees"
+   "passageForm": "crushed"
   },
   {
    "id": "item_9",
    "type": "word",
-   "text": "contrast",
-   "definition": "a clear difference between two things when you compare them",
-   "example": "There is a sharp contrast between rich and poor districts.",
+   "text": "beat",
+   "definition": "defeated in a game or a competition",
+   "example": "The champion was beaten in the final round.",
    "phonetic": "",
    "chunks": [],
    "phraseSplitIndex": 1,
@@ -373,14 +381,14 @@
    "pastParticiple": "",
    "verbSentence": "",
    "verbAnswer": "",
-   "passageForm": "contrast"
+   "passageForm": "beaten"
   },
   {
    "id": "item_10",
    "type": "word",
-   "text": "ignorance",
-   "definition": "lack of knowledge or information",
-   "example": "Their ignorance of the law caused many problems.",
+   "text": "monomaniac",
+   "definition": "people who are obsessed with one single idea or activity",
+   "example": "The club was full of monomaniacs who talked only about trains.",
    "phonetic": "",
    "chunks": [],
    "phraseSplitIndex": 1,
@@ -405,7 +413,7 @@
    "pastParticiple": "",
    "verbSentence": "",
    "verbAnswer": "",
-   "passageForm": "ignorance"
+   "passageForm": "monomaniacs"
   }
  ]
 }

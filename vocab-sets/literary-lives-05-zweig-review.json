@@ -13,7 +13,7 @@
  ],
  "antonymPairs": [],
  "passage": {
-  "text": "Stefan Zweig was a cosmopolitan writer and a pacifist who lived his last years in exile. His memoir recalls the lost world of his youth. In his last novella, the obsessive chess champion, vain and narrow, is a sharp contrast to Dr B., who survived confinement by learning chess games by heart. His mind split in two, and the story becomes a study of the human mind under pressure.",
+  "text": "Stefan Zweig was a cosmopolitan writer and a pacifist who lived his last years in exile. His memoir recalls the lost world of his youth. In his last novella, Czentovic, the destitute boatman's son who was taken in by a priest, is one of Zweig's monomaniacs, a man who thinks of nothing but chess. Dr B. survives confinement by learning chess games by heart, but his mind split in two.",
   "cloze": true,
   "source": {
    "title": "Stefan Zweig — recap",
@@ -27,13 +27,13 @@
    {
     "kind": "trueFalse",
     "prompt": "True or false?",
-    "context": "Zweig lived his last years in exile.",
+    "context": "Czentovic was the son of a destitute boatman.",
     "mark": null,
     "correct": "True",
     "wrong": [
      "False"
     ],
-    "explain": "The recap says he lived his last years in exile."
+    "explain": "The recap says he was a destitute boatman's son."
    },
    {
     "kind": "trueFalse",
@@ -49,19 +49,19 @@
    {
     "kind": "trueFalse",
     "prompt": "True or false?",
-    "context": "Czentovic is described as a modest man.",
+    "context": "Zweig spent his last years at home in Vienna.",
     "mark": null,
     "correct": "False",
     "wrong": [
      "True"
     ],
-    "explain": "He is described as vain and narrow."
+    "explain": "He lived his last years in exile."
    },
    {
     "kind": "reference",
-    "prompt": "What does \"His\" refer to?",
-    "context": "His mind split in two, and the story becomes a study of the human mind under pressure.",
-    "mark": "His",
+    "prompt": "What does \"his\" refer to?",
+    "context": "Dr B. survives confinement by learning chess games by heart, but his mind split in two.",
+    "mark": "his",
     "correct": "Dr B.'s",
     "wrong": [
      "Czentovic's",
@@ -72,20 +72,23 @@
    {
     "kind": "paraphrase",
     "prompt": "Which sentence means the same as the marked part?",
-    "context": "The obsessive chess champion, vain and narrow, is a sharp contrast to Dr B.",
-    "mark": "a sharp contrast to",
-    "correct": "very different from",
+    "context": "Czentovic is a man who thinks of nothing but chess.",
+    "mark": "thinks of nothing but chess",
+    "correct": "has no interest except chess",
     "wrong": [
-     "exactly the same as",
-     "a friend of"
+     "plays chess only on holidays",
+     "dislikes chess"
     ],
-    "explain": "\"A sharp contrast\" means a very clear difference."
+    "explain": "\"Nothing but\" means only."
    }
+  ],
+  "discuss": [
+   "Which of the two men, Czentovic or Dr B., would you rather be? Why?"
   ],
   "figures": [
    {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stefan_Zweig_1900.jpg?width=500",
-    "caption": "Stefan Zweig (standing) with his brother Alfred, Vienna, c. 1900. Photo: Kunst Salon Pictzner (Wikimedia Commons, public domain)",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Stefan_Zweig_1900.jpg/402px-Stefan_Zweig_1900.jpg",
+    "caption": "Stefan Zweig, c. 1900. Photo: Kunst Salon Pictzner (Wikimedia Commons, public domain)",
     "href": "https://commons.wikimedia.org/wiki/File:Stefan_Zweig_1900.jpg"
    }
   ],
@@ -223,9 +226,9 @@
   {
    "id": "item_5",
    "type": "word",
-   "text": "obsessive",
-   "definition": "thinking about one thing too much and unable to stop",
-   "example": "He is obsessive about cleaning and washes the floor three times a day.",
+   "text": "destitute",
+   "definition": "extremely poor, without money, food or a home",
+   "example": "The destitute family slept in a doorway.",
    "phonetic": "",
    "chunks": [],
    "phraseSplitIndex": 1,
@@ -250,16 +253,19 @@
    "pastParticiple": "",
    "verbSentence": "",
    "verbAnswer": "",
-   "passageForm": "obsessive"
+   "passageForm": "destitute"
   },
   {
    "id": "item_6",
-   "type": "word",
-   "text": "vain",
-   "definition": "too proud of your own appearance or abilities",
-   "example": "He is so vain that he checks every mirror he passes.",
+   "type": "phrase",
+   "text": "take in",
+   "definition": "to give a home to someone who needs help",
+   "example": "The orphan was taken in by an aunt in the north.",
    "phonetic": "",
-   "chunks": [],
+   "chunks": [
+    "taken",
+    "in"
+   ],
    "phraseSplitIndex": 1,
    "image": null,
    "audio": null,
@@ -282,14 +288,14 @@
    "pastParticiple": "",
    "verbSentence": "",
    "verbAnswer": "",
-   "passageForm": "vain"
+   "passageForm": "taken in"
   },
   {
    "id": "item_7",
    "type": "word",
-   "text": "contrast",
-   "definition": "a clear difference between two things when you compare them",
-   "example": "There is a sharp contrast between rich and poor districts.",
+   "text": "monomaniac",
+   "definition": "people who are obsessed with one single idea or activity",
+   "example": "The club was full of monomaniacs who talked only about trains.",
    "phonetic": "",
    "chunks": [],
    "phraseSplitIndex": 1,
@@ -314,7 +320,7 @@
    "pastParticiple": "",
    "verbSentence": "",
    "verbAnswer": "",
-   "passageForm": "contrast"
+   "passageForm": "monomaniacs"
   },
   {
    "id": "item_8",

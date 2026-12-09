@@ -82,10 +82,14 @@
     "explain": "\"Mourning\" means feeling deep sadness about a loss."
    }
   ],
+  "discuss": [
+   "Zweig wrote about a Europe that no longer exists. Is there a vanished world from your own past that you feel nostalgic about?",
+   "Can a writer stay neutral in a time of war?"
+  ],
   "figures": [
    {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stefan_Zweig_1900.jpg?width=500",
-    "caption": "Stefan Zweig (standing) with his brother Alfred, Vienna, c. 1900. Photo: Kunst Salon Pictzner (Wikimedia Commons, public domain)",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Stefan_Zweig_1900.jpg/402px-Stefan_Zweig_1900.jpg",
+    "caption": "Stefan Zweig, c. 1900. Photo: Kunst Salon Pictzner (Wikimedia Commons, public domain)",
     "href": "https://commons.wikimedia.org/wiki/File:Stefan_Zweig_1900.jpg"
    }
   ],
