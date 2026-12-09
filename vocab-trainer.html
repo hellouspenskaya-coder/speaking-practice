@@ -3290,7 +3290,11 @@ function buildPassageTapSteps(data) {
 
 function renderPassageTap(container, tap, onDone) {
   let ctx = '';
-  if (tap.context) {
+  if (tap.kind === 'trueFalse' && setData.passage) {
+    // the statement, and the text itself underneath, so the student can look for the answer in it
+    ctx = `<p style="font-size:16px;font-weight:600;line-height:1.5;text-align:left;background:var(--teal-light);border-radius:10px;padding:10px 12px;margin:0 0 10px;">${escapeHtml(tap.context || '')}</p>
+      <p style="font-size:14px;line-height:1.6;text-align:left;border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin:0 0 12px;max-height:290px;overflow:auto;">${escapeHtml(setData.passage.text)}</p>`;
+  } else if (tap.context) {
     let h = escapeHtml(tap.context);
     if (tap.mark) {
       h = h.replace(new RegExp('(?<![A-Za-z])' + escapeRegex(escapeHtml(tap.mark)) + '(?![A-Za-z])', 'i'),
