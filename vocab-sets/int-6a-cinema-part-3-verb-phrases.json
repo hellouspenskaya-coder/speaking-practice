@@ -1,0 +1,308 @@
+{
+  "topic": "Int 6A Cinema Part 3 Verb Phrases",
+  "level": "B1",
+  "mixModes": true,
+  "modes": [
+    "multipleChoice",
+    "multipleChoiceReverse",
+    "matchingDef",
+    "listening",
+    "contextGap",
+    "fillLetters",
+    "phraseBuilder",
+    "phraseMatch",
+    "prepositions",
+    "dictationNoImage"
+  ],
+  "antonymPairs": [],
+  "items": [
+    {
+      "id": "item_1",
+      "type": "phrase",
+      "text": "be based on",
+      "definition": "to use a true story or a book as the starting point for a film",
+      "example": "The film was based on a book that I read as a teenager.",
+      "phonetic": "bɪ ˈbeɪst ɒn",
+      "chunks": [
+        "be",
+        "based",
+        "on"
+      ],
+      "phraseSplitIndex": 2,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The film was based on a book that I read as a teenager.",
+      "gapForm": "was based on",
+      "gapRivals": [],
+      "requiresPreposition": true,
+      "correctPreposition": "on",
+      "prepositionSentence": "The film was based ___ a book that I read as a teenager.",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_2",
+      "type": "phrase",
+      "text": "be set in",
+      "definition": "to take place in a particular place and time",
+      "example": "The film was set in London during the 1960s.",
+      "phonetic": "bɪ ˈset ɪn",
+      "chunks": [
+        "be",
+        "set",
+        "in"
+      ],
+      "phraseSplitIndex": 2,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The film was set in London during the 1960s.",
+      "gapForm": "was set in",
+      "gapRivals": [],
+      "requiresPreposition": true,
+      "correctPreposition": "in",
+      "prepositionSentence": "The film was set ___ London during the 1960s.",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_3",
+      "type": "phrase",
+      "text": "be directed by",
+      "definition": "to be made under the control of a particular director",
+      "example": "The film was directed by a young woman from Poland.",
+      "phonetic": "bɪ dɪˈrektɪd baɪ",
+      "chunks": [
+        "be",
+        "directed",
+        "by"
+      ],
+      "phraseSplitIndex": 2,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The film was directed by a young woman from Poland.",
+      "gapForm": "was directed by",
+      "gapRivals": [],
+      "requiresPreposition": true,
+      "correctPreposition": "by",
+      "prepositionSentence": "The film was directed ___ a young woman from Poland.",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_4",
+      "type": "phrase",
+      "text": "play the part of",
+      "definition": "to act as a particular character",
+      "example": "In this film, she played the part of a nervous police officer.",
+      "phonetic": "pleɪ ðə pɑːt ɒv",
+      "chunks": [
+        "play",
+        "the",
+        "part",
+        "of"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "In this film, she played the part of a nervous police officer.",
+      "gapForm": "played the part of",
+      "gapRivals": [],
+      "requiresPreposition": true,
+      "correctPreposition": "of",
+      "prepositionSentence": "In this film, she played the part ___ a nervous police officer.",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_5",
+      "type": "phrase",
+      "text": "be shot on location",
+      "definition": "to be filmed in a real place, not in a studio",
+      "example": "Most of the film was shot on location in northern Norway.",
+      "phonetic": "bɪ ˈʃɒt ɒn ləʊˈkeɪʃn",
+      "chunks": [
+        "be",
+        "shot",
+        "on",
+        "location"
+      ],
+      "phraseSplitIndex": 2,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Most of the film was shot on location in northern Norway.",
+      "gapForm": "was shot on location",
+      "gapRivals": [
+        "was set in"
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "on",
+      "prepositionSentence": "Most of the film was shot ___ location in northern Norway.",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_6",
+      "type": "phrase",
+      "text": "be dubbed into",
+      "definition": "to have the spoken words changed into another language",
+      "example": "The film was dubbed into Lithuanian, so my grandmother could follow it.",
+      "phonetic": "bɪ ˈdʌbd ˈɪntuː",
+      "chunks": [
+        "be",
+        "dubbed",
+        "into"
+      ],
+      "phraseSplitIndex": 2,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The film was dubbed into Lithuanian, so my grandmother could follow it.",
+      "gapForm": "was dubbed into",
+      "gapRivals": [],
+      "requiresPreposition": true,
+      "correctPreposition": "into",
+      "prepositionSentence": "The film was dubbed ___ Lithuanian, so my grandmother could follow it.",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "claude",
+          "label": "A film about a pianist",
+          "strip": [],
+          "text": "Last night I watched a film about a young pianist. The film {1} a true story, although some details are invented. It {2} Vienna in the 1930s. It {3} a very experienced British filmmaker, and a well-known actor {4} the pianist's teacher. Many scenes {5} in a real city, not in a studio. My friend doesn't speak much English, so we watched a version that {6} Lithuanian.",
+          "gaps": [
+            {
+              "a": "is based on",
+              "b": "be based on",
+              "alt": [
+                "was based on"
+              ]
+            },
+            {
+              "a": "is set in",
+              "b": "be set in",
+              "alt": [
+                "was set in"
+              ]
+            },
+            {
+              "a": "is directed by",
+              "b": "be directed by",
+              "alt": [
+                "was directed by"
+              ]
+            },
+            {
+              "a": "plays the part of",
+              "b": "play the part of",
+              "alt": [
+                "played the part of"
+              ]
+            },
+            {
+              "a": "were shot on location",
+              "b": "be shot on location",
+              "alt": [
+                "are shot on location"
+              ]
+            },
+            {
+              "a": "was dubbed into",
+              "b": "be dubbed into",
+              "alt": [
+                "is dubbed into"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
