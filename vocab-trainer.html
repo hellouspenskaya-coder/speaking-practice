@@ -824,6 +824,11 @@ function printTextSet() {
   });
   textHtml = textHtml.replace(/\u0000(\d+)\u0000/g, (m, i) => '<b>' + tokens[i] + '</b>');
 
+  const figList = (passage.figures || []).filter(f => f && f.src);
+  const figPrint = figList.length
+    ? `<div class="figs">${figList.map(f => `<figure${figList.length === 1 ? ' style="flex:0 0 58%"' : ''}><img src="${esc(new URL(f.src, location.href).href)}" alt="" /><figcaption>${esc(f.caption || '')}</figcaption></figure>`).join('')}</div>${passage.figuresCredit ? `<div class="figcredit">${esc(passage.figuresCredit)}</div>` : ''}`
+    : '';
+
   // key words box
   const wordsHtml = items.map(it => `<dt>${esc(it.text)}</dt><dd>${esc(it.definition)}</dd>`).join('');
 
@@ -831,7 +836,7 @@ function printTextSet() {
   const taps = (passage.taps || []).filter(t => t && t.correct && Array.isArray(t.wrong) && t.wrong.length >= 1);
   const qAns = [];
   const qHtml = taps.map((t, k) => {
-    const opts = seeded([t.correct].concat(t.wrong.slice(0, 2)), k + 1);
+    const opts = t.kind === 'trueFalse' ? ['True', 'False'] : seeded([t.correct].concat(t.wrong.slice(0, 2)), k + 1);
     qAns.push(letters[opts.indexOf(t.correct)] + ') ' + t.correct);
     let ctx = '';
     if (t.context) {
@@ -839,7 +844,8 @@ function printTextSet() {
       if (t.mark) c = c.replace(reOf(esc(t.mark)), m => '<b>' + m + '</b>');
       ctx = `<div class="qctx">${c}</div>`;
     }
-    return `<li><div class="qp">${esc(t.prompt || '')}</div>${ctx}<div class="opts">${opts.map((o, i) => `<span>${letters[i]}) ${esc(o)}</span>`).join('')}</div></li>`;
+    if (t.kind === 'trueFalse') return `<li><span class="qp">${esc(t.prompt || '')}</span> <i>${esc(t.context || '')}</i> &nbsp; <span class="tfo">a) True &nbsp; b) False</span></li>`;
+    return `<li><div class="qp">${esc(t.prompt || '')}</div>${ctx}<div class="opts${t.kind === 'trueFalse' ? ' tf' : ''}">${opts.map((o, i) => `<span>${letters[i]}) ${esc(o)}</span>`).join('')}</div></li>`;
   }).join('');
 
   // exercise A: fill the gaps, with the first letter as a hint (two words can seem to fit)
@@ -907,6 +913,7 @@ h1 { font-size: 18pt; margin: 1mm 0 2mm; }
 .meta u { display: inline-block; width: 45mm; border-bottom: 1px solid #111; text-decoration: none; }
 .passage { font-size: 12.5pt; line-height: 1.55; margin: 0 0 3.5mm; }
 .passage b { background: #eee; padding: 0 1px; }
+.figs { display: flex; gap: 3mm; margin: 0 0 3mm; } .figs figure { flex: 1; margin: 0; } .figs img { width: 100%; height: 27mm; object-fit: contain; display: block; border: .5pt solid #999; background: #fff; } .opts.tf span { display: inline-block; margin: 0 6mm 0 3mm; } .figs figcaption { font-family: Arial, sans-serif; font-size: 7.5pt; line-height: 1.25; color: #444; margin-top: .6mm; } .figcredit { font-family: Arial, sans-serif; font-size: 7pt; color: #666; margin: -1.5mm 0 3mm; }
 .words { border: 1.5px solid #111; border-radius: 3mm; padding: 3mm 5mm; font-family: Arial, sans-serif; font-size: 9.5pt; line-height: 1.35; margin-bottom: 4mm; break-inside: avoid; }
 .words h2 { margin: 0 0 1.5mm; font-size: 10.5pt; }
 .words dl { margin: 0; display: grid; grid-template-columns: 32mm 1fr; gap: 1mm 4mm; }
@@ -938,7 +945,7 @@ li { break-inside: avoid; margin-bottom: 1.2mm; }
 <h1>${title}</h1>
 <div class="meta"><span>Name: <u></u></span><span>Date: <u></u></span></div>
 <p class="passage">${textHtml}</p>
-<div class="words"><h2>Key words</h2><dl>${wordsHtml}</dl></div>
+${figPrint}<div class="words"><h2>Key words</h2><dl>${wordsHtml}</dl></div>
 ${qHtml ? `<div class="ex-body"><h2 class="ex">Questions about the text</h2><ol>${qHtml}</ol></div>` : ''}
 </div>
 <div class="pagebreak"></div>
@@ -3180,6 +3187,7 @@ function renderReading() {
   html = html.replace(/\u0000(\d+)\u0000/g, (m, i) =>
     `<span class="hl-word" data-id="${escapeAttr(tokens[i].id)}">${tokens[i].text}</span>`);
 
+  const figs = (passage.figures || []).filter(f => f && f.src);
   const src = passage.source || {};
   const licShown = src.license && !/unknown|not stated/i.test(src.license) ? ' · ' + escapeHtml(src.license) : '';
   const srcName = src.url
@@ -3199,6 +3207,7 @@ function renderReading() {
     <div class="card" style="text-align:left;">
       <p id="readText" style="font-size:17px;line-height:1.75;margin:0;">${html}</p>
     </div>
+    ${figs.length ? `<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;">${figs.map(f => `<figure style="flex:1 1 150px;margin:0;"><img src="${escapeAttr(f.src)}" alt="${escapeAttr(f.caption || '')}" style="width:100%;border-radius:8px;border:1px solid var(--border);display:block;" /><figcaption style="font-size:12px;color:var(--muted);margin-top:4px;line-height:1.4;">${escapeHtml(f.caption || '')}</figcaption></figure>`).join('')}</div>${passage.figuresCredit ? `<p style="font-size:11px;color:var(--muted);margin:6px 0 0;">${escapeHtml(passage.figuresCredit)}</p>` : ''}` : ''}
     <div id="defBox" style="display:none;margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--teal-light);text-align:left;font-size:15px;line-height:1.5;"></div>
     <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;">
       <button id="readListen">&#128266; Listen</button>
@@ -3291,7 +3300,7 @@ function renderPassageTap(container, tap, onDone) {
   } else if (tap.kind === 'mainIdea' && setData.passage) {
     ctx = `<p style="font-size:14px;line-height:1.6;text-align:left;background:var(--teal-light);border-radius:10px;padding:10px 12px;margin:0 0 12px;max-height:170px;overflow:auto;">${escapeHtml(setData.passage.text)}</p>`;
   }
-  const options = shuffle([tap.correct].concat(tap.wrong.slice(0, 2)));
+  const options = tap.kind === 'trueFalse' ? ['True', 'False'] : shuffle([tap.correct].concat(tap.wrong.slice(0, 2)));
   container.innerHTML = `
     <p class="mode-label">${escapeHtml(tap.prompt || 'Choose the best answer')}</p>
     ${ctx}
