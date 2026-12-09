@@ -2621,12 +2621,14 @@ function renderLetterScramble(container, item, onDone) {
   const word = item.text.toLowerCase();
   const letters = shuffle(word.split(''));
   let built = [];
+  let tiles = [];  // tile buttons in the order they were used
 
   container.innerHTML = `
     ${imageBox(item)}
     <div class="letters-target" id="target"></div>
     <div class="letters-pool" id="pool"></div>
     <div class="btn-row">
+      <button id="undoBtn">⌫ Undo</button>
       <button id="clearBtn">Clear</button>
       ${listenButton('listenBtn')}
     </div>
@@ -2642,9 +2644,18 @@ function renderLetterScramble(container, item, onDone) {
       const slot = document.createElement('div');
       slot.className = 'letter-slot' + (built[i] ? ' filled' : '');
       slot.textContent = built[i] || '';
+      if (built[i] && i === built.length - 1) { slot.style.cursor = 'pointer'; slot.title = 'Click to undo'; slot.addEventListener('click', undoLast); }
       target.appendChild(slot);
     }
     if (built.length === word.length) checkScramble();
+  }
+
+  function undoLast() {
+    if (!built.length || built.length >= word.length) return;
+    built.pop();
+    const t = tiles.pop();
+    if (t) { t.dataset.used = 'false'; t.classList.remove('used'); }
+    renderTarget();
   }
 
   function checkScramble() {
@@ -2665,6 +2676,7 @@ function renderLetterScramble(container, item, onDone) {
     btn.addEventListener('click', () => {
       if (btn.dataset.used === 'true' || built.length >= word.length) return;
       built.push(ch);
+      tiles.push(btn);
       btn.dataset.used = 'true';
       btn.classList.add('used');
       renderTarget();
@@ -2673,11 +2685,12 @@ function renderLetterScramble(container, item, onDone) {
   });
 
   document.getElementById('clearBtn').addEventListener('click', () => {
-    built = [];
+    built = []; tiles = [];
     pool.querySelectorAll('.letter-tile').forEach(t => { t.dataset.used = 'false'; t.classList.remove('used'); });
     renderTarget();
   });
 
+  document.getElementById('undoBtn').addEventListener('click', undoLast);
   document.getElementById('listenBtn').addEventListener('click', () => speak(item, false));
 
   renderTarget();
@@ -2688,12 +2701,14 @@ function renderPhraseBuilder(container, item, onDone) {
   const chunks = item.chunks && item.chunks.length ? item.chunks : item.text.split(/\s+/);
   const pool = shuffle(chunks);
   let built = [];
+  let tiles = [];
 
   container.innerHTML = `
     ${imageBox(item)}
     <div class="letters-target" id="target"></div>
     <div class="letters-pool" id="pool"></div>
     <div class="btn-row">
+      <button id="undoBtn">⌫ Undo</button>
       <button id="clearBtn">Clear</button>
       ${listenButton('listenBtn')}
     </div>
@@ -2715,6 +2730,14 @@ function renderPhraseBuilder(container, item, onDone) {
     if (built.length === chunks.length) checkPhrase();
   }
 
+  function undoLast() {
+    if (!built.length || built.length >= chunks.length) return;
+    built.pop();
+    const t = tiles.pop();
+    if (t) { t.dataset.used = 'false'; t.classList.remove('used'); }
+    renderTarget();
+  }
+
   function checkPhrase() {
     const guess = built.join(' ');
     const correct = guess === chunks.join(' ');
@@ -2733,6 +2756,7 @@ function renderPhraseBuilder(container, item, onDone) {
     btn.addEventListener('click', () => {
       if (btn.dataset.used === 'true' || built.length >= chunks.length) return;
       built.push(word);
+      tiles.push(btn);
       btn.dataset.used = 'true';
       btn.classList.add('used');
       renderTarget();
@@ -2741,11 +2765,12 @@ function renderPhraseBuilder(container, item, onDone) {
   });
 
   document.getElementById('clearBtn').addEventListener('click', () => {
-    built = [];
+    built = []; tiles = [];
     poolEl.querySelectorAll('.word-tile').forEach(t => { t.dataset.used = 'false'; t.classList.remove('used'); });
     renderTarget();
   });
 
+  document.getElementById('undoBtn').addEventListener('click', undoLast);
   document.getElementById('listenBtn').addEventListener('click', () => speak(item, false));
 
   renderTarget();
