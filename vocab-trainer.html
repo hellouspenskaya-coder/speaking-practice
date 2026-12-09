@@ -3225,20 +3225,46 @@ function renderReading() {
     ${srcLine ? `<p style="font-size:12px;color:var(--muted);margin:16px 0 0;line-height:1.5;">${srcLine}</p>` : ''}
   `;
   const defBox = document.getElementById('defBox');
+  // Definition pops up right next to the tapped word (the text is long, so a
+  // box at the bottom meant scrolling away from it). It lives in the page, so
+  // it scrolls with the text; tap elsewhere or press Esc to close it.
+  if (window.__defPopCleanup) window.__defPopCleanup();
+  const pop = document.createElement('div');
+  pop.id = 'defPop';
+  pop.style.cssText = 'display:none;position:absolute;z-index:50;max-width:min(300px,calc(100vw - 24px));padding:10px 12px;border-radius:12px;background:var(--teal-light);border:1px solid var(--border);box-shadow:0 6px 20px rgba(0,0,0,.18);font-size:15px;line-height:1.45;text-align:left;';
+  document.body.appendChild(pop);
+  const closePop = () => { pop.style.display = 'none'; app.querySelectorAll('.hl-word').forEach(x => x.classList.remove('on')); };
+  const placePop = (el) => {
+    const r = el.getBoundingClientRect(), sx = window.scrollX, sy = window.scrollY;
+    pop.style.display = 'block';
+    const pw = pop.offsetWidth, ph = pop.offsetHeight, vw = document.documentElement.clientWidth;
+    let left = Math.min(Math.max(8, r.left + r.width / 2 - pw / 2), vw - pw - 8);
+    let top = r.bottom + 8;
+    if (top + ph > window.innerHeight - 8 && r.top - ph - 8 > 8) top = r.top - ph - 8;
+    pop.style.left = (left + sx) + 'px'; pop.style.top = (top + sy) + 'px';
+  };
   app.querySelectorAll('.hl-word').forEach(el => {
-    el.addEventListener('click', () => {
+    el.addEventListener('click', (ev) => {
+      ev.stopPropagation();
       const it = items.find(i => i.id === el.dataset.id);
       if (!it) return;
       app.querySelectorAll('.hl-word').forEach(x => x.classList.remove('on'));
       el.classList.add('on');
-      defBox.style.display = 'block';
-      defBox.innerHTML = `<strong>${escapeHtml(it.text)}</strong> &mdash; ${escapeHtml(it.definition)}`;
+      pop.innerHTML = `<strong>${escapeHtml(it.text)}</strong> &mdash; ${escapeHtml(it.definition)}`;
+      placePop(el);
     });
   });
+  const onDocClick = (ev) => { if (!pop.contains(ev.target)) closePop(); };
+  const onKey = (ev) => { if (ev.key === 'Escape') closePop(); };
+  document.addEventListener('click', onDocClick);
+  document.addEventListener('keydown', onKey);
+  window.addEventListener('resize', closePop);
+  window.__defPopCleanup = () => { document.removeEventListener('click', onDocClick); document.removeEventListener('keydown', onKey); window.removeEventListener('resize', closePop); pop.remove(); window.__defPopCleanup = null; };
   setupReadingPlayer(passage.text);
   const readTest = document.getElementById('readTest'); if (readTest) readTest.addEventListener('click', openWordTest);
   document.getElementById('readPrint').addEventListener('click', () => printTextSet());
   document.getElementById('readNext').addEventListener('click', () => {
+    if (window.__defPopCleanup) window.__defPopCleanup();
     stopAllSpeech();
     renderGallery();
   });
