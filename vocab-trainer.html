@@ -907,6 +907,8 @@ function printTextSet() {
 
   const title = esc(setData.topic || 'Reading set');
   const level = esc(setData.level || '');
+  const discQs = (setData.passage && Array.isArray(setData.passage.discuss)) ? setData.passage.discuss.filter(Boolean) : [];
+  const discHtml = discQs.length ? `<h2 class="ex">§EX§. Talk about it</h2><p>There is no right answer. Be ready to explain your view.</p><ol>${discQs.map(q => `<li>${esc(q)}</li>`).join('')}</ol>` : '';
   let html = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8" /><title>${title}</title>
 <style>
 @page { size: A4; margin: 13mm 16mm; }
@@ -952,6 +954,7 @@ li { break-inside: avoid; margin-bottom: 1.2mm; }
 <p class="passage">${textHtml}</p>
 ${figPrint}<div class="words"><h2>Key words</h2><dl>${wordsHtml}</dl></div>
 ${qHtml ? `<div class="ex-body"><h2 class="ex">Questions about the text</h2><ol>${qHtml}</ol></div>` : ''}
+${discHtml ? `<div class="ex-body">${discHtml}</div>` : ''}
 </div>
 <div class="pagebreak"></div>
 <div id="p2">
@@ -1169,14 +1172,6 @@ function printWordSet() {
     add('Complete the story', typed ? 'Put each word or phrase in the right form.' : 'Use the words in the box.',
       `<div class="bank">${sbank}</div><p style="line-height:2;margin:1mm 0">${sbody}</p>`,
       story.gaps.map((g, i) => (i + 1) + ') ' + esc(g.a)).join(' &nbsp; '), true);
-  }
-
-  // open questions (optional, from passage.discuss): no right answer, for talking in the lesson
-  const discQs = (setData.passage && Array.isArray(setData.passage.discuss)) ? setData.passage.discuss.filter(Boolean) : [];
-  if (discQs.length) {
-    const dl = ex; ex = String.fromCharCode(ex.charCodeAt(0) + 1);
-    secs.push(`<div class="sec"><h2 class="ex">${dl}. Talk about it</h2><p class="in">There is no right answer. Be ready to explain your view.</p><ol class="sent">${discQs.map(q => `<li>${esc(q)}</li>`).join('')}</ol></div>`);
-    ans.push(`<p><b>${dl}. Talk about it:</b> open discussion.</p>`);
   }
 
   // free writing
