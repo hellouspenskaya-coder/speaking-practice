@@ -54,6 +54,17 @@
     "explain": "He has no computer and draws every sketch by hand."
    },
    {
+    "kind": "trueFalse",
+    "prompt": "True or false?",
+    "context": "Murcutt is a slow person who answers letters late.",
+    "mark": null,
+    "correct": "False",
+    "wrong": [
+     "True"
+    ],
+    "explain": "The text says he is diligent and answers every request quickly."
+   },
+   {
     "kind": "reference",
     "prompt": "What does \"This way\" refer to?",
     "context": "He works alone or with a few assistants, often his former students. This way he can supervise the whole process, from the first drawing to the construction.",
