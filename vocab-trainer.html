@@ -3254,7 +3254,7 @@ function renderReading() {
       if (!it) return;
       app.querySelectorAll('.hl-word').forEach(x => x.classList.remove('on'));
       el.classList.add('on');
-      const said = it.passageForm || it.text;
+      const said = it.text;
       pop.innerHTML = `<div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;"><strong>${escapeHtml(it.text)}</strong><button type="button" id="popSay" title="Listen" aria-label="Listen to the word" style="padding:2px 9px;font-size:15px;line-height:1.4;">&#128266;</button>${it.phonetic ? `<span style="color:var(--muted);font-size:13px;">${escapeHtml(it.phonetic)}</span>` : ''}</div>${escapeHtml(it.definition)}`;
       placePop(el);
       document.getElementById('popSay').addEventListener('click', (e2) => { e2.stopPropagation(); speakText(said); });
