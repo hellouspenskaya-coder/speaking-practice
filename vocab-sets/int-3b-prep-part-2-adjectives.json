@@ -1,0 +1,1424 @@
+{
+  "topic": "Int 3B Prep Part 2 Adjectives",
+  "level": "B1",
+  "mixModes": true,
+  "rounds": 2,
+  "modes": [
+    "prepositions",
+    "contextGap",
+    "matchingDef"
+  ],
+  "antonymPairs": [],
+  "items": [
+    {
+      "id": "item_1",
+      "type": "phrase",
+      "text": "afraid of",
+      "definition": "frightened of someone or something",
+      "example": "My brother is afraid of bats.",
+      "phonetic": "",
+      "chunks": [
+        "afraid",
+        "of"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "My brother is afraid of bats.",
+      "gapForm": "afraid",
+      "gapRivals": [],
+      "gapDistractors": [
+        "proud",
+        "famous",
+        "interested"
+      ],
+      "gapExtras": [
+        {
+          "s": "She is afraid of flying, so she always takes the train.",
+          "f": "afraid",
+          "d": [
+            "fond",
+            "proud",
+            "interested"
+          ]
+        },
+        {
+          "s": "Are you afraid of the dark?",
+          "f": "afraid",
+          "d": [
+            "proud",
+            "different",
+            "married"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "of",
+      "prepositionSentence": "My brother is afraid ___ bats.",
+      "prepositionSentences": [
+        "She is afraid ___ flying, so she always takes the train.",
+        "Are you afraid ___ the dark?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_2",
+      "type": "phrase",
+      "text": "angry with",
+      "definition": "feeling anger towards a person",
+      "example": "She was really angry with her boyfriend last night.",
+      "phonetic": "",
+      "chunks": [
+        "angry",
+        "with"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "She was really angry with her boyfriend last night.",
+      "gapForm": "angry",
+      "gapRivals": [],
+      "gapDistractors": [
+        "afraid",
+        "different",
+        "interested"
+      ],
+      "gapExtras": [
+        {
+          "s": "Don't be angry with me, I didn't know.",
+          "f": "angry",
+          "d": [
+            "pleased",
+            "different",
+            "interested"
+          ]
+        },
+        {
+          "s": "Why are you so angry with your brother?",
+          "f": "angry",
+          "d": [
+            "afraid",
+            "keen",
+            "different"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "with",
+      "prepositionSentence": "She was really angry ___ her boyfriend last night.",
+      "prepositionSentences": [
+        "Don't be angry ___ me, I didn't know.",
+        "Why are you so angry ___ your brother?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_3",
+      "type": "phrase",
+      "text": "angry about",
+      "definition": "feeling anger because of a situation",
+      "example": "He shouted at the officer because he was so angry about the parking ticket.",
+      "phonetic": "",
+      "chunks": [
+        "angry",
+        "about"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "He shouted at the officer because he was so angry about the parking ticket.",
+      "gapForm": "angry",
+      "gapRivals": [],
+      "gapDistractors": [
+        "excited",
+        "tired",
+        "close"
+      ],
+      "gapExtras": [
+        {
+          "s": "She is still angry about what you said at dinner, so don't mention it.",
+          "f": "angry",
+          "d": [
+            "excited",
+            "keen",
+            "married"
+          ]
+        },
+        {
+          "s": "I'm not angry about losing the game. It was only a game.",
+          "f": "angry",
+          "d": [
+            "excited",
+            "married",
+            "close"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "about",
+      "prepositionSentence": "He shouted at the officer because he was so angry ___ the parking ticket.",
+      "prepositionSentences": [
+        "She is still angry ___ what you said at dinner, so don't mention it.",
+        "I'm not angry ___ losing the game. It was only a game."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_4",
+      "type": "phrase",
+      "text": "close to",
+      "definition": "very near, or having a strong relationship with someone",
+      "example": "I'm very close to my elder sister.",
+      "phonetic": "",
+      "chunks": [
+        "close",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I'm very close to my elder sister.",
+      "gapForm": "close",
+      "gapRivals": [],
+      "gapDistractors": [
+        "married",
+        "famous",
+        "fed up"
+      ],
+      "gapExtras": [
+        {
+          "s": "Our house is close to the station.",
+          "f": "close",
+          "d": [
+            "kind",
+            "married",
+            "rude"
+          ]
+        },
+        {
+          "s": "Are you close to your parents?",
+          "f": "close",
+          "d": [
+            "married",
+            "famous",
+            "interested"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "I'm very close ___ my elder sister.",
+      "prepositionSentences": [
+        "Our house is close ___ the station.",
+        "Are you close ___ your parents?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_5",
+      "type": "phrase",
+      "text": "different from",
+      "definition": "not the same as something else",
+      "example": "This exercise isn't very different from the last one.",
+      "phonetic": "",
+      "chunks": [
+        "different",
+        "from"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "This exercise isn't very different from the last one.",
+      "gapForm": "different",
+      "gapRivals": [],
+      "gapDistractors": [
+        "afraid",
+        "fond",
+        "proud"
+      ],
+      "gapExtras": [
+        {
+          "s": "Life in the city is very different from life in a village.",
+          "f": "different",
+          "d": [
+            "married",
+            "afraid",
+            "fond"
+          ]
+        },
+        {
+          "s": "How is your new flat different from the old one?",
+          "f": "different",
+          "d": [
+            "afraid",
+            "keen",
+            "married"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "from",
+      "prepositionSentence": "This exercise isn't very different ___ the last one.",
+      "prepositionSentences": [
+        "Life in the city is very different ___ life in a village.",
+        "How is your new flat different ___ the old one?"
+      ],
+      "prepositionAccept": [
+        "to"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_6",
+      "type": "phrase",
+      "text": "excited about",
+      "definition": "very happy and interested in something that will happen",
+      "example": "We're really excited about going to Brazil.",
+      "phonetic": "",
+      "chunks": [
+        "excited",
+        "about"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "We're really excited about going to Brazil.",
+      "gapForm": "excited",
+      "gapRivals": [],
+      "gapDistractors": [
+        "tired",
+        "close",
+        "fond"
+      ],
+      "gapExtras": [
+        {
+          "s": "The children are very excited about the party tomorrow.",
+          "f": "excited",
+          "d": [
+            "fond",
+            "close",
+            "tired"
+          ]
+        },
+        {
+          "s": "Are you excited about starting university?",
+          "f": "excited",
+          "d": [
+            "kind",
+            "married",
+            "tired"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "about",
+      "prepositionSentence": "We're really excited ___ going to Brazil.",
+      "prepositionSentences": [
+        "The children are very excited ___ the party tomorrow.",
+        "Are you excited ___ starting university?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_7",
+      "type": "phrase",
+      "text": "famous for",
+      "definition": "known by many people because of something",
+      "example": "Krakow is famous for its main square.",
+      "phonetic": "",
+      "chunks": [
+        "famous",
+        "for"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Krakow is famous for its main square.",
+      "gapForm": "famous",
+      "gapRivals": [],
+      "gapDistractors": [
+        "interested",
+        "keen",
+        "fond"
+      ],
+      "gapExtras": [
+        {
+          "s": "He became famous for writing a song about cats.",
+          "f": "famous",
+          "d": [
+            "interested",
+            "married",
+            "keen"
+          ]
+        },
+        {
+          "s": "What is your town famous for?",
+          "f": "famous",
+          "d": [
+            "tired",
+            "married",
+            "interested"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "for",
+      "prepositionSentence": "Krakow is famous ___ its main square.",
+      "prepositionSentences": [
+        "He became famous ___ writing a song about cats.",
+        "What is your town famous ___?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_8",
+      "type": "phrase",
+      "text": "fed up with",
+      "definition": "bored and annoyed with something that goes on too long",
+      "example": "I'm fed up with sitting in this traffic jam.",
+      "phonetic": "",
+      "chunks": [
+        "fed",
+        "up",
+        "with"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I'm fed up with sitting in this traffic jam.",
+      "gapForm": "fed up",
+      "gapRivals": [],
+      "gapDistractors": [
+        "pleased",
+        "angry",
+        "different"
+      ],
+      "gapExtras": [
+        {
+          "s": "She is fed up with her job and wants a change.",
+          "f": "fed up",
+          "d": [
+            "pleased",
+            "different",
+            "famous"
+          ]
+        },
+        {
+          "s": "Aren't you fed up with doing the same thing every day?",
+          "f": "fed up",
+          "d": [
+            "pleased",
+            "angry",
+            "interested"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "with",
+      "prepositionSentence": "I'm fed up ___ sitting in this traffic jam.",
+      "prepositionSentences": [
+        "She is fed up ___ her job and wants a change.",
+        "Aren't you fed up ___ doing the same thing every day?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_9",
+      "type": "phrase",
+      "text": "fond of",
+      "definition": "liking someone or something very much",
+      "example": "I'm very fond of my little nephew. He's adorable.",
+      "phonetic": "",
+      "chunks": [
+        "fond",
+        "of"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I'm very fond of my little nephew. He's adorable.",
+      "gapForm": "fond",
+      "gapRivals": [],
+      "gapDistractors": [
+        "tired",
+        "afraid",
+        "famous"
+      ],
+      "gapExtras": [
+        {
+          "s": "My grandmother is fond of telling stories about her childhood.",
+          "f": "fond",
+          "d": [
+            "famous",
+            "keen",
+            "interested"
+          ]
+        },
+        {
+          "s": "She's not very fond of cold weather.",
+          "f": "fond",
+          "d": [
+            "proud",
+            "married",
+            "interested"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "of",
+      "prepositionSentence": "I'm very fond ___ my little nephew. He's adorable.",
+      "prepositionSentences": [
+        "My grandmother is fond ___ telling stories about her childhood.",
+        "She's not very fond ___ cold weather."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_10",
+      "type": "phrase",
+      "text": "good at",
+      "definition": "able to do something well",
+      "example": "I've never been good at sport.",
+      "phonetic": "",
+      "chunks": [
+        "good",
+        "at"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I've never been good at sport.",
+      "gapForm": "good",
+      "gapRivals": [],
+      "gapDistractors": [
+        "fond",
+        "tired",
+        "married"
+      ],
+      "gapExtras": [
+        {
+          "s": "He is very good at explaining difficult things.",
+          "f": "good",
+          "d": [
+            "tired",
+            "afraid",
+            "married"
+          ]
+        },
+        {
+          "s": "Are you good at drawing?",
+          "f": "good",
+          "d": [
+            "married",
+            "fond",
+            "keen"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "at",
+      "prepositionSentence": "I've never been good ___ sport.",
+      "prepositionSentences": [
+        "He is very good ___ explaining difficult things.",
+        "Are you good ___ drawing?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_11",
+      "type": "phrase",
+      "text": "good for",
+      "definition": "healthy or useful for someone",
+      "example": "Eat your vegetables. They're good for you.",
+      "phonetic": "",
+      "chunks": [
+        "good",
+        "for"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Eat your vegetables. They're good for you.",
+      "gapForm": "good",
+      "gapRivals": [],
+      "gapDistractors": [
+        "famous",
+        "close",
+        "interested"
+      ],
+      "gapExtras": [
+        {
+          "s": "Walking is good for your back.",
+          "f": "good",
+          "d": [
+            "famous",
+            "close",
+            "keen"
+          ]
+        },
+        {
+          "s": "Is coffee good for you?",
+          "f": "good",
+          "d": [
+            "famous",
+            "keen",
+            "married"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "for",
+      "prepositionSentence": "Eat your vegetables. They're good ___ you.",
+      "prepositionSentences": [
+        "Walking is good ___ your back.",
+        "Is coffee good ___ you?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_12",
+      "type": "phrase",
+      "text": "interested in",
+      "definition": "wanting to know or learn more about something",
+      "example": "My sister is very interested in astrology.",
+      "phonetic": "",
+      "chunks": [
+        "interested",
+        "in"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "My sister is very interested in astrology.",
+      "gapForm": "interested",
+      "gapRivals": [],
+      "gapDistractors": [
+        "keen",
+        "tired",
+        "proud"
+      ],
+      "gapExtras": [
+        {
+          "s": "Are you interested in learning Lithuanian?",
+          "f": "interested",
+          "d": [
+            "kind",
+            "fond",
+            "tired"
+          ]
+        },
+        {
+          "s": "I'm not interested in watching football.",
+          "f": "interested",
+          "d": [
+            "close",
+            "tired",
+            "kind"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "in",
+      "prepositionSentence": "My sister is very interested ___ astrology.",
+      "prepositionSentences": [
+        "Are you interested ___ learning Lithuanian?",
+        "I'm not interested ___ watching football."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_13",
+      "type": "phrase",
+      "text": "keen on",
+      "definition": "enjoying something and wanting to do it a lot",
+      "example": "She's very keen on cycling. She does about 50 km every weekend.",
+      "phonetic": "",
+      "chunks": [
+        "keen",
+        "on"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "She's very keen on cycling. She does about 50 km every weekend.",
+      "gapForm": "keen",
+      "gapRivals": [],
+      "gapDistractors": [
+        "afraid",
+        "kind",
+        "fond"
+      ],
+      "gapExtras": [
+        {
+          "s": "He isn't keen on getting up early.",
+          "f": "keen",
+          "d": [
+            "fond",
+            "tired",
+            "kind"
+          ]
+        },
+        {
+          "s": "Are you keen on spicy food?",
+          "f": "keen",
+          "d": [
+            "proud",
+            "interested",
+            "afraid"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "on",
+      "prepositionSentence": "She's very keen ___ cycling. She does about 50 km every weekend.",
+      "prepositionSentences": [
+        "He isn't keen ___ getting up early.",
+        "Are you keen ___ spicy food?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_14",
+      "type": "phrase",
+      "text": "kind to",
+      "definition": "friendly and helpful towards someone",
+      "example": "I don't like people who aren't kind to animals.",
+      "phonetic": "",
+      "chunks": [
+        "kind",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I don't like people who aren't kind to animals.",
+      "gapForm": "kind",
+      "gapRivals": [],
+      "gapDistractors": [
+        "married",
+        "tired",
+        "interested"
+      ],
+      "gapExtras": [
+        {
+          "s": "Be kind to yourself.",
+          "f": "kind",
+          "d": [
+            "married",
+            "worried",
+            "interested"
+          ]
+        },
+        {
+          "s": "The nurses were so kind to my mother.",
+          "f": "kind",
+          "d": [
+            "married",
+            "tired",
+            "interested"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "I don't like people who aren't kind ___ animals.",
+      "prepositionSentences": [
+        "Be kind ___ yourself.",
+        "The nurses were so kind ___ my mother."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_15",
+      "type": "phrase",
+      "text": "married to",
+      "definition": "having someone as your husband or wife",
+      "example": "She used to be married to a pop star.",
+      "phonetic": "",
+      "chunks": [
+        "married",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "She used to be married to a pop star.",
+      "gapForm": "married",
+      "gapRivals": [],
+      "gapDistractors": [
+        "fed up",
+        "interested",
+        "famous"
+      ],
+      "gapExtras": [
+        {
+          "s": "He has been married to his wife for thirty years.",
+          "f": "married",
+          "d": [
+            "fed up",
+            "famous",
+            "interested"
+          ]
+        },
+        {
+          "s": "Who is she married to?",
+          "f": "married",
+          "d": [
+            "interested",
+            "worried",
+            "fed up"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "She used to be married ___ a pop star.",
+      "prepositionSentences": [
+        "He has been married ___ his wife for thirty years.",
+        "Who is she married ___?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_16",
+      "type": "phrase",
+      "text": "pleased with",
+      "definition": "happy about something you have or have done",
+      "example": "I'm really pleased with my new scooter.",
+      "phonetic": "",
+      "chunks": [
+        "pleased",
+        "with"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I'm really pleased with my new scooter.",
+      "gapForm": "pleased",
+      "gapRivals": [],
+      "gapDistractors": [
+        "famous",
+        "keen",
+        "different"
+      ],
+      "gapExtras": [
+        {
+          "s": "Our teacher was very pleased with our results, so he gave us all a chocolate.",
+          "f": "pleased",
+          "d": [
+            "fed up",
+            "angry",
+            "afraid"
+          ]
+        },
+        {
+          "s": "Are you pleased with your new haircut?",
+          "f": "pleased",
+          "d": [
+            "interested",
+            "different",
+            "keen"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "with",
+      "prepositionSentence": "I'm really pleased ___ my new scooter.",
+      "prepositionSentences": [
+        "Our teacher was very pleased ___ our results, so he gave us all a chocolate.",
+        "Are you pleased ___ your new haircut?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_17",
+      "type": "phrase",
+      "text": "proud of",
+      "definition": "feeling pleased about something you or someone close to you has done",
+      "example": "My dad was very proud of me for learning to ski.",
+      "phonetic": "",
+      "chunks": [
+        "proud",
+        "of"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "My dad was very proud of me for learning to ski.",
+      "gapForm": "proud",
+      "gapRivals": [],
+      "gapDistractors": [
+        "tired",
+        "afraid",
+        "interested"
+      ],
+      "gapExtras": [
+        {
+          "s": "She is proud of being the first in her family to go to university.",
+          "f": "proud",
+          "d": [
+            "afraid",
+            "tired",
+            "famous"
+          ]
+        },
+        {
+          "s": "You should be proud of yourself.",
+          "f": "proud",
+          "d": [
+            "tired",
+            "famous",
+            "excited"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "of",
+      "prepositionSentence": "My dad was very proud ___ me for learning to ski.",
+      "prepositionSentences": [
+        "She is proud ___ being the first in her family to go to university.",
+        "You should be proud ___ yourself."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_18",
+      "type": "phrase",
+      "text": "rude to",
+      "definition": "not polite towards someone",
+      "example": "Why are you always rude to waiters and shop assistants?",
+      "phonetic": "",
+      "chunks": [
+        "rude",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Why are you always rude to waiters and shop assistants?",
+      "gapForm": "rude",
+      "gapRivals": [],
+      "gapDistractors": [
+        "married",
+        "close",
+        "fed up"
+      ],
+      "gapExtras": [
+        {
+          "s": "It's not nice to be rude to older people.",
+          "f": "rude",
+          "d": [
+            "married",
+            "close",
+            "interested"
+          ]
+        },
+        {
+          "s": "He was rude to me, so I left.",
+          "f": "rude",
+          "d": [
+            "close",
+            "married",
+            "kind"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "Why are you always rude ___ waiters and shop assistants?",
+      "prepositionSentences": [
+        "It's not nice to be rude ___ older people.",
+        "He was rude ___ me, so I left."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_19",
+      "type": "phrase",
+      "text": "worried about",
+      "definition": "thinking that something bad may happen",
+      "example": "Rachel is worried about losing her job.",
+      "phonetic": "",
+      "chunks": [
+        "worried",
+        "about"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Rachel is worried about losing her job.",
+      "gapForm": "worried",
+      "gapRivals": [],
+      "gapDistractors": [
+        "excited",
+        "tired",
+        "fond"
+      ],
+      "gapExtras": [
+        {
+          "s": "I'm worried about my exam tomorrow.",
+          "f": "worried",
+          "d": [
+            "married",
+            "close",
+            "keen"
+          ]
+        },
+        {
+          "s": "There is nothing to be worried about.",
+          "f": "worried",
+          "d": [
+            "keen",
+            "fond",
+            "tired"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "about",
+      "prepositionSentence": "Rachel is worried ___ losing her job.",
+      "prepositionSentences": [
+        "I'm worried ___ my exam tomorrow.",
+        "There is nothing to be worried ___."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_20",
+      "type": "phrase",
+      "text": "tired of",
+      "definition": "bored with something that has gone on too long",
+      "example": "I'm tired of walking. Let's stop and have a rest.",
+      "phonetic": "",
+      "chunks": [
+        "tired",
+        "of"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I'm tired of walking. Let's stop and have a rest.",
+      "gapForm": "tired",
+      "gapRivals": [],
+      "gapDistractors": [
+        "afraid",
+        "proud",
+        "fond"
+      ],
+      "gapExtras": [
+        {
+          "s": "She is tired of hearing the same excuses.",
+          "f": "tired",
+          "d": [
+            "fond",
+            "proud",
+            "different"
+          ]
+        },
+        {
+          "s": "Aren't you tired of eating pizza every day?",
+          "f": "tired",
+          "d": [
+            "proud",
+            "different",
+            "famous"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "of",
+      "prepositionSentence": "I'm tired ___ walking. Let's stop and have a rest.",
+      "prepositionSentences": [
+        "She is tired ___ hearing the same excuses.",
+        "Aren't you tired ___ eating pizza every day?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "claude",
+          "label": "My sister Anna",
+          "strip": [],
+          "text": "My sister Anna is very different {1} me. She is good {2} sport and keen {3} cycling, but I am not interested {4} watching it. She is afraid {5} flying, so she is always worried {6} missing the train. Last week she was angry {7} her boyfriend {8} the way he spoke to a waiter. \"It is rude {9} people who work in restaurants,\" she said. Her boyfriend is very kind {10} animals and fond {11} her dog, but she is tired {12} hearing his stories about cats. Our town is famous {13} its cycling race, so everybody is excited {14} the summer. Anna is proud {15} herself because she won last year, and she is pleased {16} her new bike. Eating well is good {17} you, she says, and I am fed up {18} hearing it!",
+          "gaps": [
+            {
+              "a": "from",
+              "b": "from"
+            },
+            {
+              "a": "at",
+              "b": "at"
+            },
+            {
+              "a": "on",
+              "b": "on"
+            },
+            {
+              "a": "in",
+              "b": "in"
+            },
+            {
+              "a": "of",
+              "b": "of"
+            },
+            {
+              "a": "about",
+              "b": "about"
+            },
+            {
+              "a": "with",
+              "b": "with"
+            },
+            {
+              "a": "about",
+              "b": "about"
+            },
+            {
+              "a": "to",
+              "b": "to"
+            },
+            {
+              "a": "to",
+              "b": "to"
+            },
+            {
+              "a": "of",
+              "b": "of"
+            },
+            {
+              "a": "of",
+              "b": "of"
+            },
+            {
+              "a": "for",
+              "b": "for"
+            },
+            {
+              "a": "about",
+              "b": "about"
+            },
+            {
+              "a": "of",
+              "b": "of"
+            },
+            {
+              "a": "with",
+              "b": "with"
+            },
+            {
+              "a": "for",
+              "b": "for"
+            },
+            {
+              "a": "with",
+              "b": "with"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

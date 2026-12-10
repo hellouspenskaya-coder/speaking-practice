@@ -127,3 +127,13 @@ Page 1 is the word list (meaning and example; pictures if the set has them; verb
 ## Verbs and the context mode
 
 For verb items (irregular verbs, confusing verbs) the context mode ("choose the word in context") now joins the rotation next to the verb-form exercises, whenever the item has a gap sentence.
+
+## Several sentences per expression, and rounds (dependent prepositions)
+
+Optional fields, used by the Int 3B Prep sets; sets without them work exactly as before.
+
+- Item `prepositionSentences`: extra "___" sentences for the preposition exercise (the first one stays in `prepositionSentence`). The exercise shows a different one each time, starting from a random one; the printed worksheet lists all of them.
+- Item `prepositionAccept`: other prepositions that are also correct ("talk to / with"); they are never offered as wrong options.
+- Item `gapExtras`: extra word-gap sentences `[{ s, f, d }]` for the "choose the word" exercise (`s` sentence, `f` the gapped form, `d` the wrong options for that sentence). `gapDistractors` does the same for the first sentence (`gapSentence`/`gapForm`). With `d` the wrong options are exactly those words (two of them are shown), so the preposition stays in the sentence and only the meaning decides.
+- Set field `rounds` (1-5): every word gets that many exercises, each time a type it has had least so far (with `mixModes: true` and modes `prepositions` + `contextGap`, a word gets one of each). Default 1.
+- The builder keeps these fields when a set is saved again.

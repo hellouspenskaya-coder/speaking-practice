@@ -1,0 +1,1348 @@
+{
+  "topic": "Int 3B Prep Part 1 Verbs",
+  "level": "B1",
+  "mixModes": true,
+  "rounds": 2,
+  "modes": [
+    "prepositions",
+    "contextGap",
+    "matchingDef"
+  ],
+  "antonymPairs": [],
+  "items": [
+    {
+      "id": "item_1",
+      "type": "phrase",
+      "text": "apologize to",
+      "definition": "to say sorry to a person",
+      "example": "Tom apologized to his teacher for being late.",
+      "phonetic": "",
+      "chunks": [
+        "apologize",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Tom apologized to his teacher for being late.",
+      "gapForm": "apologized",
+      "gapRivals": [],
+      "gapDistractors": [
+        "looked forward",
+        "belonged",
+        "laughed"
+      ],
+      "gapExtras": [
+        {
+          "s": "You should apologize to your sister.",
+          "f": "apologize",
+          "d": [
+            "belong",
+            "look forward",
+            "dream"
+          ]
+        },
+        {
+          "s": "Did she ever apologize to you?",
+          "f": "apologize",
+          "d": [
+            "look forward",
+            "belong",
+            "pay"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "Tom apologized ___ his teacher for being late.",
+      "prepositionSentences": [
+        "You should apologize ___ your sister.",
+        "Did she ever apologize ___ you?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_2",
+      "type": "phrase",
+      "text": "apologize for",
+      "definition": "to say sorry for something you did",
+      "example": "I apologize for the mistake in your bill.",
+      "phonetic": "",
+      "chunks": [
+        "apologize",
+        "for"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I apologize for the mistake in your bill.",
+      "gapForm": "apologize",
+      "gapRivals": [],
+      "gapDistractors": [
+        "ask",
+        "look forward",
+        "dream"
+      ],
+      "gapExtras": [
+        {
+          "s": "She apologized for being late for the meeting.",
+          "f": "apologized",
+          "d": [
+            "asked",
+            "depended",
+            "dreamed"
+          ]
+        },
+        {
+          "s": "Don't apologize for asking questions.",
+          "f": "apologize",
+          "d": [
+            "ask",
+            "laugh",
+            "depend"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "for",
+      "prepositionSentence": "I apologize ___ the mistake in your bill.",
+      "prepositionSentences": [
+        "She apologized ___ being late for the meeting.",
+        "Don't apologize ___ asking questions."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_3",
+      "type": "phrase",
+      "text": "argue with",
+      "definition": "to have an angry discussion with a person",
+      "example": "I never argue with my boss in front of other people.",
+      "phonetic": "",
+      "chunks": [
+        "argue",
+        "with"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I never argue with my boss in front of other people.",
+      "gapForm": "argue",
+      "gapRivals": [],
+      "gapDistractors": [
+        "depend",
+        "ask",
+        "remind"
+      ],
+      "gapExtras": [
+        {
+          "s": "She hates arguing with people on the internet.",
+          "f": "arguing",
+          "d": [
+            "asking",
+            "depending",
+            "reminding"
+          ]
+        },
+        {
+          "s": "Why are you arguing with me?",
+          "f": "arguing",
+          "d": [
+            "depending",
+            "reminding",
+            "believing"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "with",
+      "prepositionSentence": "I never argue ___ my boss in front of other people.",
+      "prepositionSentences": [
+        "She hates arguing ___ people on the internet.",
+        "Why are you arguing ___ me?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_4",
+      "type": "phrase",
+      "text": "argue about",
+      "definition": "to disagree angrily about a subject",
+      "example": "My parents often argue about money.",
+      "phonetic": "",
+      "chunks": [
+        "argue",
+        "about"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "My parents often argue about money.",
+      "gapForm": "argue",
+      "gapRivals": [],
+      "gapDistractors": [
+        "belong",
+        "depend",
+        "arrive"
+      ],
+      "gapExtras": [
+        {
+          "s": "They argued about where to go on holiday.",
+          "f": "argued",
+          "d": [
+            "arrived",
+            "believed",
+            "belonged"
+          ]
+        },
+        {
+          "s": "Let's not argue about it again.",
+          "f": "argue",
+          "d": [
+            "arrive",
+            "belong",
+            "depend"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "about",
+      "prepositionSentence": "My parents often argue ___ money.",
+      "prepositionSentences": [
+        "They argued ___ where to go on holiday.",
+        "Let's not argue ___ it again."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_5",
+      "type": "phrase",
+      "text": "arrive in",
+      "definition": "to reach a town, a city or a country",
+      "example": "We're arriving in Milan on Sunday.",
+      "phonetic": "",
+      "chunks": [
+        "arrive",
+        "in"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "We're arriving in Milan on Sunday.",
+      "gapForm": "arriving",
+      "gapRivals": [],
+      "gapDistractors": [
+        "apologizing",
+        "depending",
+        "reminding"
+      ],
+      "gapExtras": [
+        {
+          "s": "What time does your flight arrive in Vilnius?",
+          "f": "arrive",
+          "d": [
+            "believe",
+            "depend",
+            "apologize"
+          ]
+        },
+        {
+          "s": "They arrived in London late at night.",
+          "f": "arrived",
+          "d": [
+            "believed",
+            "apologized",
+            "depended"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "in",
+      "prepositionSentence": "We're arriving ___ Milan on Sunday.",
+      "prepositionSentences": [
+        "What time does your flight arrive ___ Vilnius?",
+        "They arrived ___ London late at night."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_6",
+      "type": "phrase",
+      "text": "arrive at",
+      "definition": "to reach a place such as an airport, a station or a party",
+      "example": "We arrived at the airport at five o'clock.",
+      "phonetic": "",
+      "chunks": [
+        "arrive",
+        "at"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "We arrived at the airport at five o'clock.",
+      "gapForm": "arrived",
+      "gapRivals": [],
+      "gapDistractors": [
+        "believed",
+        "chose",
+        "reminded"
+      ],
+      "gapExtras": [
+        {
+          "s": "When you arrive at the station, call me.",
+          "f": "arrive",
+          "d": [
+            "laugh",
+            "depend",
+            "remind"
+          ]
+        },
+        {
+          "s": "What time did you arrive at the party?",
+          "f": "arrive",
+          "d": [
+            "believe",
+            "remind",
+            "depend"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "at",
+      "prepositionSentence": "We arrived ___ the airport at five o'clock.",
+      "prepositionSentences": [
+        "When you arrive ___ the station, call me.",
+        "What time did you arrive ___ the party?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_7",
+      "type": "phrase",
+      "text": "ask for",
+      "definition": "to say that you want something",
+      "example": "Could you ask the waiter for the bill?",
+      "phonetic": "",
+      "chunks": [
+        "ask",
+        "for"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Could you ask the waiter for the bill?",
+      "gapForm": "ask",
+      "gapRivals": [],
+      "gapDistractors": [
+        "apologize",
+        "look forward",
+        "laugh"
+      ],
+      "gapExtras": [
+        {
+          "s": "She asked her boss for a day off.",
+          "f": "asked",
+          "d": [
+            "apologized",
+            "belonged",
+            "believed"
+          ]
+        },
+        {
+          "s": "He never asks for help.",
+          "f": "asks",
+          "d": [
+            "apologizes",
+            "dreams",
+            "depends"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "for",
+      "prepositionSentence": "Could you ask the waiter ___ the bill?",
+      "prepositionSentences": [
+        "She asked her boss ___ a day off.",
+        "He never asks ___ help."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_8",
+      "type": "phrase",
+      "text": "believe in",
+      "definition": "to be sure that something exists or is true",
+      "example": "Do you believe in ghosts?",
+      "phonetic": "",
+      "chunks": [
+        "believe",
+        "in"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Do you believe in ghosts?",
+      "gapForm": "believe",
+      "gapRivals": [],
+      "gapDistractors": [
+        "arrive",
+        "apologize",
+        "depend"
+      ],
+      "gapExtras": [
+        {
+          "s": "I don't believe in stereotypes.",
+          "f": "believe",
+          "d": [
+            "arrive",
+            "apologize",
+            "remind"
+          ]
+        },
+        {
+          "s": "She believes in working hard and being honest.",
+          "f": "believes",
+          "d": [
+            "depends",
+            "reminds",
+            "apologizes"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "in",
+      "prepositionSentence": "Do you believe ___ ghosts?",
+      "prepositionSentences": [
+        "I don't believe ___ stereotypes.",
+        "She believes ___ working hard and being honest."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_9",
+      "type": "phrase",
+      "text": "belong to",
+      "definition": "to be owned by someone, or to be a member of a group",
+      "example": "Who does this bag belong to?",
+      "phonetic": "",
+      "chunks": [
+        "belong",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Who does this bag belong to?",
+      "gapForm": "belong",
+      "gapRivals": [],
+      "gapDistractors": [
+        "look forward",
+        "apologize",
+        "dream"
+      ],
+      "gapExtras": [
+        {
+          "s": "This house belongs to my grandmother.",
+          "f": "belongs",
+          "d": [
+            "looks forward",
+            "believes",
+            "dreams"
+          ]
+        },
+        {
+          "s": "He belongs to a small climbing club.",
+          "f": "belongs",
+          "d": [
+            "looks forward",
+            "laughs",
+            "pays"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "Who does this bag belong ___?",
+      "prepositionSentences": [
+        "This house belongs ___ my grandmother.",
+        "He belongs ___ a small climbing club."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_10",
+      "type": "phrase",
+      "text": "choose between",
+      "definition": "to decide which of two or more things you want",
+      "example": "I can't choose between these two jackets.",
+      "phonetic": "",
+      "chunks": [
+        "choose",
+        "between"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I can't choose between these two jackets.",
+      "gapForm": "choose",
+      "gapRivals": [],
+      "gapDistractors": [
+        "believe",
+        "depend",
+        "apologize"
+      ],
+      "gapExtras": [
+        {
+          "s": "She had to choose between her job and her family.",
+          "f": "choose",
+          "d": [
+            "believe",
+            "apologize",
+            "depend"
+          ]
+        },
+        {
+          "s": "How do you choose between so many different phones?",
+          "f": "choose",
+          "d": [
+            "laugh",
+            "remind",
+            "depend"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "between",
+      "prepositionSentence": "I can't choose ___ these two jackets.",
+      "prepositionSentences": [
+        "She had to choose ___ her job and her family.",
+        "How do you choose ___ so many different phones?"
+      ],
+      "prepositionAccept": [
+        "from"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_11",
+      "type": "phrase",
+      "text": "depend on",
+      "definition": "to be decided by something else",
+      "example": "We might go out. It depends on the weather.",
+      "phonetic": "",
+      "chunks": [
+        "depend",
+        "on"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "We might go out. It depends on the weather.",
+      "gapForm": "depends",
+      "gapRivals": [],
+      "gapDistractors": [
+        "spends",
+        "belongs",
+        "apologizes"
+      ],
+      "gapExtras": [
+        {
+          "s": "That depends on how much it costs.",
+          "f": "depends",
+          "d": [
+            "spends",
+            "apologizes",
+            "belongs"
+          ]
+        },
+        {
+          "s": "Do you depend on your parents for money?",
+          "f": "depend",
+          "d": [
+            "spend",
+            "apologize",
+            "choose"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "on",
+      "prepositionSentence": "We might go out. It depends ___ the weather.",
+      "prepositionSentences": [
+        "That depends ___ how much it costs.",
+        "Do you depend ___ your parents for money?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_12",
+      "type": "phrase",
+      "text": "dream about",
+      "definition": "to see or imagine something in a dream",
+      "example": "I dreamed about my childhood last night.",
+      "phonetic": "",
+      "chunks": [
+        "dream",
+        "about"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I dreamed about my childhood last night.",
+      "gapForm": "dreamed",
+      "gapRivals": [],
+      "gapDistractors": [
+        "arrived",
+        "believed",
+        "depended"
+      ],
+      "gapExtras": [
+        {
+          "s": "She often dreams about living by the sea.",
+          "f": "dreams",
+          "d": [
+            "arrives",
+            "depends",
+            "belongs"
+          ]
+        },
+        {
+          "s": "What did you dream about last night?",
+          "f": "dream",
+          "d": [
+            "belong",
+            "depend",
+            "arrive"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "about",
+      "prepositionSentence": "I dreamed ___ my childhood last night.",
+      "prepositionSentences": [
+        "She often dreams ___ living by the sea.",
+        "What did you dream ___ last night?"
+      ],
+      "prepositionAccept": [
+        "of"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_13",
+      "type": "phrase",
+      "text": "laugh at",
+      "definition": "to find someone or something funny, often in an unkind way",
+      "example": "Don't laugh at me! I'm doing my best.",
+      "phonetic": "",
+      "chunks": [
+        "laugh",
+        "at"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Don't laugh at me! I'm doing my best.",
+      "gapForm": "laugh",
+      "gapRivals": [],
+      "gapDistractors": [
+        "arrive",
+        "believe",
+        "remind"
+      ],
+      "gapExtras": [
+        {
+          "s": "The children laughed at the clown's funny hat.",
+          "f": "laughed",
+          "d": [
+            "arrived",
+            "chose",
+            "depended"
+          ]
+        },
+        {
+          "s": "Why is everybody laughing at my shoes?",
+          "f": "laughing",
+          "d": [
+            "choosing",
+            "depending",
+            "believing"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "at",
+      "prepositionSentence": "Don't laugh ___ me! I'm doing my best.",
+      "prepositionSentences": [
+        "The children laughed ___ the clown's funny hat.",
+        "Why is everybody laughing ___ my shoes?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_14",
+      "type": "phrase",
+      "text": "look forward to",
+      "definition": "to feel happy about something that will happen",
+      "example": "I'm really looking forward to the party.",
+      "phonetic": "",
+      "chunks": [
+        "look",
+        "forward",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I'm really looking forward to the party.",
+      "gapForm": "looking forward",
+      "gapRivals": [],
+      "gapDistractors": [
+        "believing",
+        "paying",
+        "dreaming"
+      ],
+      "gapExtras": [
+        {
+          "s": "We look forward to seeing you next week.",
+          "f": "look forward",
+          "d": [
+            "spend",
+            "dream",
+            "believe"
+          ]
+        },
+        {
+          "s": "Are you looking forward to starting your new job?",
+          "f": "looking forward",
+          "d": [
+            "believing",
+            "depending",
+            "spending"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "I'm really looking forward ___ the party.",
+      "prepositionSentences": [
+        "We look forward ___ seeing you next week.",
+        "Are you looking forward ___ starting your new job?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_15",
+      "type": "phrase",
+      "text": "pay for",
+      "definition": "to give money for something you buy",
+      "example": "If I pay for the meal, can you get the drinks?",
+      "phonetic": "",
+      "chunks": [
+        "pay",
+        "for"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "If I pay for the meal, can you get the drinks?",
+      "gapForm": "pay",
+      "gapRivals": [],
+      "gapDistractors": [
+        "apologize",
+        "dream",
+        "laugh"
+      ],
+      "gapExtras": [
+        {
+          "s": "Who paid for the tickets?",
+          "f": "paid",
+          "d": [
+            "apologized",
+            "dreamed",
+            "looked forward"
+          ]
+        },
+        {
+          "s": "He paid for his coffee with a credit card.",
+          "f": "paid",
+          "d": [
+            "apologized",
+            "believed",
+            "laughed"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "for",
+      "prepositionSentence": "If I pay ___ the meal, can you get the drinks?",
+      "prepositionSentences": [
+        "Who paid ___ the tickets?",
+        "He paid ___ his coffee with a credit card."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_16",
+      "type": "phrase",
+      "text": "remind of",
+      "definition": "to make you think about someone or something",
+      "example": "This music reminds me of our honeymoon in Italy.",
+      "phonetic": "",
+      "chunks": [
+        "remind",
+        "of"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "This music reminds me of our honeymoon in Italy.",
+      "gapForm": "reminds",
+      "gapRivals": [],
+      "gapDistractors": [
+        "depends",
+        "arrives",
+        "spends"
+      ],
+      "gapExtras": [
+        {
+          "s": "You remind me of my brother when you laugh like that.",
+          "f": "remind",
+          "d": [
+            "belong",
+            "depend",
+            "laugh"
+          ]
+        },
+        {
+          "s": "What does this smell remind you of?",
+          "f": "remind",
+          "d": [
+            "laugh",
+            "apologize",
+            "belong"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "of",
+      "prepositionSentence": "This music reminds me ___ our honeymoon in Italy.",
+      "prepositionSentences": [
+        "You remind me ___ my brother when you laugh like that.",
+        "What does this smell remind you ___?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_17",
+      "type": "phrase",
+      "text": "spend on",
+      "definition": "to use money to buy something",
+      "example": "I don't spend a lot of money on clothes.",
+      "phonetic": "",
+      "chunks": [
+        "spend",
+        "on"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I don't spend a lot of money on clothes.",
+      "gapForm": "spend",
+      "gapRivals": [],
+      "gapDistractors": [
+        "depend",
+        "laugh",
+        "remind"
+      ],
+      "gapExtras": [
+        {
+          "s": "How much did you spend on your holiday?",
+          "f": "spend",
+          "d": [
+            "apologize",
+            "choose",
+            "belong"
+          ]
+        },
+        {
+          "s": "She spends too much time on her phone.",
+          "f": "spends",
+          "d": [
+            "depends",
+            "chooses",
+            "reminds"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "on",
+      "prepositionSentence": "I don't spend a lot of money ___ clothes.",
+      "prepositionSentences": [
+        "How much did you spend ___ your holiday?",
+        "She spends too much time ___ her phone."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_18",
+      "type": "phrase",
+      "text": "talk to",
+      "definition": "to speak with a person",
+      "example": "I need to talk to my boss about my holiday.",
+      "phonetic": "",
+      "chunks": [
+        "talk",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I need to talk to my boss about my holiday.",
+      "gapForm": "talk",
+      "gapRivals": [],
+      "gapDistractors": [
+        "belong",
+        "look forward",
+        "spend"
+      ],
+      "gapExtras": [
+        {
+          "s": "She talked to him for an hour on the phone.",
+          "f": "talked",
+          "d": [
+            "looked forward",
+            "belonged",
+            "laughed"
+          ]
+        },
+        {
+          "s": "Who are you talking to?",
+          "f": "talking",
+          "d": [
+            "belonging",
+            "looking forward",
+            "believing"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "I need to talk ___ my boss about my holiday.",
+      "prepositionSentences": [
+        "She talked ___ him for an hour on the phone.",
+        "Who are you talking ___?"
+      ],
+      "prepositionAccept": [
+        "with"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_19",
+      "type": "phrase",
+      "text": "talk about",
+      "definition": "to discuss a subject",
+      "example": "We talked about the weather for ten minutes.",
+      "phonetic": "",
+      "chunks": [
+        "talk",
+        "about"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "We talked about the weather for ten minutes.",
+      "gapForm": "talked",
+      "gapRivals": [],
+      "gapDistractors": [
+        "depended",
+        "belonged",
+        "arrived"
+      ],
+      "gapExtras": [
+        {
+          "s": "I don't want to talk about it.",
+          "f": "talk",
+          "d": [
+            "arrive",
+            "believe",
+            "belong"
+          ]
+        },
+        {
+          "s": "What were you talking about?",
+          "f": "talking",
+          "d": [
+            "depending",
+            "belonging",
+            "arriving"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "about",
+      "prepositionSentence": "We talked ___ the weather for ten minutes.",
+      "prepositionSentences": [
+        "I don't want to talk ___ it.",
+        "What were you talking ___?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "claude",
+          "label": "Tom in Milan",
+          "strip": [],
+          "text": "My brother Tom has a new job in Milan, and he is really looking forward {1} starting it. He has dreamed {2} living in Italy for years. Yesterday his plane arrived {3} Milan at midnight, and his taxi arrived {4} the hotel half an hour later. Tom apologized {5} the driver {6} being late, but the driver only laughed {7} his bad Italian. \"It depends {8} the traffic,\" the driver said. In the hotel Tom asked {9} a room with a view, and he paid {10} two nights in advance. The next morning he found a phone that did not belong {11} him, so he left it at reception. He spends too much money {12} coffee, and at lunch he and his new boss talked {13} football for an hour. Tom doesn't believe {14} luck, but he says that Milan is a lucky city.",
+          "gaps": [
+            {
+              "a": "to",
+              "b": "to"
+            },
+            {
+              "a": "about",
+              "b": "about"
+            },
+            {
+              "a": "in",
+              "b": "in"
+            },
+            {
+              "a": "at",
+              "b": "at"
+            },
+            {
+              "a": "to",
+              "b": "to"
+            },
+            {
+              "a": "for",
+              "b": "for"
+            },
+            {
+              "a": "at",
+              "b": "at"
+            },
+            {
+              "a": "on",
+              "b": "on"
+            },
+            {
+              "a": "for",
+              "b": "for"
+            },
+            {
+              "a": "for",
+              "b": "for"
+            },
+            {
+              "a": "to",
+              "b": "to"
+            },
+            {
+              "a": "on",
+              "b": "on"
+            },
+            {
+              "a": "about",
+              "b": "about"
+            },
+            {
+              "a": "in",
+              "b": "in"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1320,6 +1320,10 @@ function buildSetDataCore() {
       verbAnswer: i.verbAnswer || '',
       ...(i.qaAnswer ? { qaAnswer: i.qaAnswer, qaWrong: i.qaWrong || [] } : {}),
       ...(i.passageForm ? { passageForm: i.passageForm } : {}),
+      ...(i.prepositionSentences && i.prepositionSentences.length ? { prepositionSentences: i.prepositionSentences } : {}),
+      ...(i.prepositionAccept && i.prepositionAccept.length ? { prepositionAccept: i.prepositionAccept } : {}),
+      ...(i.gapExtras && i.gapExtras.length ? { gapExtras: i.gapExtras } : {}),
+      ...(i.gapDistractors && i.gapDistractors.length ? { gapDistractors: i.gapDistractors } : {}),
       ...(i.gapSentence && i.gapForm ? { gapSentence: i.gapSentence, gapForm: i.gapForm, gapRivals: i.gapRivals || [] } : {})
     }))
   };

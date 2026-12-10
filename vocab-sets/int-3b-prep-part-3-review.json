@@ -1,0 +1,868 @@
+{
+  "topic": "Int 3B Prep Part 3 Review",
+  "level": "B2",
+  "mixModes": true,
+  "rounds": 2,
+  "modes": [
+    "prepositions",
+    "contextGap",
+    "matchingDef"
+  ],
+  "antonymPairs": [],
+  "items": [
+    {
+      "id": "item_1",
+      "type": "phrase",
+      "text": "afraid of",
+      "definition": "frightened of someone or something",
+      "example": "My little son is afraid of dogs and cries when he sees one.",
+      "phonetic": "",
+      "chunks": [
+        "afraid",
+        "of"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "My little son is afraid of dogs and cries when he sees one.",
+      "gapForm": "afraid",
+      "gapRivals": [],
+      "gapDistractors": [
+        "proud",
+        "tired",
+        "fond"
+      ],
+      "gapExtras": [
+        {
+          "s": "She never travels by plane because she is afraid of flying.",
+          "f": "afraid",
+          "d": [
+            "fond",
+            "proud",
+            "married"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "of",
+      "prepositionSentence": "My little son is afraid ___ dogs and cries when he sees one.",
+      "prepositionSentences": [
+        "She never travels by plane because she is afraid ___ flying."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_2",
+      "type": "phrase",
+      "text": "fond of",
+      "definition": "liking someone or something very much",
+      "example": "I am very fond of my grandmother and visit her every Sunday.",
+      "phonetic": "",
+      "chunks": [
+        "fond",
+        "of"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I am very fond of my grandmother and visit her every Sunday.",
+      "gapForm": "fond",
+      "gapRivals": [],
+      "gapDistractors": [
+        "tired",
+        "afraid",
+        "excited"
+      ],
+      "gapExtras": [
+        {
+          "s": "He is fond of sweet things, so he eats chocolate every day.",
+          "f": "fond",
+          "d": [
+            "tired",
+            "afraid",
+            "proud"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "of",
+      "prepositionSentence": "I am very fond ___ my grandmother and visit her every Sunday.",
+      "prepositionSentences": [
+        "He is fond ___ sweet things, so he eats chocolate every day."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_3",
+      "type": "phrase",
+      "text": "proud of",
+      "definition": "feeling pleased about something you or someone close to you has done",
+      "example": "The whole family is proud of Anna because she won the competition.",
+      "phonetic": "",
+      "chunks": [
+        "proud",
+        "of"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The whole family is proud of Anna because she won the competition.",
+      "gapForm": "proud",
+      "gapRivals": [],
+      "gapDistractors": [
+        "afraid",
+        "fond",
+        "tired"
+      ],
+      "gapExtras": [
+        {
+          "s": "He felt very proud of himself when he finished the marathon.",
+          "f": "proud",
+          "d": [
+            "tired",
+            "afraid",
+            "fond"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "of",
+      "prepositionSentence": "The whole family is proud ___ Anna because she won the competition.",
+      "prepositionSentences": [
+        "He felt very proud ___ himself when he finished the marathon."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_4",
+      "type": "phrase",
+      "text": "tired of",
+      "definition": "bored with something that has gone on too long",
+      "example": "I'm tired of waiting. The bus is always late.",
+      "phonetic": "",
+      "chunks": [
+        "tired",
+        "of"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I'm tired of waiting. The bus is always late.",
+      "gapForm": "tired",
+      "gapRivals": [],
+      "gapDistractors": [
+        "proud",
+        "fond",
+        "excited"
+      ],
+      "gapExtras": [
+        {
+          "s": "Everyone is tired of the same old jokes.",
+          "f": "tired",
+          "d": [
+            "proud",
+            "afraid",
+            "married"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "of",
+      "prepositionSentence": "I'm tired ___ waiting. The bus is always late.",
+      "prepositionSentences": [
+        "Everyone is tired ___ the same old jokes."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_5",
+      "type": "phrase",
+      "text": "angry with",
+      "definition": "feeling anger towards a person",
+      "example": "My boss was angry with me because I forgot the meeting.",
+      "phonetic": "",
+      "chunks": [
+        "angry",
+        "with"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "My boss was angry with me because I forgot the meeting.",
+      "gapForm": "angry",
+      "gapRivals": [],
+      "gapDistractors": [
+        "pleased",
+        "afraid"
+      ],
+      "gapExtras": [
+        {
+          "s": "She was so angry with him that she didn't speak for a week.",
+          "f": "angry",
+          "d": [
+            "pleased",
+            "afraid"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "with",
+      "prepositionSentence": "My boss was angry ___ me because I forgot the meeting.",
+      "prepositionSentences": [
+        "She was so angry ___ him that she didn't speak for a week."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_6",
+      "type": "phrase",
+      "text": "fed up with",
+      "definition": "bored and annoyed with something that goes on too long",
+      "example": "I'm fed up with this rain. It has rained every day for two weeks.",
+      "phonetic": "",
+      "chunks": [
+        "fed",
+        "up",
+        "with"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I'm fed up with this rain. It has rained every day for two weeks.",
+      "gapForm": "fed up",
+      "gapRivals": [],
+      "gapDistractors": [
+        "pleased",
+        "angry",
+        "afraid"
+      ],
+      "gapExtras": [
+        {
+          "s": "Aren't you fed up with eating the same lunch every day?",
+          "f": "fed up",
+          "d": [
+            "pleased",
+            "angry",
+            "afraid"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "with",
+      "prepositionSentence": "I'm fed up ___ this rain. It has rained every day for two weeks.",
+      "prepositionSentences": [
+        "Aren't you fed up ___ eating the same lunch every day?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_7",
+      "type": "phrase",
+      "text": "pleased with",
+      "definition": "happy about something you have or have done",
+      "example": "The teacher was pleased with our homework and gave us all a sticker.",
+      "phonetic": "",
+      "chunks": [
+        "pleased",
+        "with"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The teacher was pleased with our homework and gave us all a sticker.",
+      "gapForm": "pleased",
+      "gapRivals": [],
+      "gapDistractors": [
+        "angry",
+        "fed up",
+        "afraid"
+      ],
+      "gapExtras": [
+        {
+          "s": "She is pleased with her new flat because it has a big balcony.",
+          "f": "pleased",
+          "d": [
+            "fed up",
+            "angry",
+            "afraid"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "with",
+      "prepositionSentence": "The teacher was pleased ___ our homework and gave us all a sticker.",
+      "prepositionSentences": [
+        "She is pleased ___ her new flat because it has a big balcony."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_8",
+      "type": "phrase",
+      "text": "excited about",
+      "definition": "very happy and interested in something that will happen",
+      "example": "The children are excited about the school trip tomorrow.",
+      "phonetic": "",
+      "chunks": [
+        "excited",
+        "about"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The children are excited about the school trip tomorrow.",
+      "gapForm": "excited",
+      "gapRivals": [],
+      "gapDistractors": [
+        "angry",
+        "fond",
+        "married"
+      ],
+      "gapExtras": [
+        {
+          "s": "I'm so excited about seeing my cousins again!",
+          "f": "excited",
+          "d": [
+            "worried",
+            "angry",
+            "fond"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "about",
+      "prepositionSentence": "The children are excited ___ the school trip tomorrow.",
+      "prepositionSentences": [
+        "I'm so excited ___ seeing my cousins again!"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_9",
+      "type": "phrase",
+      "text": "worried about",
+      "definition": "thinking that something bad may happen",
+      "example": "I'm worried about my mother. She hasn't answered the phone all day.",
+      "phonetic": "",
+      "chunks": [
+        "worried",
+        "about"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I'm worried about my mother. She hasn't answered the phone all day.",
+      "gapForm": "worried",
+      "gapRivals": [],
+      "gapDistractors": [
+        "excited",
+        "kind",
+        "fond"
+      ],
+      "gapExtras": [
+        {
+          "s": "He is worried about losing his keys again.",
+          "f": "worried",
+          "d": [
+            "excited",
+            "kind",
+            "tired"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "about",
+      "prepositionSentence": "I'm worried ___ my mother. She hasn't answered the phone all day.",
+      "prepositionSentences": [
+        "He is worried ___ losing his keys again."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_10",
+      "type": "phrase",
+      "text": "angry about",
+      "definition": "feeling anger because of a situation",
+      "example": "The neighbours are angry about the loud music last night.",
+      "phonetic": "",
+      "chunks": [
+        "angry",
+        "about"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The neighbours are angry about the loud music last night.",
+      "gapForm": "angry",
+      "gapRivals": [],
+      "gapDistractors": [
+        "excited",
+        "fond",
+        "kind"
+      ],
+      "gapExtras": [
+        {
+          "s": "She is angry about the delay and wants her money back.",
+          "f": "angry",
+          "d": [
+            "excited",
+            "worried",
+            "fond"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "about",
+      "prepositionSentence": "The neighbours are angry ___ the loud music last night.",
+      "prepositionSentences": [
+        "She is angry ___ the delay and wants her money back."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_11",
+      "type": "phrase",
+      "text": "kind to",
+      "definition": "friendly and helpful towards someone",
+      "example": "The nurse was very kind to my grandfather and brought him tea.",
+      "phonetic": "",
+      "chunks": [
+        "kind",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The nurse was very kind to my grandfather and brought him tea.",
+      "gapForm": "kind",
+      "gapRivals": [],
+      "gapDistractors": [
+        "married",
+        "tired",
+        "fed up"
+      ],
+      "gapExtras": [
+        {
+          "s": "Please be kind to your little brother.",
+          "f": "kind",
+          "d": [
+            "married",
+            "tired",
+            "fed up"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "The nurse was very kind ___ my grandfather and brought him tea.",
+      "prepositionSentences": [
+        "Please be kind ___ your little brother."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_12",
+      "type": "phrase",
+      "text": "rude to",
+      "definition": "not polite towards someone",
+      "example": "Why were you so rude to the waiter? He was only trying to help.",
+      "phonetic": "",
+      "chunks": [
+        "rude",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Why were you so rude to the waiter? He was only trying to help.",
+      "gapForm": "rude",
+      "gapRivals": [],
+      "gapDistractors": [
+        "married",
+        "kind",
+        "worried"
+      ],
+      "gapExtras": [
+        {
+          "s": "I don't like people who are rude to children.",
+          "f": "rude",
+          "d": [
+            "married",
+            "worried",
+            "tired"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "Why were you so rude ___ the waiter? He was only trying to help.",
+      "prepositionSentences": [
+        "I don't like people who are rude ___ children."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_13",
+      "type": "phrase",
+      "text": "married to",
+      "definition": "having someone as your husband or wife",
+      "example": "My cousin is married to a Spanish chef.",
+      "phonetic": "",
+      "chunks": [
+        "married",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "My cousin is married to a Spanish chef.",
+      "gapForm": "married",
+      "gapRivals": [],
+      "gapDistractors": [
+        "kind",
+        "rude",
+        "fed up"
+      ],
+      "gapExtras": [
+        {
+          "s": "How long have you been married to him?",
+          "f": "married",
+          "d": [
+            "rude",
+            "kind",
+            "tired"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "My cousin is married ___ a Spanish chef.",
+      "prepositionSentences": [
+        "How long have you been married ___ him?"
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_14",
+      "type": "phrase",
+      "text": "look forward to",
+      "definition": "to feel happy about something that will happen",
+      "example": "We are looking forward to our holiday in Norway.",
+      "phonetic": "",
+      "chunks": [
+        "look",
+        "forward",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "We are looking forward to our holiday in Norway.",
+      "gapForm": "looking forward",
+      "gapRivals": [],
+      "gapDistractors": [
+        "worried",
+        "tired",
+        "fed up"
+      ],
+      "gapExtras": [
+        {
+          "s": "I look forward to hearing from you.",
+          "f": "look forward",
+          "d": [
+            "worried",
+            "fed up",
+            "tired"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "We are looking forward ___ our holiday in Norway.",
+      "prepositionSentences": [
+        "I look forward ___ hearing from you."
+      ],
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "claude",
+          "label": "Maria and the doctor",
+          "strip": [],
+          "text": "Maria is married {1} a doctor, and she is very proud {2} him. He is kind {3} his patients and never rude {4} anyone. At the moment she is worried {5} his long working hours, and he is tired {6} working at night. They are talking {7} a holiday, and both of them are excited {8} it. They are looking forward {9} sleeping late, and neither of them is afraid {10} spending a little money. They are very fond {11} the sea, and he is pleased {12} the hotel. Maria is a little angry {13} the price, but she is not fed up {14} it.",
+          "gaps": [
+            {
+              "a": "to",
+              "b": "to"
+            },
+            {
+              "a": "of",
+              "b": "of"
+            },
+            {
+              "a": "to",
+              "b": "to"
+            },
+            {
+              "a": "to",
+              "b": "to"
+            },
+            {
+              "a": "about",
+              "b": "about"
+            },
+            {
+              "a": "of",
+              "b": "of"
+            },
+            {
+              "a": "about",
+              "b": "about"
+            },
+            {
+              "a": "about",
+              "b": "about"
+            },
+            {
+              "a": "to",
+              "b": "to"
+            },
+            {
+              "a": "of",
+              "b": "of"
+            },
+            {
+              "a": "of",
+              "b": "of"
+            },
+            {
+              "a": "with",
+              "b": "with"
+            },
+            {
+              "a": "about",
+              "b": "about"
+            },
+            {
+              "a": "with",
+              "b": "with"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

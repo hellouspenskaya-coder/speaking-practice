@@ -1108,11 +1108,16 @@ function printWordSet() {
   }
 
   // prepositions
-  const prepItems = seeded(items.filter(it => it.requiresPreposition && it.correctPreposition && it.prepositionSentence), 31).slice(0, 12);
+  // every sentence of every expression (first sentences first, so a long set still covers each expression)
+  const prepFirst = [], prepMore = [];
+  items.filter(it => it.requiresPreposition && it.correctPreposition).forEach(it => {
+    prepSentencesOf(it).forEach((sn, k) => (k === 0 ? prepFirst : prepMore).push({ it, sn }));
+  });
+  const prepItems = seeded(prepFirst.concat(prepMore).slice(0, 36), 31);
   if (prepItems.length >= 3) {
     add('Write the missing preposition', '',
-      `<ol class="sent">${prepItems.map(it => `<li>${gapify(it.prepositionSentence)}</li>`).join('')}</ol>`,
-      prepItems.map((it, i) => (i + 1) + ') ' + esc(it.correctPreposition)).join(' &nbsp; '));
+      `<ol class="sent">${prepItems.map(r => `<li>${gapify(r.sn)}</li>`).join('')}</ol>`,
+      prepItems.map((r, i) => (i + 1) + ') ' + esc(r.it.correctPreposition)).join(' &nbsp; '));
   }
 
   // word formation
@@ -1394,6 +1399,30 @@ function gapOptionsFor(item) {
   return out;
 }
 
+// Several sentences per expression (dependent prepositions and similar): prepositionSentences are extra
+// "___" sentences, gapExtras are extra word-gap sentences {s, f, d}. d = wrong options for that sentence.
+// The sentence shown rotates, starting from a random one, so each visit meets a different context.
+const sentenceCursor = {};
+function nextCursor(key, n) {
+  if (!(key in sentenceCursor)) sentenceCursor[key] = Math.floor(Math.random() * n);
+  return (sentenceCursor[key]++) % n;
+}
+function prepSentencesOf(item) {
+  const out = [];
+  if (item.prepositionSentence && item.prepositionSentence.includes('___')) out.push(item.prepositionSentence);
+  (item.prepositionSentences || []).forEach(x => { if (x && x.includes('___') && !out.includes(x)) out.push(x); });
+  return out;
+}
+function gapSpecsOf(item) {
+  const out = [];
+  const f = gapFormOf(item), sn = gapSentenceOf(item);
+  if (f && sn && sn.toLowerCase().includes(f.toLowerCase())) out.push({ s: sn, f, d: item.gapDistractors });
+  (item.gapExtras || []).forEach(e => {
+    if (e && e.s && e.f && e.s.toLowerCase().includes(e.f.toLowerCase())) out.push({ s: e.s, f: e.f, d: e.d });
+  });
+  return out;
+}
+
 function eligibleSingleModes(item, enabledModes) {
   const base = item.type === 'phrase' ? SINGLE_PHRASE_MODES : SINGLE_WORD_MODES;
   // Picture-based questions need the item itself AND enough other pictured
@@ -1410,7 +1439,7 @@ function eligibleSingleModes(item, enabledModes) {
   const canUseContextGap = Boolean(itemGapForm && gapSentenceOf(item)
     && gapSentenceOf(item).toLowerCase().includes(itemGapForm.toLowerCase())
     && contextGapForms >= 4 && gapOptionsFor(item).length >= 2);
-  const canUsePrepositions = item.requiresPreposition && item.correctPreposition && item.prepositionSentence;
+  const canUsePrepositions = item.requiresPreposition && item.correctPreposition && prepSentencesOf(item).length > 0;
   const wordFormationAnswerValid = Array.isArray(item.wordFamily) && item.wordFormationAnswer
     && item.wordFamily.some(f => f.form && f.form.toLowerCase() === item.wordFormationAnswer.toLowerCase());
   const canUseWordFormation = Array.isArray(item.wordFamily)
@@ -1502,6 +1531,7 @@ function buildSession(data) {
   // qualifies for a specialized mode, guarantee it's the one used.
   const SPECIALIZED_MODES = ['questionAnswer', 'questionAnswerListen', 'prepositions', 'wordFormation', 'collocations', 'verbForms', 'verbFormsTyping', 'verbFormsDictation'];
   const singleSteps = [];
+  const poolById = {};
   shuffle(items).forEach(item => {
     const pool = eligibleSingleModes(item, enabledModes);
     if (!pool.length) return;
@@ -1518,6 +1548,7 @@ function buildSession(data) {
       finalPool = finalPool.filter(m => m !== 'contextGap').concat(item.type === 'phrase' ? ['contextGap', 'contextGap'] : ['contextGap']);
     }
     singleSteps.push({ kind: 'single', item, pool: finalPool, phase: 'practice' });
+    poolById[item.id] = finalPool.slice();
   });
 
   // Group and antonym steps keep a fixed mode; only single-item steps have
@@ -1634,7 +1665,43 @@ function buildSession(data) {
   // "choose the word" steps, then the shuffled remainder.
   const mcWarmup = warmupSteps.filter(s => s.mode === 'multipleChoice');
   const mcrWarmup = warmupSteps.filter(s => s.mode === 'multipleChoiceReverse');
-  return mcWarmup.concat(mcrWarmup, merged);
+  const first = mcWarmup.concat(mcrWarmup, merged);
+  // data.rounds (set-level): every word gets this many single exercises, each round a new pass over the set.
+  // A word's next exercise is the one it has had least so far, and expressions with several sentences
+  // (prepositionSentences, gapExtras) show a different sentence each time.
+  const rounds = Math.max(1, Math.min(5, parseInt(data.rounds, 10) || 1));
+  if (rounds === 1) return first;
+  const usage = {};
+  first.forEach(st => { if (st.kind === 'single' && st.item) { const u = usage[st.item.id] = usage[st.item.id] || {}; u[st.mode] = (u[st.mode] || 0) + 1; } });
+  const extra = [];
+  let prev = first.length ? first[first.length - 1].mode : null;
+  for (let r = 1; r < rounds; r++) {
+    shuffle(items.filter(i => poolById[i.id] && poolById[i.id].length)).forEach(item => {
+      const u = usage[item.id] = usage[item.id] || {};
+      let cands = poolById[item.id];
+      const least = Math.min.apply(null, cands.map(m => u[m] || 0));
+      cands = cands.filter(m => (u[m] || 0) === least);
+      // among equally new exercises, avoid the same type as the step just before
+      const notPrev = cands.filter(m => m !== prev);
+      if (notPrev.length) cands = notPrev;
+      const mode = cands[Math.floor(Math.random() * cands.length)];
+      u[mode] = (u[mode] || 0) + 1;
+      extra.push({ kind: 'single', mode, item, phase: 'practice' });
+      prev = mode;
+    });
+  }
+  // spread the extra rounds so the same exercise type does not come many times in a row
+  const spread = [];
+  let before = first.length ? first[first.length - 1].mode : null;
+  const left = extra.slice();
+  while (left.length) {
+    let k = left.findIndex(st => st.mode !== before);
+    if (k < 0) k = 0;
+    const st = left.splice(k, 1)[0];
+    spread.push(st);
+    before = st.mode;
+  }
+  return first.concat(spread);
 }
 
 function renderStep() {
@@ -2191,13 +2258,17 @@ function renderFillLetters(container, item, onDone) {
 // preposition. Distractors come from a fixed closed-class pool, not from
 // the word list — prepositions aren't lexical items the student is
 // learning here, they're the grammar point being tested. ---
-const COMMON_PREPOSITIONS = ['in', 'on', 'at', 'to', 'for', 'about', 'with', 'from', 'of', 'into'];
+const COMMON_PREPOSITIONS = ['in', 'on', 'at', 'to', 'for', 'about', 'with', 'from', 'of', 'into', 'between', 'by'];
 
 function renderPrepositions(container, item, onDone) {
   const correct = item.correctPreposition.toLowerCase();
-  const others = shuffle(COMMON_PREPOSITIONS.filter(p => p !== correct)).slice(0, 3);
+  const sents = prepSentencesOf(item);
+  const sentence = sents[nextCursor('p' + item.id, sents.length)];
+  // prepositionAccept: other prepositions that are also right ("talk to / with"); never offered as wrong options
+  const accept = (item.prepositionAccept || []).map(x => String(x).toLowerCase());
+  const others = shuffle(COMMON_PREPOSITIONS.filter(p => p !== correct && !accept.includes(p))).slice(0, 3);
   const options = shuffle([correct, ...others]);
-  const sentenceHtml = escapeHtml(item.prepositionSentence).replace('___', '<u style="text-decoration:none;border-bottom:2px solid var(--border);padding:0 8px;">&nbsp;&nbsp;&nbsp;&nbsp;</u>');
+  const sentenceHtml = escapeHtml(sentence).replace('___', '<u style="text-decoration:none;border-bottom:2px solid var(--border);padding:0 8px;">&nbsp;&nbsp;&nbsp;&nbsp;</u>');
 
   container.innerHTML = `
     <p class="mode-label">Choose the correct preposition</p>
@@ -3611,18 +3682,23 @@ function renderPassageCloze(container, onFinish) {
 // The sentence from the text with the word blanked out; the options are
 // the other highlighted words, exactly as they appear in the text.
 function renderContextGap(container, item, onDone) {
-  const form = gapFormOf(item);
-  const sentence = gapSentenceOf(item);
+  const specs = gapSpecsOf(item);
+  const spec = specs.length ? specs[nextCursor('g' + item.id, specs.length)] : { s: gapSentenceOf(item), f: gapFormOf(item) };
+  const form = spec.f;
+  const sentence = spec.s;
+  const fixedWrong = spec.d && spec.d.length >= 2 ? spec.d : null;
   // Three options only. Before a blank that follows "a"/"an", the wrong options are words with the
   // other article, so no second word can fit: the article rules them out, and that is a fair clue.
   // Words the AI marked as also fitting the sentence (gapRivals) and words already in the sentence are never offered.
-  const pool = gapOptionsFor(item);
+  const pool = fixedWrong ? [] : gapOptionsFor(item);
   const art = (String(sentence).match(new RegExp('(?<![A-Za-z])(an?)\\s+' + escapeRegex(form), 'i')) || [])[1];
   const startsVowel = function (t) { return /^[aeiou]/i.test(t); };
   const wrongArticle = function (o) { return !!art && ((art.toLowerCase() === 'an') !== startsVowel(gapFormOf(o))); };
   const shuffledPool = shuffle(pool);
   const others = shuffledPool.filter(wrongArticle).concat(shuffledPool.filter(function (o) { return !wrongArticle(o); })).slice(0, 2);
-  const options = shuffle([form].concat(others.map(o => gapFormOf(o))));
+  const options = fixedWrong
+    ? shuffle([form].concat(shuffle(fixedWrong.slice()).slice(0, 2)))
+    : shuffle([form].concat(others.map(o => gapFormOf(o))));
   const re = new RegExp('(?<![A-Za-z])' + escapeRegex(escapeHtml(form)) + '(?![A-Za-z])', 'i');
   const sentenceHtml = escapeHtml(sentence).replace(re,
     '<u style="text-decoration:none;border-bottom:2px solid var(--border);padding:0 8px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>');
