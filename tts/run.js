@@ -87,7 +87,8 @@ async function check(file, turns) {
       if (job.force || !fs.existsSync(mp3)) {
         const wav = `/tmp/${item.name}.wav`;
         fs.writeFileSync(wav, await speak(item.turns, model));
-        execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-af',
+        const raw = fs.readFileSync(wav).subarray(0, 4).toString() !== 'RIFF'; // 3.1 sends bare 16-bit PCM
+        execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...(raw ? ['-f', 's16le', '-ar', '24000', '-ac', '1'] : []), '-i', wav, '-af',
           'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.2:stop_periods=-1:stop_duration=0.8:stop_threshold=-45dB:stop_silence=0.7,loudnorm=I=-18:TP=-2:LRA=11',
           '-ar', '24000', '-ac', '1', '-b:a', '64k', mp3]);
         await sleep(15000);
