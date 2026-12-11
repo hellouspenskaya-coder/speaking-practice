@@ -10,6 +10,7 @@ const job = JSON.parse(fs.readFileSync('tts/job.json', 'utf8'));
 fs.mkdirSync(job.out, { recursive: true });
 fs.mkdirSync('tts/out', { recursive: true });
 const reportFile = 'tts/out/report.json';
+const old = fs.existsSync(reportFile) ? JSON.parse(fs.readFileSync(reportFile, 'utf8')) : {};
 const report = {};
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const save = () => fs.writeFileSync(reportFile, JSON.stringify(report, null, 1));
@@ -25,11 +26,11 @@ async function call(path, body, tries = 3) {
   }
 }
 
-async function speak(turns) {
+async function speak(turns, model) {
   const speakers = [...new Map(turns.map(t => [t.speaker, t.voice]))];
   const multi = speakers.length > 1;
   const data = await call('interactions', {
-    model: job.model,
+    model,
     input: [{ type: 'user_input', content: multi
       ? turns.map(t => ({ type: 'text', text: t.text, annotations: [{ type: 'speech_metadata', speaker: t.speaker }] }))
       : [{ type: 'text', text: turns.map(t => t.text).join('\n\n') }] }],
@@ -62,13 +63,17 @@ async function check(file, turns) {
 
 (async () => {
   let checking = true;
+  const spent = new Set(); // models that reached their daily limit
   for (const item of job.items) {
     const mp3 = `${job.out}/${item.name}.mp3`;
-    const entry = report[item.name] = {};
+    const model = item.model || job.model;
+    if (!job.force && fs.existsSync(mp3) && old[item.name] && old[item.name].match) { report[item.name] = old[item.name]; save(); continue; }
+    if (!fs.existsSync(mp3) && spent.has(model)) continue;
+    const entry = report[item.name] = { model };
     try {
       if (job.force || !fs.existsSync(mp3)) {
         const wav = `/tmp/${item.name}.wav`;
-        fs.writeFileSync(wav, await speak(item.turns));
+        fs.writeFileSync(wav, await speak(item.turns, model));
         execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-af',
           'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.2:stop_periods=-1:stop_duration=0.8:stop_threshold=-45dB:stop_silence=0.7,loudnorm=I=-18:TP=-2:LRA=11',
           '-ar', '24000', '-ac', '1', '-b:a', '64k', mp3]);
@@ -77,7 +82,7 @@ async function check(file, turns) {
       entry.seconds = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp3]).toString().trim();
       entry.wpm = Math.round(words(item.turns.map(t => t.text).join(' ')).length * 60 / entry.seconds);
       if (checking) try { Object.assign(entry, await check(mp3, item.turns)); } catch (e) { entry.checkError = e.message.slice(0, 200); if (e.daily) checking = false; }
-    } catch (e) { entry.error = e.message; if (e.daily) { save(); console.log(item.name, 'daily limit:', e.message); break; } }
+    } catch (e) { entry.error = e.message; if (e.daily) spent.add(model); }
     console.log(item.name, JSON.stringify({ ...entry, heard: undefined }));
     save();
   }

@@ -151,7 +151,8 @@
      "voice": "en-in-advisor-12",
      "text": "I work from my flat, so I could go for days speaking to nobody. I'm not the sort who walks up to strangers. What I did was go to the same little café every morning. For weeks it was just coffee and thank you. Then one day the man behind the counter started making my order when he saw me crossing the road. It sounds like nothing, doesn't it? But it was the first time I felt I wasn't a visitor."
     }
-   ]
+   ],
+   "model": "gemini-3.8-flash-lite-tts"
   },
   {
    "name": "part-3-s3",
@@ -161,7 +162,8 @@
      "voice": "de-de-advisor-3",
      "text": "In the beginning I spent my weekends walking around with a map, ticking off the sights. It was interesting, but I might as well have been a tourist. Then I saw a notice saying the council wanted to build on the park at the end of my street. I didn't even use that park much. I went to the meeting out of curiosity, ended up delivering leaflets, and by the summer I had an opinion on everything and about twenty people to argue with."
     }
-   ]
+   ],
+   "model": "gemini-3.8-flash-lite-tts"
   },
   {
    "name": "part-3-s4",
@@ -171,7 +173,8 @@
      "voice": "en-ke-advisor-1",
      "text": "I'd moved for work twice before, so I thought I knew what I was doing. I said yes to every invitation, I took an evening class, I even tried to copy the way people talk here, which made them laugh. After six months I was exhausted and still lonely. A colleague said it had taken her three years. Strangely, that cheered me up. I stopped checking whether I belonged yet, and somewhere in the second year I noticed that I did."
     }
-   ]
+   ],
+   "model": "gemini-3.8-flash-lite-tts"
   },
   {
    "name": "part-3-s5",
@@ -181,7 +184,8 @@
      "voice": "en-ie-advisor-2",
      "text": "Where I come from, you wait to be invited, so I waited. Nothing happened. People here are friendly in the street but rather private. In the end I put a note through my neighbours' doors saying there'd be soup on the first Sunday of the month, bring a spoon. I expected nobody. Seven came the first time. Now they let themselves in, and one of them complains if it's the same soup twice."
     }
-   ]
+   ],
+   "model": "gemini-3.8-flash-lite-tts"
   },
   {
    "name": "part-1-q1",
@@ -191,7 +195,8 @@
      "voice": "en-ie-advisor-4",
      "text": "Hi Sam, it's me. Listen, about tonight. I know we said we'd meet outside the cinema at seven, and I'm still really keen to see the film, so don't panic. It's just that my car's at the garage and they won't have it ready until tomorrow. I thought about asking you to pick me up, but it's completely out of your way. So how about the later showing? The bus would get me there for half past eight. Let me know."
     }
-   ]
+   ],
+   "model": "gemini-3.8-flash-lite-tts"
   },
   {
    "name": "part-1-q2",
@@ -201,7 +206,8 @@
      "voice": "en-gb-podcaster-5",
      "text": "I signed up for the photography course because I wanted sharper holiday pictures. Simple as that. Some of the technical stuff went right over my head, I'll admit, and I'm not sure my photos are much better yet. The tutor keeps saying that'll come with practice, and fair enough. What I hadn't bargained for was how it'd change my walk to work. I notice things now: shadows, doorways, an old man feeding the birds. I get to the office in a much better mood."
     }
-   ]
+   ],
+   "model": "gemini-3.8-flash-lite-tts"
   },
   {
    "name": "part-1-q3",
@@ -236,7 +242,8 @@
      "voice": "en-au-advisor-1",
      "text": "Oh, don't. I rang a client from the stairs yesterday. Two meeting rooms for forty people was never going to work."
     }
-   ]
+   ],
+   "model": "gemini-3.8-flash-lite-tts"
   },
   {
    "name": "part-1-q4",
@@ -246,7 +253,8 @@
      "voice": "en-ca-advisor-5",
      "text": "People assume I'm training for something. There's always someone at work asking when my next marathon is, as if there'd been a first one. I did start for health reasons, after my doctor had a word with me, but that's not what gets me out of bed now. I'm certainly not fast, and I don't time myself. It's that for forty minutes nobody can ask me for anything. No phone, no children, no emails. I come back and I can face all of it."
     }
-   ]
+   ],
+   "model": "gemini-3.8-flash-lite-tts"
   },
   {
    "name": "part-1-q5",
@@ -256,7 +264,8 @@
      "voice": "en-gb-assistant-12",
      "text": "Before we go into the next room, a quick word. You'll see the famous blue vase in the middle, and I know most of you have come for that. It's lovely, and you'll have plenty of time with it. But on your way, please don't walk straight past the small case by the door. It holds a child's shoe, about eight hundred years old. It isn't worth much and it isn't pretty. It does, however, tell you more about the people who lived here than anything else in the building."
     }
-   ]
+   ],
+   "model": "gemini-3.8-flash-lite-tts"
   },
   {
    "name": "part-1-q6",
@@ -266,7 +275,8 @@
      "voice": "de-de-advisor-2",
      "text": "When the company said we could stay at home, I was delighted. No more crowded trains, no more sandwiches at my desk. And it's true that I get more done, because nobody interrupts me. The strange thing is that I miss precisely that. I don't mean the meetings, certainly not. I mean the two minutes by the coffee machine when somebody tells you about their weekend. I didn't think it mattered. Now I go in on Thursdays, and not because anyone asks me to."
     }
-   ]
+   ],
+   "model": "gemini-3.8-flash-lite-tts"
   },
   {
    "name": "part-1-q7",
@@ -291,7 +301,8 @@
      "voice": "en-nz-assistant-4",
      "text": "Surprisingly reasonable, actually, so I can't complain there. It's the waiting. We were there nearly two hours, and for most of it we were looking at an empty table. I wouldn't rush back until they've sorted that out."
     }
-   ]
+   ],
+   "model": "gemini-3.1-flash-tts-preview"
   },
   {
    "name": "part-1-q8",
@@ -301,7 +312,8 @@
      "voice": "en-ke-podcaster-1",
      "text": "If you're thinking of taking up an instrument at fifty, as I did, you'll hear a lot about practising for an hour a day. Forget that. You'll manage it for a week and then feel guilty. Nor would I run out and buy an expensive piano; mine's second-hand and does the job. What's made the difference is leaving the lid open and the music out. I walk past, I sit down for five minutes, and quite often five turns into thirty."
     }
-   ]
+   ],
+   "model": "gemini-3.1-flash-tts-preview"
   }
  ]
 }
