@@ -32,7 +32,7 @@
       "type": "phrase",
       "text": "bargain for",
       "definition": "to expect something and be ready for it",
-      "example": "The walk was much longer than I could bargain for.",
+      "example": "We didn't bargain for such a long walk.",
       "phonetic": "",
       "chunks": [
         "bargain",
@@ -44,7 +44,7 @@
       "imageHint": "",
       "illustrable": false,
       "wantsImage": false,
-      "gapSentence": "The walk was much longer than I could bargain for.",
+      "gapSentence": "We didn't bargain for such a long walk.",
       "gapForm": "bargain for",
       "gapRivals": [],
       "isVerb": false
