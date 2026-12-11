@@ -20,13 +20,33 @@ button{font:inherit;background:#0f9d80;color:#fff;border:0;border-radius:10px;pa
 .no{border-color:#dc2626;background:#fef2f2}
 .fb{margin:8px 0 0;font-size:.95rem}
 #score{font-weight:700;font-size:1.2rem}
-#words a{display:inline-block;background:#0f9d80;color:#fff;border-radius:10px;padding:12px 18px;text-decoration:none}
 [hidden]{display:none!important}
+#words a{display:inline-block;background:#0f9d80;color:#fff;border-radius:10px;padding:12px 18px;margin-top:8px;text-decoration:none}
+.ghost{background:#fff;color:#0f9d80;border:1px solid #0f9d80}
+#printMenu{margin:28px 0 0}
+#transcript{margin:48px 0 24px;border-top:1px solid #e2e8f0;padding-top:12px;color:#64748b;font-size:.95rem}
+#transcript button{background:none;color:#64748b;padding:6px 0;margin:0;text-decoration:underline}
+#link{width:100%;box-sizing:border-box}
+#paper{display:none}
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;color:#000;max-width:none;padding:0;font-size:10.5pt;line-height:1.35}
+  body>*:not(#paper){display:none!important}
+  #paper{display:block}
+  #paper h1{font-size:15pt;margin:0 0 2mm}
+  #paper h2{font-size:11.5pt;margin:4mm 0 1mm}
+  #paper p{margin:0 0 1mm}
+  #paper .item{break-inside:avoid;margin:0 0 2.2mm}
+  #paper .opt{margin-left:5mm}
+  body.print-keys #sheet{display:none}
+  body:not(.print-keys):not(.print-both) #keys{display:none}
+  body.print-both #keys{break-before:page}
+}
 </style>
 </head>
 <body>
 <h1>A weekend away</h1>
-<p class="how">B1. Mia and Tom are planning a trip. Read the questions first. Then listen to the recording two times: when it ends, press play again. The questions follow the order of the conversation.</p>
+<p class="how" id="intro">B1. Mia and Tom are planning a trip. Read the questions first. Then listen to the recording two times: when it ends, press play again. The questions follow the order of the conversation.</p>
 <audio controls preload="metadata" src="listening/weekend-away.mp3"></audio>
 <form id="form">
 <h2>Part 1. The start of the conversation</h2>
@@ -38,71 +58,168 @@ button{font:inherit;background:#0f9d80;color:#fff;border:0;border-radius:10px;pa
 <h2>Part 3. The end</h2>
 <p class="how">Choose the correct answer, A, B or C.</p>
 <div id="mc2"></div>
-<button type="submit">Check answers</button>
+<div id="actions">
+<button type="submit" id="check">Check answers</button>
 <button type="button" id="again" hidden>Try again</button>
+<button type="button" id="send" hidden>Copy link for teacher</button>
+</div>
+<p id="sent" hidden></p>
+<input type="text" id="link" readonly hidden aria-label="Link for your teacher">
 <p id="score" aria-live="polite"></p>
 </form>
-<button type="button" id="show" hidden>Transcript</button>
-<div id="script" hidden></div>
-<p id="words" hidden><a href="vocab-trainer.html?set=weekend-trip-part-1-words">Practise the words →</a></p>
+<p id="words"><a href="vocab-trainer.html?set=weekend-trip-part-1-words" target="_blank" rel="noopener">Practise the words →</a></p>
+<div id="printMenu">
+  <button type="button" class="ghost" data-print="">Print worksheet</button>
+  <button type="button" class="ghost" data-print="print-keys">Print the keys</button>
+  <button type="button" class="ghost" data-print="print-both">Print both</button>
+</div>
+<div id="transcript">
+  <p>Listen without the text first. Open it only when you have finished.</p>
+  <button type="button" id="show">Show transcript</button>
+  <div id="script" hidden></div>
+</div>
+<div id="paper"><div id="sheet"></div><div id="keys"></div></div>
 <script>
 const MC1 = [["Why do they decide not to go to the seaside?", ["It is too far.", "The weather will be bad.", "The food is expensive."], 1], ["What is the problem with the mountains?", ["It takes too long to get there.", "They went there last month.", "It will be too cold."], 0], ["What is wrong with Tom's car?", ["It will not start.", "It sounds different from usual.", "It is already at the garage."], 1], ["How does Tom know about Redford?", ["He read about it.", "He went there two years ago.", "His sister visited it."], 2], ["What did Tom's sister like best in Redford?", ["the cooking class", "the old castle", "the boat trip"], 0]];
 const NOTES = [["Cookery lessons are before lunch every", "", ["saturday"]], ["On Friday they will set off at", "", ["7.15", "7:15", "19.15", "19:15", "seven fifteen"]], ["The hotel by the lake charges £", "for one night.", ["140", "a hundred and forty", "one hundred and forty"]], ["The cheaper place to stay is close to the", "", ["station"]], ["Sleeping at the cheaper place costs £", "each night.", ["65", "sixty-five", "sixty five"]], ["In the morning, guests get", "for free.", ["breakfast"]]];
 const MC2 = [["What does Mia say about sharing a bathroom?", ["She wants a private one.", "It is fine for a short stay.", "She thinks it will be dirty."], 1], ["What do people say about the guesthouse?", ["The owner is not helpful.", "It is very noisy.", "The rooms are not very big."], 2], ["Why does Mia not want to take the boat trip?", ["She feels ill on boats.", "It costs too much.", "She has done it before."], 0], ["How far do they decide to cycle on Sunday?", ["the whole way round the lake", "only part of the way round the lake", "only from the station to the lake"], 1], ["What is Tom going to do?", ["phone the place to stay", "book the cookery lesson", "pay for the transport"], 2]];
 const LINES = [["A", "So, are we still going away this weekend? I really need a break."], ["B", "Definitely. I was thinking about the seaside. We could walk on the beach and eat fresh fish."], ["A", "That sounds nice, but have you seen the forecast? It's going to rain all Saturday, and it'll be really windy."], ["B", "Oh no. I didn't check. Well, what about the mountains? We had a great time there two years ago."], ["A", "We did, but it's a five-hour drive. We'd spend half the weekend in the car."], ["B", "Good point. And my car's been making a strange noise since Monday. I'm taking it to the garage next week."], ["A", "Then let's go somewhere by train. Any ideas?"], ["B", "My sister went to a little town called Redford last month. It's on a lake, and it's only an hour and a half from here."], ["A", "What did she do there?"], ["B", "She visited an old castle, took a boat trip and did a cooking class. She said the class was the best part."], ["A", "I love the idea of a cooking class! What did they make?"], ["B", "Soup and an apple cake, I think. But it's only on Saturday mornings, so we'd have to leave on Friday evening."], ["A", "I work until six on Friday. Is there a late train?"], ["B", "Let me look. There's one at five forty, which is too early, and another one at seven fifteen."], ["A", "Seven fifteen is perfect. I can go straight from the office. What about somewhere to stay?"], ["B", "There's a big hotel next to the lake. It has a swimming pool."], ["A", "How much is it?"], ["B", "A hundred and forty pounds a night."], ["A", "That's far too expensive. Isn't there anything cheaper?"], ["B", "There's a guesthouse near the station for sixty-five. Breakfast is included, but we'd have to share a bathroom."], ["A", "I don't mind that for two nights. Does it look clean?"], ["B", "The reviews are very good. People say the owner is friendly, although the rooms are quite small."], ["A", "We'll only be there to sleep. Let's book it. And what shall we do on Sunday?"], ["B", "We could take the boat trip."], ["A", "You know I get sick on boats. How about hiring bikes and cycling round the lake instead?"], ["B", "All the way round? That's about thirty kilometres!"], ["A", "All right, half of it. Then we can have lunch in a village and catch the bus back."], ["B", "That I can do. So, you call the guesthouse, and I'll get the train tickets."], ["A", "Deal. I'll book the cooking class too. And Tom, please don't pack three pairs of shoes this time."], ["B", "Two. That's my final offer."]];
 const $ = id => document.getElementById(id);
-const ABC = 'ABCDEFG';
+const ABC = 'ABC';
 const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+// ?worksheet=1 is the lesson link (no checking, no transcript); &r=... is what the student sends back
+const params = new URLSearchParams(location.search);
+const lesson = params.get('worksheet') === '1';
+const result = params.get('r');
 const items = [];
 let number = 0;
-function add(box, kids, read, right, answer) {
-  const fb = el('p', { className: 'fb', hidden: true });
-  const q = el('div', { className: 'q' }, ...kids, fb);
-  $(box).append(q);
-  items.push({ q, fb, read, right, answer });
-}
-function choice(box, [text, choices, key]) {
-  const name = 'q' + (++number);
-  const labels = choices.map((c, i) => el('label', {}, el('input', { type: 'radio', name, value: i }), ' ' + ABC[i] + '. ' + c));
-  add(box, [el('p', { textContent: number + '. ' + text }), ...labels],
-    () => { const x = document.querySelector('input[name=' + name + ']:checked'); return x ? +x.value : null; },
-    v => v === key, ABC[key] + '. ' + choices[key]);
-}
-MC1.forEach(q => choice('mc1', q));
+
 // Spelling stays strict; spaces, final punctuation, £ and "pm" are ignored
 const clean = s => s.toLowerCase().replace(/[£,]/g, ' ').replace(/-/g, ' ').replace(/\s+/g, ' ').trim()
   .replace(/[\s.!?;:]+$/, '').replace(/(\d)\s*p\.?\s?m$/, '$1');
-NOTES.forEach(([before, after, keys]) => {
+
+function add(box, kids, item) {
+  item.fb = el('p', { className: 'fb', hidden: true });
+  item.q = el('div', { className: 'q' }, ...kids, item.fb);
+  $(box).append(item.q);
+  items.push(item);
+}
+function choice(box, [text, choices, key]) {
+  const name = 'q' + (++number);
+  const radios = choices.map((c, i) => el('input', { type: 'radio', name, value: i }));
+  add(box, [el('p', { textContent: number + '. ' + text }), ...choices.map((c, i) => el('label', {}, radios[i], ' ' + ABC[i] + '. ' + c))], {
+    read: () => { const i = radios.findIndex(r => r.checked); return i < 0 ? null : i; },
+    write: v => { if (radios[v]) radios[v].checked = true; },
+    right: v => v === key, answer: ABC[key] + '. ' + choices[key]
+  });
+}
+function gap([before, after, keys]) {
   const input = el('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: false });
   input.setAttribute('aria-label', 'Gap ' + (++number));
-  add('notes', [el('div', {}, number + '. ' + before + ' ', input, ' ' + after)],
-    () => clean(input.value), v => keys.includes(v), keys[0]);
-});
+  add('notes', [el('div', {}, number + '. ' + before + ' ', input, ' ' + after)], {
+    read: () => input.value.trim(),
+    write: v => { input.value = typeof v === 'string' ? v : ''; },
+    right: v => keys.includes(clean(v)), answer: keys[0].replace(/^saturday$/, 'Saturday')
+  });
+}
+MC1.forEach(q => choice('mc1', q));
+NOTES.forEach(gap);
 MC2.forEach(q => choice('mc2', q));
-$('form').onsubmit = e => {
-  e.preventDefault();
+
+// showAnswers is off for the teacher's view of a student's link, which the student can also open
+function mark(showAnswers) {
   let score = 0;
   items.forEach(it => {
     const good = it.right(it.read());
     score += good;
     it.q.className = 'q ' + (good ? 'ok' : 'no');
-    it.fb.textContent = good ? 'Correct' : 'Correct answer: ' + it.answer;
+    it.fb.textContent = good ? '✓ Correct' : showAnswers ? 'Correct answer: ' + it.answer : '✗ Not correct';
     it.fb.hidden = false;
   });
   $('score').textContent = 'Score: ' + score + ' / ' + items.length;
-  $('again').hidden = $('show').hidden = false;
-  $('words').hidden = false;
+}
+const lock = () => $('form').querySelectorAll('input:not(#link)').forEach(i => { i.disabled = true; });
+
+$('form').onsubmit = e => {
+  e.preventDefault();
+  if (lesson || result) return;
+  mark(true);
+  $('again').hidden = false;
 };
 $('again').onclick = () => {
   $('form').reset();
   items.forEach(it => { it.q.className = 'q'; it.fb.hidden = true; });
   $('score').textContent = '';
-  $('words').hidden = true;
-  $('again').hidden = $('show').hidden = $('script').hidden = true;
+  $('again').hidden = true;
   window.scrollTo(0, 0);
 };
-LINES.forEach(([who, text]) => $('script').append(el('p', {}, el('b', { textContent: (who === 'A' ? 'Mia: ' : 'Tom: ') }), text)));
-$('show').onclick = () => { $('script').hidden = !$('script').hidden; };
+
+const pack = v => btoa(unescape(encodeURIComponent(JSON.stringify(v)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const unpack = s => JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g, '+').replace(/_/g, '/')))));
+$('send').onclick = async () => {
+  const url = new URL(location.href);
+  url.search = '';
+  url.searchParams.set('worksheet', '1');
+  url.searchParams.set('r', pack(items.map(it => it.read())));
+  let copied = true;
+  try { await navigator.clipboard.writeText(url.href); } catch (e) { copied = false; }
+  lock();
+  $('send').hidden = true;
+  $('sent').hidden = $('link').hidden = false;
+  $('sent').textContent = copied
+    ? "✓ Link copied. Paste it into the Zoom chat and send. You're done!"
+    : "Copy the link below and paste it into the Zoom chat. Then you're done!";
+  $('link').value = url.href;
+  if (!copied) $('link').select();
+};
+
+// Printable sheet and keys
+const part = (title, how) => [el('h2', { textContent: title }), el('p', { textContent: how })];
+let n = 0;
+const paperChoice = ([text, choices]) => el('div', { className: 'item' }, el('p', { textContent: (++n) + '. ' + text }),
+  ...choices.map((c, i) => el('div', { className: 'opt', textContent: ABC[i] + '. ' + c })));
+const paperGap = ([before, after]) => el('div', { className: 'item', textContent: (++n) + '. ' + before + ' ______________ ' + after });
+$('sheet').append(
+  el('h1', { textContent: 'A weekend away' }),
+  el('p', { textContent: 'Name: ______________________        B1 listening' }),
+  el('p', { textContent: 'You will hear Mia and Tom planning a trip. Read the questions first. Listen two times.' }),
+  ...part('Part 1', 'Choose the correct answer, A, B or C.'), ...MC1.map(paperChoice),
+  ...part('Part 2', 'Complete the notes. Write ONE WORD OR A NUMBER in each gap.'), ...NOTES.map(paperGap),
+  ...part('Part 3', 'Choose the correct answer, A, B or C.'), ...MC2.map(paperChoice));
+$('keys').append(el('h1', { textContent: 'A weekend away: keys' }),
+  el('p', { textContent: items.map((it, i) => (i + 1) + ') ' + it.answer).join('   ') }),
+  el('h2', { textContent: 'Transcript' }));
+LINES.forEach(([who, text]) => {
+  const name = who === 'A' ? 'Mia: ' : 'Tom: ';
+  $('script').append(el('p', {}, el('b', { textContent: name }), text));
+  $('keys').append(el('p', {}, el('b', { textContent: name }), text));
+});
+document.querySelectorAll('[data-print]').forEach(b => {
+  b.onclick = () => { document.body.className = b.dataset.print; window.print(); };
+});
+$('show').onclick = () => {
+  $('script').hidden = !$('script').hidden;
+  $('show').textContent = $('script').hidden ? 'Show transcript' : 'Hide transcript';
+};
+
+if (lesson || result) {
+  $('check').hidden = true;
+  $('transcript').hidden = $('words').hidden = $('printMenu').hidden = true;
+  $('send').hidden = !!result;
+}
+if (result) {
+  $('intro').textContent = "Student's answers.";
+  document.querySelector('audio').hidden = true;
+  let answers = null;
+  try { answers = unpack(result); } catch (e) {}
+  if (Array.isArray(answers) && answers.length === items.length) {
+    items.forEach((it, i) => it.write(answers[i]));
+    mark(false);
+    lock();
+  } else {
+    $('score').textContent = 'This link is not complete. Ask the student to send it again.';
+  }
+}
 </script>
 </body>
 </html>
