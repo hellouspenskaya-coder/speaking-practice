@@ -12,7 +12,7 @@ concurrency: listening-audio
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Install ffmpeg
@@ -26,7 +26,7 @@ jobs:
           [ -d tts/out ] || exit 0
           git config user.name "listening-audio"
           git config user.email "actions@users.noreply.github.com"
-          git add tts/out
+          git add tts/out listening
           git diff --cached --quiet && exit 0
           git commit -qm "Listening audio from tts/job.json"
           git pull -q --rebase origin main

@@ -1,0 +1,138 @@
+{
+ "title": "FCE Listening Test 1 Part 4",
+ "name": "From Office to Bakery",
+ "intro": "You will hear an interview with Helen Ward, who gave up a career in accountancy to open a bakery. For questions 24–30, choose the best answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "fce-listening-test-1-part-4-words",
+ "type": "mc",
+ "audio": "part-4.mp3",
+ "questions": [
+  {
+   "n": 24,
+   "q": "What first made Helen think about leaving her job?",
+   "options": [
+    "She was being asked to work longer hours.",
+    "She realised one year had been much like another.",
+    "A colleague of hers resigned."
+   ],
+   "key": 1
+  },
+  {
+   "n": 25,
+   "q": "How did her family react?",
+   "options": [
+    "Her father was more positive than she had expected.",
+    "Her husband tried to change her mind.",
+    "Her children thought she would soon give up."
+   ],
+   "key": 0
+  },
+  {
+   "n": 26,
+   "q": "What prepared her best for running a bakery?",
+   "options": [
+    "a professional baking course",
+    "working in another person's bakery",
+    "her reading about small businesses"
+   ],
+   "key": 1
+  },
+  {
+   "n": 27,
+   "q": "What did she find hardest in the first months?",
+   "options": [
+    "getting up so early",
+    "attracting customers",
+    "judging how much to make"
+   ],
+   "key": 2
+  },
+  {
+   "n": 28,
+   "q": "How does Helen feel about her years as an accountant?",
+   "options": [
+    "She regrets not leaving sooner.",
+    "She sees that they have been useful to her.",
+    "She misses the security they gave her."
+   ],
+   "key": 1
+  },
+  {
+   "n": 29,
+   "q": "Why hasn't she opened a second shop?",
+   "options": [
+    "She doesn't want to stop doing the part she enjoys.",
+    "She can't afford to at the moment.",
+    "She hasn't found suitable staff."
+   ],
+   "key": 0
+  },
+  {
+   "n": 30,
+   "q": "What does she advise people who want to change career?",
+   "options": [
+    "save as much money as possible first",
+    "trust their feelings and act quickly",
+    "try out the idea before giving everything up"
+   ],
+   "key": 2
+  }
+ ],
+ "script": [
+  [
+   "Interviewer",
+   "Helen, you were an accountant for fifteen years. Was there a moment when you decided you'd had enough?"
+  ],
+  [
+   "Helen",
+   "People expect a dramatic story, a row with my boss or something. The hours were long, but they always had been. It was New Year's Eve, and a friend asked what I'd remember about the past twelve months. I couldn't think of anything. Not one thing that made that year different from the one before. That frightened me."
+  ],
+  [
+   "Interviewer",
+   "And what did your family say?"
+  ],
+  [
+   "Helen",
+   "My husband had heard me talk about bread for so long that he was probably relieved. The children only wanted to know if there'd be cake. The one I was dreading was my dad, who'd been so proud of my qualifications. He listened, didn't say a word for ages, and then asked when he could come and paint the shop."
+  ],
+  [
+   "Interviewer",
+   "Did you go on a course?"
+  ],
+  [
+   "Helen",
+   "I did a very good one, three weeks, and I came out able to make a beautiful loaf. One loaf. I'd read all the books on starting a business too. But then I spent six months of Saturdays in someone else's bakery, and that's where I learnt what the job is: what you do when the oven breaks, or the flour doesn't arrive. Nothing else came close."
+  ],
+  [
+   "Interviewer",
+   "What were the first months like?"
+  ],
+  [
+   "Helen",
+   "Everyone warns you about getting up at four, and honestly, you get used to it. We had a queue the first week, which was lovely. The trouble was that I never knew how long it'd last. One day we'd sold out by ten, and the next I was giving away three trays of rolls. That took me nearly a year to get right."
+  ],
+  [
+   "Interviewer",
+   "Do you ever feel you wasted those years in an office?"
+  ],
+  [
+   "Helen",
+   "I used to say that, because it sounds good. But I know what every croissant costs me, and I'm not scared of a tax form. Plenty of wonderful bakers close because of the paperwork. So no, I'm rather grateful. I wouldn't go back, mind you."
+  ],
+  [
+   "Interviewer",
+   "You must have thought about a second shop."
+  ],
+  [
+   "Helen",
+   "I've been offered a place, and I could probably borrow the money. There's a young woman here who could run it. But then I'd be driving between the two, checking spreadsheets, and I left all that so I could have my hands in the dough. Why would I build myself another office?"
+  ],
+  [
+   "Interviewer",
+   "What would you say to someone listening who's tempted to do the same?"
+  ],
+  [
+   "Helen",
+   "Don't hand in your notice on Monday. I'm all for following your heart, but find a way to try it first. Sell at a market, work weekends for somebody. You may find you love the idea more than the work, and that's worth knowing while you've still got a salary."
+  ]
+ ]
+}

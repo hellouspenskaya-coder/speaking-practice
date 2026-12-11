@@ -1,4 +1,5 @@
-// Turns tts/job.json into mp3 files in tts/out. Run by .github/workflows/tts.yml.
+// Turns tts/job.json into mp3 files in job.out. Run by .github/workflows/tts.yml.
+// Files that already exist are skipped, so a run that hits a rate limit can simply be repeated.
 const fs = require('fs');
 const { execFileSync } = require('child_process');
 const API = 'https://generativelanguage.googleapis.com/v1beta/';
@@ -6,41 +7,33 @@ const KEY = process.env.GEMINI_API_KEY;
 if (!KEY) { console.log('::warning::No GEMINI_API_KEY secret yet, nothing generated.'); process.exit(0); }
 
 const job = JSON.parse(fs.readFileSync('tts/job.json', 'utf8'));
-const out = 'tts/out';
-fs.mkdirSync(out, { recursive: true });
-const report = { samples: [] };
+fs.mkdirSync(job.out, { recursive: true });
+fs.mkdirSync('tts/out', { recursive: true });
+const reportFile = 'tts/out/report.json';
+const report = {};
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const save = () => fs.writeFileSync(reportFile, JSON.stringify(report, null, 1));
 
 async function call(path, body) {
   for (let attempt = 1; ; attempt++) {
-    const res = await fetch(API + path, {
-      method: body ? 'POST' : 'GET',
-      headers: { 'x-goog-api-key': KEY, 'Content-Type': 'application/json' },
-      body: body ? JSON.stringify(body) : undefined
-    });
+    const res = await fetch(API + path, { method: 'POST', headers: { 'x-goog-api-key': KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     if (res.ok) return res.json();
-    const text = (await res.text()).slice(0, 600);
-    if (attempt >= 4 || (res.status !== 429 && res.status < 500)) throw new Error(res.status + ' ' + text);
-    await new Promise(r => setTimeout(r, 30000 * attempt));
+    const text = (await res.text()).slice(0, 700);
+    if (attempt >= 5 || (res.status !== 429 && res.status < 500)) throw new Error(res.status + ' ' + text);
+    await sleep(45000);
   }
 }
 
-async function allVoices() {
-  const voices = [];
-  let token = '';
-  do {
-    const page = await call('voices?page_size=1000' + (token ? '&page_token=' + encodeURIComponent(token) : ''));
-    voices.push(...(page.voices || []));
-    token = page.next_page_token || page.nextPageToken || '';
-  } while (token);
-  return voices;
-}
-
-async function speak(model, voice, text) {
+async function speak(turns) {
+  const speakers = [...new Map(turns.map(t => [t.speaker, t.voice]))];
+  const multi = speakers.length > 1;
   const data = await call('interactions', {
-    model,
-    input: [{ type: 'user_input', content: [{ type: 'text', text }] }],
+    model: job.model,
+    input: [{ type: 'user_input', content: multi
+      ? turns.map(t => ({ type: 'text', text: t.text, annotations: [{ type: 'speech_metadata', speaker: t.speaker }] }))
+      : [{ type: 'text', text: turns.map(t => t.text).join('\n\n') }] }],
     response_format: { type: 'audio' },
-    generation_config: { speech_config: [{ voice }] }
+    generation_config: { speech_config: multi ? { speakers: speakers.map(([speaker, voice]) => ({ speaker, voice })) } : [{ voice: speakers[0][1] }] }
   });
   const audio = (data.steps || []).filter(s => s.type === 'model_output')
     .flatMap(s => s.content || []).filter(c => c.type === 'audio').pop();
@@ -48,30 +41,42 @@ async function speak(model, voice, text) {
   return Buffer.from(audio.data, 'base64');
 }
 
-(async () => {
-  let voices = [];
-  try {
-    voices = await allVoices();
-    const english = voices.filter(v => /^en/i.test(v.language_code || '') || /german|indian/i.test(v.accent || ''));
-    fs.writeFileSync(out + '/voices.json', JSON.stringify(english, null, 1));
-  } catch (e) { report.voicesError = e.message; }
+// Listen back: transcribe the file and compare it with the script.
+const words = s => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-zà-ÿ0-9]+/g, ' ').trim().split(' ');
+function common(a, b) {
+  let row = new Array(b.length + 1).fill(0);
+  for (const x of a) { let diag = 0; for (let j = 1; j <= b.length; j++) { const up = row[j]; row[j] = x === b[j - 1] ? diag + 1 : Math.max(up, row[j - 1]); diag = up; } }
+  return row[b.length];
+}
+async function check(file, turns) {
+  const data = await call('models/' + job.checkModel + ':generateContent', { contents: [{ parts: [
+    { text: 'Write down every word spoken in this recording, in order. Only the words, no labels or comments.' },
+    { inline_data: { mime_type: 'audio/mp3', data: fs.readFileSync(file).toString('base64') } }] }] });
+  const heard = data.candidates[0].content.parts.map(p => p.text || '').join(' ');
+  const script = words(turns.map(t => t.text).join(' '));
+  const got = words(heard);
+  const same = common(script, got);
+  return { match: +(same / script.length).toFixed(3), extra: got.length - same, heard };
+}
 
-  for (const s of job.samples) {
-    const entry = { name: s.name };
+(async () => {
+  for (const item of job.items) {
+    const mp3 = `${job.out}/${item.name}.mp3`;
+    const entry = report[item.name] = {};
     try {
-      // s.voice wins; otherwise the first library voice whose fields match every pattern in s.match
-      const found = s.voice ? { id: s.voice } : voices.find(v =>
-        Object.entries(s.match).every(([k, re]) => new RegExp(re, 'i').test(v[k] || '')));
-      if (!found) throw new Error('No library voice matches ' + JSON.stringify(s.match));
-      Object.assign(entry, { voice: found.id, accent: found.accent, language: found.language_code });
-      const wav = out + '/' + s.name + '.wav';
-      fs.writeFileSync(wav, await speak(job.model, found.id, s.text));
-      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-ac', '1', '-b:a', '64k', out + '/' + s.name + '.mp3']);
-      fs.unlinkSync(wav);
-      entry.ok = true;
+      if (job.force || !fs.existsSync(mp3)) {
+        const wav = `/tmp/${item.name}.wav`;
+        fs.writeFileSync(wav, await speak(item.turns));
+        execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-af',
+          'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.2:stop_periods=-1:stop_duration=0.8:stop_threshold=-45dB:stop_silence=0.7,loudnorm=I=-18:TP=-2:LRA=11',
+          '-ar', '24000', '-ac', '1', '-b:a', '64k', mp3]);
+        await sleep(15000);
+      }
+      entry.seconds = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp3]).toString().trim();
+      entry.wpm = Math.round(words(item.turns.map(t => t.text).join(' ')).length * 60 / entry.seconds);
+      try { Object.assign(entry, await check(mp3, item.turns)); } catch (e) { entry.checkError = e.message; }
     } catch (e) { entry.error = e.message; }
-    report.samples.push(entry);
-    console.log(JSON.stringify(entry));
+    console.log(item.name, JSON.stringify({ ...entry, heard: undefined }));
+    save();
   }
-  fs.writeFileSync(out + '/report.json', JSON.stringify(report, null, 1));
 })();

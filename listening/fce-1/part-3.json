@@ -1,0 +1,79 @@
+{
+ "title": "FCE Listening Test 1 Part 3",
+ "name": "A New City",
+ "intro": "You will hear five people talking about moving to a new city. For questions 19–23, choose from the list (A–H) what helped each speaker to feel at home. There are three extra letters which you do not need to use. Listen to each speaker twice.",
+ "words": "fce-listening-test-1-part-3-words",
+ "type": "match",
+ "options": [
+  "joining a class or a club",
+  "going somewhere where people recognised me",
+  "exploring the streets without a plan",
+  "getting involved in a local issue",
+  "asking people round to my place",
+  "taking care of an animal",
+  "no longer expecting quick results",
+  "picking up the local way of speaking"
+ ],
+ "questions": [
+  {
+   "n": 19,
+   "label": "Speaker 1",
+   "key": 5,
+   "audio": "part-3-s1.mp3",
+   "script": [
+    [
+     "Speaker 1",
+     "Everyone told me to join something, so I tried a choir and a walking group. People were pleasant, and then they all went home. Things changed by accident. A woman downstairs went into hospital and asked if I'd look after her dog. Suddenly I was out three times a day, in the rain, and people who'd never looked at me were stopping to talk. They knew his name before they knew mine. When she came home, I went and got one of my own."
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "label": "Speaker 2",
+   "key": 1,
+   "audio": "part-3-s2.mp3",
+   "script": [
+    [
+     "Speaker 2",
+     "I work from my flat, so I could go for days speaking to nobody. I'm not the sort who walks up to strangers. What I did was go to the same little café every morning. For weeks it was just coffee and thank you. Then one day the man behind the counter started making my order when he saw me crossing the road. It sounds like nothing, doesn't it? But it was the first time I felt I wasn't a visitor."
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "label": "Speaker 3",
+   "key": 3,
+   "audio": "part-3-s3.mp3",
+   "script": [
+    [
+     "Speaker 3",
+     "In the beginning I spent my weekends walking around with a map, ticking off the sights. It was interesting, but I might as well have been a tourist. Then I saw a notice saying the council wanted to build on the park at the end of my street. I didn't even use that park much. I went to the meeting out of curiosity, ended up delivering leaflets, and by the summer I had an opinion on everything and about twenty people to argue with."
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "label": "Speaker 4",
+   "key": 6,
+   "audio": "part-3-s4.mp3",
+   "script": [
+    [
+     "Speaker 4",
+     "I'd moved for work twice before, so I thought I knew what I was doing. I said yes to every invitation, I took an evening class, I even tried to copy the way people talk here, which made them laugh. After six months I was exhausted and still lonely. A colleague said it had taken her three years. Strangely, that cheered me up. I stopped checking whether I belonged yet, and somewhere in the second year I noticed that I did."
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "label": "Speaker 5",
+   "key": 4,
+   "audio": "part-3-s5.mp3",
+   "script": [
+    [
+     "Speaker 5",
+     "Where I come from, you wait to be invited, so I waited. Nothing happened. People here are friendly in the street but rather private. In the end I put a note through my neighbours' doors saying there'd be soup on the first Sunday of the month, bring a spoon. I expected nobody. Seven came the first time. Now they let themselves in, and one of them complains if it's the same soup twice."
+    ]
+   ]
+  }
+ ]
+}

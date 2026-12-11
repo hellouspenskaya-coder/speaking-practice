@@ -1,0 +1,177 @@
+{
+ "title": "FCE Listening Test 1 Part 1",
+ "name": "Everyday Moments",
+ "intro": "You will hear people talking in eight different situations. For questions 1–8, choose the best answer (A, B or C). Listen to each recording twice: when it ends, press play again.",
+ "words": "fce-listening-test-1-part-1-words",
+ "type": "mc",
+ "questions": [
+  {
+   "n": 1,
+   "q": "You hear a woman leaving a message for a friend. Why is she calling?",
+   "options": [
+    "to say she can't come tonight",
+    "to suggest going at a different time",
+    "to ask her friend for a lift"
+   ],
+   "key": 1,
+   "audio": "part-1-q1.mp3",
+   "script": [
+    [
+     "Woman",
+     "Hi Sam, it's me. Listen, about tonight. I know we said we'd meet outside the cinema at seven, and I'm still really keen to see the film, so don't panic. It's just that my car's at the garage and they won't have it ready until tomorrow. I thought about asking you to pick me up, but it's completely out of your way. So how about the later showing? The bus would get me there for half past eight. Let me know."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "You hear a man talking about a course. What does he say about it?",
+   "options": [
+    "It has greatly improved his photos.",
+    "It was too technical for him to continue.",
+    "It has had a benefit he didn't expect."
+   ],
+   "key": 2,
+   "audio": "part-1-q2.mp3",
+   "script": [
+    [
+     "Man",
+     "I signed up for the photography course because I wanted sharper holiday pictures. Simple as that. Some of the technical stuff went right over my head, I'll admit, and I'm not sure my photos are much better yet. The tutor keeps saying that'll come with practice, and fair enough. What I hadn't bargained for was how it'd change my walk to work. I notice things now: shadows, doorways, an old man feeding the birds. I get to the office in a much better mood."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "q": "You hear two colleagues talking about their new office. What do they agree about?",
+   "options": [
+    "There aren't enough places for private conversations.",
+    "The noise makes it hard to work.",
+    "The lighting is much better than before."
+   ],
+   "key": 0,
+   "audio": "part-1-q3.mp3",
+   "script": [
+    [
+     "Woman",
+     "So, a week in the new office. Are you surviving?"
+    ],
+    [
+     "Man",
+     "Just about. I thought the noise would drive me mad, but I actually like hearing what the others are working on."
+    ],
+    [
+     "Woman",
+     "Really? I've had my headphones on all day, every day."
+    ],
+    [
+     "Man",
+     "Well, the light's better, you can't argue with that."
+    ],
+    [
+     "Woman",
+     "I can, if you sit where I do. What gets me is trying to find somewhere to make a personal call."
+    ],
+    [
+     "Man",
+     "Oh, don't. I rang a client from the stairs yesterday. Two meeting rooms for forty people was never going to work."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "q": "You hear a woman talking about running. Why does she run now?",
+   "options": [
+    "to prepare for a race",
+    "to follow medical advice",
+    "to have some time to herself"
+   ],
+   "key": 2,
+   "audio": "part-1-q4.mp3",
+   "script": [
+    [
+     "Woman",
+     "People assume I'm training for something. There's always someone at work asking when my next marathon is, as if there'd been a first one. I did start for health reasons, after my doctor had a word with me, but that's not what gets me out of bed now. I'm certainly not fast, and I don't time myself. It's that for forty minutes nobody can ask me for anything. No phone, no children, no emails. I come back and I can face all of it."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "q": "You hear a guide speaking in a museum. What is she doing?",
+   "options": [
+    "warning visitors not to touch something",
+    "encouraging them to look at something they might miss",
+    "explaining why an object is so valuable"
+   ],
+   "key": 1,
+   "audio": "part-1-q5.mp3",
+   "script": [
+    [
+     "Woman",
+     "Before we go into the next room, a quick word. You'll see the famous blue vase in the middle, and I know most of you have come for that. It's lovely, and you'll have plenty of time with it. But on your way, please don't walk straight past the small case by the door. It holds a child's shoe, about eight hundred years old. It isn't worth much and it isn't pretty. It does, however, tell you more about the people who lived here than anything else in the building."
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "q": "You hear a man talking about working from home. What does he miss?",
+   "options": [
+    "informal contact with colleagues",
+    "regular meetings",
+    "the journey to work"
+   ],
+   "key": 0,
+   "audio": "part-1-q6.mp3",
+   "script": [
+    [
+     "Man",
+     "When the company said we could stay at home, I was delighted. No more crowded trains, no more sandwiches at my desk. And it's true that I get more done, because nobody interrupts me. The strange thing is that I miss precisely that. I don't mean the meetings, certainly not. I mean the two minutes by the coffee machine when somebody tells you about their weekend. I didn't think it mattered. Now I go in on Thursdays, and not because anyone asks me to."
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "q": "You hear two friends talking about a restaurant. What is the woman's main complaint?",
+   "options": [
+    "The food was ordinary.",
+    "The prices were high.",
+    "The service was slow."
+   ],
+   "key": 2,
+   "audio": "part-1-q7.mp3",
+   "script": [
+    [
+     "Man",
+     "You tried that new place on the corner, didn't you? Is it as good as they say?"
+    ],
+    [
+     "Woman",
+     "Well, the food was fine. Nicely done, nothing I couldn't make at home."
+    ],
+    [
+     "Man",
+     "Ouch. And expensive, I suppose?"
+    ],
+    [
+     "Woman",
+     "Surprisingly reasonable, actually, so I can't complain there. It's the waiting. We were there nearly two hours, and for most of it we were looking at an empty table. I wouldn't rush back until they've sorted that out."
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "q": "You hear a woman talking about learning the piano. What advice does she give?",
+   "options": [
+    "practise at a fixed time every day",
+    "make it easy to start playing",
+    "buy a good instrument"
+   ],
+   "key": 1,
+   "audio": "part-1-q8.mp3",
+   "script": [
+    [
+     "Woman",
+     "If you're thinking of taking up an instrument at fifty, as I did, you'll hear a lot about practising for an hour a day. Forget that. You'll manage it for a week and then feel guilty. Nor would I run out and buy an expensive piano; mine's second-hand and does the job. What's made the difference is leaving the lid open and the music out. I walk past, I sit down for five minutes, and quite often five turns into thirty."
+    ]
+   ]
+  }
+ ]
+}
