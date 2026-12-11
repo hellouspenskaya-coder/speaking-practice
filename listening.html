@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Listening test</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;max-width:640px;margin:0 auto;padding:16px;color:#1e293b;background:#f8fafc;line-height:1.45}
+audio{width:100%}
+#main{position:sticky;top:0;z-index:2}
+.q audio{margin:0 0 8px}
+.q select{font:inherit;padding:8px;border:1px solid #cbd5e1;border-radius:8px;width:100%}
+#opts div{padding:3px 0}
+.soon{color:#b45309;font-weight:400}
+h2{font-size:1.1rem;margin:28px 0 4px}
+.how{color:#64748b;margin:0 0 12px}
+.q{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin:0 0 10px}
+.q p{margin:0 0 8px;font-weight:600}
+label{display:block;padding:6px 0}
+input[type=text]{font:inherit;padding:8px;border:1px solid #cbd5e1;border-radius:8px;max-width:100%}
+input[type=text]{width:9em}
+button{font:inherit;background:#0f9d80;color:#fff;border:0;border-radius:10px;padding:12px 18px;margin:8px 8px 0 0;cursor:pointer}
+.ok{border-color:#16a34a;background:#f0fdf4}
+.no{border-color:#dc2626;background:#fef2f2}
+.fb{margin:8px 0 0;font-size:.95rem}
+#score{font-weight:700;font-size:1.2rem}
+[hidden]{display:none!important}
+#words a{display:inline-block;background:#0f9d80;color:#fff;border-radius:10px;padding:12px 18px;margin-top:8px;text-decoration:none}
+.ghost{background:#fff;color:#0f9d80;border:1px solid #0f9d80}
+#printMenu{margin:28px 0 0}
+#transcript{margin:48px 0 24px;border-top:1px solid #e2e8f0;padding-top:12px;color:#64748b;font-size:.95rem}
+#transcript button{background:none;color:#64748b;padding:6px 0;margin:0;text-decoration:underline}
+#link{width:100%;box-sizing:border-box}
+#paper{display:none}
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;color:#000;max-width:none;padding:0;font-size:10.5pt;line-height:1.35}
+  body>*:not(#paper){display:none!important}
+  #paper{display:block}
+  #paper h1{font-size:15pt;margin:0 0 2mm}
+  #paper h2{font-size:11.5pt;margin:4mm 0 1mm}
+  #paper p{margin:0 0 1mm}
+  #paper .item{break-inside:avoid;margin:0 0 2.2mm}
+  #paper .opt{margin-left:5mm}
+  body.print-keys #sheet{display:none}
+  body:not(.print-keys):not(.print-both) #keys{display:none}
+  body.print-both #keys{break-before:page}
+}
+</style>
+</head>
+<body>
+<h1 id="title">Listening test</h1>
+<p class="how" id="intro"></p>
+<audio id="main" controls preload="metadata" hidden></audio>
+<form id="form">
+<div id="opts"></div>
+<div id="items"></div>
+<div id="actions">
+<button type="submit" id="check">Check answers</button>
+<button type="button" id="again" hidden>Try again</button>
+<button type="button" id="send" hidden>Copy link for teacher</button>
+</div>
+<p id="sent" hidden></p>
+<input type="text" id="link" readonly hidden aria-label="Link for your teacher">
+<p id="score" aria-live="polite"></p>
+</form>
+<p id="words"><a target="_blank" rel="noopener">Practise the words →</a></p>
+<div id="printMenu">
+  <button type="button" class="ghost" data-print="">Print worksheet</button>
+  <button type="button" class="ghost" data-print="print-keys">Print the keys</button>
+  <button type="button" class="ghost" data-print="print-both">Print both</button>
+  <button type="button" class="ghost" id="openLesson">&#9998; Listening test</button>
+</div>
+<div id="transcript">
+  <p>Listen without the text first. Open it only when you have finished.</p>
+  <button type="button" id="show">Show transcript</button>
+  <div id="script" hidden></div>
+</div>
+<div id="paper"><div id="sheet"></div><div id="keys"></div></div>
+<script>
+const $ = id => document.getElementById(id);
+const ABC = 'ABCDEFGH';
+const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+// listening.html?test=fce-1&part=2 ; &worksheet=1 is the lesson version, &r=... is what the student sends back
+const params = new URLSearchParams(location.search);
+const test = (params.get('test') || '').replace(/[^a-z0-9-]/gi, '');
+const part = (params.get('part') || '').replace(/\D/g, '');
+const lesson = params.get('worksheet') === '1';
+const result = params.get('r');
+const dir = 'listening/' + test + '/';
+const items = [];
+
+// Spelling stays strict; spaces and final punctuation are ignored
+const clean = s => s.toLowerCase().replace(/-/g, ' ').replace(/\s+/g, ' ').trim().replace(/[\s.!?;:,]+$/, '');
+const player = file => el('audio', { controls: true, preload: 'none', src: dir + file });
+
+function add(kids, item) {
+  item.fb = el('p', { className: 'fb', hidden: true });
+  item.q = el('div', { className: 'q' }, ...kids, item.fb);
+  $('items').append(item.q);
+  items.push(item);
+}
+
+const build = {
+  mc(q) {
+    const radios = q.options.map((c, i) => el('input', { type: 'radio', name: 'q' + q.n, value: i }));
+    add([...(q.audio ? [player(q.audio)] : []), el('p', { textContent: q.n + '. ' + q.q }),
+      ...q.options.map((c, i) => el('label', {}, radios[i], ' ' + ABC[i] + '. ' + c))], {
+      read: () => { const i = radios.findIndex(r => r.checked); return i < 0 ? null : i; },
+      write: v => { if (radios[v]) radios[v].checked = true; },
+      right: v => v === q.key, answer: ABC[q.key] + '. ' + q.options[q.key], n: q.n
+    });
+  },
+  gaps(q) {
+    const input = el('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: false });
+    input.setAttribute('aria-label', 'Gap ' + q.n);
+    add([el('div', {}, q.n + '. ' + q.before + ' ', input, ' ' + q.after + '.')], {
+      read: () => input.value.trim(),
+      write: v => { input.value = typeof v === 'string' ? v : ''; },
+      right: v => q.keys.includes(clean(v)), answer: q.keys[0], n: q.n
+    });
+  },
+  match(q, data) {
+    const select = el('select', {}, el('option', { value: '', textContent: 'Choose a letter' }),
+      ...data.options.map((o, i) => el('option', { value: i, textContent: ABC[i] + '. ' + o })));
+    select.setAttribute('aria-label', q.label);
+    add([el('p', { textContent: q.n + '. ' + q.label }), player(q.audio), select], {
+      read: () => select.value === '' ? null : +select.value,
+      write: v => { select.value = data.options[v] === undefined ? '' : v; },
+      right: v => v === q.key, answer: ABC[q.key] + '. ' + data.options[q.key], n: q.n
+    });
+  }
+};
+
+// showAnswers is off for the teacher's view of a student's link, which the student can also open
+function mark(showAnswers) {
+  let score = 0;
+  items.forEach(it => {
+    const good = it.right(it.read());
+    score += good;
+    it.q.className = 'q ' + (good ? 'ok' : 'no');
+    it.fb.textContent = good ? '✓ Correct' : showAnswers ? 'Correct answer: ' + it.answer : '✗ Not correct';
+    it.fb.hidden = false;
+  });
+  $('score').textContent = 'Score: ' + score + ' / ' + items.length;
+}
+const lock = () => $('form').querySelectorAll('input:not(#link), select').forEach(i => { i.disabled = true; });
+
+$('form').onsubmit = e => {
+  e.preventDefault();
+  if (lesson || result) return;
+  mark(true);
+  $('again').hidden = false;
+};
+$('again').onclick = () => {
+  $('form').reset();
+  items.forEach(it => { it.q.className = 'q'; it.fb.hidden = true; });
+  $('score').textContent = '';
+  $('again').hidden = true;
+  window.scrollTo(0, 0);
+};
+
+const pack = v => btoa(unescape(encodeURIComponent(JSON.stringify(v)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const unpack = s => JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g, '+').replace(/_/g, '/')))));
+const lessonUrl = () => { const u = new URL(location.pathname, location.href); u.searchParams.set('test', test); u.searchParams.set('part', part); u.searchParams.set('worksheet', '1'); return u; };
+$('openLesson').onclick = () => { location.href = lessonUrl().href; };
+$('send').onclick = async () => {
+  const url = lessonUrl();
+  url.searchParams.set('r', pack(items.map(it => it.read())));
+  let copied = true;
+  try { await navigator.clipboard.writeText(url.href); } catch (e) { copied = false; }
+  lock();
+  $('send').hidden = true;
+  $('sent').hidden = $('link').hidden = false;
+  $('sent').textContent = copied
+    ? "✓ Link copied. Paste it into the Zoom chat and send. You're done!"
+    : "Copy the link below and paste it into the Zoom chat. Then you're done!";
+  $('link').value = url.href;
+  if (!copied) $('link').select();
+};
+
+// The transcript lines of the whole part, on screen and on the keys sheet
+function lines(data) {
+  const blocks = data.script ? [{ script: data.script }] : data.questions.map(q => ({ head: q.n + '.', script: q.script }));
+  return () => blocks.flatMap(b => [
+    ...(b.head ? [el('p', {}, el('b', { textContent: b.head }))] : []),
+    ...b.script.map(([who, text]) => el('p', {}, ...(b.script.length > 1 || who === 'Nadia' ? [el('b', { textContent: who + ': ' })] : []), text))]);
+}
+
+function paper(data) {
+  const how = data.intro.split(/ Read the | Listen to /)[0];
+  const q = x => data.type === 'mc'
+    ? el('div', { className: 'item' }, el('p', { textContent: x.n + '. ' + x.q }), ...x.options.map((c, i) => el('div', { className: 'opt', textContent: ABC[i] + '. ' + c })))
+    : el('div', { className: 'item', textContent: data.type === 'gaps' ? x.n + '. ' + x.before + ' ______________ ' + x.after + '.' : x.n + '. ' + x.label + '   ______' });
+  $('sheet').append(el('h1', { textContent: data.title }), el('p', { textContent: 'Name: ______________________        B2 listening' }),
+    el('p', { textContent: how + ' Listen twice.' }),
+    ...(data.type === 'match' ? data.options.map((o, i) => el('div', { className: 'opt', textContent: ABC[i] + '. ' + o })) : []),
+    ...data.questions.map(q));
+  $('keys').append(el('h1', { textContent: data.title + ': keys' }),
+    el('p', { textContent: items.map(it => it.n + ') ' + it.answer).join('   ') }),
+    el('h2', { textContent: 'Transcript' }), ...lines(data)());
+}
+
+async function start() {
+  const res = await fetch(dir + 'part-' + part + '.json');
+  if (!res.ok) throw new Error('not found');
+  const data = await res.json();
+  document.title = data.title + ': ' + data.name;
+  $('title').textContent = data.title;
+  $('intro').textContent = data.intro;
+  if (data.audio) { $('main').src = dir + data.audio; $('main').hidden = false; }
+  if (data.type === 'match') $('opts').append(...data.options.map((o, i) => el('div', { textContent: ABC[i] + '. ' + o })));
+  data.questions.forEach(q => build[data.type](q, data));
+  // one recording at a time
+  document.querySelectorAll('audio').forEach(a => a.addEventListener('play', () =>
+    document.querySelectorAll('audio').forEach(b => { if (b !== a) b.pause(); })));
+  $('script').append(...lines(data)());
+  $('words').querySelector('a').href = 'vocab-trainer.html?set=' + data.words;
+  paper(data);
+  document.querySelectorAll('[data-print]').forEach(b => { b.onclick = () => { document.body.className = b.dataset.print; window.print(); }; });
+  $('show').onclick = () => {
+    $('script').hidden = !$('script').hidden;
+    $('show').textContent = $('script').hidden ? 'Show transcript' : 'Hide transcript';
+  };
+  if (lesson || result) {
+    $('check').hidden = true;
+    $('transcript').hidden = $('words').hidden = $('printMenu').hidden = true;
+    $('send').hidden = !!result;
+  }
+  if (result) {
+    $('intro').textContent = "Student's answers.";
+    document.querySelectorAll('audio').forEach(a => { a.hidden = true; });
+    let answers = null;
+    try { answers = unpack(result); } catch (e) {}
+    if (Array.isArray(answers) && answers.length === items.length) {
+      items.forEach((it, i) => it.write(answers[i]));
+      mark(false);
+      lock();
+    } else {
+      $('score').textContent = 'This link is not complete. Ask the student to send it again.';
+    }
+  }
+}
+start().catch(() => {
+  $('intro').textContent = 'This test could not be loaded. Check the link.';
+  ['form', 'words', 'printMenu', 'transcript'].forEach(id => { $(id).hidden = true; });
+});
+</script>
+</body>
+</html>

@@ -283,23 +283,27 @@
    "turns": [
     {
      "speaker": "Man",
-     "voice": "en-za-advisor-2",
-     "text": "You tried that new place on the corner, didn't you? Is it as good as they say?"
+     "voice": "Charon",
+     "text": "You tried that new place on the corner, didn't you? Is it as good as they say?",
+     "prompt": "Read this conversation naturally, at a calm pace. The man has a South African accent and the woman has a New Zealand accent."
     },
     {
      "speaker": "Woman",
-     "voice": "en-nz-assistant-4",
-     "text": "Well, the food was fine. Nicely done, nothing I couldn't make at home."
+     "voice": "Aoede",
+     "text": "Well, the food was fine. Nicely done, nothing I couldn't make at home.",
+     "prompt": "Read this conversation naturally, at a calm pace. The man has a South African accent and the woman has a New Zealand accent."
     },
     {
      "speaker": "Man",
-     "voice": "en-za-advisor-2",
-     "text": "Ouch. And expensive, I suppose?"
+     "voice": "Charon",
+     "text": "Ouch. And expensive, I suppose?",
+     "prompt": "Read this conversation naturally, at a calm pace. The man has a South African accent and the woman has a New Zealand accent."
     },
     {
      "speaker": "Woman",
-     "voice": "en-nz-assistant-4",
-     "text": "Surprisingly reasonable, actually, so I can't complain there. It's the waiting. We were there nearly two hours, and for most of it we were looking at an empty table. I wouldn't rush back until they've sorted that out."
+     "voice": "Aoede",
+     "text": "Surprisingly reasonable, actually, so I can't complain there. It's the waiting. We were there nearly two hours, and for most of it we were looking at an empty table. I wouldn't rush back until they've sorted that out.",
+     "prompt": "Read this conversation naturally, at a calm pace. The man has a South African accent and the woman has a New Zealand accent."
     }
    ],
    "model": "gemini-3.1-flash-tts-preview"
@@ -309,8 +313,9 @@
    "turns": [
     {
      "speaker": "Woman",
-     "voice": "en-ke-podcaster-1",
-     "text": "If you're thinking of taking up an instrument at fifty, as I did, you'll hear a lot about practising for an hour a day. Forget that. You'll manage it for a week and then feel guilty. Nor would I run out and buy an expensive piano; mine's second-hand and does the job. What's made the difference is leaving the lid open and the music out. I walk past, I sit down for five minutes, and quite often five turns into thirty."
+     "voice": "Kore",
+     "text": "If you're thinking of taking up an instrument at fifty, as I did, you'll hear a lot about practising for an hour a day. Forget that. You'll manage it for a week and then feel guilty. Nor would I run out and buy an expensive piano; mine's second-hand and does the job. What's made the difference is leaving the lid open and the music out. I walk past, I sit down for five minutes, and quite often five turns into thirty.",
+     "prompt": "Read this naturally and at a calm pace, in English with a Kenyan accent."
     }
    ],
    "model": "gemini-3.1-flash-tts-preview"

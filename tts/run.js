@@ -27,6 +27,16 @@ async function call(path, body, tries = 3) {
 }
 
 async function speak(turns, model) {
+  const legacy = turns.some(t => t.prompt);
+  if (legacy) { // 3.1 preview: prebuilt voices, accent asked for in the prompt
+    const names = [...new Map(turns.map(t => [t.speaker, t.voice]))];
+    return audioOf(await call('interactions', {
+      model,
+      input: turns[0].prompt + '\n\n' + turns.map(t => names.length > 1 ? `${t.speaker}: ${t.text}` : t.text).join('\n'),
+      response_format: { type: 'audio' },
+      generation_config: { speech_config: names.length > 1 ? names.map(([speaker, voice]) => ({ speaker, voice })) : [{ voice: names[0][1] }] }
+    }));
+  }
   const speakers = [...new Map(turns.map(t => [t.speaker, t.voice]))];
   const multi = speakers.length > 1;
   const data = await call('interactions', {
@@ -37,6 +47,9 @@ async function speak(turns, model) {
     response_format: { type: 'audio' },
     generation_config: { speech_config: multi ? { speakers: speakers.map(([speaker, voice]) => ({ speaker, voice })) } : [{ voice: speakers[0][1] }] }
   });
+  return audioOf(data);
+}
+function audioOf(data) {
   const audio = (data.steps || []).filter(s => s.type === 'model_output')
     .flatMap(s => s.content || []).filter(c => c.type === 'audio').pop();
   if (!audio) throw new Error('No audio in the answer');
