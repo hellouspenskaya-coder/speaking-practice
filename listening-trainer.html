@@ -24,7 +24,6 @@ button{font:inherit;background:#0f9d80;color:#fff;border:0;border-radius:10px;pa
 #words a{display:inline-block;background:#0f9d80;color:#fff;border-radius:10px;padding:12px 18px;margin-top:8px;text-decoration:none}
 .ghost{background:#fff;color:#0f9d80;border:1px solid #0f9d80}
 #printMenu{margin:28px 0 0}
-#lessonBar button{padding:8px 12px;font-size:.9rem;margin-bottom:12px}
 #transcript{margin:48px 0 24px;border-top:1px solid #e2e8f0;padding-top:12px;color:#64748b;font-size:.95rem}
 #transcript button{background:none;color:#64748b;padding:6px 0;margin:0;text-decoration:underline}
 #link{width:100%;box-sizing:border-box}
@@ -47,10 +46,6 @@ button{font:inherit;background:#0f9d80;color:#fff;border:0;border-radius:10px;pa
 </head>
 <body>
 <h1>A weekend away</h1>
-<div id="lessonBar">
-  <button type="button" class="ghost" id="openLesson">&#9998; Lesson test</button>
-  <button type="button" class="ghost" id="copyLesson">Copy test link</button>
-</div>
 <p class="how" id="intro">B1. Mia and Tom are planning a trip. Read the questions first. Then listen to the recording two times: when it ends, press play again. The questions follow the order of the conversation.</p>
 <audio controls preload="metadata" src="listening/weekend-away.mp3"></audio>
 <form id="form">
@@ -77,6 +72,7 @@ button{font:inherit;background:#0f9d80;color:#fff;border:0;border-radius:10px;pa
   <button type="button" class="ghost" data-print="">Print worksheet</button>
   <button type="button" class="ghost" data-print="print-keys">Print the keys</button>
   <button type="button" class="ghost" data-print="print-both">Print both</button>
+  <button type="button" class="ghost" id="openLesson">&#9998; Listening test</button>
 </div>
 <div id="transcript">
   <p>Listen without the text first. Open it only when you have finished.</p>
@@ -207,18 +203,9 @@ $('show').onclick = () => {
   $('show').textContent = $('script').hidden ? 'Show transcript' : 'Hide transcript';
 };
 
-const lessonUrl = new URL(location.pathname + '?worksheet=1', location.href).href;
-$('openLesson').onclick = () => { location.href = lessonUrl; };
-$('copyLesson').onclick = async () => {
-  try {
-    await navigator.clipboard.writeText(lessonUrl);
-    $('copyLesson').textContent = '✓ Link copied';
-    setTimeout(() => { $('copyLesson').textContent = 'Copy test link'; }, 2500);
-  } catch (e) { prompt('Copy this link:', lessonUrl); }
-};
+$('openLesson').onclick = () => { location.href = location.pathname + '?worksheet=1'; };
 
 if (lesson || result) {
-  $('lessonBar').hidden = true;
   $('check').hidden = true;
   $('transcript').hidden = $('words').hidden = $('printMenu').hidden = true;
   $('send').hidden = !!result;
