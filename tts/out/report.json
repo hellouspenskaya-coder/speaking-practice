@@ -1,22 +1,11 @@
 {
  "samples": [
   {
-   "name": "british",
-   "voice": "en-gb-advisor-1",
-   "accent": "Winchester English",
-   "language": "en-GB",
-   "ok": true
-  },
-  {
-   "name": "indian",
-   "voice": "en-in-advisor-1",
-   "accent": "Indian English",
-   "language": "en-IN",
-   "ok": true
-  },
-  {
    "name": "german",
-   "error": "No library voice matches {\"language_code\":\"^en\",\"accent\":\"german\"}"
+   "voice": "de-de-advisor-1",
+   "accent": "German",
+   "language": "de-DE",
+   "ok": true
   }
  ]
 }
