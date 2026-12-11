@@ -1,5 +1,6 @@
 {
   "model": "gemini-3.8-flash-tts",
+  "run": 2,
   "samples": [
     { "name": "british", "match": { "language_code": "^en-GB" },
       "text": "I've been working from home for about two years now. To be honest, I thought I'd love it, but I do miss having people around." },
