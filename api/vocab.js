@@ -421,7 +421,7 @@ async function generateAudio(req, res) {
       model: 'canopylabs/orpheus-v1-english',
       voice: chosenVoice,
       input: text,
-      response_format: 'mp3'
+      response_format: 'wav' // Orpheus returns WAV only
     })
   });
 
@@ -433,7 +433,7 @@ async function generateAudio(req, res) {
 
   const arrayBuffer = await response.arrayBuffer();
   const base64 = Buffer.from(arrayBuffer).toString('base64');
-  res.status(200).json({ audio: `data:audio/mpeg;base64,${base64}` });
+  res.status(200).json({ audio: `data:audio/wav;base64,${base64}` });
 }
 
 async function searchImages(req, res) {

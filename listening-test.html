@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Listening test</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;max-width:640px;margin:0 auto;padding:20px;color:#1e293b;background:#f8fafc}
+button,a.btn{font:inherit;background:#0f9d80;color:#fff;border:0;border-radius:10px;padding:12px 18px;margin:0 8px 8px 0;cursor:pointer;text-decoration:none;display:inline-block}
+button:disabled{opacity:.5}
+audio{width:100%;margin:12px 0}
+#status{min-height:1.4em;color:#64748b;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<h1>A weekend away</h1>
+<p>B1 listening, test version.</p>
+<button id="make">Make the audio</button>
+<p id="status" aria-live="polite"></p>
+<div id="player" hidden>
+  <audio id="audio" controls></audio>
+  <button id="slow">Speed: 1x</button>
+  <a class="btn" id="save" download="weekend-away.wav">Download</a>
+</div>
+<button id="show">Transcript</button>
+<div id="script" hidden></div>
+<script>
+const LINES = [
+ [
+  "A",
+  "So, are we still going away this weekend? I really need a break."
+ ],
+ [
+  "B",
+  "Definitely. I was thinking about the seaside. We could walk on the beach and eat fresh fish."
+ ],
+ [
+  "A",
+  "That sounds nice, but have you seen the forecast? It's going to rain all Saturday, and it'll be really windy."
+ ],
+ [
+  "B",
+  "Oh no. I didn't check. Well, what about the mountains? We had a great time there two years ago."
+ ],
+ [
+  "A",
+  "We did, but it's a five-hour drive. We'd spend half the weekend in the car."
+ ],
+ [
+  "B",
+  "Good point. And my car's been making a strange noise since Monday. I'm taking it to the garage next week."
+ ],
+ [
+  "A",
+  "Then let's go somewhere by train. Any ideas?"
+ ],
+ [
+  "B",
+  "My sister went to a little town called Redford last month. It's on a lake, and it's only an hour and a half from here."
+ ],
+ [
+  "A",
+  "What did she do there?"
+ ],
+ [
+  "B",
+  "She visited an old castle, took a boat trip and did a cooking class. She said the class was the best part."
+ ],
+ [
+  "A",
+  "I love the idea of a cooking class! What did they make?"
+ ],
+ [
+  "B",
+  "Soup and an apple cake, I think. But it's only on Saturday mornings, so we'd have to leave on Friday evening."
+ ],
+ [
+  "A",
+  "I work until six on Friday. Is there a late train?"
+ ],
+ [
+  "B",
+  "Let me look. There's one at five forty, which is too early, and another one at seven fifteen."
+ ],
+ [
+  "A",
+  "Seven fifteen is perfect. I can go straight from the office. What about somewhere to stay?"
+ ],
+ [
+  "B",
+  "There's a big hotel next to the lake. It has a swimming pool."
+ ],
+ [
+  "A",
+  "How much is it?"
+ ],
+ [
+  "B",
+  "A hundred and forty pounds a night."
+ ],
+ [
+  "A",
+  "That's far too expensive. Isn't there anything cheaper?"
+ ],
+ [
+  "B",
+  "There's a guesthouse near the station for sixty-five. Breakfast is included, but we'd have to share a bathroom."
+ ],
+ [
+  "A",
+  "I don't mind that for two nights. Does it look clean?"
+ ],
+ [
+  "B",
+  "The reviews are very good. People say the owner is friendly, although the rooms are quite small."
+ ],
+ [
+  "A",
+  "We'll only be there to sleep. Let's book it. And what shall we do on Sunday?"
+ ],
+ [
+  "B",
+  "We could take the boat trip."
+ ],
+ [
+  "A",
+  "You know I get sick on boats. How about hiring bikes and cycling round the lake instead?"
+ ],
+ [
+  "B",
+  "All the way round? That's about thirty kilometres!"
+ ],
+ [
+  "A",
+  "All right, half of it. Then we can have lunch in a village and catch the bus back."
+ ],
+ [
+  "B",
+  "That I can do. So, you call the guesthouse, and I'll get the train tickets."
+ ],
+ [
+  "A",
+  "Deal. I'll book the cooking class too. And Tom, please don't pack three pairs of shoes this time."
+ ],
+ [
+  "B",
+  "Two. That's my final offer."
+ ]
+];
+const VOICE = { A: 'hannah', B: 'austin' };
+const NAME = { A: 'Mia', B: 'Tom' };
+const $ = id => document.getElementById(id);
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+LINES.forEach(([who, text]) => {
+  const p = document.createElement('p');
+  const b = document.createElement('b');
+  b.textContent = NAME[who] + ': ';
+  p.append(b, text);
+  $('script').append(p);
+});
+$('show').onclick = () => { $('script').hidden = !$('script').hidden; };
+
+// Finished lines are kept in this browser, so a stop at the Groq limit loses nothing.
+const key = (who, text) => '/listening-clip/' + VOICE[who] + '/' + encodeURIComponent(text);
+async function store() { try { return await caches.open('listening-clips'); } catch (e) { return null; } }
+
+async function clip(who, text) {
+  const cache = await store();
+  const hit = cache && await cache.match(key(who, text));
+  if (hit) return hit.arrayBuffer();
+  for (let attempt = 0; attempt < 6; attempt++) {
+    const res = await fetch('/api/vocab', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'audio', text, voice: VOICE[who] })
+    });
+    const data = await res.json().catch(() => ({}));
+    if (res.ok) {
+      const buf = await (await fetch(data.audio)).arrayBuffer();
+      if (cache) await cache.put(key(who, text), new Response(buf.slice(0)));
+      return buf;
+    }
+    const msg = data.error || ('Error ' + res.status);
+    // Groq says "try again in 12.5s"; a wait with hours or minutes means the daily limit
+    const m = msg.match(/try again in ([0-9.]+)s/i);
+    if (!/429/.test(msg) || !m) throw new Error(msg);
+    $('status').textContent = 'Groq limit, waiting ' + Math.ceil(+m[1]) + ' s...';
+    await wait((+m[1] + 1) * 1000);
+  }
+  throw new Error('Groq is still busy. Press the button again later.');
+}
+
+// Reads the format and the sound samples out of a WAV file
+function parseWav(buf) {
+  const v = new DataView(buf);
+  let pos = 12, fmt = null;
+  while (pos + 8 <= buf.byteLength) {
+    const id = String.fromCharCode(...new Uint8Array(buf, pos, 4));
+    const size = v.getUint32(pos + 4, true);
+    if (id === 'fmt ') fmt = new Uint8Array(buf, pos + 8, 16);
+    if (id === 'data' && fmt) {
+      return { fmt, data: new Uint8Array(buf, pos + 8, Math.min(size, buf.byteLength - pos - 8)) };
+    }
+    pos += 8 + size + (size % 2);
+  }
+  throw new Error('Unexpected audio format');
+}
+
+// Joins the lines into one WAV with a short pause between speakers
+function join(clips) {
+  const fmt = clips[0].fmt;
+  const f = new DataView(fmt.buffer, fmt.byteOffset, 16);
+  const rate = f.getUint32(4, true), block = f.getUint16(12, true);
+  const pause = new Uint8Array(Math.round(rate * 0.4) * block);
+  const parts = [];
+  clips.forEach(c => parts.push(c.data, pause));
+  const length = parts.reduce((n, p) => n + p.length, 0);
+  const head = new Uint8Array(44);
+  const h = new DataView(head.buffer);
+  const tag = (at, s) => [...s].forEach((ch, i) => head[at + i] = ch.charCodeAt(0));
+  tag(0, 'RIFF'); h.setUint32(4, 36 + length, true); tag(8, 'WAVE');
+  tag(12, 'fmt '); h.setUint32(16, 16, true); head.set(fmt, 20);
+  tag(36, 'data'); h.setUint32(40, length, true);
+  return new Blob([head, ...parts], { type: 'audio/wav' });
+}
+
+$('make').onclick = async () => {
+  $('make').disabled = true;
+  const clips = [];
+  try {
+    for (let i = 0; i < LINES.length; i++) {
+      $('status').textContent = 'Line ' + (i + 1) + ' of ' + LINES.length;
+      clips.push(parseWav(await clip(...LINES[i])));
+    }
+    $('status').textContent = 'Ready.';
+  } catch (e) {
+    $('status').textContent = 'Stopped after ' + clips.length + ' lines: ' + e.message;
+    $('make').disabled = false;
+  }
+  if (clips.length) {
+    const url = URL.createObjectURL(join(clips));
+    $('audio').src = url;
+    $('save').href = url;
+    $('player').hidden = false;
+  }
+};
+
+$('slow').onclick = () => {
+  const a = $('audio');
+  a.playbackRate = a.defaultPlaybackRate = a.playbackRate === 1 ? 0.8 : 1;
+  $('slow').textContent = 'Speed: ' + a.playbackRate + 'x';
+};
+</script>
+</body>
+</html>
