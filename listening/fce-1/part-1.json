@@ -7,11 +7,11 @@
  "questions": [
   {
    "n": 1,
-   "q": "You hear a woman leaving a message for a friend. Why is she calling?",
+   "q": "You hear a woman leaving a message for a friend. Why can't she get there at seven?",
    "options": [
-    "to say she can't come tonight",
-    "to suggest going at a different time",
-    "to ask her friend for a lift"
+    "She has to work late.",
+    "Her car is being repaired.",
+    "The bus is running late."
    ],
    "key": 1,
    "audio": "part-1-q1.mp3",
@@ -78,13 +78,13 @@
   },
   {
    "n": 4,
-   "q": "You hear a woman talking about running. Why does she run now?",
+   "q": "You hear a woman talking about running. What do people at work think about her running?",
    "options": [
-    "to prepare for a race",
-    "to follow medical advice",
-    "to have some time to herself"
+    "She is training for a race.",
+    "Her doctor is making her do it.",
+    "She is trying to get faster."
    ],
-   "key": 2,
+   "key": 0,
    "audio": "part-1-q4.mp3",
    "script": [
     [
@@ -112,13 +112,13 @@
   },
   {
    "n": 6,
-   "q": "You hear a man talking about working from home. What does he miss?",
+   "q": "You hear a man talking about working from home. How did he feel when he heard he could work at home?",
    "options": [
-    "informal contact with colleagues",
-    "regular meetings",
-    "the journey to work"
+    "worried that he would be lonely",
+    "unsure that he would get enough done",
+    "very pleased about it"
    ],
-   "key": 0,
+   "key": 2,
    "audio": "part-1-q6.mp3",
    "script": [
     [
@@ -129,11 +129,11 @@
   },
   {
    "n": 7,
-   "q": "You hear two friends talking about a restaurant. What is the woman's main complaint?",
+   "q": "You hear two friends talking about a restaurant. What does the woman say about the prices?",
    "options": [
-    "The food was ordinary.",
-    "The prices were high.",
-    "The service was slow."
+    "They were higher than she had expected.",
+    "They stopped her ordering what she wanted.",
+    "They were fair."
    ],
    "key": 2,
    "audio": "part-1-q7.mp3",

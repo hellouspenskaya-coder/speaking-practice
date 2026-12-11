@@ -8,10 +8,10 @@
  "questions": [
   {
    "n": 9,
-   "before": "Before going to the island, Nadia had a job as a",
+   "before": "Unlike Nadia, a few people on the project had studied",
    "after": "",
    "keys": [
-    "pharmacist"
+    "biology"
    ]
   },
   {
@@ -33,11 +33,11 @@
   },
   {
    "n": 12,
-   "before": "The volunteers' house used to be a",
+   "before": "Before arriving, Nadia thought they might live in tents or in the",
    "after": "",
    "keys": [
-    "school",
-    "old school"
+    "lighthouse",
+    "light house"
    ]
   },
   {
@@ -50,10 +50,10 @@
   },
   {
    "n": 14,
-   "before": "Her main task was to count the birds'",
+   "before": "Before she went, Nadia had expected to spend her time counting",
    "after": "",
    "keys": [
-    "burrows"
+    "eggs"
    ]
   },
   {
@@ -66,19 +66,18 @@
   },
   {
    "n": 16,
-   "before": "The most useful thing she had brought with her was a",
-   "after": "",
+   "before": "As well as expensive boots, Nadia took a",
+   "after": "that she never learned to use",
    "keys": [
-    "head torch",
-    "headtorch"
+    "camera"
    ]
   },
   {
    "n": 17,
-   "before": "In her spare time, Nadia learned how to",
-   "after": "",
+   "before": "In her time off, Nadia only tried",
+   "after": "once",
    "keys": [
-    "bake bread"
+    "swimming"
    ]
   },
   {

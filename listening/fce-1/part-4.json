@@ -8,31 +8,31 @@
  "questions": [
   {
    "n": 24,
-   "q": "What first made Helen think about leaving her job?",
+   "q": "What does Helen say about the long hours in her old job?",
    "options": [
-    "She was being asked to work longer hours.",
-    "She realised one year had been much like another.",
-    "A colleague of hers resigned."
-   ],
-   "key": 1
-  },
-  {
-   "n": 25,
-   "q": "How did her family react?",
-   "options": [
-    "Her father was more positive than she had expected.",
-    "Her husband tried to change her mind.",
-    "Her children thought she would soon give up."
+    "They were nothing new.",
+    "They had recently got worse.",
+    "They led to a row with her boss."
    ],
    "key": 0
   },
   {
-   "n": 26,
-   "q": "What prepared her best for running a bakery?",
+   "n": 25,
+   "q": "What did Helen's children think about her plan?",
    "options": [
-    "a professional baking course",
-    "working in another person's bakery",
-    "her reading about small businesses"
+    "They were worried about money.",
+    "They thought she would soon give up.",
+    "They mainly cared whether there would be cake."
+   ],
+   "key": 2
+  },
+  {
+   "n": 26,
+   "q": "What does Helen say about the course she did?",
+   "options": [
+    "It was a waste of her time.",
+    "It was good but taught her only a little.",
+    "It was mainly about starting a business."
    ],
    "key": 1
   },
