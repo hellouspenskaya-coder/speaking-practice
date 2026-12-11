@@ -1,11 +1,26 @@
 {
- "samples": [
-  {
-   "name": "german",
-   "voice": "de-de-advisor-1",
-   "accent": "German",
-   "language": "de-DE",
-   "ok": true
-  }
- ]
+ "part-2": {
+  "seconds": 140.589958,
+  "wpm": 185,
+  "match": 0.991,
+  "extra": 3,
+  "heard": "Hello, everyone. I've been asked to tell you about the four months I spent on a seabird project. I should say first that I'm not a scientist. A few people there had studied biology, but I'd spent 12 years as a pharmacist, and the closest I'd come to wildlife was feeding my sister's cat. People ask how I found out about it. I wish I could say I did lots of research online. In fact, I was sitting at the dentist's, flicking through an old magazine, and there was a half page about an island that needed volunteers. I wrote that evening. Getting there takes a while. I flew to the coast, then caught a bus. There's no ferry service, whatever the map suggests, so a local man took us across in his fishing boat, together with the potatoes and the post. I'd imagined we'd be in tents, or maybe in the lighthouse. Actually, our house was the old school, which closed when the last families left. We still had the blackboard, and we used it for the cooking rotor. The first week was tough. I'd prepared myself for the cold, and the wind didn't bother me much. What I couldn't get used to was the noise. Thousands of birds come home after dark, and they don't come quietly. I hardly slept. So, what did I actually do? I'd expected to be counting eggs, but these birds nest underground, so you can't see them. My job was mainly to count their burrows, the holes they dig, walking in straight lines across the hillside. We also repaired paths, which I enjoyed less. You might think the main danger to the birds is bad weather, or perhaps bigger birds, which certainly take a few. The real problem is rats. They arrived on ships long ago, and they eat the eggs and the young. Much of the project is about making sure they don't come back. If you're thinking of going, a word about packing. I took expensive boots, and a camera I never learned to use. The thing I couldn't have managed without cost very little: a headtorch, because you need both hands free at night. We did get time off. Some people went swimming, which I tried exactly once. I read a lot, and one of the others taught me to bake bread, something I'd always assumed was far too difficult. I'm going back next spring. I can't be a researcher without the qualifications, but they've asked me to apply to be a team leader, looking after the new volunteers. I've said yes."
+ },
+ "part-4": {
+  "seconds": 143.71,
+  "wpm": 193,
+  "match": 0.972,
+  "extra": 14,
+  "heard": "Helen, you were an accountant for 15 years. Was there a moment when you decided you'd had enough? People expect a dramatic story of row with my boss or something. The hours were long, but they always had been. It was New Year's Eve, and a friend asked what I'd remember about the past 12 months. I couldn't think of anything. Not one thing that made that year different from the one before. That frightened me. And what did your family say? My husband had heard me talk about bread for so long that he was probably relieved. The children only wanted to know if they'd be cake. The one I was dreading was my dad, who'd been so proud of my qualifications. He listened, didn't say a word for ages, and then asked when he could come and paint the shop. Did you go on a course? I did a very good one, three weeks, and I came out able to make a beautiful loaf. One loaf. I'd read all the books on starting a business, too. But then I spent 6 months of Saturdays in someone else's bakery, and that's where I learned what the job is. What you do when the oven breaks or the flour doesn't arrive. Nothing else came close. What were the first months like? Everyone warns you about getting up at 4:00, and honestly, you get used to it. We had a queue the first week, which was lovely. The trouble was that I never knew how long it'd last. One day we'd sold out by 10:, and the next I was given away three trays of rolls. That took me nearly a year to get right. Do you ever feel you wasted those years in an office? I used to say that, cuz it sounds good. But I know what every croissant costs me. And I'm not scared of a tax form. Plenty of wonderful bakers closed because of the paperwork. So, no. I'm rather grateful. I wouldn't go back, mind you. You must have thought about a second shop? I've been offered a lease, and I could probably borrow the money. There's a young woman here who could run it. But then I'd be driving between the two, checking spreadsheets, and I left all that so I could have my hands in the door. Why would I build myself another office? What would you say to someone listening who's tempted to do the same? Don't hand in your notice on Monday. I'm all for following your heart, but find a way to try it first. Sell at a market. Work weekends for somebody. You may find you love the idea more than the work. And that's worth knowing while you've still got a salary."
+ },
+ "part-3-s1": {
+  "seconds": 27.78,
+  "wpm": 181,
+  "match": 1,
+  "extra": 0,
+  "heard": "Everyone told me to join something so I tried a choir and a walking group. People were pleasant and then they all went home. Things changed by accident. A woman downstairs went into hospital and asked if I'd look after her dog. Suddenly I was out three times a day in the rain and people who'd never looked at me were stopping to talk. They knew his name before they knew mine. When she came home, I went and got one of my own."
+ },
+ "part-3-s2": {
+  "error": "429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 20h38m48s or upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ }
 }
