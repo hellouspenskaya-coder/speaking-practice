@@ -1,12 +1,13 @@
 {
   "model": "gemini-3.8-flash-tts",
-  "run": 2,
+  "run": 3,
   "samples": [
-    { "name": "british", "match": { "language_code": "^en-GB" },
-      "text": "I've been working from home for about two years now. To be honest, I thought I'd love it, but I do miss having people around." },
-    { "name": "indian", "match": { "language_code": "^en", "accent": "indian" },
-      "text": "When I moved to this city, I didn't know anyone at all. So I joined a cooking club, and that really changed things for me." },
-    { "name": "german", "match": { "language_code": "^en", "accent": "german" },
-      "text": "People often ask me why I changed my job so late. Well, I suppose I was simply tired of doing the same thing every day." }
+    {
+      "name": "german",
+      "match": {
+        "language_code": "^de-DE"
+      },
+      "text": "People often ask me why I changed my job so late. Well, I suppose I was simply tired of doing the same thing every day."
+    }
   ]
 }
