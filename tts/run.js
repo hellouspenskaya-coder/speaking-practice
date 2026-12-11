@@ -14,13 +14,14 @@ const report = {};
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const save = () => fs.writeFileSync(reportFile, JSON.stringify(report, null, 1));
 
-async function call(path, body) {
+async function call(path, body, tries = 3) {
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(API + path, { method: 'POST', headers: { 'x-goog-api-key': KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     if (res.ok) return res.json();
     const text = (await res.text()).slice(0, 700);
-    if (attempt >= 5 || (res.status !== 429 && res.status < 500)) throw new Error(res.status + ' ' + text);
-    await sleep(45000);
+    const daily = res.status === 429 && /per ?day/i.test(text); // waiting does not help with a daily limit
+    if (daily || attempt >= tries || (res.status !== 429 && res.status < 500)) throw Object.assign(new Error(res.status + ' ' + text), { daily });
+    await sleep(40000);
   }
 }
 
@@ -51,7 +52,7 @@ function common(a, b) {
 async function check(file, turns) {
   const data = await call('models/' + job.checkModel + ':generateContent', { contents: [{ parts: [
     { text: 'Write down every word spoken in this recording, in order. Only the words, no labels or comments.' },
-    { inline_data: { mime_type: 'audio/mp3', data: fs.readFileSync(file).toString('base64') } }] }] });
+    { inline_data: { mime_type: 'audio/mp3', data: fs.readFileSync(file).toString('base64') } }] }] }, 1);
   const heard = data.candidates[0].content.parts.map(p => p.text || '').join(' ');
   const script = words(turns.map(t => t.text).join(' '));
   const got = words(heard);
@@ -60,6 +61,7 @@ async function check(file, turns) {
 }
 
 (async () => {
+  let checking = true;
   for (const item of job.items) {
     const mp3 = `${job.out}/${item.name}.mp3`;
     const entry = report[item.name] = {};
@@ -74,8 +76,8 @@ async function check(file, turns) {
       }
       entry.seconds = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp3]).toString().trim();
       entry.wpm = Math.round(words(item.turns.map(t => t.text).join(' ')).length * 60 / entry.seconds);
-      try { Object.assign(entry, await check(mp3, item.turns)); } catch (e) { entry.checkError = e.message; }
-    } catch (e) { entry.error = e.message; }
+      if (checking) try { Object.assign(entry, await check(mp3, item.turns)); } catch (e) { entry.checkError = e.message.slice(0, 200); if (e.daily) checking = false; }
+    } catch (e) { entry.error = e.message; if (e.daily) { save(); console.log(item.name, 'daily limit:', e.message); break; } }
     console.log(item.name, JSON.stringify({ ...entry, heard: undefined }));
     save();
   }

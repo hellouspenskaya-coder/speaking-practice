@@ -1,8 +1,188 @@
 {
  "out": "listening/fce-1",
  "model": "gemini-3.8-flash-tts",
- "checkModel": "gemini-flash-latest",
+ "checkModel": "gemini-flash-lite-latest",
  "items": [
+  {
+   "name": "part-2",
+   "turns": [
+    {
+     "speaker": "Nadia",
+     "voice": "en-za-advisor-1",
+     "text": "Hello, everyone. I've been asked to tell you about the four months I spent on a seabird project. I should say first that I'm not a scientist. A few people there had studied biology, but I'd spent twelve years as a pharmacist, and the closest I'd come to wildlife was feeding my sister's cat."
+    },
+    {
+     "speaker": "Nadia",
+     "voice": "en-za-advisor-1",
+     "text": "People ask how I found out about it. I wish I could say I did lots of research online. In fact, I was sitting at the dentist's, flicking through an old magazine, and there was a half-page about an island that needed volunteers. I wrote that evening."
+    },
+    {
+     "speaker": "Nadia",
+     "voice": "en-za-advisor-1",
+     "text": "Getting there takes a while. I flew to the coast, then caught a bus. There's no ferry service, whatever the map suggests, so a local man took us across in his fishing boat, together with the potatoes and the post."
+    },
+    {
+     "speaker": "Nadia",
+     "voice": "en-za-advisor-1",
+     "text": "I'd imagined we'd be in tents, or maybe in the lighthouse. Actually, our house was the old school, which closed when the last families left. We still had the blackboard, and we used it for the cooking rota."
+    },
+    {
+     "speaker": "Nadia",
+     "voice": "en-za-advisor-1",
+     "text": "The first week was tough. I'd prepared myself for the cold, and the wind didn't bother me much. What I couldn't get used to was the noise. Thousands of birds come home after dark, and they don't come quietly. I hardly slept."
+    },
+    {
+     "speaker": "Nadia",
+     "voice": "en-za-advisor-1",
+     "text": "So what did I actually do? I'd expected to be counting eggs, but these birds nest underground, so you can't see them. My job was mainly to count their burrows, the holes they dig, walking in straight lines across the hillside. We also repaired paths, which I enjoyed less."
+    },
+    {
+     "speaker": "Nadia",
+     "voice": "en-za-advisor-1",
+     "text": "You might think the main danger to the birds is bad weather, or perhaps bigger birds, which certainly take a few. The real problem is rats. They arrived on ships long ago, and they eat the eggs and the young. Much of the project is about making sure they don't come back."
+    },
+    {
+     "speaker": "Nadia",
+     "voice": "en-za-advisor-1",
+     "text": "If you're thinking of going, a word about packing. I took expensive boots and a camera I never learned to use. The thing I couldn't have managed without cost very little: a head torch, because you need both hands free at night."
+    },
+    {
+     "speaker": "Nadia",
+     "voice": "en-za-advisor-1",
+     "text": "We did get time off. Some people went swimming, which I tried exactly once. I read a lot, and one of the others taught me to bake bread, something I'd always assumed was far too difficult."
+    },
+    {
+     "speaker": "Nadia",
+     "voice": "en-za-advisor-1",
+     "text": "I'm going back next spring. I can't be a researcher without the qualifications, but they've asked me to apply to be a team leader, looking after the new volunteers. I've said yes."
+    }
+   ]
+  },
+  {
+   "name": "part-4",
+   "turns": [
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-assistant-10",
+     "text": "Helen, you were an accountant for fifteen years. Was there a moment when you decided you'd had enough?"
+    },
+    {
+     "speaker": "Helen",
+     "voice": "en-gb-advisor-7",
+     "text": "People expect a dramatic story, a row with my boss or something. The hours were long, but they always had been. It was New Year's Eve, and a friend asked what I'd remember about the past twelve months. I couldn't think of anything. Not one thing that made that year different from the one before. That frightened me."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-assistant-10",
+     "text": "And what did your family say?"
+    },
+    {
+     "speaker": "Helen",
+     "voice": "en-gb-advisor-7",
+     "text": "My husband had heard me talk about bread for so long that he was probably relieved. The children only wanted to know if there'd be cake. The one I was dreading was my dad, who'd been so proud of my qualifications. He listened, didn't say a word for ages, and then asked when he could come and paint the shop."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-assistant-10",
+     "text": "Did you go on a course?"
+    },
+    {
+     "speaker": "Helen",
+     "voice": "en-gb-advisor-7",
+     "text": "I did a very good one, three weeks, and I came out able to make a beautiful loaf. One loaf. I'd read all the books on starting a business too. But then I spent six months of Saturdays in someone else's bakery, and that's where I learnt what the job is: what you do when the oven breaks, or the flour doesn't arrive. Nothing else came close."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-assistant-10",
+     "text": "What were the first months like?"
+    },
+    {
+     "speaker": "Helen",
+     "voice": "en-gb-advisor-7",
+     "text": "Everyone warns you about getting up at four, and honestly, you get used to it. We had a queue the first week, which was lovely. The trouble was that I never knew how long it'd last. One day we'd sold out by ten, and the next I was giving away three trays of rolls. That took me nearly a year to get right."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-assistant-10",
+     "text": "Do you ever feel you wasted those years in an office?"
+    },
+    {
+     "speaker": "Helen",
+     "voice": "en-gb-advisor-7",
+     "text": "I used to say that, because it sounds good. But I know what every croissant costs me, and I'm not scared of a tax form. Plenty of wonderful bakers close because of the paperwork. So no, I'm rather grateful. I wouldn't go back, mind you."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-assistant-10",
+     "text": "You must have thought about a second shop."
+    },
+    {
+     "speaker": "Helen",
+     "voice": "en-gb-advisor-7",
+     "text": "I've been offered a place, and I could probably borrow the money. There's a young woman here who could run it. But then I'd be driving between the two, checking spreadsheets, and I left all that so I could have my hands in the dough. Why would I build myself another office?"
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-assistant-10",
+     "text": "What would you say to someone listening who's tempted to do the same?"
+    },
+    {
+     "speaker": "Helen",
+     "voice": "en-gb-advisor-7",
+     "text": "Don't hand in your notice on Monday. I'm all for following your heart, but find a way to try it first. Sell at a market, work weekends for somebody. You may find you love the idea more than the work, and that's worth knowing while you've still got a salary."
+    }
+   ]
+  },
+  {
+   "name": "part-3-s1",
+   "turns": [
+    {
+     "speaker": "S",
+     "voice": "en-gb-podcaster-12",
+     "text": "Everyone told me to join something, so I tried a choir and a walking group. People were pleasant, and then they all went home. Things changed by accident. A woman downstairs went into hospital and asked if I'd look after her dog. Suddenly I was out three times a day, in the rain, and people who'd never looked at me were stopping to talk. They knew his name before they knew mine. When she came home, I went and got one of my own."
+    }
+   ]
+  },
+  {
+   "name": "part-3-s2",
+   "turns": [
+    {
+     "speaker": "S",
+     "voice": "en-in-advisor-12",
+     "text": "I work from my flat, so I could go for days speaking to nobody. I'm not the sort who walks up to strangers. What I did was go to the same little café every morning. For weeks it was just coffee and thank you. Then one day the man behind the counter started making my order when he saw me crossing the road. It sounds like nothing, doesn't it? But it was the first time I felt I wasn't a visitor."
+    }
+   ]
+  },
+  {
+   "name": "part-3-s3",
+   "turns": [
+    {
+     "speaker": "S",
+     "voice": "de-de-advisor-3",
+     "text": "In the beginning I spent my weekends walking around with a map, ticking off the sights. It was interesting, but I might as well have been a tourist. Then I saw a notice saying the council wanted to build on the park at the end of my street. I didn't even use that park much. I went to the meeting out of curiosity, ended up delivering leaflets, and by the summer I had an opinion on everything and about twenty people to argue with."
+    }
+   ]
+  },
+  {
+   "name": "part-3-s4",
+   "turns": [
+    {
+     "speaker": "S",
+     "voice": "en-ke-advisor-1",
+     "text": "I'd moved for work twice before, so I thought I knew what I was doing. I said yes to every invitation, I took an evening class, I even tried to copy the way people talk here, which made them laugh. After six months I was exhausted and still lonely. A colleague said it had taken her three years. Strangely, that cheered me up. I stopped checking whether I belonged yet, and somewhere in the second year I noticed that I did."
+    }
+   ]
+  },
+  {
+   "name": "part-3-s5",
+   "turns": [
+    {
+     "speaker": "S",
+     "voice": "en-ie-advisor-2",
+     "text": "Where I come from, you wait to be invited, so I waited. Nothing happened. People here are friendly in the street but rather private. In the end I put a note through my neighbours' doors saying there'd be soup on the first Sunday of the month, bring a spoon. I expected nobody. Seven came the first time. Now they let themselves in, and one of them complains if it's the same soup twice."
+    }
+   ]
+  },
   {
    "name": "part-1-q1",
    "turns": [
@@ -120,186 +300,6 @@
      "speaker": "Woman",
      "voice": "en-ke-podcaster-1",
      "text": "If you're thinking of taking up an instrument at fifty, as I did, you'll hear a lot about practising for an hour a day. Forget that. You'll manage it for a week and then feel guilty. Nor would I run out and buy an expensive piano; mine's second-hand and does the job. What's made the difference is leaving the lid open and the music out. I walk past, I sit down for five minutes, and quite often five turns into thirty."
-    }
-   ]
-  },
-  {
-   "name": "part-2",
-   "turns": [
-    {
-     "speaker": "Nadia",
-     "voice": "en-za-advisor-1",
-     "text": "Hello, everyone. I've been asked to tell you about the four months I spent on a seabird project. I should say first that I'm not a scientist. A few people there had studied biology, but I'd spent twelve years as a pharmacist, and the closest I'd come to wildlife was feeding my sister's cat."
-    },
-    {
-     "speaker": "Nadia",
-     "voice": "en-za-advisor-1",
-     "text": "People ask how I found out about it. I wish I could say I did lots of research online. In fact, I was sitting at the dentist's, flicking through an old magazine, and there was a half-page about an island that needed volunteers. I wrote that evening."
-    },
-    {
-     "speaker": "Nadia",
-     "voice": "en-za-advisor-1",
-     "text": "Getting there takes a while. I flew to the coast, then caught a bus. There's no ferry service, whatever the map suggests, so a local man took us across in his fishing boat, together with the potatoes and the post."
-    },
-    {
-     "speaker": "Nadia",
-     "voice": "en-za-advisor-1",
-     "text": "I'd imagined we'd be in tents, or maybe in the lighthouse. Actually, our house was the old school, which closed when the last families left. We still had the blackboard, and we used it for the cooking rota."
-    },
-    {
-     "speaker": "Nadia",
-     "voice": "en-za-advisor-1",
-     "text": "The first week was tough. I'd prepared myself for the cold, and the wind didn't bother me much. What I couldn't get used to was the noise. Thousands of birds come home after dark, and they don't come quietly. I hardly slept."
-    },
-    {
-     "speaker": "Nadia",
-     "voice": "en-za-advisor-1",
-     "text": "So what did I actually do? I'd expected to be counting eggs, but these birds nest underground, so you can't see them. My job was mainly to count their burrows, the holes they dig, walking in straight lines across the hillside. We also repaired paths, which I enjoyed less."
-    },
-    {
-     "speaker": "Nadia",
-     "voice": "en-za-advisor-1",
-     "text": "You might think the main danger to the birds is bad weather, or perhaps bigger birds, which certainly take a few. The real problem is rats. They arrived on ships long ago, and they eat the eggs and the young. Much of the project is about making sure they don't come back."
-    },
-    {
-     "speaker": "Nadia",
-     "voice": "en-za-advisor-1",
-     "text": "If you're thinking of going, a word about packing. I took expensive boots and a camera I never learned to use. The thing I couldn't have managed without cost very little: a head torch, because you need both hands free at night."
-    },
-    {
-     "speaker": "Nadia",
-     "voice": "en-za-advisor-1",
-     "text": "We did get time off. Some people went swimming, which I tried exactly once. I read a lot, and one of the others taught me to bake bread, something I'd always assumed was far too difficult."
-    },
-    {
-     "speaker": "Nadia",
-     "voice": "en-za-advisor-1",
-     "text": "I'm going back next spring. I can't be a researcher without the qualifications, but they've asked me to apply to be a team leader, looking after the new volunteers. I've said yes."
-    }
-   ]
-  },
-  {
-   "name": "part-3-s1",
-   "turns": [
-    {
-     "speaker": "S",
-     "voice": "en-gb-podcaster-12",
-     "text": "Everyone told me to join something, so I tried a choir and a walking group. People were pleasant, and then they all went home. Things changed by accident. A woman downstairs went into hospital and asked if I'd look after her dog. Suddenly I was out three times a day, in the rain, and people who'd never looked at me were stopping to talk. They knew his name before they knew mine. When she came home, I went and got one of my own."
-    }
-   ]
-  },
-  {
-   "name": "part-3-s2",
-   "turns": [
-    {
-     "speaker": "S",
-     "voice": "en-in-advisor-12",
-     "text": "I work from my flat, so I could go for days speaking to nobody. I'm not the sort who walks up to strangers. What I did was go to the same little café every morning. For weeks it was just coffee and thank you. Then one day the man behind the counter started making my order when he saw me crossing the road. It sounds like nothing, doesn't it? But it was the first time I felt I wasn't a visitor."
-    }
-   ]
-  },
-  {
-   "name": "part-3-s3",
-   "turns": [
-    {
-     "speaker": "S",
-     "voice": "de-de-advisor-3",
-     "text": "In the beginning I spent my weekends walking around with a map, ticking off the sights. It was interesting, but I might as well have been a tourist. Then I saw a notice saying the council wanted to build on the park at the end of my street. I didn't even use that park much. I went to the meeting out of curiosity, ended up delivering leaflets, and by the summer I had an opinion on everything and about twenty people to argue with."
-    }
-   ]
-  },
-  {
-   "name": "part-3-s4",
-   "turns": [
-    {
-     "speaker": "S",
-     "voice": "en-ke-advisor-1",
-     "text": "I'd moved for work twice before, so I thought I knew what I was doing. I said yes to every invitation, I took an evening class, I even tried to copy the way people talk here, which made them laugh. After six months I was exhausted and still lonely. A colleague said it had taken her three years. Strangely, that cheered me up. I stopped checking whether I belonged yet, and somewhere in the second year I noticed that I did."
-    }
-   ]
-  },
-  {
-   "name": "part-3-s5",
-   "turns": [
-    {
-     "speaker": "S",
-     "voice": "en-ie-advisor-2",
-     "text": "Where I come from, you wait to be invited, so I waited. Nothing happened. People here are friendly in the street but rather private. In the end I put a note through my neighbours' doors saying there'd be soup on the first Sunday of the month, bring a spoon. I expected nobody. Seven came the first time. Now they let themselves in, and one of them complains if it's the same soup twice."
-    }
-   ]
-  },
-  {
-   "name": "part-4",
-   "turns": [
-    {
-     "speaker": "Interviewer",
-     "voice": "en-gb-assistant-10",
-     "text": "Helen, you were an accountant for fifteen years. Was there a moment when you decided you'd had enough?"
-    },
-    {
-     "speaker": "Helen",
-     "voice": "en-gb-advisor-7",
-     "text": "People expect a dramatic story, a row with my boss or something. The hours were long, but they always had been. It was New Year's Eve, and a friend asked what I'd remember about the past twelve months. I couldn't think of anything. Not one thing that made that year different from the one before. That frightened me."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-gb-assistant-10",
-     "text": "And what did your family say?"
-    },
-    {
-     "speaker": "Helen",
-     "voice": "en-gb-advisor-7",
-     "text": "My husband had heard me talk about bread for so long that he was probably relieved. The children only wanted to know if there'd be cake. The one I was dreading was my dad, who'd been so proud of my qualifications. He listened, didn't say a word for ages, and then asked when he could come and paint the shop."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-gb-assistant-10",
-     "text": "Did you go on a course?"
-    },
-    {
-     "speaker": "Helen",
-     "voice": "en-gb-advisor-7",
-     "text": "I did a very good one, three weeks, and I came out able to make a beautiful loaf. One loaf. I'd read all the books on starting a business too. But then I spent six months of Saturdays in someone else's bakery, and that's where I learnt what the job is: what you do when the oven breaks, or the flour doesn't arrive. Nothing else came close."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-gb-assistant-10",
-     "text": "What were the first months like?"
-    },
-    {
-     "speaker": "Helen",
-     "voice": "en-gb-advisor-7",
-     "text": "Everyone warns you about getting up at four, and honestly, you get used to it. We had a queue the first week, which was lovely. The trouble was that I never knew how long it'd last. One day we'd sold out by ten, and the next I was giving away three trays of rolls. That took me nearly a year to get right."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-gb-assistant-10",
-     "text": "Do you ever feel you wasted those years in an office?"
-    },
-    {
-     "speaker": "Helen",
-     "voice": "en-gb-advisor-7",
-     "text": "I used to say that, because it sounds good. But I know what every croissant costs me, and I'm not scared of a tax form. Plenty of wonderful bakers close because of the paperwork. So no, I'm rather grateful. I wouldn't go back, mind you."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-gb-assistant-10",
-     "text": "You must have thought about a second shop."
-    },
-    {
-     "speaker": "Helen",
-     "voice": "en-gb-advisor-7",
-     "text": "I've been offered a place, and I could probably borrow the money. There's a young woman here who could run it. But then I'd be driving between the two, checking spreadsheets, and I left all that so I could have my hands in the dough. Why would I build myself another office?"
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-gb-assistant-10",
-     "text": "What would you say to someone listening who's tempted to do the same?"
-    },
-    {
-     "speaker": "Helen",
-     "voice": "en-gb-advisor-7",
-     "text": "Don't hand in your notice on Monday. I'm all for following your heart, but find a way to try it first. Sell at a market, work weekends for somebody. You may find you love the idea more than the work, and that's worth knowing while you've still got a salary."
     }
    ]
   }
