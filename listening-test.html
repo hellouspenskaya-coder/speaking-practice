@@ -209,14 +209,74 @@ function parseWav(buf) {
   throw new Error('Unexpected audio format');
 }
 
+const MIA_SPEED = 1.12; // Mia's voice is slower than Tom's
+
+// Cuts the silence at both ends of a line, keeping a short natural edge
+function trim(x, rate) {
+  const step = Math.round(rate * 0.02);
+  let first = -1, last = -1;
+  for (let at = 0; at + step <= x.length; at += step) {
+    let sum = 0;
+    for (let i = at; i < at + step; i++) sum += x[i] * x[i];
+    if (Math.sqrt(sum / step) > 300) { if (first < 0) first = at; last = at + step; }
+  }
+  if (first < 0) return x;
+  const out = x.slice(Math.max(0, first - Math.round(rate * 0.05)), Math.min(x.length, last + Math.round(rate * 0.12)));
+  const fade = Math.min(Math.round(rate * 0.01), out.length >> 1);
+  for (let i = 0; i < fade; i++) { out[i] *= i / fade; out[out.length - 1 - i] *= i / fade; }
+  return out;
+}
+
+// Makes speech faster without raising the pitch (overlapping short windows)
+function faster(x, speed, rate) {
+  const size = Math.round(rate * 0.03), hop = size >> 1, reach = Math.round(rate * 0.008);
+  if (speed === 1 || x.length < size * 3) return x;
+  const out = new Float64Array(Math.floor(x.length / speed) + size);
+  const weight = new Float64Array(out.length);
+  let prev = 0, end = 0;
+  for (let n = 0; ; n++) {
+    const target = Math.round(n * hop * speed);
+    if (target + reach + size >= x.length) break;
+    let best = target;
+    if (n) {
+      // pick the window that best continues the previous one
+      const want = prev + hop;
+      let top = -Infinity;
+      for (let c = Math.max(0, target - reach); c <= target + reach; c++) {
+        let dot = 0, energy = 1;
+        for (let i = 0; i < size; i += 2) { dot += x[c + i] * x[want + i]; energy += x[c + i] * x[c + i]; }
+        const score = dot / Math.sqrt(energy);
+        if (score > top) { top = score; best = c; }
+      }
+    }
+    for (let i = 0; i < size; i++) {
+      const w = 0.5 - 0.5 * Math.cos(2 * Math.PI * (i + 0.5) / size);
+      out[n * hop + i] += x[best + i] * w;
+      weight[n * hop + i] += w;
+    }
+    prev = best;
+    end = n * hop + size;
+  }
+  return out.slice(0, end).map((v, i) => v / Math.max(weight[i], 0.5));
+}
+
 // Joins the lines into one WAV with a short pause between speakers
 function join(clips) {
   const fmt = clips[0].fmt;
   const f = new DataView(fmt.buffer, fmt.byteOffset, 16);
-  const rate = f.getUint32(4, true), block = f.getUint16(12, true);
-  const pause = new Uint8Array(Math.round(rate * 0.4) * block);
+  const rate = f.getUint32(4, true);
+  if (f.getUint16(2, true) !== 1 || f.getUint16(14, true) !== 16) throw new Error('Unexpected audio format');
+  const pause = new Uint8Array(Math.round(rate * 0.2) * 2);
   const parts = [];
-  clips.forEach(c => parts.push(c.data, pause));
+  clips.forEach((c, n) => {
+    const view = new DataView(c.data.buffer, c.data.byteOffset, c.data.byteLength);
+    const x = Float64Array.from({ length: c.data.byteLength >> 1 }, (_, i) => view.getInt16(i * 2, true));
+    const y = faster(trim(x, rate), LINES[n][0] === 'A' ? MIA_SPEED : 1, rate);
+    const bytes = new Uint8Array(y.length * 2);
+    const to = new DataView(bytes.buffer);
+    y.forEach((v, i) => to.setInt16(i * 2, Math.max(-32768, Math.min(32767, Math.round(v))), true));
+    parts.push(bytes, pause);
+  });
   const length = parts.reduce((n, p) => n + p.length, 0);
   const head = new Uint8Array(44);
   const h = new DataView(head.buffer);
@@ -250,7 +310,7 @@ $('make').onclick = async () => {
 
 $('slow').onclick = () => {
   const a = $('audio');
-  a.playbackRate = a.defaultPlaybackRate = a.playbackRate === 1 ? 0.8 : 1;
+  a.playbackRate = a.defaultPlaybackRate = a.playbackRate === 1 ? 0.9 : 1;
   $('slow').textContent = 'Speed: ' + a.playbackRate + 'x';
 };
 </script>
