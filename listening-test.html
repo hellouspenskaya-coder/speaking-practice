@@ -21,7 +21,6 @@ audio{width:100%;margin:12px 0}
 <p id="status" aria-live="polite"></p>
 <div id="player" hidden>
   <audio id="audio" controls></audio>
-  <button id="slow">Speed: 1x</button>
   <a class="btn" id="save" download="weekend-away.wav">Download</a>
 </div>
 <button id="show">Transcript</button>
@@ -308,11 +307,6 @@ $('make').onclick = async () => {
   }
 };
 
-$('slow').onclick = () => {
-  const a = $('audio');
-  a.playbackRate = a.defaultPlaybackRate = a.playbackRate === 1 ? 0.9 : 1;
-  $('slow').textContent = 'Speed: ' + a.playbackRate + 'x';
-};
 </script>
 </body>
 </html>

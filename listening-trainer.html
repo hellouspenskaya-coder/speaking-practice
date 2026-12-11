@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Listening practice: A weekend away</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;max-width:640px;margin:0 auto;padding:16px;color:#1e293b;background:#f8fafc;line-height:1.45}
+audio{width:100%;position:sticky;top:0}
+h2{font-size:1.1rem;margin:28px 0 4px}
+.how{color:#64748b;margin:0 0 12px}
+.q{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin:0 0 10px}
+.q p{margin:0 0 8px;font-weight:600}
+label{display:block;padding:6px 0}
+input[type=text],select{font:inherit;padding:8px;border:1px solid #cbd5e1;border-radius:8px;max-width:100%}
+input[type=text]{width:9em}
+button{font:inherit;background:#0f9d80;color:#fff;border:0;border-radius:10px;padding:12px 18px;margin:8px 8px 0 0;cursor:pointer}
+.ok{border-color:#16a34a;background:#f0fdf4}
+.no{border-color:#dc2626;background:#fef2f2}
+.fb{margin:8px 0 0;font-size:.95rem}
+#score{font-weight:700;font-size:1.2rem}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<h1>A weekend away</h1>
+<p class="how">B1. Mia and Tom are planning a trip. Read the questions first, then listen. You will hear the recording twice.</p>
+<audio controls preload="metadata" src="listening/weekend-away.mp3"></audio>
+<form id="form">
+<h2>Part 1. Multiple choice</h2>
+<p class="how">Choose the correct answer, A, B or C.</p>
+<div id="mc"></div>
+<h2>Part 2. Note completion</h2>
+<p class="how">Complete the notes. Write ONE WORD OR A NUMBER in each gap.</p>
+<div id="notes"></div>
+<h2>Part 3. Matching</h2>
+<p class="how">What is the problem with each idea? Choose from the list. There are two answers you do not need.</p>
+<div id="match"></div>
+<button type="submit">Check answers</button>
+<button type="button" id="again" hidden>Try again</button>
+<p id="score" aria-live="polite"></p>
+</form>
+<button type="button" id="show" hidden>Transcript</button>
+<div id="script" hidden></div>
+<script>
+const MC = [["What is wrong with Tom's car?", ["It will not start.", "It is making a strange noise.", "It is already at the garage."], 1], ["How does Tom know about Redford?", ["He read about it.", "He went there two years ago.", "His sister visited it."], 2], ["What did Tom's sister like best in Redford?", ["the cooking class", "the old castle", "the boat trip"], 0], ["Why is the 5.40 train no good for them?", ["It is already full.", "It costs too much.", "Mia will still be at work."], 2], ["What does Mia say about sharing a bathroom?", ["She wants a private one.", "It is fine for a short stay.", "She thinks it will be dirty."], 1], ["How far do they decide to cycle on Sunday?", ["about half of the way round the lake", "all the way round the lake", "only from the station to the lake"], 0]];
+const NOTES = [["The cooking class is only on", "mornings.", ["saturday"]], ["Their train leaves on Friday at", "", ["7.15", "7:15", "19.15", "19:15", "seven fifteen"]], ["The guesthouse is near the", "", ["station"]], ["Price per night: £", "", ["65", "sixty-five", "sixty five"]], ["The price includes", "", ["breakfast"]], ["After lunch in a village, they will go back by", "", ["bus"]]];
+const OPTIONS = ["It costs too much.", "The weather will be bad.", "The journey takes too long.", "The rooms are small.", "It makes someone feel ill.", "It is closed at the weekend.", "It is very noisy."];
+const MATCH = [["the seaside", 1], ["the mountains", 2], ["the hotel by the lake", 0], ["the guesthouse", 3], ["the boat trip", 4]];
+const LINES = [["A", "So, are we still going away this weekend? I really need a break."], ["B", "Definitely. I was thinking about the seaside. We could walk on the beach and eat fresh fish."], ["A", "That sounds nice, but have you seen the forecast? It's going to rain all Saturday, and it'll be really windy."], ["B", "Oh no. I didn't check. Well, what about the mountains? We had a great time there two years ago."], ["A", "We did, but it's a five-hour drive. We'd spend half the weekend in the car."], ["B", "Good point. And my car's been making a strange noise since Monday. I'm taking it to the garage next week."], ["A", "Then let's go somewhere by train. Any ideas?"], ["B", "My sister went to a little town called Redford last month. It's on a lake, and it's only an hour and a half from here."], ["A", "What did she do there?"], ["B", "She visited an old castle, took a boat trip and did a cooking class. She said the class was the best part."], ["A", "I love the idea of a cooking class! What did they make?"], ["B", "Soup and an apple cake, I think. But it's only on Saturday mornings, so we'd have to leave on Friday evening."], ["A", "I work until six on Friday. Is there a late train?"], ["B", "Let me look. There's one at five forty, which is too early, and another one at seven fifteen."], ["A", "Seven fifteen is perfect. I can go straight from the office. What about somewhere to stay?"], ["B", "There's a big hotel next to the lake. It has a swimming pool."], ["A", "How much is it?"], ["B", "A hundred and forty pounds a night."], ["A", "That's far too expensive. Isn't there anything cheaper?"], ["B", "There's a guesthouse near the station for sixty-five. Breakfast is included, but we'd have to share a bathroom."], ["A", "I don't mind that for two nights. Does it look clean?"], ["B", "The reviews are very good. People say the owner is friendly, although the rooms are quite small."], ["A", "We'll only be there to sleep. Let's book it. And what shall we do on Sunday?"], ["B", "We could take the boat trip."], ["A", "You know I get sick on boats. How about hiring bikes and cycling round the lake instead?"], ["B", "All the way round? That's about thirty kilometres!"], ["A", "All right, half of it. Then we can have lunch in a village and catch the bus back."], ["B", "That I can do. So, you call the guesthouse, and I'll get the train tickets."], ["A", "Deal. I'll book the cooking class too. And Tom, please don't pack three pairs of shoes this time."], ["B", "Two. That's my final offer."]];
+const $ = id => document.getElementById(id);
+const ABC = 'ABCDEFG';
+const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+const items = [];
+let number = 0;
+function add(box, kids, read, right, answer) {
+  const fb = el('p', { className: 'fb', hidden: true });
+  const q = el('div', { className: 'q' }, ...kids, fb);
+  $(box).append(q);
+  items.push({ q, fb, read, right, answer });
+}
+MC.forEach(([text, choices, key]) => {
+  const name = 'q' + (++number);
+  const labels = choices.map((c, i) => el('label', {}, el('input', { type: 'radio', name, value: i }), ' ' + ABC[i] + '. ' + c));
+  add('mc', [el('p', { textContent: number + '. ' + text }), ...labels],
+    () => { const x = document.querySelector('input[name=' + name + ']:checked'); return x ? +x.value : null; },
+    v => v === key, ABC[key] + '. ' + choices[key]);
+});
+const clean = s => s.toLowerCase().replace(/[£.,]+$|^[£]/g, '').trim();
+NOTES.forEach(([before, after, keys]) => {
+  const input = el('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: false });
+  input.setAttribute('aria-label', 'Gap ' + (++number));
+  add('notes', [el('div', {}, number + '. ' + before + ' ', input, ' ' + after)],
+    () => clean(input.value), v => keys.includes(v), keys[0]);
+});
+MATCH.forEach(([idea, key]) => {
+  const select = el('select', {}, el('option', { value: '', textContent: 'Choose...' }),
+    ...OPTIONS.map((o, i) => el('option', { value: i, textContent: ABC[i] + '. ' + o })));
+  select.setAttribute('aria-label', idea);
+  add('match', [el('p', { textContent: (++number) + '. ' + idea }), select],
+    () => select.value === '' ? null : +select.value, v => v === key, ABC[key] + '. ' + OPTIONS[key]);
+});
+$('form').onsubmit = e => {
+  e.preventDefault();
+  let score = 0;
+  items.forEach(it => {
+    const good = it.right(it.read());
+    score += good;
+    it.q.className = 'q ' + (good ? 'ok' : 'no');
+    it.fb.textContent = good ? 'Correct' : 'Correct answer: ' + it.answer;
+    it.fb.hidden = false;
+  });
+  $('score').textContent = 'Score: ' + score + ' / ' + items.length;
+  $('again').hidden = $('show').hidden = false;
+};
+$('again').onclick = () => {
+  $('form').reset();
+  items.forEach(it => { it.q.className = 'q'; it.fb.hidden = true; });
+  $('score').textContent = '';
+  $('again').hidden = $('show').hidden = $('script').hidden = true;
+  window.scrollTo(0, 0);
+};
+LINES.forEach(([who, text]) => $('script').append(el('p', {}, el('b', { textContent: (who === 'A' ? 'Mia: ' : 'Tom: ') }), text)));
+$('show').onclick = () => { $('script').hidden = !$('script').hidden; };
+</script>
+</body>
+</html>
