@@ -1,0 +1,379 @@
+{
+  "kind": "grammarTest",
+  "topic": "El 12C Grammar Revision",
+  "level": "A2",
+  "intro": "Present Simple and Continuous, Past Simple, Present Perfect, be going to, will / won't, be, can / could, verb + -ing. Take your time!",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct option.",
+      "max": 12,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "My sister ___ at seven o'clock every day.",
+          "options": [
+            "get up",
+            "gets up",
+            "is getting up"
+          ],
+          "answer": 1,
+          "why": "routine, she: Present Simple + -s."
+        },
+        {
+          "q": "Be quiet, please! The baby ___.",
+          "options": [
+            "sleeps",
+            "is sleeping",
+            "slept"
+          ],
+          "answer": 1,
+          "why": "happening now: Present Continuous."
+        },
+        {
+          "q": "We ___ a great film last night.",
+          "options": [
+            "saw",
+            "have seen",
+            "see"
+          ],
+          "answer": 0,
+          "why": "last night = finished time: Past Simple."
+        },
+        {
+          "q": "___ you ever been to Japan?",
+          "options": [
+            "Did",
+            "Are",
+            "Have"
+          ],
+          "answer": 2,
+          "why": "experience with ever: Present Perfect."
+        },
+        {
+          "q": "Where ___ you yesterday evening?",
+          "options": [
+            "was",
+            "were",
+            "are"
+          ],
+          "answer": 1,
+          "why": "past of be with you: were."
+        },
+        {
+          "q": "My brother ___ swim when he was four.",
+          "options": [
+            "can",
+            "could",
+            "coulds"
+          ],
+          "answer": 1,
+          "why": "ability in the past: could."
+        },
+        {
+          "q": "I don't mind ___ the washing-up.",
+          "options": [
+            "do",
+            "doing",
+            "to doing"
+          ],
+          "answer": 1,
+          "why": "don't mind + -ing."
+        },
+        {
+          "q": "We've got the tickets. We ___ fly to Rome in May.",
+          "options": [
+            "are going to",
+            "will to",
+            "go to"
+          ],
+          "answer": 0,
+          "why": "a plan: be going to."
+        },
+        {
+          "q": "The phone is ringing. - OK, I ___ answer it.",
+          "options": [
+            "am going",
+            "will",
+            "do"
+          ],
+          "answer": 1,
+          "why": "decided now, no plan: will."
+        },
+        {
+          "q": "She has lived here ___ 2019.",
+          "options": [
+            "for",
+            "since",
+            "from"
+          ],
+          "answer": 1,
+          "why": "since + starting point."
+        },
+        {
+          "q": "I haven't finished my homework ___.",
+          "options": [
+            "already",
+            "never",
+            "yet"
+          ],
+          "answer": 2,
+          "why": "yet at the end of a negative sentence."
+        },
+        {
+          "q": "Don't worry, I ___ tell anyone.",
+          "options": [
+            "won't",
+            "don't",
+            "am not"
+          ],
+          "answer": 0,
+          "why": "a promise: won't."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Put the verb in brackets into the correct form.",
+      "max": 14,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "He usually",
+          "hint": "not / eat",
+          "post": "breakfast.",
+          "answer": "doesn't eat",
+          "why": "Present Simple negative, he."
+        },
+        {
+          "pre": "Look! It",
+          "hint": "snow",
+          "post": ".",
+          "answer": "is snowing",
+          "why": "happening now."
+        },
+        {
+          "pre": "I",
+          "hint": "read",
+          "post": "three books last month.",
+          "answer": "read",
+          "why": "irregular Past Simple: read - read."
+        },
+        {
+          "pre": "They",
+          "hint": "not / watch",
+          "post": "TV yesterday.",
+          "answer": "didn't watch",
+          "why": "Past Simple negative."
+        },
+        {
+          "pre": "I",
+          "hint": "never / see",
+          "post": "snow in the desert.",
+          "answer": "have never seen",
+          "why": "experience: Present Perfect."
+        },
+        {
+          "pre": "She",
+          "hint": "already / do",
+          "post": "her homework, so she is free now.",
+          "answer": "has already done",
+          "why": "Present Perfect with already."
+        },
+        {
+          "pre": "He",
+          "hint": "not / be",
+          "post": "to London yet.",
+          "answer": "hasn't been",
+          "why": "Present Perfect negative with yet."
+        },
+        {
+          "pre": "We",
+          "hint": "sleep",
+          "post": "very badly last night.",
+          "answer": "slept",
+          "why": "finished past: slept."
+        },
+        {
+          "pre": "Why",
+          "hint": "you / dance",
+          "post": "in the kitchen right now?",
+          "answer": "are you dancing",
+          "why": "Present Continuous question."
+        },
+        {
+          "pre": "What time",
+          "hint": "your father / get up",
+          "post": "on Sundays?",
+          "answer": "does your father get up",
+          "why": "Present Simple question, he."
+        },
+        {
+          "pre": "Where",
+          "hint": "you / go",
+          "post": "on holiday last summer?",
+          "answer": "did you go",
+          "why": "Past Simple question."
+        },
+        {
+          "pre": "",
+          "hint": "you / read",
+          "post": "this book yet?",
+          "answer": "Have you read",
+          "why": "Present Perfect question with yet."
+        },
+        {
+          "pre": "Where",
+          "hint": "I / can",
+          "post": "buy a ticket, please?",
+          "answer": "can I",
+          "why": "question with can: can + subject."
+        },
+        {
+          "pre": "My friends love",
+          "hint": "swim",
+          "post": "in the sea.",
+          "answer": "swimming",
+          "why": "love + -ing."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Be, can / could, be going to.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "I",
+          "hint": "be",
+          "post": "very tired yesterday.",
+          "answer": "was",
+          "why": "past of be, I."
+        },
+        {
+          "pre": "We",
+          "hint": "not / be",
+          "post": "at home last weekend.",
+          "answer": "weren't",
+          "why": "past of be, negative."
+        },
+        {
+          "pre": "My parents",
+          "hint": "be",
+          "post": "at work at the moment.",
+          "answer": "are",
+          "why": "be, plural, now."
+        },
+        {
+          "pre": "",
+          "hint": "he / be",
+          "post": "a student now?",
+          "answer": "Is he",
+          "why": "question with be."
+        },
+        {
+          "pre": "I looked for my keys, but I",
+          "hint": "not / can",
+          "post": "find them.",
+          "answer": "couldn't",
+          "why": "past of can, negative."
+        },
+        {
+          "pre": "I've bought some paint. I",
+          "hint": "paint",
+          "post": "my room this weekend.",
+          "answer": "am going to paint",
+          "why": "a plan: be going to."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 8,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "He don't like reading.",
+          "corrected": "He doesn't like reading.",
+          "why": "he: doesn't."
+        },
+        {
+          "sentence": "Did you slept well?",
+          "corrected": "Did you sleep well?",
+          "why": "after did: the base form."
+        },
+        {
+          "sentence": "I have seen him yesterday.",
+          "corrected": "I saw him yesterday.",
+          "why": "yesterday: Past Simple."
+        },
+        {
+          "sentence": "She isn't sleep now.",
+          "corrected": "She isn't sleeping now.",
+          "why": "be + -ing.",
+          "alt": [
+            "She is not sleeping now.",
+            "She's not sleeping now."
+          ]
+        },
+        {
+          "sentence": "Were you can drive ten years ago?",
+          "corrected": "Could you drive ten years ago?",
+          "why": "past of can: could."
+        },
+        {
+          "sentence": "I know her since five years.",
+          "corrected": "I have known her for five years.",
+          "why": "Present Perfect + for + period."
+        },
+        {
+          "sentence": "I don't like get up early.",
+          "corrected": "I don't like getting up early.",
+          "why": "like + -ing.",
+          "alt": [
+            "I don't like to get up early."
+          ]
+        },
+        {
+          "sentence": "He will can help you tomorrow.",
+          "corrected": "He can help you tomorrow.",
+          "why": "will and can do not go together.",
+          "alt": [
+            "He will be able to help you tomorrow."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write about yourself.",
+      "max": 8,
+      "pointsLabel": "2 points each: 1 for form, 1 for meaning",
+      "prompt": "Write about:",
+      "items": [
+        {
+          "prompt": "two things you have done and one thing you haven't done yet",
+          "criteria": "Present Perfect forms (have/has + V3; yet in the negative).",
+          "example": "I've been to Italy. I've tried sushi. I haven't visited Spain yet."
+        },
+        {
+          "prompt": "what you did last weekend (two sentences)",
+          "criteria": "Past Simple forms, one past time context.",
+          "example": "I met my friends. We watched a film."
+        },
+        {
+          "prompt": "what you love, don't mind and hate doing",
+          "criteria": "love / don't mind / hate + -ing.",
+          "example": "I love swimming. I don't mind cooking. I hate cleaning."
+        },
+        {
+          "prompt": "one plan for next week and one prediction or promise",
+          "criteria": "be going to for the plan, will / won't for the other.",
+          "example": "I'm going to visit my mum. I think it will snow."
+        }
+      ]
+    }
+  ]
+}
