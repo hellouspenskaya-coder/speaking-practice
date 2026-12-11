@@ -67,7 +67,9 @@ function choice(box, [text, choices, key]) {
     v => v === key, ABC[key] + '. ' + choices[key]);
 }
 MC1.forEach(q => choice('mc1', q));
-const clean = s => s.toLowerCase().replace(/[£.,]+$|^[£]/g, '').trim();
+// Spelling stays strict; spaces, final punctuation, £ and "pm" are ignored
+const clean = s => s.toLowerCase().replace(/[£,]/g, ' ').replace(/-/g, ' ').replace(/\s+/g, ' ').trim()
+  .replace(/[\s.!?;:]+$/, '').replace(/(\d)\s*p\.?\s?m$/, '$1');
 NOTES.forEach(([before, after, keys]) => {
   const input = el('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: false });
   input.setAttribute('aria-label', 'Gap ' + (++number));
