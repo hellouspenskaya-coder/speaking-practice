@@ -20,6 +20,7 @@ button{font:inherit;background:#0f9d80;color:#fff;border:0;border-radius:10px;pa
 .no{border-color:#dc2626;background:#fef2f2}
 .fb{margin:8px 0 0;font-size:.95rem}
 #score{font-weight:700;font-size:1.2rem}
+#words a{display:inline-block;background:#0f9d80;color:#fff;border-radius:10px;padding:12px 18px;text-decoration:none}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -43,6 +44,7 @@ button{font:inherit;background:#0f9d80;color:#fff;border:0;border-radius:10px;pa
 </form>
 <button type="button" id="show" hidden>Transcript</button>
 <div id="script" hidden></div>
+<p id="words" hidden><a href="vocab-trainer.html?set=weekend-trip-part-1-words">Practise the words →</a></p>
 <script>
 const MC1 = [["Why do they decide not to go to the seaside?", ["It is too far.", "The weather will be bad.", "The food is expensive."], 1], ["What is the problem with the mountains?", ["It takes too long to get there.", "They went there last month.", "It will be too cold."], 0], ["What is wrong with Tom's car?", ["It will not start.", "It sounds different from usual.", "It is already at the garage."], 1], ["How does Tom know about Redford?", ["He read about it.", "He went there two years ago.", "His sister visited it."], 2], ["What did Tom's sister like best in Redford?", ["the cooking class", "the old castle", "the boat trip"], 0]];
 const NOTES = [["Cookery lessons are before lunch every", "", ["saturday"]], ["On Friday they will set off at", "", ["7.15", "7:15", "19.15", "19:15", "seven fifteen"]], ["The hotel by the lake charges £", "for one night.", ["140", "a hundred and forty", "one hundred and forty"]], ["The cheaper place to stay is close to the", "", ["station"]], ["Sleeping at the cheaper place costs £", "each night.", ["65", "sixty-five", "sixty five"]], ["In the morning, guests get", "for free.", ["breakfast"]]];
@@ -89,11 +91,13 @@ $('form').onsubmit = e => {
   });
   $('score').textContent = 'Score: ' + score + ' / ' + items.length;
   $('again').hidden = $('show').hidden = false;
+  $('words').hidden = false;
 };
 $('again').onclick = () => {
   $('form').reset();
   items.forEach(it => { it.q.className = 'q'; it.fb.hidden = true; });
   $('score').textContent = '';
+  $('words').hidden = true;
   $('again').hidden = $('show').hidden = $('script').hidden = true;
   window.scrollTo(0, 0);
 };
