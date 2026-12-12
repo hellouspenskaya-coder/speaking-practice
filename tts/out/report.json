@@ -1,82 +1,98 @@
 {
+ "part-1": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 104.73,
+  "wpm": 186,
+  "match": 0.944,
+  "extra": 10,
+  "heard": "FastTrack Curries, Tom speaking, how can I help? Hello, I'm calling about a parcel. I ordered a lamp last Monday and it was supposed to arrive on Thursday, but it still isn't here. I'm sorry about that. Can you give me the tracking number, please? Yes, it's TR479218. Thank you, let me check. Yes, I can see it. The parcel left our warehouse on Wednesday, but it was sent to the wrong depot in Clypeder. Oh, no. So, where is it now? It's on a truck back to Kaunas. It should arrive at the local depot tomorrow morning. Could the driver bring it to my office instead? I'm on Vilnius Street. Let me look at the route. Unfortunately, not tomorrow. The driver's route is already full, and the next free day is Monday. Monday is too late for me. Can I collect it myself? I work near the depot, so it's easier for me. Of course. Normally, the driver delivers in the afternoon, but you can collect it after 10:00. You'll need to show an ID. Do I need to bring the order email as well? No. The email isn't necessary, only the ID. And please remember that the depot closes at 6:00. Fine. Is there any compensation? I paid €15 for express delivery. Yes, because of our mistake, I'll pay the delivery fee back to your card. It takes about five working days. Good. One more thing. My neighbour was at home on Thursday, and nobody knocked, but the website said customer not available. That's a mistake in our system. I'll make a note of it. Is there anything else? Actually, yes. What if the lamp is broken when I open the box? Then take a photo and send it to us within seven days. Everything is insured, so you'll get a new lamp or your money back. Good. That's all. Thank you."
+ },
  "part-2": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 75.42,
-  "wpm": 189,
-  "match": 0.971,
-  "extra": 8,
-  "heard": "Hi Jess, did you get my message about Ella's party? I did. 30 is a big birthday, so I think we should do something special. Where were you thinking of having it? I wanted to book a restaurant, but they're all too expensive for 20 people. My sister has a big garden, though. A garden party? Lovely. As long as it doesn't rain. What happens if the weather's bad? She has a large tent she can put up, so that's fine. Great. And what about food? Should we cook? I'd rather not. It's a lot of work. A local cafe does party boxes with sandwiches and cakes. I've already asked for a price. Perfect. Leave the cake to me, though. I'm making a chocolate one, Ella's favorite. Brilliant. Now the surprise. How do we get her there at the right time? Her husband, Paul, could tell her they're going out for dinner, and drive her there. He'd have to leave home at 4:00. I'll phone him tonight. What about presents? Shall we all give her something small, or buy one big present together? She said recently that she wants to start painting, so one big present is better. A set of good paints and brushes is expensive. Good idea. I'll ask everyone to give me 10 pounds each. 10 is fine. And I'll make the invitations on my computer tomorrow, if you send me the names. Will do."
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 103.5,
+  "wpm": 179,
+  "match": 0.951,
+  "extra": 11,
+  "heard": "Good morning, mayor, and welcome. Let me explain how loading works here, because it's different from your old company. Your truck is number 12. Yesterday it was number 11, but that one is at the garage. So please check the number on the board. You'll be at dock four. Dock three is for the foreign trucks, so don't go there. First, check the paperwork. The delivery note lists everything on your truck. The first list said 22 pallets, but we added two this morning. So today it's 24 pallets. Now, how do we load? Heavy pallets go at the front, near the cab, and light ones at the back. Some drivers think it's better the other way round, but it isn't. If the heavy pallets are at the back, the truck becomes difficult to steer. Never put a fragile pallet on the bottom, and never put one pallet on top of another unless the label says you can. Everything must be strapped down. The old rule was three straps, but since last year we use at least four straps for each pallet. Don't forget this, because the police sometimes check. A forklift driver will load the truck, and you must stand behind the yellow line while he works. It's not only a rule, it's really dangerous in there. When the truck is full, count the pallets again and sign the delivery note. Then take a photo of the load and send it to the office. Your first delivery today is in Pannovagees, and you should leave before 9:30. The roads there are being repaired, so there may be some delays. If there's a problem with the load, don't phone the old office number. Call me on extension 216. I'm here until 5:00. Any questions? No? Then let's go and meet your forklift driver."
  },
  "part-3": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 39.42,
-  "wpm": 167,
-  "match": 0.982,
-  "extra": 2,
-  "heard": "Hello everyone and welcome to the Green Valley summer camp talk for parents. The camp starts on the 14th of July and finishes on the 8th of August. Children can come from the age of seven. The most popular activity is swimming. But this year we also have a new one, climbing. For the climbing lessons, children must wear strong shoes. Please don't send them in sandals. Lunch is provided every day and costs six pounds. If your child has an allergy, please tell our cook. If you have more than one child at the camp, there is a special price for brothers and sisters. You will save ten percent."
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 86.72,
+  "wpm": 201,
+  "match": 0.966,
+  "extra": 11,
+  "heard": "Rita, you drive an international truck. What does a normal week look like? I usually leave home on Monday at 4:00 in the morning, and I'm back on Friday evening. In between, I sleep in the truck. Isn't that tiring? Of course, but there are strict rules. By law, I can drive for 9 hours a day with a 45-minute break after 4 and 1/2 hours. A small machine in the truck called a tachograph records everything, so I can't cheat even if I want to. Where do you usually go? Mostly Germany and the Netherlands. We carry car parts and furniture. Last year, I also drove to Italy twice, which I loved because the mountains are beautiful. Do you ever take your family with you? Once. My son came with me for a week last summer. He loved the big truck, but he was bored after two days. So, never again. What's the hardest part? Not the driving. The hardest part is finding a safe place to park at night. In some countries, the car parks are full by 6:00, so I plan carefully and book a place in advance with an app. How do you cope when you're alone for so many days? I listen to audiobooks, and I call my husband every evening. I also cook in the truck. I have a small gas cooker, so I don't have to eat in cafes every day. And the best part? Freedom. Nobody is standing behind me. And I've learned a little German, Dutch, and Polish on the way. Would you advise young women to become drivers? Yes, if they like independence. Companies need drivers, and the pay is good. But think about your family first."
  },
  "part-4": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 64.4,
-  "wpm": 195,
-  "match": 0.986,
-  "extra": 4,
-  "heard": "Sam, you run a coffee van at the station. How did you start? Well, I won working in an office, but I hated sitting at a desk all day. My uncle had an old van he didn't use, so I borrowed it and changed it into a coffee van. Was it difficult at the beginning? The hardest thing was getting up at 5:00 every morning. The coffee machine was easy to learn, and the customers were friendly from the first day. Do you make your own food as well? Only cakes, and not even those. My neighbor bakes them and I sell them. I tried to bake myself once, but it was a disaster. What's the best part of the job? I like talking to people. Some customers come every day, so we know about each other's families. I'm never lonely, which I was in the office. And the worst? Winter. It's freezing in the van, and nobody wants to queue outside in the rain. In bad weather, I earn half as much. What are your plans? I'd like a second van, but it costs too much at the moment. So next year, I'll start selling at music festivals instead. That should bring in good money in the summer."
+  "model": "gemini-3.8-flash-tts",
+  "error": "429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 21h11m32s or upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}"
  },
- "part-1-d1": {
+ "part-6-m1": {
   "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 9.46,
-  "wpm": 197,
-  "match": 0.935,
+  "seconds": 13.26,
+  "wpm": 213,
+  "match": 0.936,
   "extra": 2,
-  "heard": "Shall we meet outside the cinema at seven? The film starts at 7:30, so let's say a quarter past, then we can get some popcorn. Fine. I'll bring the tickets."
+  "heard": "Hi it's Jonas. I'm on the A1 near Kidani. There's been an accident and the road is closed so I'll take the old road through the villages. That adds 40 minutes. I'll still deliver before noon, but please tell the customer I'm going to be late."
  },
- "part-1-d2": {
+ "part-6-m2": {
   "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 13.5,
-  "wpm": 187,
-  "match": 0.976,
-  "extra": 1,
-  "heard": "This black bag is very popular. Would you like to look at it? It's nice, but my sister loves bright colors. Have you got a red one? Here you are. It's twenty pounds cheaper than the black one. Perfect, I'll take it."
- },
- "part-1-d3": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 8.17,
-  "wpm": 220,
+  "seconds": 14.82,
+  "wpm": 194,
   "match": 1,
   "extra": 0,
-  "heard": "Are we still playing tennis tomorrow? I looked at the forecast. It will rain in the morning, but it should be dry after lunch. Then let's play in the afternoon."
+  "heard": "Good morning. This is Anna from Baltic Freight. Because of heavy snow in the North, your delivery has been moved from Tuesday to Thursday. We're very sorry for the problem. If Thursday doesn't suit you, please call us before Tuesday noon and we can arrange a different day."
  },
- "part-1-d4": {
+ "part-6-m3": {
   "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 11.32,
-  "wpm": 233,
-  "match": 1,
-  "extra": 1,
-  "heard": "Did you get my message? My train has been cancelled. Oh, no. How will you get here? Oh, I'll take the bus, but it takes twice as long. Can you pick me up from the bus station? Of course. Just tell me when to come."
+  "seconds": 14.11,
+  "wpm": 170,
+  "match": 0.95,
+  "extra": 3,
+  "heard": "Have you seen the forecast? Strong wind tomorrow. The port may close. Then the ship will probably leave late. Should we tell the customers? Not yet. The port will decide at 6:00 this evening. I'll call you then. Okay. Thanks."
  },
- "part-1-d5": {
+ "part-6-m4": {
   "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 10.57,
-  "wpm": 176,
+  "seconds": 9.91,
+  "wpm": 200,
+  "match": 0.909,
+  "extra": 3,
+  "heard": "It's Pawel. The fog is very thick and I can see only about 20 m. I've stopped at a petrol station and I'll wait until it gets better. Don't worry, nothing is damaged."
+ },
+ "part-6-m5": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 15.2,
+  "wpm": 186,
   "match": 1,
   "extra": 0,
-  "heard": "I've made some coffee. Would you like a cup? I'd love one, but my doctor says I should drink less. Would you like some orange juice instead? Actually, just water, please."
+  "heard": "Attention, please. Because of the storm last night, there is no electricity in Loading Zone C. Please use Zones A and B today. The forklifts can't be charged in Zone C, so use hand trucks if you must work there. The power should come back after lunch."
  },
- "part-1-d6": {
+ "part-6-m6": {
   "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 13.27,
-  "wpm": 203,
+  "seconds": 11.27,
+  "wpm": 197,
   "match": 1,
   "extra": 0,
-  "heard": "Excuse me, I'd like to join the library. Of course. Do you live in this town? I study here, but my family's home is in Leeds. Then you need to show me something from your university, like a student card. I've got that with me."
+  "heard": "Hello, this is Mrs. Berg. My parcel was due yesterday. I understand about the snow, but nobody told me anything. Next time, please send me a text message. I just want to know when I'll get it."
  },
- "part-1-d7": {
-  "model": "gemini-3.1-flash-tts-preview",
-  "seconds": 20.030125,
-  "wpm": 132,
+ "part-9-s3": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 10.32,
+  "wpm": 198,
   "match": 1,
   "extra": 0,
-  "heard": "How was your holiday in Spain? Great. The food was the best part, I think. The hotel was fine, but it was a long way from the beach. So, we took a bus every day. That sounds tiring. Not really. We were on holiday."
+  "heard": "my phone doesn't stop people ring ten times to ask where their Christmas presents are and some of them shout at me. I understand them, but I'm not the one who lost the parcel."
+ },
+ "part-9-s4": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 13.69,
+  "wpm": 153,
+  "match": 0.914,
+  "extra": 2,
+  "heard": "Every autumn we hire temporary workers, and every year the same thing happens. We can't find enough people. Last week I had 40 places and only 25 applications, so I'm calling everybody I know."
+ },
+ "part-9-s5": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "error": "429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 21h3m17s or upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}"
  }
 }
