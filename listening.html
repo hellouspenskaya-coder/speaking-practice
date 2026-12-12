@@ -13,6 +13,8 @@ audio{width:100%}
 .q select{font:inherit;padding:8px;border:1px solid #cbd5e1;border-radius:8px;width:100%}
 #opts div{padding:3px 0}
 .soon{color:#b45309;font-weight:400}
+.sub{border:1px solid #e2e8f0;border-radius:8px;padding:8px;margin:8px 0 0}
+#opts h3{font-size:1rem;margin:12px 0 4px}
 h2{font-size:1.1rem;margin:28px 0 4px}
 .how{color:#64748b;margin:0 0 12px}
 .q{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin:0 0 10px}
@@ -121,6 +123,23 @@ const build = {
       right: v => q.keys.includes(clean(v)), answer: q.keys[0], n: q.n
     });
   },
+  dual(q, data) {
+    const card = el('div', { className: 'q' }, el('p', { textContent: q.label }), player(q.audio));
+    [0, 1].forEach(t => {
+      const opts = data.tasks[t].options, key = t ? q.key2 : q.key1, n = t ? q.n2 : q.n1;
+      const select = el('select', {}, el('option', { value: '', textContent: 'Choose a letter' }),
+        ...opts.map((o, i) => el('option', { value: i, textContent: ABC[i] + '. ' + o })));
+      select.setAttribute('aria-label', q.label + ', ' + data.tasks[t].title);
+      const fb = el('p', { className: 'fb', hidden: true });
+      const sub = el('div', { className: 'sub' }, el('div', { textContent: n + '. ' + data.tasks[t].title }), select, fb);
+      card.append(sub);
+      items.push({ q: sub, cls: 'sub', fb, n, label: q.label + ', ' + data.tasks[t].title,
+        read: () => select.value === '' ? null : +select.value,
+        write: v => { select.value = opts[v] === undefined ? '' : v; },
+        right: v => v === key, answer: ABC[key] + '. ' + opts[key] });
+    });
+    $('items').append(card);
+  },
   match(q, data) {
     const select = el('select', {}, el('option', { value: '', textContent: 'Choose a letter' }),
       ...data.options.map((o, i) => el('option', { value: i, textContent: ABC[i] + '. ' + o })));
@@ -139,7 +158,7 @@ function mark(showAnswers) {
   items.forEach(it => {
     const good = it.right(it.read());
     score += good;
-    it.q.className = 'q ' + (good ? 'ok' : 'no');
+    it.q.className = (it.cls || 'q') + ' ' + (good ? 'ok' : 'no');
     it.fb.textContent = good ? '✓ Correct' : showAnswers ? 'Correct answer: ' + it.answer : '✗ Not correct';
     it.fb.hidden = false;
   });
@@ -155,7 +174,7 @@ $('form').onsubmit = e => {
 };
 $('again').onclick = () => {
   $('form').reset();
-  items.forEach(it => { it.q.className = 'q'; it.fb.hidden = true; });
+  items.forEach(it => { it.q.className = it.cls || 'q'; it.fb.hidden = true; });
   $('score').textContent = '';
   $('again').hidden = true;
   window.scrollTo(0, 0);
@@ -182,21 +201,26 @@ $('send').onclick = async () => {
 
 // The transcript lines of the whole part, on screen and on the keys sheet
 function lines(data) {
-  const blocks = data.script ? [{ script: data.script }] : data.questions.map(q => ({ head: q.n + '.', script: q.script }));
+  const blocks = data.extracts ? data.extracts.map(e => ({ head: e.title, script: e.script }))
+    : data.script ? [{ script: data.script }]
+    : data.questions.map(q => ({ head: data.type === 'dual' ? q.label : q.n + '.', script: q.script }));
   return () => blocks.flatMap(b => [
     ...(b.head ? [el('p', {}, el('b', { textContent: b.head }))] : []),
-    ...b.script.map(([who, text]) => el('p', {}, ...(b.script.length > 1 || who === 'Nadia' ? [el('b', { textContent: who + ': ' })] : []), text))]);
+    ...b.script.map(([who, text]) => el('p', {}, ...(b.script.length > 1 || !/^Speaker/.test(who) ? [el('b', { textContent: who + ': ' })] : []), text))]);
 }
 
 function paper(data) {
   const how = data.intro.split(/ Read the | Listen to /)[0];
-  const q = x => data.type === 'mc'
+  const q = x => data.type === 'dual' ? el('div', { className: 'item', textContent: x.label + ':   ' + x.n1 + ' ______   ' + x.n2 + ' ______' })
+    : data.type === 'mc'
     ? el('div', { className: 'item' }, el('p', { textContent: x.n + '. ' + x.q }), ...x.options.map((c, i) => el('div', { className: 'opt', textContent: ABC[i] + '. ' + c })))
     : el('div', { className: 'item', textContent: data.type === 'gaps' ? x.n + '. ' + x.before + ' ______________ ' + x.after + '.' : x.n + '. ' + x.label + '   ______' });
   $('sheet').append(el('h1', { textContent: data.title }), el('p', { textContent: 'Name: ______________________        B2 listening' }),
     el('p', { textContent: how + ' Listen twice.' }),
     ...(data.type === 'match' ? data.options.map((o, i) => el('div', { className: 'opt', textContent: ABC[i] + '. ' + o })) : []),
-    ...data.questions.map(q));
+    ...(data.type === 'dual' ? data.tasks.flatMap(t => [el('h2', { textContent: t.title + ': ' + t.short }), ...t.options.map((o, i) => el('div', { className: 'opt', textContent: ABC[i] + '. ' + o }))]) : []),
+    ...data.questions.flatMap((x, i) => data.extracts && x.extract !== (data.questions[i - 1] || {}).extract
+      ? [el('h2', { textContent: data.extracts[x.extract].title }), q(x)] : [q(x)]));
   $('keys').append(el('h1', { textContent: data.title + ': keys' }),
     el('p', { textContent: items.map(it => it.n + ') ' + it.answer).join('   ') }),
     el('h2', { textContent: 'Transcript' }), ...lines(data)());
@@ -211,7 +235,12 @@ async function start() {
   $('intro').textContent = data.intro;
   if (data.audio) { $('main').src = dir + data.audio; $('main').hidden = false; }
   if (data.type === 'match') $('opts').append(...data.options.map((o, i) => el('div', { textContent: ABC[i] + '. ' + o })));
-  data.questions.forEach(q => build[data.type](q, data));
+  if (data.type === 'dual') data.tasks.forEach(t => $('opts').append(el('h3', { textContent: t.title + ': ' + t.short }), ...t.options.map((o, i) => el('div', { textContent: ABC[i] + '. ' + o }))));
+  if (data.extracts) data.extracts.forEach((e, i) => {
+    $('items').append(el('h2', { textContent: e.title }), player(e.audio));
+    data.questions.filter(q => q.extract === i).forEach(q => build.mc(q));
+  });
+  else data.questions.forEach(q => build[data.type](q, data));
   // one recording at a time
   document.querySelectorAll('audio').forEach(a => a.addEventListener('play', () =>
     document.querySelectorAll('audio').forEach(b => { if (b !== a) b.pause(); })));
