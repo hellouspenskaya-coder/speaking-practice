@@ -1,119 +1,82 @@
 {
  "part-2": {
-  "seconds": 140.589958,
-  "wpm": 185,
-  "match": 0.991,
-  "extra": 3,
-  "heard": "Hello, everyone. I've been asked to tell you about the four months I spent on a seabird project. I should say first that I'm not a scientist. A few people there had studied biology, but I'd spent 12 years as a pharmacist, and the closest I'd come to wildlife was feeding my sister's cat. People ask how I found out about it. I wish I could say I did lots of research online. In fact, I was sitting at the dentist's, flicking through an old magazine, and there was a half page about an island that needed volunteers. I wrote that evening. Getting there takes a while. I flew to the coast, then caught a bus. There's no ferry service, whatever the map suggests, so a local man took us across in his fishing boat, together with the potatoes and the post. I'd imagined we'd be in tents, or maybe in the lighthouse. Actually, our house was the old school, which closed when the last families left. We still had the blackboard, and we used it for the cooking rotor. The first week was tough. I'd prepared myself for the cold, and the wind didn't bother me much. What I couldn't get used to was the noise. Thousands of birds come home after dark, and they don't come quietly. I hardly slept. So, what did I actually do? I'd expected to be counting eggs, but these birds nest underground, so you can't see them. My job was mainly to count their burrows, the holes they dig, walking in straight lines across the hillside. We also repaired paths, which I enjoyed less. You might think the main danger to the birds is bad weather, or perhaps bigger birds, which certainly take a few. The real problem is rats. They arrived on ships long ago, and they eat the eggs and the young. Much of the project is about making sure they don't come back. If you're thinking of going, a word about packing. I took expensive boots, and a camera I never learned to use. The thing I couldn't have managed without cost very little: a headtorch, because you need both hands free at night. We did get time off. Some people went swimming, which I tried exactly once. I read a lot, and one of the others taught me to bake bread, something I'd always assumed was far too difficult. I'm going back next spring. I can't be a researcher without the qualifications, but they've asked me to apply to be a team leader, looking after the new volunteers. I've said yes."
- },
- "part-4": {
-  "seconds": 143.71,
-  "wpm": 193,
-  "match": 0.972,
-  "extra": 14,
-  "heard": "Helen, you were an accountant for 15 years. Was there a moment when you decided you'd had enough? People expect a dramatic story of row with my boss or something. The hours were long, but they always had been. It was New Year's Eve, and a friend asked what I'd remember about the past 12 months. I couldn't think of anything. Not one thing that made that year different from the one before. That frightened me. And what did your family say? My husband had heard me talk about bread for so long that he was probably relieved. The children only wanted to know if they'd be cake. The one I was dreading was my dad, who'd been so proud of my qualifications. He listened, didn't say a word for ages, and then asked when he could come and paint the shop. Did you go on a course? I did a very good one, three weeks, and I came out able to make a beautiful loaf. One loaf. I'd read all the books on starting a business, too. But then I spent 6 months of Saturdays in someone else's bakery, and that's where I learned what the job is. What you do when the oven breaks or the flour doesn't arrive. Nothing else came close. What were the first months like? Everyone warns you about getting up at 4:00, and honestly, you get used to it. We had a queue the first week, which was lovely. The trouble was that I never knew how long it'd last. One day we'd sold out by 10:, and the next I was given away three trays of rolls. That took me nearly a year to get right. Do you ever feel you wasted those years in an office? I used to say that, cuz it sounds good. But I know what every croissant costs me. And I'm not scared of a tax form. Plenty of wonderful bakers closed because of the paperwork. So, no. I'm rather grateful. I wouldn't go back, mind you. You must have thought about a second shop? I've been offered a lease, and I could probably borrow the money. There's a young woman here who could run it. But then I'd be driving between the two, checking spreadsheets, and I left all that so I could have my hands in the door. Why would I build myself another office? What would you say to someone listening who's tempted to do the same? Don't hand in your notice on Monday. I'm all for following your heart, but find a way to try it first. Sell at a market. Work weekends for somebody. You may find you love the idea more than the work. And that's worth knowing while you've still got a salary."
- },
- "part-3-s1": {
-  "seconds": 27.78,
-  "wpm": 181,
-  "match": 1,
-  "extra": 0,
-  "heard": "Everyone told me to join something so I tried a choir and a walking group. People were pleasant and then they all went home. Things changed by accident. A woman downstairs went into hospital and asked if I'd look after her dog. Suddenly I was out three times a day in the rain and people who'd never looked at me were stopping to talk. They knew his name before they knew mine. When she came home, I went and got one of my own."
- },
- "part-3-s2": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 25.32,
-  "wpm": 192,
-  "match": 0.988,
-  "extra": 1,
-  "heard": "I work from my flat, so I could go for days speaking to nobody. I'm not the sort who walks up to strangers. What I did was go to the same little cafe every morning. For weeks, it was just coffee and thank you. Then one day, the man behind the counter started making my order when he saw me crossing the road. It sounds like nothing, doesn't it? But, it was the first time I felt I wasn't a visitor."
- },
- "part-3-s3": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 23.66,
-  "wpm": 213,
-  "match": 0.952,
-  "extra": 3,
-  "heard": "In the beginning, I spent my weekends walking around with a map, ticking off the sites. It was interesting, but I might as well have been a tourist. Then I saw a notice saying the council wanted to build under park at the end of my street. I didn't even use that park much. I went to the meeting out of curiosity, ended up delivering leaflets, and by the summer I had an opinion on everything and about 20 people to argue with."
- },
- "part-3-s4": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 28.18,
-  "wpm": 172,
-  "match": 0.988,
-  "extra": 2,
-  "heard": "I had moved for work twice before, so I thought I knew what I was doing. I said yes to every invitation, I took an evening class. I even tried to copy the way people talk here, which made them laugh. After six months, I was exhausted and still lonely. A colleague said it had taken her three years. Strangely, that cheered me up. I stopped checking whether I belonged yet, and somewhere in the second year, I noticed that I did."
- },
- "part-3-s5": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 26.1,
-  "wpm": 168,
-  "match": 0.973,
-  "extra": 2,
-  "heard": "Where I come from, you wait to be invited, so I waited. Nothing happened. People here are friendly in the street, but rather private. In the end, I put a note through my neighbor's door saying, there'd be soup on the first Sunday of the month. Bring a spoon. I expected nobody. Seven came the first time. Now they let themselves in, and one of them complains if it's the same soup twice."
- },
- "part-1-q1": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 20.65,
-  "wpm": 235,
-  "match": 0.988,
-  "extra": 2,
-  "heard": "Hi Sam, it's me. Listen about tonight. I know we said we'd meet outside the cinema at seven, and I'm still really keen to see the film, so don't panic. It's just that my car is at the garage, and they won't have it ready until tomorrow. I thought about asking you to pick me up, but it's completely out of your way. So, how about the later showing? The bus would get me there for half past eight. Let me know."
- },
- "part-1-q2": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 26.24,
-  "wpm": 192,
-  "match": 1,
-  "extra": 0,
-  "heard": "I signed up for the photography course because I wanted sharper holiday pictures, simple as that. Some of the technical stuff went right over my head, I'll admit, and I'm not sure my photos are much better yet. The tutor keeps saying that'll come with practice and fair enough. What I hadn't bargained for was how it'd change my walk to work. I notice things now, shadows, doorways, an old man feeding the birds. I get to the office in a much better mood."
- },
- "part-1-q3": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 27.77,
-  "wpm": 199,
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 117.55,
+  "wpm": 190,
   "match": 0.989,
-  "extra": 1,
-  "heard": "So, a week in the new office? Are you surviving? Just about. I thought the noise would drive me mad, but I actually like hearing what the others are working on. Really? I've had my headphones on all day, every day. Well, the light's better. You can't argue with that. I can, if you sit where I do. What gets me is trying to find somewhere to make a personal call. Oh, don't. I rang a client from the stairs yesterday. Two meeting rooms for 40 people was never going to work."
+  "extra": 4,
+  "heard": "I was a sover for nine years. So, when people hear what I do now and assume I must have trained as a musician, I have to disappoint them. I can't play a note. What got me hooked wasn't birdsong, which is how a lot of recordists start. I'd got out to test a cheap microphone on a frozen lake near my parents' house, meaning to stay five minutes, and the ice began to creak and ping like something alive. I was there until I couldn't feel my feet. People always ask about equipment. Headphones. That's where the money should go. Which upsets anyone hoping to hear about microphones. A modest recorder will do a surprising amount, but only if you can hear what it's doing. You might imagine that the weather is my great enemy. Wind is certainly a nuisance and rain is worse, but I can shelter from those. What I can't get away from is aircraft. In some of the loveliest valleys there's one every 4 minutes and your ear forgives it far more readily than a recording does. The job I'm proudest of was a medieval market for a museum in York. They'd originally talked about a battle, which would have been easier, frankly, because battles are just loud. A market has to sound busy without turning into mud. And what did visitors remark on? I'd spent weeks getting the blacksmith right, and there's a very good argument over the price of fish. Nobody mentioned either. It was the geese. I added them on the last afternoon. I run workshops now, and the first thing I do is hand out paper and ask everyone to draw a map of what they can hear. Not a list. A map forces you to decide where things are and how far away. And people discover they've been sitting beside a ticking radiator for 10 minutes without noticing. As for my next recording project, friends keep suggesting the rainforest, and I wouldn't say no, but it's been done, beautifully. A nurse wrote to me about the night shift and how she could tell what was happening on her ward without leaving the desk. So, I'm starting in a hospital in the spring."
  },
- "part-1-q4": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 28.06,
-  "wpm": 180,
+ "part-3": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 114.22,
+  "wpm": 192,
+  "match": 0.986,
+  "extra": 5,
+  "heard": "Doctor Nair, boredom. It's not the most obvious thing to build a career on. Did it come from personal experience? I wish I could point to some terrible job. I've certainly had a few. In fact, a first year student asked me why, if boredom is so unpleasant, we evolve to feel it at all. I gave a vague answer, and it irritated me for weeks. So, what is it for? The simplest way to put it is that it's a signal. What you're doing may not be worth what it's costing you. It isn't a sign of an empty mind, and it certainly isn't laziness, though that's the usual charge. Nor is it a kind of rest. Anyone who's been bored knows how restless it feels. You became well-known for leaving people alone in a room. With nothing but a button that gave an unpleasant noise. Yes. The headline everyone repeated was that people would rather suffer than do nothing. Some did press it, but that had been shown before. What struck me was the forecasts. Beforehand, nearly everyone told us that 15 quiet minutes would be a treat. Presumably, phones have made all this much worse. I'm not convinced they make us any more bored, and I'm tired of hearing that nobody can cope any longer. What a phone does is answer the signal so fast that we never learn what it was about. Was the task pointless? Were you lonely? You'll never know. You've watched a video of a dog. What should a parent say to a child who announces that they're bored? Very little, and that's the hard part. Don't rush in with five suggestions, and please don't give a speech about how marvelous boredom is. Stay friendly, stay nearby, and let the child be the one who comes up with something. Then where will you go from here? People expect me to say, \"Offices,\" and there's money in that. Schools, too. But I visited a care home last year where residents sat facing a television. None of them had chosen. A child can usually get up and change things. These people couldn't, and I can't stop thinking about it."
+ },
+ "part-4-s1": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 27.02,
+  "wpm": 182,
+  "match": 0.976,
+  "extra": 3,
+  "heard": "The thing nobody warns you about is Tuesday. Day after day with nothing fixed in it. By the third week I was drawn up a timetable like a school boy. And I only felt like myself once I had one. I'd had grand ideas about walking across Spain which came to nothing. Funny really because I hadn't even been after time off. Orders were slow and the firm offered six months on reduced pay to anyone willing and I thought well somebody should."
+ },
+ "part-4-s2": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 26.5,
+  "wpm": 183,
   "match": 0.988,
   "extra": 1,
-  "heard": "people assume I'm training for something. There's always someone at work asking when my next marathon is, as if there'd been a first one. I did start for health reasons, after my doctor had a word with me, but that's not what gets me out of bed now. I'm certainly not fast, and I don't time myself. It's that for 40 minutes, nobody can ask me for anything. No phone, no children, no emails. I come back, and I can face all of it."
+  "heard": "My mother broke a hip in the spring and my brother lives abroad so there wasn't much to discuss. I took four months. People kept telling me I'd finally have time to paint. I didn't open the box. What did catch me off-guard was news from the office. I'd left pages and pages of instructions, convinced the whole department would grind to a halt. They scrapped two of my systems in the first fortnight, and the new ones are better."
  },
- "part-1-q5": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 30.42,
-  "wpm": 178,
-  "match": 0.978,
+ "part-4-s3": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 28.26,
+  "wpm": 187,
+  "match": 1,
+  "extra": 0,
+  "heard": "I'd braced myself for my boss to be difficult, and she couldn't have been nicer. It was my friends who were odd. Some talked as though I'd been sacked and was being brave about it. One stopped inviting me to anything that cost money, which was kind, and faintly insulting. I'm an accountant, you see. And I'd gone off to a boatyard to find out how you bend wood. I wasn't looking for a new life. I just wanted for once to make something I could knock on."
+ },
+ "part-4-s4": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 27.03,
+  "wpm": 200,
+  "match": 0.989,
+  "extra": 0,
+  "heard": "By January I was sitting in the car park, unable to make myself go in. So it wasn't much of a decision, and my doctor put it more bluntly than I would have. I went to my sister's by the sea and slept. People said I looked better long before I felt it. What I'd never predicted was that by August I'd be reading architecture journals for fun. I'd been certain I was finished with buildings. It turned out I was only finished with designing them at that speed."
+ },
+ "part-4-s5": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 25.93,
+  "wpm": 201,
+  "match": 0.954,
+  "extra": 6,
+  "heard": "I had expected to love the silence, and I did, for about a month. Then I started inventing excuses to drop in at the surgery. It wasn't the animals I was after; it was the gossip by the kettle, and Martha singing badly to the dogs, which was awkward, because the whole point of stopping was to work out whether to leave. After 12 years as a vet, I had this nagging doubt, and you can't think that through at 9:00 at night with your boots still on."
+ },
+ "part-1-e1": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 39.11,
+  "wpm": 184,
+  "match": 1,
+  "extra": 0,
+  "heard": "So, a month of four-day weeks. I'll tell you what I didn't see coming, how calm I'd be. I'd assumed we'd cram five days into four, and crawl into the weekend wrecked. And the workload hasn't shrunk, believe me. But you're getting through it. Mainly because meetings have been cut to the bone, which we should have done years ago. I'm all for that. And the clients haven't complained, whatever people predicted. What bothers me is the new starters. They used to pick things up just by overhearing us. Now, every hour is so packed that nobody looks up. They can book time with us. You can't book time to ask something you don't know you need to ask."
+ },
+ "part-1-e2": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 40.38,
+  "wpm": 196,
+  "match": 0.985,
   "extra": 1,
-  "heard": "Before we go into the next room, a quick word. You'll see the famous blue vase in the middle, and I know most of you have come for that. It's lovely, and you'll have plenty of time with it. But on your way, please don't walk straight past the small case by the door. It holds a child's shoe, about 800 years old. It isn't worth much, and it isn't pretty. It does, however, tell you more about the people who lived here than anything else in the building."
+  "heard": "Did you stick with that adaptation to the end? I did. People keep complaining that they moved it from the 1950s to the present, and I think that was the cleverest thing in it. The book's about gossip, and phones just make gossip faster. Where it lost me was the narrator. On the page, you're never sure whether to believe her. On screen, you see everything for yourself, so there's nothing left to doubt. I hadn't thought of that. I just enjoyed the scenery, and the lead was terrific. She was, though I gather she's never read the book, and seems rather proud of it. Well, maybe that helped. If she'd gone in worshipping it, she'd have played the woman everyone thinks they already know. Instead, she built her from scratch."
  },
- "part-1-q6": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 29.46,
-  "wpm": 171,
-  "match": 1,
-  "extra": 0,
-  "heard": "When the company said we could stay at home, I was delighted. No more crowded trains, no more sandwiches at my desk. And it's true that I get more done because nobody interrupts me. The strange thing is that I miss precisely that. I don't mean the meetings, certainly not. I mean the two minutes by the coffee machine when somebody tells you about their weekend. I didn't think it mattered. Now, I go in on Thursdays, and not because anyone asks me to."
- },
- "part-1-q7": {
-  "model": "gemini-3.1-flash-tts-preview",
-  "seconds": 31.3075,
-  "wpm": 140,
-  "match": 1,
-  "extra": 0,
-  "heard": "You tried that new place on the corner, didn't you? Is it as good as they say? Well, the food was fine. Nicely done. Nothing I couldn't make at home. Ouch! And expensive, I suppose? Surprisingly reasonable, actually. So I can't complain there. It's the waiting. We were there nearly two hours, and for most of it we were looking at an empty table. I wouldn't rush back until they've sorted that out."
- },
- "part-1-q8": {
-  "model": "gemini-3.1-flash-tts-preview",
-  "seconds": 30.782625,
-  "wpm": 160,
-  "match": 0.963,
-  "extra": 4,
-  "heard": "If you're thinking of taking up an instrument at 50, as I did, you'll hear a lot about practicing for an hour a day. Forget that. You'll manage it for a week, and then feel guilty. Nor would I run out and buy an expensive piano. Mine is second hand, and does the job. What's made the difference is leaving the lid open and the music out. I walk past, I sit down for five minutes, and quite often, five turns into thirty."
+ "part-1-e3": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 44.95,
+  "wpm": 191,
+  "match": 0.993,
+  "extra": 1,
+  "heard": "You did that public speaking course, didn't you? Worth the money? The part I'd pay for again is being filmed. I'd gone in wanting to get rid of my nerves and they told us on day one that wasn't going to happen. I nearly walked out. Then I watched myself, and the shaking I could feel so clearly was practically invisible. That did more for me than any breathing exercise or all that striding about they made us do. I'll keep putting it off. I'm convinced I'd be the worst in the room. That's the last thing to worry about. Worry about afterwards. Unless you keep using it, it all goes. I've watched three people from my group slide straight back. As for being the worst, there was a man who runs a whole company, and he read every word off a card."
  }
 }
