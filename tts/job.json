@@ -314,27 +314,31 @@
   },
   {
    "name": "part-1-d7",
-   "model": "gemini-3.8-flash-lite-tts",
+   "model": "gemini-3.1-flash-tts-preview",
    "turns": [
     {
      "speaker": "Woman",
-     "voice": "en-za-advisor-6",
-     "text": "How was your holiday in Spain?"
+     "voice": "Aoede",
+     "text": "How was your holiday in Spain?",
+     "prompt": "Read this conversation naturally, at a calm and fairly slow pace for English learners. The woman has a South African accent and the man has an Australian accent."
     },
     {
      "speaker": "Man",
-     "voice": "en-au-advisor-3",
-     "text": "Great. The food was the best part, I think. The hotel was fine, but it was a long way from the beach, so we took a bus every day."
+     "voice": "Charon",
+     "text": "Great. The food was the best part, I think. The hotel was fine, but it was a long way from the beach, so we took a bus every day.",
+     "prompt": "Read this conversation naturally, at a calm and fairly slow pace for English learners. The woman has a South African accent and the man has an Australian accent."
     },
     {
      "speaker": "Woman",
-     "voice": "en-za-advisor-6",
-     "text": "That sounds tiring."
+     "voice": "Aoede",
+     "text": "That sounds tiring.",
+     "prompt": "Read this conversation naturally, at a calm and fairly slow pace for English learners. The woman has a South African accent and the man has an Australian accent."
     },
     {
      "speaker": "Man",
-     "voice": "en-au-advisor-3",
-     "text": "Not really. We were on holiday!"
+     "voice": "Charon",
+     "text": "Not really. We were on holiday!",
+     "prompt": "Read this conversation naturally, at a calm and fairly slow pace for English learners. The woman has a South African accent and the man has an Australian accent."
     }
    ]
   }
