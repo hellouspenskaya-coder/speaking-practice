@@ -72,7 +72,11 @@
   "heard": "Excuse me, I'd like to join the library. Of course. Do you live in this town? I study here, but my family's home is in Leeds. Then you need to show me something from your university, like a student card. I've got that with me."
  },
  "part-1-d7": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "error": "429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 23h10m15s or upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}"
+  "model": "gemini-3.1-flash-tts-preview",
+  "seconds": 20.030125,
+  "wpm": 132,
+  "match": 1,
+  "extra": 0,
+  "heard": "How was your holiday in Spain? Great. The food was the best part, I think. The hotel was fine, but it was a long way from the beach. So, we took a bus every day. That sounds tiring. Not really. We were on holiday."
  }
 }
