@@ -6,6 +6,10 @@ on:
     branches: [main]
     paths: ['tts/job.json']
   workflow_dispatch:
+  schedule:
+    # Free daily quota resets at 08:00 UTC; run just after, and once more to pick up any failures.
+    - cron: '7 8 * * *'
+    - cron: '40 8 * * *'
 permissions:
   contents: write
 concurrency: listening-audio

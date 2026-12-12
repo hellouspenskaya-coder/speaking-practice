@@ -1,0 +1,67 @@
+{
+ "title": "Logistics Listening 8",
+ "name": "Safety First",
+ "intro": "You will hear a safety officer talking to new warehouse workers. For questions 1–6, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "logistics-listening-8-words",
+ "type": "gaps",
+ "audio": "part-8.mp3",
+ "script": [
+  [
+   "Safety officer",
+   "Hello, everyone, and welcome. Before you start work in our warehouse, you must know the main safety rules. This takes about ten minutes, and there's a short test afterwards. The most important rule is about forklifts. Forklifts always have priority. When you hear a horn, stop and let the forklift pass. Walk only on the green paths, not on the yellow ones, because those are for the forklifts. And never go between the racks while a forklift is working. Next, protective equipment. Everybody wears a yellow vest and safety shoes with steel toes. In the office area you don't need a helmet, but in the loading zone you must also wear a helmet, because boxes sometimes fall from the high racks. Gloves are available in the room next to reception, free of charge. Don't go to the warehouse shop, it's closed on Mondays. Now, lifting. Never lift more than twenty-five kilograms alone, and bend your knees, not your back. If a box is heavier, ask for help or use a trolley. Finally, emergencies. If you hear the alarm, leave the building by the nearest exit and go to the meeting point, which is the car park behind the building, not the one in front. Don't use the lift. The first aid kit is on the wall near the office, next to the fire extinguisher. For accidents, call the safety manager. His number is on the card you'll get today. And one more thing. If you see anything dangerous, like a broken pallet or oil on the floor, tell your supervisor at once. Nobody will be angry with you. Stay safe, and thank you."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "Walk only on the",
+   "after": "paths.",
+   "keys": [
+    "green"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "Wear a helmet in the",
+   "after": "zone.",
+   "keys": [
+    "loading"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "Gloves are in the room next to",
+   "after": "",
+   "keys": [
+    "reception"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "Never lift more than",
+   "after": "kilograms alone.",
+   "keys": [
+    "25",
+    "twenty-five",
+    "twenty five"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "The meeting point is the",
+   "after": "behind the building.",
+   "keys": [
+    "car park",
+    "carpark"
+   ]
+  },
+  {
+   "n": 6,
+   "before": "The first aid kit is on the wall near the",
+   "after": "",
+   "keys": [
+    "office"
+   ]
+  }
+ ]
+}

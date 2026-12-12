@@ -1,0 +1,148 @@
+{
+ "title": "Logistics Listening 10",
+ "name": "A Job Interview",
+ "intro": "You will hear an interview for the job of warehouse team leader. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "logistics-listening-10-words",
+ "type": "mc",
+ "audio": "part-10.mp3",
+ "script": [
+  [
+   "Interviewer",
+   "Good morning, Dainius. Please sit down. Tell me, why do you want to work for our company?"
+  ],
+  [
+   "Dainius",
+   "Well, I've worked in a small warehouse for four years, and I'd like to work in a bigger one with more modern systems. Your company also has a very good reputation."
+  ],
+  [
+   "Interviewer",
+   "What are your main duties at the moment?"
+  ],
+  [
+   "Dainius",
+   "I organise the daily work of six people. I check the deliveries and I make the schedule. Sometimes I also drive the forklift when somebody is ill."
+  ],
+  [
+   "Interviewer",
+   "How long have you been a team leader?"
+  ],
+  [
+   "Dainius",
+   "Two years. Before that I was an ordinary warehouse worker, and my first job was in a shop."
+  ],
+  [
+   "Interviewer",
+   "What was the biggest problem you've solved?"
+  ],
+  [
+   "Dainius",
+   "Last winter our system broke down for two days. I printed all the orders and organised the team in pairs, so we still sent out almost every parcel on time. The customers never knew."
+  ],
+  [
+   "Interviewer",
+   "Impressive. And what's your weakness?"
+  ],
+  [
+   "Dainius",
+   "I'm too careful. I sometimes check things twice, and it takes time. But I'm learning to trust my team."
+  ],
+  [
+   "Interviewer",
+   "How do you deal with conflicts in the team?"
+  ],
+  [
+   "Dainius",
+   "I talk to people separately first, not in front of everybody. Usually it's a small misunderstanding, and one conversation is enough."
+  ],
+  [
+   "Interviewer",
+   "The team leader works shifts, including some weekends. Is that a problem?"
+  ],
+  [
+   "Dainius",
+   "Not at all. My children are grown up, so I'm flexible."
+  ],
+  [
+   "Interviewer",
+   "Which languages do you speak?"
+  ],
+  [
+   "Dainius",
+   "Lithuanian, Russian and English. My English is quite good, but I'm still improving it. I need it for emails with drivers from abroad."
+  ],
+  [
+   "Interviewer",
+   "And what salary are you hoping for?"
+  ],
+  [
+   "Dainius",
+   "Around one thousand eight hundred euros a month, but I'm open to discussion."
+  ],
+  [
+   "Interviewer",
+   "Thank you. We'll contact you by the end of next week."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Why does Dainius want this job?",
+   "options": [
+    "The company is near his home.",
+    "The salary is higher.",
+    "He wants a bigger warehouse with modern systems."
+   ],
+   "key": 2
+  },
+  {
+   "n": 2,
+   "q": "How many people does he manage now?",
+   "options": [
+    "four",
+    "six",
+    "ten"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What did he do when the system broke down?",
+   "options": [
+    "He printed the orders and worked in pairs.",
+    "He closed the warehouse for two days.",
+    "He called the IT company."
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "What does he say is his weakness?",
+   "options": [
+    "He is often late.",
+    "He works too fast.",
+    "He is too careful."
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "Why is working at weekends not a problem?",
+   "options": [
+    "He has no family.",
+    "His children are grown up.",
+    "He lives next to the warehouse."
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "When will the company contact him?",
+   "options": [
+    "at the end of next week",
+    "tomorrow",
+    "in a month"
+   ],
+   "key": 0
+  }
+ ]
+}

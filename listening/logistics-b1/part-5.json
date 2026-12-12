@@ -1,0 +1,136 @@
+{
+ "title": "Logistics Listening 5",
+ "name": "Keeping It Cold",
+ "intro": "You will hear an interview with a man who works in the cold chain. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "logistics-listening-5-words",
+ "type": "mc",
+ "audio": "part-5.mp3",
+ "script": [
+  [
+   "Interviewer",
+   "Marek, you work in the cold chain. What does that mean?"
+  ],
+  [
+   "Marek",
+   "It means that products must stay cold all the way from the factory to the customer, without a break. If the chain breaks, even for an hour, the product can be spoiled."
+  ],
+  [
+   "Interviewer",
+   "What kind of products?"
+  ],
+  [
+   "Marek",
+   "In my company, mainly vaccines and insulin. They must be kept between two and eight degrees. Other companies carry ice cream or fish, and for them minus eighteen is normal."
+  ],
+  [
+   "Interviewer",
+   "Is it difficult to keep medicine at that temperature?"
+  ],
+  [
+   "Marek",
+   "Not difficult, but it needs discipline. A fridge in a pharmacy is easy. The problem is the long journey. Sometimes it takes forty hours from the factory to a hospital in another country."
+  ],
+  [
+   "Interviewer",
+   "How do you do it?"
+  ],
+  [
+   "Marek",
+   "Our trucks have refrigerated trailers, but that's only part of the answer. Each box also has a small sensor. It measures the temperature every five minutes. When the box arrives, the customer plugs it into a computer, and the computer shows the whole journey."
+  ],
+  [
+   "Interviewer",
+   "And who checks that everything is correct?"
+  ],
+  [
+   "Marek",
+   "Every month an outside company audits our trucks and records. Last year they found only two small problems, both with paperwork."
+  ],
+  [
+   "Interviewer",
+   "What happens if the temperature goes too high?"
+  ],
+  [
+   "Marek",
+   "The whole box is thrown away. It's expensive, but we can't take any risks with medicine. Last summer we lost a lorry full of vaccines, because the cooling unit stopped on the motorway in thirty-degree heat. Since then we always check the unit before leaving, and we give drivers a second battery."
+  ],
+  [
+   "Interviewer",
+   "Is the work difficult for the drivers?"
+  ],
+  [
+   "Marek",
+   "They need training. They must never leave the doors open for long while unloading. In fact, the biggest danger isn't the road, it's the loading dock. A warm dock can ruin a product in ten minutes."
+  ],
+  [
+   "Interviewer",
+   "Will anything change in the future?"
+  ],
+  [
+   "Marek",
+   "Yes. We're testing new boxes that keep the temperature for five days without electricity. They would help especially in summer, and in countries with bad roads."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What does \"cold chain\" mean?",
+   "options": [
+    "cheap transport",
+    "keeping products cold all the time",
+    "a chain of cold shops"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "Which temperature do vaccines need?",
+   "options": [
+    "minus eighteen degrees",
+    "between five and ten degrees",
+    "between two and eight degrees"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "What does the sensor do?",
+   "options": [
+    "It cools the box.",
+    "It measures the temperature regularly.",
+    "It opens the doors."
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "What happens to a box that gets too warm?",
+   "options": [
+    "It is thrown away.",
+    "It is sold at a lower price.",
+    "It is sent back to the factory."
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "Why did the company lose a lorry last summer?",
+   "options": [
+    "The driver forgot the keys.",
+    "The cooling unit stopped.",
+    "There was an accident."
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "What is the biggest danger, according to Marek?",
+   "options": [
+    "the road",
+    "bad weather",
+    "the loading dock"
+   ],
+   "key": 2
+  }
+ ]
+}

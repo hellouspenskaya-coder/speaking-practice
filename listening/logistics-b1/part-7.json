@@ -1,0 +1,144 @@
+{
+ "title": "Logistics Listening 7",
+ "name": "Returns",
+ "intro": "You will hear two warehouse workers talking about returned parcels. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "logistics-listening-7-words",
+ "type": "mc",
+ "audio": "part-7.mp3",
+ "script": [
+  [
+   "Nina",
+   "Ben, what do I do with this box? It's open."
+  ],
+  [
+   "Ben",
+   "That's a return. About one in five orders comes back to us. First check the return form inside. If the form is missing, look for the order number on the label."
+  ],
+  [
+   "Nina",
+   "Here it is. Reason for return: \"too small\"."
+  ],
+  [
+   "Ben",
+   "Right. Now check the item. Is it clean? Is the tag still on?"
+  ],
+  [
+   "Nina",
+   "The tag is on, but there's a small mark on the sleeve."
+  ],
+  [
+   "Ben",
+   "Does it wash off? Try this cloth."
+  ],
+  [
+   "Nina",
+   "No, it's ink. It's not coming off."
+  ],
+  [
+   "Ben",
+   "Then we can't sell it as new. Put it in the yellow box for second-quality goods. We sell those in our outlet shop at a lower price. If it's perfect, it goes in the green box and then back to the shelf."
+  ],
+  [
+   "Nina",
+   "And what about broken things?"
+  ],
+  [
+   "Ben",
+   "Electronic items with a fault go to the repair team, and the rest is recycled. Never throw anything in the bin before you ask me."
+  ],
+  [
+   "Nina",
+   "Why do we recycle and not just throw things away?"
+  ],
+  [
+   "Ben",
+   "It's the law, and the metal and plastic can be used again. Last year we recycled nearly nine tonnes."
+  ],
+  [
+   "Nina",
+   "What happens with the customer's money?"
+  ],
+  [
+   "Ben",
+   "When we scan the item, the system sends the refund automatically, usually within three days. You don't have to do anything."
+  ],
+  [
+   "Nina",
+   "What if the customer wants a different size instead of the money?"
+  ],
+  [
+   "Ben",
+   "Then it's an exchange. The new item is sent from the shop, but that's not our job. The customer service team does that."
+  ],
+  [
+   "Nina",
+   "Easy. How long do customers have to return things?"
+  ],
+  [
+   "Ben",
+   "Thirty days. After that we don't accept them, except faulty goods, which have two years' guarantee."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How many orders come back?",
+   "options": [
+    "one in ten",
+    "one in five",
+    "one in two"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What does Nina look for if the return form is missing?",
+   "options": [
+    "the order number",
+    "the customer's phone number",
+    "a receipt"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "What is wrong with the item Nina checks?",
+   "options": [
+    "The tag is missing.",
+    "It is the wrong size.",
+    "There is a mark on it."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "Where does the item go?",
+   "options": [
+    "into the green box",
+    "into the yellow box",
+    "to the repair team"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What happens to broken electronic items?",
+   "options": [
+    "They are recycled.",
+    "They are thrown away.",
+    "They go to the repair team."
+   ],
+   "key": 2
+  },
+  {
+   "n": 6,
+   "q": "How long do customers have to return normal goods?",
+   "options": [
+    "thirty days",
+    "fourteen days",
+    "two years"
+   ],
+   "key": 0
+  }
+ ]
+}

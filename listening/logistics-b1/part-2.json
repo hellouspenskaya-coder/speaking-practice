@@ -1,0 +1,71 @@
+{
+ "title": "Logistics Listening 2",
+ "name": "Loading the Truck",
+ "intro": "You will hear a dispatcher talking to a new driver. For questions 1–6, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "logistics-listening-2-words",
+ "type": "gaps",
+ "audio": "part-2.mp3",
+ "script": [
+  [
+   "Peter",
+   "Good morning, Mia, and welcome. Let me explain how loading works here, because it's different from your old company. Your truck is number twelve. Yesterday it was number eleven, but that one is at the garage, so please check the number on the board. You'll be at dock four. Dock three is for the foreign trucks, so don't go there. First, check the paperwork. The delivery note lists everything on your truck. The first list said twenty-two pallets, but we added two this morning, so today it's twenty-four pallets. Now, how do we load? Heavy pallets go at the front, near the cab, and light ones at the back. Some drivers think it's better the other way round, but it isn't. If the heavy pallets are at the back, the truck becomes difficult to steer. Never put a fragile pallet on the bottom, and never put one pallet on top of another unless the label says you can. Everything must be strapped down. The old rule was three straps, but since last year we use at least four straps for each pallet. Don't forget this, because the police sometimes check. A forklift driver will load the truck, and you must stand behind the yellow line while he works. It's not only a rule, it's really dangerous in there. When the truck is full, count the pallets again and sign the delivery note. Then take a photo of the load and send it to the office. Your first delivery today is in Panevėžys, and you should leave before nine thirty. The roads there are being repaired, so there may be some delays. If there's a problem with the load, don't phone the old office number. Call me on extension two one six. I'm here until five. Any questions? No? Then let's go and meet your forklift driver."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "Truck number:",
+   "after": "",
+   "keys": [
+    "12",
+    "twelve"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "Dock number:",
+   "after": "",
+   "keys": [
+    "4",
+    "four"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "Pallets today:",
+   "after": "",
+   "keys": [
+    "24",
+    "twenty-four",
+    "twenty four"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "Heavy pallets go at the",
+   "after": "of the truck.",
+   "keys": [
+    "front"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "Use at least",
+   "after": "straps for each pallet.",
+   "keys": [
+    "4",
+    "four"
+   ]
+  },
+  {
+   "n": 6,
+   "before": "Call Peter on extension",
+   "after": "",
+   "keys": [
+    "216",
+    "two one six",
+    "two-one-six"
+   ]
+  }
+ ]
+}

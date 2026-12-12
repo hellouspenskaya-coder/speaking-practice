@@ -1,0 +1,79 @@
+{
+ "title": "Logistics Listening 9",
+ "name": "Peak Season",
+ "intro": "You will hear five people talking about the busy season before Christmas. For questions 1–5, choose from the list (A–H) what each person says. There are three extra letters which you do not need to use. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "logistics-listening-9-words",
+ "type": "match",
+ "options": [
+  "It is a good time to earn extra money.",
+  "There are not enough workers.",
+  "Customers are angry about late parcels.",
+  "The work is physically hard.",
+  "New staff need more training.",
+  "The team feels very close.",
+  "Vehicles break down more often.",
+  "The warehouse is too small."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "label": "Speaker 1",
+   "key": 3,
+   "audio": "part-9-s1.mp3",
+   "script": [
+    [
+     "Speaker 1",
+     "From November till January we work six days a week. We move twice as many boxes, and by the evening my legs and my back really hurt. I like the overtime pay, but I need my Sundays."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Speaker 2",
+   "key": 6,
+   "audio": "part-9-s2.mp3",
+   "script": [
+    [
+     "Speaker 2",
+     "This is a tough time for the trucks. They run all day, there's ice on the roads, and last week two of ours broke down in one day. We're always waiting for the mechanic, and the parcels wait with us."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Speaker 3",
+   "key": 2,
+   "audio": "part-9-s3.mp3",
+   "script": [
+    [
+     "Speaker 3",
+     "My phone doesn't stop. People ring ten times to ask where their Christmas presents are, and some of them shout at me. I understand them, but I'm not the one who lost the parcel."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "label": "Speaker 4",
+   "key": 1,
+   "audio": "part-9-s4.mp3",
+   "script": [
+    [
+     "Speaker 4",
+     "Every autumn we hire temporary workers, and every year the same thing happens: we can't find enough people. Last week I had forty places and only twenty-five applications. So I'm calling everybody I know."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "label": "Speaker 5",
+   "key": 4,
+   "audio": "part-9-s5.mp3",
+   "script": [
+    [
+     "Speaker 5",
+     "It's my first season here. Everyone is very kind, but I'm afraid of making mistakes. The training was only two hours, and the labels have so many codes. I'd like a longer course next year."
+    ]
+   ]
+  }
+ ]
+}

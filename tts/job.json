@@ -1,344 +1,649 @@
 {
- "out": "listening/pet-1",
- "model": "gemini-3.8-flash-lite-tts",
+ "out": "listening/logistics-b1",
+ "model": "gemini-3.8-flash-tts",
  "checkModel": "gemini-flash-lite-latest",
  "items": [
   {
-   "name": "part-2",
-   "model": "gemini-3.8-flash-lite-tts",
+   "name": "part-1",
+   "model": "gemini-3.8-flash-tts",
    "turns": [
     {
-     "speaker": "Dan",
-     "voice": "en-gb-advisor-5",
-     "text": "Hi Jess, did you get my message about Ella's party?"
+     "speaker": "Tom",
+     "voice": "en-gb-advisor-2",
+     "text": "Fast Track Couriers, Tom speaking. How can I help?"
     },
     {
-     "speaker": "Jess",
-     "voice": "en-ie-advisor-7",
-     "text": "I did. Thirty is a big birthday, so I think we should do something special. Where were you thinking of having it?"
+     "speaker": "Karen",
+     "voice": "en-ie-advisor-5",
+     "text": "Hello. I'm calling about a parcel. I ordered a lamp last Monday and it was supposed to arrive on Thursday, but it still isn't here."
     },
     {
-     "speaker": "Dan",
-     "voice": "en-gb-advisor-5",
-     "text": "I wanted to book a restaurant, but they're all too expensive for twenty people. My sister has a big garden, though."
+     "speaker": "Tom",
+     "voice": "en-gb-advisor-2",
+     "text": "I'm sorry about that. Can you give me the tracking number, please?"
     },
     {
-     "speaker": "Jess",
-     "voice": "en-ie-advisor-7",
-     "text": "A garden party! Lovely, as long as it doesn't rain. What happens if the weather's bad?"
+     "speaker": "Karen",
+     "voice": "en-ie-advisor-5",
+     "text": "Yes, it's T R four seven nine, two one eight."
     },
     {
-     "speaker": "Dan",
-     "voice": "en-gb-advisor-5",
-     "text": "She has a large tent she can put up. So that's fine."
+     "speaker": "Tom",
+     "voice": "en-gb-advisor-2",
+     "text": "Thank you, let me check. Yes, I can see it. The parcel left our warehouse on Wednesday, but it was sent to the wrong depot, in Klaipėda."
     },
     {
-     "speaker": "Jess",
-     "voice": "en-ie-advisor-7",
-     "text": "Great. And what about food? Should we cook?"
+     "speaker": "Karen",
+     "voice": "en-ie-advisor-5",
+     "text": "Oh no. So where is it now?"
     },
     {
-     "speaker": "Dan",
-     "voice": "en-gb-advisor-5",
-     "text": "I'd rather not. It's a lot of work. A local café does party boxes with sandwiches and cakes. I've already asked for a price."
+     "speaker": "Tom",
+     "voice": "en-gb-advisor-2",
+     "text": "It's on a truck back to Kaunas. It should arrive at the local depot tomorrow morning."
     },
     {
-     "speaker": "Jess",
-     "voice": "en-ie-advisor-7",
-     "text": "Perfect. Leave the cake to me, though. I'm making a chocolate one, Ella's favourite."
+     "speaker": "Karen",
+     "voice": "en-ie-advisor-5",
+     "text": "Could the driver bring it to my office instead? I'm on Vilniaus Street."
     },
     {
-     "speaker": "Dan",
-     "voice": "en-gb-advisor-5",
-     "text": "Brilliant. Now, the surprise. How do we get her there at the right time?"
+     "speaker": "Tom",
+     "voice": "en-gb-advisor-2",
+     "text": "Let me look at the route. Unfortunately, not tomorrow. The driver's route is already full, and the next free day is Monday."
     },
     {
-     "speaker": "Jess",
-     "voice": "en-ie-advisor-7",
-     "text": "Her husband, Paul, could tell her they're going out for dinner and drive her there. He'd have to leave home at four."
+     "speaker": "Karen",
+     "voice": "en-ie-advisor-5",
+     "text": "Monday is too late for me. Can I collect it myself? I work near the depot, so it's easier for me."
     },
     {
-     "speaker": "Dan",
-     "voice": "en-gb-advisor-5",
-     "text": "I'll phone him tonight. What about presents? Shall we all give her something small, or buy one big present together?"
+     "speaker": "Tom",
+     "voice": "en-gb-advisor-2",
+     "text": "Of course. Normally the driver delivers in the afternoon, but you can collect it after ten. You'll need to show an ID."
     },
     {
-     "speaker": "Jess",
-     "voice": "en-ie-advisor-7",
-     "text": "She said recently that she wants to start painting, so one big present is better. A set of good paints and brushes is expensive."
+     "speaker": "Karen",
+     "voice": "en-ie-advisor-5",
+     "text": "Do I need to bring the order email as well?"
     },
     {
-     "speaker": "Dan",
-     "voice": "en-gb-advisor-5",
-     "text": "Good idea. I'll ask everyone to give me ten pounds each."
+     "speaker": "Tom",
+     "voice": "en-gb-advisor-2",
+     "text": "No, the email isn't necessary, only the ID. And please remember that the depot closes at six."
     },
     {
-     "speaker": "Jess",
-     "voice": "en-ie-advisor-7",
-     "text": "Ten is fine. And I'll make the invitations on my computer tomorrow, if you send me the names."
+     "speaker": "Karen",
+     "voice": "en-ie-advisor-5",
+     "text": "Fine. Is there any compensation? I paid fifteen euros for express delivery."
     },
     {
-     "speaker": "Dan",
-     "voice": "en-gb-advisor-5",
-     "text": "Will do."
+     "speaker": "Tom",
+     "voice": "en-gb-advisor-2",
+     "text": "Yes. Because of our mistake, I'll pay the delivery fee back to your card. It takes about five working days."
+    },
+    {
+     "speaker": "Karen",
+     "voice": "en-ie-advisor-5",
+     "text": "Good. One more thing. My neighbour was at home on Thursday and nobody knocked, but the website said \"customer not available\"."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-gb-advisor-2",
+     "text": "That's a mistake in our system. I'll make a note of it. Is there anything else?"
+    },
+    {
+     "speaker": "Karen",
+     "voice": "en-ie-advisor-5",
+     "text": "Actually, yes. What if the lamp is broken when I open the box?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-gb-advisor-2",
+     "text": "Then take a photo and send it to us within seven days. Everything is insured, so you'll get a new lamp or your money back."
+    },
+    {
+     "speaker": "Karen",
+     "voice": "en-ie-advisor-5",
+     "text": "Good, that's all. Thank you."
+    }
+   ]
+  },
+  {
+   "name": "part-2",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Peter",
+     "voice": "en-au-advisor-3",
+     "text": "Good morning, Mia, and welcome. Let me explain how loading works here, because it's different from your old company. Your truck is number twelve. Yesterday it was number eleven, but that one is at the garage, so please check the number on the board. You'll be at dock four. Dock three is for the foreign trucks, so don't go there. First, check the paperwork. The delivery note lists everything on your truck. The first list said twenty-two pallets, but we added two this morning, so today it's twenty-four pallets. Now, how do we load? Heavy pallets go at the front, near the cab, and light ones at the back. Some drivers think it's better the other way round, but it isn't. If the heavy pallets are at the back, the truck becomes difficult to steer. Never put a fragile pallet on the bottom, and never put one pallet on top of another unless the label says you can. Everything must be strapped down. The old rule was three straps, but since last year we use at least four straps for each pallet. Don't forget this, because the police sometimes check. A forklift driver will load the truck, and you must stand behind the yellow line while he works. It's not only a rule, it's really dangerous in there. When the truck is full, count the pallets again and sign the delivery note. Then take a photo of the load and send it to the office. Your first delivery today is in Panevėžys, and you should leave before nine thirty. The roads there are being repaired, so there may be some delays. If there's a problem with the load, don't phone the old office number. Call me on extension two one six. I'm here until five. Any questions? No? Then let's go and meet your forklift driver."
     }
    ]
   },
   {
    "name": "part-3",
-   "model": "gemini-3.8-flash-lite-tts",
+   "model": "gemini-3.8-flash-tts",
    "turns": [
     {
-     "speaker": "Organiser",
-     "voice": "en-gb-advisor-11",
-     "text": "Hello everyone, and welcome to the Green Valley Summer Camp talk for parents. The camp starts on the fourteenth of July and finishes on the eighth of August. Children can come from the age of seven. The most popular activity is swimming, but this year we also have a new one: climbing. For the climbing lessons, children must wear strong shoes. Please don't send them in sandals. Lunch is provided every day and costs six pounds. If your child has an allergy, please tell our cook. If you have more than one child at the camp, there is a special price for brothers and sisters. You will save ten percent."
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-7",
+     "text": "Rita, you drive an international truck. What does a normal week look like?"
+    },
+    {
+     "speaker": "Rita",
+     "voice": "en-za-advisor-6",
+     "text": "I usually leave home on Monday at four in the morning, and I'm back on Friday evening. In between, I sleep in the truck."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-7",
+     "text": "Isn't that tiring?"
+    },
+    {
+     "speaker": "Rita",
+     "voice": "en-za-advisor-6",
+     "text": "Of course, but there are strict rules. By law I can drive for nine hours a day, with a forty-five-minute break after four and a half hours. A small machine in the truck, called a tachograph, records everything, so I can't cheat even if I want to."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-7",
+     "text": "Where do you usually go?"
+    },
+    {
+     "speaker": "Rita",
+     "voice": "en-za-advisor-6",
+     "text": "Mostly Germany and the Netherlands. We carry car parts and furniture. Last year I also drove to Italy twice, which I loved, because the mountains are beautiful."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-7",
+     "text": "Do you ever take your family with you?"
+    },
+    {
+     "speaker": "Rita",
+     "voice": "en-za-advisor-6",
+     "text": "Once. My son came with me for a week last summer. He loved the big truck, but he was bored after two days, so never again."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-7",
+     "text": "What's the hardest part?"
+    },
+    {
+     "speaker": "Rita",
+     "voice": "en-za-advisor-6",
+     "text": "Not the driving. The hardest part is finding a safe place to park at night. In some countries the car parks are full by six, so I plan carefully and book a place in advance with an app."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-7",
+     "text": "How do you cope when you're alone for so many days?"
+    },
+    {
+     "speaker": "Rita",
+     "voice": "en-za-advisor-6",
+     "text": "I listen to audiobooks and I call my husband every evening. I also cook in the truck. I have a small gas cooker, so I don't have to eat in cafés every day."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-7",
+     "text": "And the best part?"
+    },
+    {
+     "speaker": "Rita",
+     "voice": "en-za-advisor-6",
+     "text": "Freedom. Nobody is standing behind me. And I've learnt a little German, Dutch and Polish on the way."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-7",
+     "text": "Would you advise young women to become drivers?"
+    },
+    {
+     "speaker": "Rita",
+     "voice": "en-za-advisor-6",
+     "text": "Yes, if they like independence. Companies need drivers and the pay is good. But think about your family first."
     }
    ]
   },
   {
    "name": "part-4",
-   "model": "gemini-3.8-flash-lite-tts",
+   "model": "gemini-3.8-flash-tts",
    "turns": [
     {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-9",
-     "text": "Sam, you run a coffee van at the station. How did you start?"
-    },
-    {
-     "speaker": "Sam",
-     "voice": "en-ke-advisor-1",
-     "text": "Well, I was working in an office, but I hated sitting at a desk all day. My uncle had an old van he didn't use, so I borrowed it and changed it into a coffee van."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-9",
-     "text": "Was it difficult at the beginning?"
-    },
-    {
-     "speaker": "Sam",
-     "voice": "en-ke-advisor-1",
-     "text": "The hardest thing was getting up at five every morning. The coffee machine was easy to learn, and the customers were friendly from the first day."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-9",
-     "text": "Do you make your own food as well?"
-    },
-    {
-     "speaker": "Sam",
-     "voice": "en-ke-advisor-1",
-     "text": "Only cakes, and not even those. My neighbour bakes them and I sell them. I tried to bake myself once, but it was a disaster."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-9",
-     "text": "What's the best part of the job?"
-    },
-    {
-     "speaker": "Sam",
-     "voice": "en-ke-advisor-1",
-     "text": "I like talking to people. Some customers come every day, so we know about each other's families. I'm never lonely, which I was in the office."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-9",
-     "text": "And the worst?"
-    },
-    {
-     "speaker": "Sam",
-     "voice": "en-ke-advisor-1",
-     "text": "Winter. It's freezing in the van, and nobody wants to queue outside in the rain. In bad weather I earn half as much."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-9",
-     "text": "What are your plans?"
-    },
-    {
-     "speaker": "Sam",
-     "voice": "en-ke-advisor-1",
-     "text": "I'd like a second van, but it costs too much at the moment. So next year I'll start selling at music festivals instead. That should bring in good money in the summer."
-    }
-   ]
-  },
-  {
-   "name": "part-1-d1",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Woman",
-     "voice": "en-ie-advisor-5",
-     "text": "Shall we meet outside the cinema at seven?"
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-gb-advisor-2",
-     "text": "The film starts at seven thirty, so let's say a quarter past. Then we can get some popcorn."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-ie-advisor-5",
-     "text": "Fine. I'll bring the tickets."
-    }
-   ]
-  },
-  {
-   "name": "part-1-d2",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "This black bag is very popular. Would you like to look at it?"
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-au-advisor-8",
-     "text": "It's nice, but my sister loves bright colours. Have you got a red one?"
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "Here you are. It's twenty pounds cheaper than the black one."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-au-advisor-8",
-     "text": "Perfect. I'll take it."
-    }
-   ]
-  },
-  {
-   "name": "part-1-d3",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Woman",
+     "speaker": "Olga",
      "voice": "en-nz-advisor-2",
-     "text": "Are we still playing tennis tomorrow?"
+     "text": "Welcome to the packing team. Today I'll show you how we pack parcels so that they arrive in one piece. It looks easy, but about one in twenty parcels still arrives damaged, and nearly all of them are packing mistakes. First, choose the right box. It should be about five centimetres bigger than the product on every side. Some people use a box that is only two centimetres bigger, but then there's no room for protection. Then fill the empty space with paper or bubble wrap. Don't use the small polystyrene balls. We stopped using them last year because they're bad for the environment. For glass or china, use two layers of bubble wrap and write FRAGILE on three sides of the box. Close the box with tape. Use the shape of the letter H on the bottom, not the letter X, because H makes the box stronger. Next, the label. Put it on the largest side of the box, never over the tape. A label must show the address, the postcode, and a barcode that the scanner reads. The phone number is optional, but we print it if the customer gives it. If the parcel contains batteries or perfume, you must also add an orange sticker for dangerous goods. The red sticker is only for the heavy goods line, so don't use it here. Last, weigh the parcel and write the weight on the label. Anything over thirty kilograms goes to the heavy goods line, not here. Any questions? Good. Please take your gloves, and let's start with some practice boxes."
+    }
+   ]
+  },
+  {
+   "name": "part-5",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-3",
+     "text": "Marek, you work in the cold chain. What does that mean?"
     },
     {
-     "speaker": "Man",
+     "speaker": "Marek",
+     "voice": "en-in-advisor-3",
+     "text": "It means that products must stay cold all the way from the factory to the customer, without a break. If the chain breaks, even for an hour, the product can be spoiled."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-3",
+     "text": "What kind of products?"
+    },
+    {
+     "speaker": "Marek",
+     "voice": "en-in-advisor-3",
+     "text": "In my company, mainly vaccines and insulin. They must be kept between two and eight degrees. Other companies carry ice cream or fish, and for them minus eighteen is normal."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-3",
+     "text": "Is it difficult to keep medicine at that temperature?"
+    },
+    {
+     "speaker": "Marek",
+     "voice": "en-in-advisor-3",
+     "text": "Not difficult, but it needs discipline. A fridge in a pharmacy is easy. The problem is the long journey. Sometimes it takes forty hours from the factory to a hospital in another country."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-3",
+     "text": "How do you do it?"
+    },
+    {
+     "speaker": "Marek",
+     "voice": "en-in-advisor-3",
+     "text": "Our trucks have refrigerated trailers, but that's only part of the answer. Each box also has a small sensor. It measures the temperature every five minutes. When the box arrives, the customer plugs it into a computer, and the computer shows the whole journey."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-3",
+     "text": "And who checks that everything is correct?"
+    },
+    {
+     "speaker": "Marek",
+     "voice": "en-in-advisor-3",
+     "text": "Every month an outside company audits our trucks and records. Last year they found only two small problems, both with paperwork."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-3",
+     "text": "What happens if the temperature goes too high?"
+    },
+    {
+     "speaker": "Marek",
+     "voice": "en-in-advisor-3",
+     "text": "The whole box is thrown away. It's expensive, but we can't take any risks with medicine. Last summer we lost a lorry full of vaccines, because the cooling unit stopped on the motorway in thirty-degree heat. Since then we always check the unit before leaving, and we give drivers a second battery."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-3",
+     "text": "Is the work difficult for the drivers?"
+    },
+    {
+     "speaker": "Marek",
+     "voice": "en-in-advisor-3",
+     "text": "They need training. They must never leave the doors open for long while unloading. In fact, the biggest danger isn't the road, it's the loading dock. A warm dock can ruin a product in ten minutes."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-3",
+     "text": "Will anything change in the future?"
+    },
+    {
+     "speaker": "Marek",
+     "voice": "en-in-advisor-3",
+     "text": "Yes. We're testing new boxes that keep the temperature for five days without electricity. They would help especially in summer, and in countries with bad roads."
+    }
+   ]
+  },
+  {
+   "name": "part-6-m1",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Jonas",
      "voice": "en-za-advisor-2",
-     "text": "I looked at the forecast. It will rain in the morning, but it should be dry after lunch."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-nz-advisor-2",
-     "text": "Then let's play in the afternoon."
+     "text": "Hi, it's Jonas. I'm on the A1 near Kėdainiai. There's been an accident and the road is closed, so I'll take the old road through the villages. That adds forty minutes. I'll still deliver before noon, but please tell the customer I'm going to be late."
     }
    ]
   },
   {
-   "name": "part-1-d4",
+   "name": "part-6-m2",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Anna",
+     "voice": "en-ie-advisor-4",
+     "text": "Good morning, this is Anna from Baltic Freight. Because of heavy snow in the north, your delivery has been moved from Tuesday to Thursday. We're very sorry for the problem. If Thursday doesn't suit you, please call us before Tuesday noon and we can arrange a different day."
+    }
+   ]
+  },
+  {
+   "name": "part-6-m3",
    "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
      "speaker": "Man",
-     "voice": "en-in-advisor-3",
-     "text": "Did you get my message? My train has been cancelled."
+     "voice": "en-au-advisor-1",
+     "text": "Have you seen the forecast? Strong wind tomorrow. The port may close."
     },
     {
      "speaker": "Woman",
+     "voice": "en-ca-advisor-5",
+     "text": "Then the ship will probably leave late. Should we tell the customers?"
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-au-advisor-1",
+     "text": "Not yet. The port will decide at six this evening. I'll call you then."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-ca-advisor-5",
+     "text": "OK, thanks."
+    }
+   ]
+  },
+  {
+   "name": "part-6-m4",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Pavel",
+     "voice": "en-in-advisor-1",
+     "text": "It's Pavel. The fog is very thick, and I can see only about twenty metres. I've stopped at a petrol station, and I'll wait until it gets better. Don't worry, nothing is damaged."
+    }
+   ]
+  },
+  {
+   "name": "part-6-m5",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Announcer",
+     "voice": "en-gb-advisor-4",
+     "text": "Attention, please. Because of the storm last night, there is no electricity in loading zone C. Please use zones A and B today. The forklifts can't be charged in zone C, so use hand trucks if you must work there. The power should come back after lunch."
+    }
+   ]
+  },
+  {
+   "name": "part-6-m6",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Mrs Berg",
+     "voice": "en-ie-advisor-2",
+     "text": "Hello, this is Mrs Berg. My parcel was due yesterday. I understand about the snow, but nobody told me anything. Next time, please send me a text message. I just want to know when I'll get it."
+    }
+   ]
+  },
+  {
+   "name": "part-7",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Nina",
+     "voice": "en-ca-advisor-6",
+     "text": "Ben, what do I do with this box? It's open."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "en-au-advisor-6",
+     "text": "That's a return. About one in five orders comes back to us. First check the return form inside. If the form is missing, look for the order number on the label."
+    },
+    {
+     "speaker": "Nina",
+     "voice": "en-ca-advisor-6",
+     "text": "Here it is. Reason for return: \"too small\"."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "en-au-advisor-6",
+     "text": "Right. Now check the item. Is it clean? Is the tag still on?"
+    },
+    {
+     "speaker": "Nina",
+     "voice": "en-ca-advisor-6",
+     "text": "The tag is on, but there's a small mark on the sleeve."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "en-au-advisor-6",
+     "text": "Does it wash off? Try this cloth."
+    },
+    {
+     "speaker": "Nina",
+     "voice": "en-ca-advisor-6",
+     "text": "No, it's ink. It's not coming off."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "en-au-advisor-6",
+     "text": "Then we can't sell it as new. Put it in the yellow box for second-quality goods. We sell those in our outlet shop at a lower price. If it's perfect, it goes in the green box and then back to the shelf."
+    },
+    {
+     "speaker": "Nina",
+     "voice": "en-ca-advisor-6",
+     "text": "And what about broken things?"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "en-au-advisor-6",
+     "text": "Electronic items with a fault go to the repair team, and the rest is recycled. Never throw anything in the bin before you ask me."
+    },
+    {
+     "speaker": "Nina",
+     "voice": "en-ca-advisor-6",
+     "text": "Why do we recycle and not just throw things away?"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "en-au-advisor-6",
+     "text": "It's the law, and the metal and plastic can be used again. Last year we recycled nearly nine tonnes."
+    },
+    {
+     "speaker": "Nina",
+     "voice": "en-ca-advisor-6",
+     "text": "What happens with the customer's money?"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "en-au-advisor-6",
+     "text": "When we scan the item, the system sends the refund automatically, usually within three days. You don't have to do anything."
+    },
+    {
+     "speaker": "Nina",
+     "voice": "en-ca-advisor-6",
+     "text": "What if the customer wants a different size instead of the money?"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "en-au-advisor-6",
+     "text": "Then it's an exchange. The new item is sent from the shop, but that's not our job. The customer service team does that."
+    },
+    {
+     "speaker": "Nina",
+     "voice": "en-ca-advisor-6",
+     "text": "Easy. How long do customers have to return things?"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "en-au-advisor-6",
+     "text": "Thirty days. After that we don't accept them, except faulty goods, which have two years' guarantee."
+    }
+   ]
+  },
+  {
+   "name": "part-8",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Safety officer",
+     "voice": "en-gb-advisor-8",
+     "text": "Hello, everyone, and welcome. Before you start work in our warehouse, you must know the main safety rules. This takes about ten minutes, and there's a short test afterwards. The most important rule is about forklifts. Forklifts always have priority. When you hear a horn, stop and let the forklift pass. Walk only on the green paths, not on the yellow ones, because those are for the forklifts. And never go between the racks while a forklift is working. Next, protective equipment. Everybody wears a yellow vest and safety shoes with steel toes. In the office area you don't need a helmet, but in the loading zone you must also wear a helmet, because boxes sometimes fall from the high racks. Gloves are available in the room next to reception, free of charge. Don't go to the warehouse shop, it's closed on Mondays. Now, lifting. Never lift more than twenty-five kilograms alone, and bend your knees, not your back. If a box is heavier, ask for help or use a trolley. Finally, emergencies. If you hear the alarm, leave the building by the nearest exit and go to the meeting point, which is the car park behind the building, not the one in front. Don't use the lift. The first aid kit is on the wall near the office, next to the fire extinguisher. For accidents, call the safety manager. His number is on the card you'll get today. And one more thing. If you see anything dangerous, like a broken pallet or oil on the floor, tell your supervisor at once. Nobody will be angry with you. Stay safe, and thank you."
+    }
+   ]
+  },
+  {
+   "name": "part-9-s1",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Speaker 1",
+     "voice": "en-ie-advisor-1",
+     "text": "From November till January we work six days a week. We move twice as many boxes, and by the evening my legs and my back really hurt. I like the overtime pay, but I need my Sundays."
+    }
+   ]
+  },
+  {
+   "name": "part-9-s2",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Speaker 2",
+     "voice": "en-za-advisor-1",
+     "text": "This is a tough time for the trucks. They run all day, there's ice on the roads, and last week two of ours broke down in one day. We're always waiting for the mechanic, and the parcels wait with us."
+    }
+   ]
+  },
+  {
+   "name": "part-9-s3",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Speaker 3",
+     "voice": "en-in-advisor-5",
+     "text": "My phone doesn't stop. People ring ten times to ask where their Christmas presents are, and some of them shout at me. I understand them, but I'm not the one who lost the parcel."
+    }
+   ]
+  },
+  {
+   "name": "part-9-s4",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Speaker 4",
      "voice": "en-gb-advisor-6",
-     "text": "Oh no. How will you get here?"
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-in-advisor-3",
-     "text": "I'll take the bus, but it takes twice as long. Can you pick me up from the bus station?"
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-6",
-     "text": "Of course. Just tell me when to come."
+     "text": "Every autumn we hire temporary workers, and every year the same thing happens: we can't find enough people. Last week I had forty places and only twenty-five applications. So I'm calling everybody I know."
     }
    ]
   },
   {
-   "name": "part-1-d5",
+   "name": "part-9-s5",
    "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Woman",
-     "voice": "en-ca-advisor-3",
-     "text": "I've made some coffee. Would you like a cup?"
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ie-advisor-6",
-     "text": "I'd love one, but my doctor says I should drink less."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-ca-advisor-3",
-     "text": "Would you like some orange juice instead?"
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ie-advisor-6",
-     "text": "Actually, just water, please."
+     "speaker": "Speaker 5",
+     "voice": "en-ca-advisor-1",
+     "text": "It's my first season here. Everyone is very kind, but I'm afraid of making mistakes. The training was only two hours, and the labels have so many codes. I'd like a longer course next year."
     }
    ]
   },
   {
-   "name": "part-1-d6",
-   "model": "gemini-3.8-flash-lite-tts",
+   "name": "part-10",
+   "model": "gemini-3.8-flash-tts",
    "turns": [
     {
-     "speaker": "Man",
-     "voice": "en-in-advisor-5",
-     "text": "Excuse me, I'd like to join the library."
+     "speaker": "Interviewer",
+     "voice": "en-gb-advisor-1",
+     "text": "Good morning, Dainius. Please sit down. Tell me, why do you want to work for our company?"
     },
     {
-     "speaker": "Woman",
-     "voice": "en-us-advisor-2",
-     "text": "Of course. Do you live in this town?"
+     "speaker": "Dainius",
+     "voice": "en-ie-advisor-3",
+     "text": "Well, I've worked in a small warehouse for four years, and I'd like to work in a bigger one with more modern systems. Your company also has a very good reputation."
     },
     {
-     "speaker": "Man",
-     "voice": "en-in-advisor-5",
-     "text": "I study here, but my family's home is in Leeds."
+     "speaker": "Interviewer",
+     "voice": "en-gb-advisor-1",
+     "text": "What are your main duties at the moment?"
     },
     {
-     "speaker": "Woman",
-     "voice": "en-us-advisor-2",
-     "text": "Then you need to show me something from your university, like a student card."
+     "speaker": "Dainius",
+     "voice": "en-ie-advisor-3",
+     "text": "I organise the daily work of six people. I check the deliveries and I make the schedule. Sometimes I also drive the forklift when somebody is ill."
     },
     {
-     "speaker": "Man",
-     "voice": "en-in-advisor-5",
-     "text": "I've got that with me."
-    }
-   ]
-  },
-  {
-   "name": "part-1-d7",
-   "model": "gemini-3.1-flash-tts-preview",
-   "turns": [
-    {
-     "speaker": "Woman",
-     "voice": "Aoede",
-     "text": "How was your holiday in Spain?",
-     "prompt": "Read this conversation naturally, at a calm and fairly slow pace for English learners. The woman has a South African accent and the man has an Australian accent."
+     "speaker": "Interviewer",
+     "voice": "en-gb-advisor-1",
+     "text": "How long have you been a team leader?"
     },
     {
-     "speaker": "Man",
-     "voice": "Charon",
-     "text": "Great. The food was the best part, I think. The hotel was fine, but it was a long way from the beach, so we took a bus every day.",
-     "prompt": "Read this conversation naturally, at a calm and fairly slow pace for English learners. The woman has a South African accent and the man has an Australian accent."
+     "speaker": "Dainius",
+     "voice": "en-ie-advisor-3",
+     "text": "Two years. Before that I was an ordinary warehouse worker, and my first job was in a shop."
     },
     {
-     "speaker": "Woman",
-     "voice": "Aoede",
-     "text": "That sounds tiring.",
-     "prompt": "Read this conversation naturally, at a calm and fairly slow pace for English learners. The woman has a South African accent and the man has an Australian accent."
+     "speaker": "Interviewer",
+     "voice": "en-gb-advisor-1",
+     "text": "What was the biggest problem you've solved?"
     },
     {
-     "speaker": "Man",
-     "voice": "Charon",
-     "text": "Not really. We were on holiday!",
-     "prompt": "Read this conversation naturally, at a calm and fairly slow pace for English learners. The woman has a South African accent and the man has an Australian accent."
+     "speaker": "Dainius",
+     "voice": "en-ie-advisor-3",
+     "text": "Last winter our system broke down for two days. I printed all the orders and organised the team in pairs, so we still sent out almost every parcel on time. The customers never knew."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-advisor-1",
+     "text": "Impressive. And what's your weakness?"
+    },
+    {
+     "speaker": "Dainius",
+     "voice": "en-ie-advisor-3",
+     "text": "I'm too careful. I sometimes check things twice, and it takes time. But I'm learning to trust my team."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-advisor-1",
+     "text": "How do you deal with conflicts in the team?"
+    },
+    {
+     "speaker": "Dainius",
+     "voice": "en-ie-advisor-3",
+     "text": "I talk to people separately first, not in front of everybody. Usually it's a small misunderstanding, and one conversation is enough."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-advisor-1",
+     "text": "The team leader works shifts, including some weekends. Is that a problem?"
+    },
+    {
+     "speaker": "Dainius",
+     "voice": "en-ie-advisor-3",
+     "text": "Not at all. My children are grown up, so I'm flexible."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-advisor-1",
+     "text": "Which languages do you speak?"
+    },
+    {
+     "speaker": "Dainius",
+     "voice": "en-ie-advisor-3",
+     "text": "Lithuanian, Russian and English. My English is quite good, but I'm still improving it. I need it for emails with drivers from abroad."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-advisor-1",
+     "text": "And what salary are you hoping for?"
+    },
+    {
+     "speaker": "Dainius",
+     "voice": "en-ie-advisor-3",
+     "text": "Around one thousand eight hundred euros a month, but I'm open to discussion."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-gb-advisor-1",
+     "text": "Thank you. We'll contact you by the end of next week."
     }
    ]
   }

@@ -1,0 +1,136 @@
+{
+ "title": "Logistics Listening 3",
+ "name": "A Driver's Week",
+ "intro": "You will hear an interview with a truck driver called Rita. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "logistics-listening-3-words",
+ "type": "mc",
+ "audio": "part-3.mp3",
+ "script": [
+  [
+   "Interviewer",
+   "Rita, you drive an international truck. What does a normal week look like?"
+  ],
+  [
+   "Rita",
+   "I usually leave home on Monday at four in the morning, and I'm back on Friday evening. In between, I sleep in the truck."
+  ],
+  [
+   "Interviewer",
+   "Isn't that tiring?"
+  ],
+  [
+   "Rita",
+   "Of course, but there are strict rules. By law I can drive for nine hours a day, with a forty-five-minute break after four and a half hours. A small machine in the truck, called a tachograph, records everything, so I can't cheat even if I want to."
+  ],
+  [
+   "Interviewer",
+   "Where do you usually go?"
+  ],
+  [
+   "Rita",
+   "Mostly Germany and the Netherlands. We carry car parts and furniture. Last year I also drove to Italy twice, which I loved, because the mountains are beautiful."
+  ],
+  [
+   "Interviewer",
+   "Do you ever take your family with you?"
+  ],
+  [
+   "Rita",
+   "Once. My son came with me for a week last summer. He loved the big truck, but he was bored after two days, so never again."
+  ],
+  [
+   "Interviewer",
+   "What's the hardest part?"
+  ],
+  [
+   "Rita",
+   "Not the driving. The hardest part is finding a safe place to park at night. In some countries the car parks are full by six, so I plan carefully and book a place in advance with an app."
+  ],
+  [
+   "Interviewer",
+   "How do you cope when you're alone for so many days?"
+  ],
+  [
+   "Rita",
+   "I listen to audiobooks and I call my husband every evening. I also cook in the truck. I have a small gas cooker, so I don't have to eat in cafés every day."
+  ],
+  [
+   "Interviewer",
+   "And the best part?"
+  ],
+  [
+   "Rita",
+   "Freedom. Nobody is standing behind me. And I've learnt a little German, Dutch and Polish on the way."
+  ],
+  [
+   "Interviewer",
+   "Would you advise young women to become drivers?"
+  ],
+  [
+   "Rita",
+   "Yes, if they like independence. Companies need drivers and the pay is good. But think about your family first."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "When does Rita usually come home?",
+   "options": [
+    "Monday morning",
+    "Friday evening",
+    "Sunday night"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What does the tachograph do?",
+   "options": [
+    "It records her driving.",
+    "It finds parking places.",
+    "It plans her route."
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "What did Rita like about Italy?",
+   "options": [
+    "the food",
+    "the people",
+    "the mountains"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What is the hardest part of her job?",
+   "options": [
+    "driving for long hours",
+    "finding a safe place to park",
+    "speaking foreign languages"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "How does Rita find a place to park?",
+   "options": [
+    "She drives until she finds one.",
+    "She asks other drivers.",
+    "She books one with an app."
+   ],
+   "key": 2
+  },
+  {
+   "n": 6,
+   "q": "What does Rita like best about her job?",
+   "options": [
+    "being free",
+    "the money",
+    "the travel"
+   ],
+   "key": 0
+  }
+ ]
+}

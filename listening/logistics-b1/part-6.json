@@ -1,0 +1,123 @@
+{
+ "title": "Logistics Listening 6",
+ "name": "Weather Delays",
+ "intro": "You will hear six short messages and conversations. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "logistics-listening-6-words",
+ "type": "mc",
+ "questions": [
+  {
+   "n": 1,
+   "q": "You hear a voicemail from a driver. Why will Jonas be late?",
+   "options": [
+    "There is heavy snow.",
+    "The road is closed after an accident.",
+    "His engine has broken down."
+   ],
+   "key": 1,
+   "audio": "part-6-m1.mp3",
+   "script": [
+    [
+     "Jonas",
+     "Hi, it's Jonas. I'm on the A1 near Kėdainiai. There's been an accident and the road is closed, so I'll take the old road through the villages. That adds forty minutes. I'll still deliver before noon, but please tell the customer I'm going to be late."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "You hear a message for a customer. What should the customer do if Thursday is not convenient?",
+   "options": [
+    "call the company before Tuesday noon",
+    "send an email on Thursday",
+    "wait at home on Tuesday"
+   ],
+   "key": 0,
+   "audio": "part-6-m2.mp3",
+   "script": [
+    [
+     "Anna",
+     "Good morning, this is Anna from Baltic Freight. Because of heavy snow in the north, your delivery has been moved from Tuesday to Thursday. We're very sorry for the problem. If Thursday doesn't suit you, please call us before Tuesday noon and we can arrange a different day."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "q": "You hear two colleagues talking. When will they know if the port is closed?",
+   "options": [
+    "at midday",
+    "tomorrow morning",
+    "this evening"
+   ],
+   "key": 2,
+   "audio": "part-6-m3.mp3",
+   "script": [
+    [
+     "Man",
+     "Have you seen the forecast? Strong wind tomorrow. The port may close."
+    ],
+    [
+     "Woman",
+     "Then the ship will probably leave late. Should we tell the customers?"
+    ],
+    [
+     "Man",
+     "Not yet. The port will decide at six this evening. I'll call you then."
+    ],
+    [
+     "Woman",
+     "OK, thanks."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "q": "You hear a voicemail from a driver. What is Pavel doing?",
+   "options": [
+    "waiting at a petrol station",
+    "driving very slowly",
+    "repairing his truck"
+   ],
+   "key": 0,
+   "audio": "part-6-m4.mp3",
+   "script": [
+    [
+     "Pavel",
+     "It's Pavel. The fog is very thick, and I can see only about twenty metres. I've stopped at a petrol station, and I'll wait until it gets better. Don't worry, nothing is damaged."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "q": "You hear an announcement in a warehouse. Why should workers not use zone C today?",
+   "options": [
+    "It is under water.",
+    "There is no electricity.",
+    "The roof is damaged."
+   ],
+   "key": 1,
+   "audio": "part-6-m5.mp3",
+   "script": [
+    [
+     "Announcer",
+     "Attention, please. Because of the storm last night, there is no electricity in loading zone C. Please use zones A and B today. The forklifts can't be charged in zone C, so use hand trucks if you must work there. The power should come back after lunch."
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "q": "You hear a message from a customer. What does Mrs Berg want?",
+   "options": [
+    "her money back",
+    "a new parcel",
+    "better information"
+   ],
+   "key": 2,
+   "audio": "part-6-m6.mp3",
+   "script": [
+    [
+     "Mrs Berg",
+     "Hello, this is Mrs Berg. My parcel was due yesterday. I understand about the snow, but nobody told me anything. Next time, please send me a text message. I just want to know when I'll get it."
+    ]
+   ]
+  }
+ ]
+}

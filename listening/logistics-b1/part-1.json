@@ -1,0 +1,152 @@
+{
+ "title": "Logistics Listening 1",
+ "name": "Where Is My Parcel",
+ "intro": "You will hear a customer phoning a courier company. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "logistics-listening-1-words",
+ "type": "mc",
+ "audio": "part-1.mp3",
+ "script": [
+  [
+   "Tom",
+   "Fast Track Couriers, Tom speaking. How can I help?"
+  ],
+  [
+   "Karen",
+   "Hello. I'm calling about a parcel. I ordered a lamp last Monday and it was supposed to arrive on Thursday, but it still isn't here."
+  ],
+  [
+   "Tom",
+   "I'm sorry about that. Can you give me the tracking number, please?"
+  ],
+  [
+   "Karen",
+   "Yes, it's T R four seven nine, two one eight."
+  ],
+  [
+   "Tom",
+   "Thank you, let me check. Yes, I can see it. The parcel left our warehouse on Wednesday, but it was sent to the wrong depot, in Klaipėda."
+  ],
+  [
+   "Karen",
+   "Oh no. So where is it now?"
+  ],
+  [
+   "Tom",
+   "It's on a truck back to Kaunas. It should arrive at the local depot tomorrow morning."
+  ],
+  [
+   "Karen",
+   "Could the driver bring it to my office instead? I'm on Vilniaus Street."
+  ],
+  [
+   "Tom",
+   "Let me look at the route. Unfortunately, not tomorrow. The driver's route is already full, and the next free day is Monday."
+  ],
+  [
+   "Karen",
+   "Monday is too late for me. Can I collect it myself? I work near the depot, so it's easier for me."
+  ],
+  [
+   "Tom",
+   "Of course. Normally the driver delivers in the afternoon, but you can collect it after ten. You'll need to show an ID."
+  ],
+  [
+   "Karen",
+   "Do I need to bring the order email as well?"
+  ],
+  [
+   "Tom",
+   "No, the email isn't necessary, only the ID. And please remember that the depot closes at six."
+  ],
+  [
+   "Karen",
+   "Fine. Is there any compensation? I paid fifteen euros for express delivery."
+  ],
+  [
+   "Tom",
+   "Yes. Because of our mistake, I'll pay the delivery fee back to your card. It takes about five working days."
+  ],
+  [
+   "Karen",
+   "Good. One more thing. My neighbour was at home on Thursday and nobody knocked, but the website said \"customer not available\"."
+  ],
+  [
+   "Tom",
+   "That's a mistake in our system. I'll make a note of it. Is there anything else?"
+  ],
+  [
+   "Karen",
+   "Actually, yes. What if the lamp is broken when I open the box?"
+  ],
+  [
+   "Tom",
+   "Then take a photo and send it to us within seven days. Everything is insured, so you'll get a new lamp or your money back."
+  ],
+  [
+   "Karen",
+   "Good, that's all. Thank you."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "When was the parcel supposed to arrive?",
+   "options": [
+    "Monday",
+    "Thursday",
+    "Wednesday"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What went wrong with the parcel?",
+   "options": [
+    "It was damaged.",
+    "The address was wrong.",
+    "It was sent to the wrong depot."
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "What will happen to the parcel tomorrow morning?",
+   "options": [
+    "It will arrive at the local depot.",
+    "It will be delivered to Karen's home.",
+    "It will go back to the shop."
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "Why does Karen want to collect the parcel herself?",
+   "options": [
+    "She wants to save money.",
+    "She works near the depot.",
+    "She doesn't trust the driver."
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What does Karen need to show?",
+   "options": [
+    "her order email",
+    "a bank card",
+    "an ID"
+   ],
+   "key": 2
+  },
+  {
+   "n": 6,
+   "q": "What will Tom do about the delivery fee?",
+   "options": [
+    "He will send Karen a gift voucher.",
+    "He will pay it back to her card.",
+    "He will give her a discount on her next order."
+   ],
+   "key": 1
+  }
+ ]
+}

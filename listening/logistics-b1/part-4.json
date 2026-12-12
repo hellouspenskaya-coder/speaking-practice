@@ -1,0 +1,69 @@
+{
+ "title": "Logistics Listening 4",
+ "name": "Packing It Right",
+ "intro": "You will hear a supervisor training new packers. For questions 1–6, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "logistics-listening-4-words",
+ "type": "gaps",
+ "audio": "part-4.mp3",
+ "script": [
+  [
+   "Olga",
+   "Welcome to the packing team. Today I'll show you how we pack parcels so that they arrive in one piece. It looks easy, but about one in twenty parcels still arrives damaged, and nearly all of them are packing mistakes. First, choose the right box. It should be about five centimetres bigger than the product on every side. Some people use a box that is only two centimetres bigger, but then there's no room for protection. Then fill the empty space with paper or bubble wrap. Don't use the small polystyrene balls. We stopped using them last year because they're bad for the environment. For glass or china, use two layers of bubble wrap and write FRAGILE on three sides of the box. Close the box with tape. Use the shape of the letter H on the bottom, not the letter X, because H makes the box stronger. Next, the label. Put it on the largest side of the box, never over the tape. A label must show the address, the postcode, and a barcode that the scanner reads. The phone number is optional, but we print it if the customer gives it. If the parcel contains batteries or perfume, you must also add an orange sticker for dangerous goods. The red sticker is only for the heavy goods line, so don't use it here. Last, weigh the parcel and write the weight on the label. Anything over thirty kilograms goes to the heavy goods line, not here. Any questions? Good. Please take your gloves, and let's start with some practice boxes."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "The box should be about",
+   "after": "centimetres bigger than the product.",
+   "keys": [
+    "5",
+    "five"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "Write FRAGILE on",
+   "after": "sides of the box.",
+   "keys": [
+    "3",
+    "three"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "Tape the bottom in the shape of the letter",
+   "after": "",
+   "keys": [
+    "H",
+    "h"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "A label must show the address, the postcode and a",
+   "after": "",
+   "keys": [
+    "barcode",
+    "bar code"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "Parcels with batteries need an",
+   "after": "sticker.",
+   "keys": [
+    "orange"
+   ]
+  },
+  {
+   "n": 6,
+   "before": "Parcels over",
+   "after": "kilograms go to the heavy goods line.",
+   "keys": [
+    "30",
+    "thirty"
+   ]
+  }
+ ]
+}
