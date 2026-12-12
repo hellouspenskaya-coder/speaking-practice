@@ -1,0 +1,208 @@
+{
+ "title": "PET Listening Test 1 Part 1",
+ "name": "Short Conversations",
+ "intro": "You will hear seven short conversations. For questions 1–7, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "pet-listening-test-1-part-1-words",
+ "type": "mc",
+ "questions": [
+  {
+   "n": 1,
+   "q": "You hear two friends talking about a film. What time will they meet?",
+   "options": [
+    "7.00",
+    "7.15",
+    "7.30"
+   ],
+   "key": 1,
+   "audio": "part-1-d1.mp3",
+   "script": [
+    [
+     "Woman",
+     "Shall we meet outside the cinema at seven?"
+    ],
+    [
+     "Man",
+     "The film starts at seven thirty, so let's say a quarter past. Then we can get some popcorn."
+    ],
+    [
+     "Woman",
+     "Fine. I'll bring the tickets."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "You hear a woman in a shop. Which bag does the woman buy?",
+   "options": [
+    "the red one",
+    "the black one",
+    "a cheaper blue one"
+   ],
+   "key": 0,
+   "audio": "part-1-d2.mp3",
+   "script": [
+    [
+     "Man",
+     "This black bag is very popular. Would you like to look at it?"
+    ],
+    [
+     "Woman",
+     "It's nice, but my sister loves bright colours. Have you got a red one?"
+    ],
+    [
+     "Man",
+     "Here you are. It's twenty pounds cheaper than the black one."
+    ],
+    [
+     "Woman",
+     "Perfect. I'll take it."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "q": "You hear two friends talking about sport. When will they play tennis?",
+   "options": [
+    "tomorrow morning",
+    "this evening",
+    "tomorrow afternoon"
+   ],
+   "key": 2,
+   "audio": "part-1-d3.mp3",
+   "script": [
+    [
+     "Woman",
+     "Are we still playing tennis tomorrow?"
+    ],
+    [
+     "Man",
+     "I looked at the forecast. It will rain in the morning, but it should be dry after lunch."
+    ],
+    [
+     "Woman",
+     "Then let's play in the afternoon."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "q": "You hear a man phoning a friend. What does the man want the woman to do?",
+   "options": [
+    "collect him from the bus station",
+    "book him a taxi",
+    "wait at the train station"
+   ],
+   "key": 0,
+   "audio": "part-1-d4.mp3",
+   "script": [
+    [
+     "Man",
+     "Did you get my message? My train has been cancelled."
+    ],
+    [
+     "Woman",
+     "Oh no. How will you get here?"
+    ],
+    [
+     "Man",
+     "I'll take the bus, but it takes twice as long. Can you pick me up from the bus station?"
+    ],
+    [
+     "Woman",
+     "Of course. Just tell me when to come."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "q": "You hear two colleagues in an office. What will the man drink?",
+   "options": [
+    "coffee",
+    "water",
+    "orange juice"
+   ],
+   "key": 1,
+   "audio": "part-1-d5.mp3",
+   "script": [
+    [
+     "Woman",
+     "I've made some coffee. Would you like a cup?"
+    ],
+    [
+     "Man",
+     "I'd love one, but my doctor says I should drink less."
+    ],
+    [
+     "Woman",
+     "Would you like some orange juice instead?"
+    ],
+    [
+     "Man",
+     "Actually, just water, please."
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "q": "You hear a student in a library. What does the man need to show?",
+   "options": [
+    "a passport",
+    "a letter from his family",
+    "his student card"
+   ],
+   "key": 2,
+   "audio": "part-1-d6.mp3",
+   "script": [
+    [
+     "Man",
+     "Excuse me, I'd like to join the library."
+    ],
+    [
+     "Woman",
+     "Of course. Do you live in this town?"
+    ],
+    [
+     "Man",
+     "I study here, but my family's home is in Leeds."
+    ],
+    [
+     "Woman",
+     "Then you need to show me something from your university, like a student card."
+    ],
+    [
+     "Man",
+     "I've got that with me."
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "q": "You hear two friends talking about a holiday. What did the man like best about his holiday?",
+   "options": [
+    "the food",
+    "the hotel",
+    "the beach"
+   ],
+   "key": 0,
+   "audio": "part-1-d7.mp3",
+   "script": [
+    [
+     "Woman",
+     "How was your holiday in Spain?"
+    ],
+    [
+     "Man",
+     "Great. The food was the best part, I think. The hotel was fine, but it was a long way from the beach, so we took a bus every day."
+    ],
+    [
+     "Woman",
+     "That sounds tiring."
+    ],
+    [
+     "Man",
+     "Not really. We were on holiday!"
+    ]
+   ]
+  }
+ ]
+}

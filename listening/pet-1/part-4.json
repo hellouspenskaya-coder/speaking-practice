@@ -1,0 +1,120 @@
+{
+ "title": "PET Listening Test 1 Part 4",
+ "name": "The Coffee Van",
+ "intro": "You will hear an interview with a man called Sam, who runs a coffee van. For questions 20–25, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "pet-listening-test-1-part-4-words",
+ "type": "mc",
+ "audio": "part-4.mp3",
+ "script": [
+  [
+   "Interviewer",
+   "Sam, you run a coffee van at the station. How did you start?"
+  ],
+  [
+   "Sam",
+   "Well, I was working in an office, but I hated sitting at a desk all day. My uncle had an old van he didn't use, so I borrowed it and changed it into a coffee van."
+  ],
+  [
+   "Interviewer",
+   "Was it difficult at the beginning?"
+  ],
+  [
+   "Sam",
+   "The hardest thing was getting up at five every morning. The coffee machine was easy to learn, and the customers were friendly from the first day."
+  ],
+  [
+   "Interviewer",
+   "Do you make your own food as well?"
+  ],
+  [
+   "Sam",
+   "Only cakes, and not even those. My neighbour bakes them and I sell them. I tried to bake myself once, but it was a disaster."
+  ],
+  [
+   "Interviewer",
+   "What's the best part of the job?"
+  ],
+  [
+   "Sam",
+   "I like talking to people. Some customers come every day, so we know about each other's families. I'm never lonely, which I was in the office."
+  ],
+  [
+   "Interviewer",
+   "And the worst?"
+  ],
+  [
+   "Sam",
+   "Winter. It's freezing in the van, and nobody wants to queue outside in the rain. In bad weather I earn half as much."
+  ],
+  [
+   "Interviewer",
+   "What are your plans?"
+  ],
+  [
+   "Sam",
+   "I'd like a second van, but it costs too much at the moment. So next year I'll start selling at music festivals instead. That should bring in good money in the summer."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 20,
+   "q": "How did Sam get his van?",
+   "options": [
+    "He bought it cheaply.",
+    "He borrowed it from a relative.",
+    "He won it in a competition."
+   ],
+   "key": 1
+  },
+  {
+   "n": 21,
+   "q": "What did Sam find most difficult at first?",
+   "options": [
+    "learning to use the machine",
+    "talking to customers",
+    "getting up early"
+   ],
+   "key": 2
+  },
+  {
+   "n": 22,
+   "q": "Who makes the cakes that Sam sells?",
+   "options": [
+    "a neighbour",
+    "Sam himself",
+    "his uncle"
+   ],
+   "key": 0
+  },
+  {
+   "n": 23,
+   "q": "What does Sam like best about his job?",
+   "options": [
+    "the money",
+    "working outside",
+    "meeting people"
+   ],
+   "key": 2
+  },
+  {
+   "n": 24,
+   "q": "What is the problem with winter?",
+   "options": [
+    "There are fewer customers.",
+    "The van often breaks down.",
+    "He has to start earlier."
+   ],
+   "key": 0
+  },
+  {
+   "n": 25,
+   "q": "What does Sam plan to do next year?",
+   "options": [
+    "buy a second van",
+    "sell at festivals",
+    "close in the summer"
+   ],
+   "key": 1
+  }
+ ]
+}

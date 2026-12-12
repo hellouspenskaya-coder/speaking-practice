@@ -1,0 +1,132 @@
+{
+ "title": "PET Listening Test 1 Part 2",
+ "name": "A Surprise Party",
+ "intro": "You will hear two friends, Dan and Jess, planning a birthday party. For questions 8–13, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "pet-listening-test-1-part-2-words",
+ "type": "mc",
+ "audio": "part-2.mp3",
+ "script": [
+  [
+   "Dan",
+   "Hi Jess, did you get my message about Ella's party?"
+  ],
+  [
+   "Jess",
+   "I did. Thirty is a big birthday, so I think we should do something special. Where were you thinking of having it?"
+  ],
+  [
+   "Dan",
+   "I wanted to book a restaurant, but they're all too expensive for twenty people. My sister has a big garden, though."
+  ],
+  [
+   "Jess",
+   "A garden party! Lovely, as long as it doesn't rain. What happens if the weather's bad?"
+  ],
+  [
+   "Dan",
+   "She has a large tent she can put up. So that's fine."
+  ],
+  [
+   "Jess",
+   "Great. And what about food? Should we cook?"
+  ],
+  [
+   "Dan",
+   "I'd rather not. It's a lot of work. A local café does party boxes with sandwiches and cakes. I've already asked for a price."
+  ],
+  [
+   "Jess",
+   "Perfect. Leave the cake to me, though. I'm making a chocolate one, Ella's favourite."
+  ],
+  [
+   "Dan",
+   "Brilliant. Now, the surprise. How do we get her there at the right time?"
+  ],
+  [
+   "Jess",
+   "Her husband, Paul, could tell her they're going out for dinner and drive her there. He'd have to leave home at four."
+  ],
+  [
+   "Dan",
+   "I'll phone him tonight. What about presents? Shall we all give her something small, or buy one big present together?"
+  ],
+  [
+   "Jess",
+   "She said recently that she wants to start painting, so one big present is better. A set of good paints and brushes is expensive."
+  ],
+  [
+   "Dan",
+   "Good idea. I'll ask everyone to give me ten pounds each."
+  ],
+  [
+   "Jess",
+   "Ten is fine. And I'll make the invitations on my computer tomorrow, if you send me the names."
+  ],
+  [
+   "Dan",
+   "Will do."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 8,
+   "q": "Why doesn't Dan want to book a restaurant?",
+   "options": [
+    "It is too far away.",
+    "It is too expensive.",
+    "It is too small."
+   ],
+   "key": 1
+  },
+  {
+   "n": 9,
+   "q": "What will they do if it rains?",
+   "options": [
+    "use a tent",
+    "move inside the café",
+    "change the date"
+   ],
+   "key": 0
+  },
+  {
+   "n": 10,
+   "q": "Who is going to make the cake?",
+   "options": [
+    "Dan",
+    "Dan's sister",
+    "Jess"
+   ],
+   "key": 2
+  },
+  {
+   "n": 11,
+   "q": "How will they get Ella to the party?",
+   "options": [
+    "Her husband will take her out for dinner.",
+    "She will go with Jess.",
+    "Dan will drive her."
+   ],
+   "key": 0
+  },
+  {
+   "n": 12,
+   "q": "What present will they buy for Ella?",
+   "options": [
+    "a dress",
+    "painting equipment",
+    "a restaurant meal"
+   ],
+   "key": 1
+  },
+  {
+   "n": 13,
+   "q": "What will Jess do tomorrow?",
+   "options": [
+    "phone Paul",
+    "make the invitations",
+    "book the café"
+   ],
+   "key": 1
+  }
+ ]
+}

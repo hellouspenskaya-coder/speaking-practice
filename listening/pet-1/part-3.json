@@ -1,0 +1,85 @@
+{
+ "title": "PET Listening Test 1 Part 3",
+ "name": "Summer Camp",
+ "intro": "You will hear a woman giving information about a summer camp. For questions 14–19, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "pet-listening-test-1-part-3-words",
+ "type": "gaps",
+ "audio": "part-3.mp3",
+ "script": [
+  [
+   "Organiser",
+   "Hello everyone, and welcome to the Green Valley Summer Camp talk for parents."
+  ],
+  [
+   "Organiser",
+   "The camp starts on the fourteenth of July and finishes on the eighth of August. Children can come from the age of seven."
+  ],
+  [
+   "Organiser",
+   "The most popular activity is swimming, but this year we also have a new one: climbing. For the climbing lessons, children must wear strong shoes. Please don't send them in sandals."
+  ],
+  [
+   "Organiser",
+   "Lunch is provided every day and costs six pounds. If your child has an allergy, please tell our cook."
+  ],
+  [
+   "Organiser",
+   "If you have more than one child at the camp, there is a special price for brothers and sisters. You will save ten percent."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 14,
+   "before": "The camp finishes on the",
+   "after": "of August.",
+   "keys": [
+    "8",
+    "8th",
+    "eighth"
+   ]
+  },
+  {
+   "n": 15,
+   "before": "Children can come to the camp from the age of",
+   "after": "",
+   "keys": [
+    "7",
+    "seven"
+   ]
+  },
+  {
+   "n": 16,
+   "before": "This year there is a new activity: ",
+   "after": "",
+   "keys": [
+    "climbing"
+   ]
+  },
+  {
+   "n": 17,
+   "before": "For the climbing lessons, children must wear strong",
+   "after": "",
+   "keys": [
+    "shoes"
+   ]
+  },
+  {
+   "n": 18,
+   "before": "Lunch costs £",
+   "after": "a day.",
+   "keys": [
+    "6",
+    "six"
+   ]
+  },
+  {
+   "n": 19,
+   "before": "Parents with more than one child will save",
+   "after": "percent.",
+   "keys": [
+    "10",
+    "ten"
+   ]
+  }
+ ]
+}

@@ -1,255 +1,340 @@
 {
- "out": "listening/cae-1",
- "model": "gemini-3.8-flash-tts",
+ "out": "listening/pet-1",
+ "model": "gemini-3.8-flash-lite-tts",
  "checkModel": "gemini-flash-lite-latest",
  "items": [
   {
    "name": "part-2",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-8",
-     "text": "I was a surveyor for nine years, so when people hear what I do now and assume I must have trained as a musician, I have to disappoint them. I can't play a note."
+     "speaker": "Dan",
+     "voice": "en-gb-advisor-5",
+     "text": "Hi Jess, did you get my message about Ella's party?"
     },
     {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-8",
-     "text": "What got me hooked wasn't birdsong, which is how a lot of recordists start. I'd gone out to test a cheap microphone on a frozen lake near my parents' house, meaning to stay five minutes, and the ice began to creak and ping like something alive. I was there until I couldn't feel my feet."
+     "speaker": "Jess",
+     "voice": "en-ie-advisor-7",
+     "text": "I did. Thirty is a big birthday, so I think we should do something special. Where were you thinking of having it?"
     },
     {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-8",
-     "text": "People always ask about equipment. Headphones. That's where the money should go, which upsets anyone hoping to hear about microphones. A modest recorder will do a surprising amount, but only if you can hear what it's doing."
+     "speaker": "Dan",
+     "voice": "en-gb-advisor-5",
+     "text": "I wanted to book a restaurant, but they're all too expensive for twenty people. My sister has a big garden, though."
     },
     {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-8",
-     "text": "You might imagine that the weather is my great enemy. Wind is certainly a nuisance, and rain is worse, but I can shelter from those. What I can't get away from is aircraft. In some of the loveliest valleys there's one every four minutes, and your ear forgives it far more readily than a recording does."
+     "speaker": "Jess",
+     "voice": "en-ie-advisor-7",
+     "text": "A garden party! Lovely, as long as it doesn't rain. What happens if the weather's bad?"
     },
     {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-8",
-     "text": "The job I'm proudest of was a medieval market for a museum in York. They'd originally talked about a battle, which would have been easier, frankly, because battles are just loud. A market has to sound busy without turning into mud."
+     "speaker": "Dan",
+     "voice": "en-gb-advisor-5",
+     "text": "She has a large tent she can put up. So that's fine."
     },
     {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-8",
-     "text": "And what did visitors remark on? I'd spent weeks getting the blacksmith right, and there's a very good argument over the price of fish. Nobody mentioned either. It was the geese. I added them on the last afternoon."
+     "speaker": "Jess",
+     "voice": "en-ie-advisor-7",
+     "text": "Great. And what about food? Should we cook?"
     },
     {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-8",
-     "text": "I run workshops now, and the first thing I do is hand out paper and ask everyone to draw a map of what they can hear. Not a list. A map forces you to decide where things are and how far away, and people discover they've been sitting beside a ticking radiator for ten minutes without noticing."
+     "speaker": "Dan",
+     "voice": "en-gb-advisor-5",
+     "text": "I'd rather not. It's a lot of work. A local café does party boxes with sandwiches and cakes. I've already asked for a price."
     },
     {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-8",
-     "text": "As for my next recording project, friends keep suggesting the rainforest, and I wouldn't say no. But it's been done, beautifully. A nurse wrote to me about the night shift, and how she could tell what was happening on her ward without leaving the desk. So I'm starting in a hospital in the spring."
+     "speaker": "Jess",
+     "voice": "en-ie-advisor-7",
+     "text": "Perfect. Leave the cake to me, though. I'm making a chocolate one, Ella's favourite."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-advisor-5",
+     "text": "Brilliant. Now, the surprise. How do we get her there at the right time?"
+    },
+    {
+     "speaker": "Jess",
+     "voice": "en-ie-advisor-7",
+     "text": "Her husband, Paul, could tell her they're going out for dinner and drive her there. He'd have to leave home at four."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-advisor-5",
+     "text": "I'll phone him tonight. What about presents? Shall we all give her something small, or buy one big present together?"
+    },
+    {
+     "speaker": "Jess",
+     "voice": "en-ie-advisor-7",
+     "text": "She said recently that she wants to start painting, so one big present is better. A set of good paints and brushes is expensive."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-advisor-5",
+     "text": "Good idea. I'll ask everyone to give me ten pounds each."
+    },
+    {
+     "speaker": "Jess",
+     "voice": "en-ie-advisor-7",
+     "text": "Ten is fine. And I'll make the invitations on my computer tomorrow, if you send me the names."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-advisor-5",
+     "text": "Will do."
     }
    ]
   },
   {
    "name": "part-3",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-4",
-     "text": "Dr Nair, boredom. It's not the most obvious thing to build a career on. Did it come from personal experience?"
-    },
-    {
-     "speaker": "Dr Nair",
-     "voice": "en-in-advisor-4",
-     "text": "I wish I could point to some terrible job. I've certainly had a few. In fact a first-year student asked me why, if boredom is so unpleasant, we evolved to feel it at all. I gave a vague answer, and it irritated me for weeks."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-4",
-     "text": "So what is it for?"
-    },
-    {
-     "speaker": "Dr Nair",
-     "voice": "en-in-advisor-4",
-     "text": "The simplest way to put it is that it's a signal: what you're doing may not be worth what it's costing you. It isn't a sign of an empty mind, and it certainly isn't laziness, though that's the usual charge. Nor is it a kind of rest. Anyone who's been bored knows how restless it feels."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-4",
-     "text": "You became well known for leaving people alone in a room."
-    },
-    {
-     "speaker": "Dr Nair",
-     "voice": "en-in-advisor-4",
-     "text": "With nothing but a button that gave an unpleasant noise, yes. The headline everyone repeated was that people would rather suffer than do nothing. Some did press it, but that had been shown before. What struck me was the forecasts. Beforehand, nearly everyone told us that fifteen quiet minutes would be a treat."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-4",
-     "text": "Presumably phones have made all this much worse."
-    },
-    {
-     "speaker": "Dr Nair",
-     "voice": "en-in-advisor-4",
-     "text": "I'm not convinced they make us any more bored, and I'm tired of hearing that nobody can cope any longer. What a phone does is answer the signal so fast that we never learn what it was about. Was the task pointless? Were you lonely? You'll never know. You've watched a video of a dog."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-4",
-     "text": "What should a parent say to a child who announces that they're bored?"
-    },
-    {
-     "speaker": "Dr Nair",
-     "voice": "en-in-advisor-4",
-     "text": "Very little, and that's the hard part. Don't rush in with five suggestions, and please don't give a speech about how marvellous boredom is. Stay friendly, stay nearby, and let the child be the one who comes up with something."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-us-advisor-4",
-     "text": "And where will you go from here?"
-    },
-    {
-     "speaker": "Dr Nair",
-     "voice": "en-in-advisor-4",
-     "text": "People expect me to say offices, and there's money in that. Schools too. But I visited a care home last year where residents sat facing a television none of them had chosen. A child can usually get up and change things. These people couldn't, and I can't stop thinking about it."
+     "speaker": "Organiser",
+     "voice": "en-gb-advisor-11",
+     "text": "Hello everyone, and welcome to the Green Valley Summer Camp talk for parents. The camp starts on the fourteenth of July and finishes on the eighth of August. Children can come from the age of seven. The most popular activity is swimming, but this year we also have a new one: climbing. For the climbing lessons, children must wear strong shoes. Please don't send them in sandals. Lunch is provided every day and costs six pounds. If your child has an allergy, please tell our cook. If you have more than one child at the camp, there is a special price for brothers and sisters. You will save ten percent."
     }
    ]
   },
   {
-   "name": "part-4-s1",
+   "name": "part-4",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Speaker",
-     "voice": "en-ie-advisor-3",
-     "text": "The thing nobody warns you about is Tuesday. Day after day with nothing fixed in it. By the third week I was drawing up a timetable like a schoolboy, and I only felt like myself once I had one. I'd had grand ideas about walking across Spain, which came to nothing. Funny, really, because I hadn't even been after time off. Orders were slow, and the firm offered six months on reduced pay to anyone willing, and I thought, well, somebody should."
+     "speaker": "Interviewer",
+     "voice": "en-us-advisor-9",
+     "text": "Sam, you run a coffee van at the station. How did you start?"
+    },
+    {
+     "speaker": "Sam",
+     "voice": "en-ke-advisor-1",
+     "text": "Well, I was working in an office, but I hated sitting at a desk all day. My uncle had an old van he didn't use, so I borrowed it and changed it into a coffee van."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-us-advisor-9",
+     "text": "Was it difficult at the beginning?"
+    },
+    {
+     "speaker": "Sam",
+     "voice": "en-ke-advisor-1",
+     "text": "The hardest thing was getting up at five every morning. The coffee machine was easy to learn, and the customers were friendly from the first day."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-us-advisor-9",
+     "text": "Do you make your own food as well?"
+    },
+    {
+     "speaker": "Sam",
+     "voice": "en-ke-advisor-1",
+     "text": "Only cakes, and not even those. My neighbour bakes them and I sell them. I tried to bake myself once, but it was a disaster."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-us-advisor-9",
+     "text": "What's the best part of the job?"
+    },
+    {
+     "speaker": "Sam",
+     "voice": "en-ke-advisor-1",
+     "text": "I like talking to people. Some customers come every day, so we know about each other's families. I'm never lonely, which I was in the office."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-us-advisor-9",
+     "text": "And the worst?"
+    },
+    {
+     "speaker": "Sam",
+     "voice": "en-ke-advisor-1",
+     "text": "Winter. It's freezing in the van, and nobody wants to queue outside in the rain. In bad weather I earn half as much."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-us-advisor-9",
+     "text": "What are your plans?"
+    },
+    {
+     "speaker": "Sam",
+     "voice": "en-ke-advisor-1",
+     "text": "I'd like a second van, but it costs too much at the moment. So next year I'll start selling at music festivals instead. That should bring in good money in the summer."
     }
    ]
   },
   {
-   "name": "part-4-s2",
+   "name": "part-1-d1",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Speaker",
-     "voice": "en-za-advisor-3",
-     "text": "My mother broke her hip in the spring and my brother lives abroad, so there wasn't much to discuss. I took four months. People kept telling me I'd finally have time to paint. I didn't open the box. What did catch me off guard was news from the office. I'd left pages and pages of instructions, convinced the whole department would grind to a halt. They scrapped two of my systems in the first fortnight, and the new ones are better."
+     "speaker": "Woman",
+     "voice": "en-ie-advisor-5",
+     "text": "Shall we meet outside the cinema at seven?"
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-gb-advisor-2",
+     "text": "The film starts at seven thirty, so let's say a quarter past. Then we can get some popcorn."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-ie-advisor-5",
+     "text": "Fine. I'll bring the tickets."
     }
    ]
   },
   {
-   "name": "part-4-s3",
+   "name": "part-1-d2",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Speaker",
-     "voice": "en-au-advisor-7",
-     "text": "I'd braced myself for my boss to be difficult, and she couldn't have been nicer. It was my friends who were odd. Some talked as though I'd been sacked and was being brave about it. One stopped inviting me to anything that cost money, which was kind and faintly insulting. I'm an accountant, you see, and I'd gone off to a boatyard to find out how you bend wood. I wasn't looking for a new life. I just wanted, for once, to make something I could knock on."
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "This black bag is very popular. Would you like to look at it?"
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-au-advisor-8",
+     "text": "It's nice, but my sister loves bright colours. Have you got a red one?"
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "Here you are. It's twenty pounds cheaper than the black one."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-au-advisor-8",
+     "text": "Perfect. I'll take it."
     }
    ]
   },
   {
-   "name": "part-4-s4",
+   "name": "part-1-d3",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Speaker",
-     "voice": "en-gb-advisor-9",
-     "text": "By January I was sitting in the car park unable to make myself go in, so it wasn't much of a decision, and my doctor put it more bluntly than I would have. I went to my sister's by the sea and slept. People said I looked better long before I felt it. What I'd never have predicted was that by August I'd be reading architecture journals for fun. I'd been certain I was finished with buildings. It turned out I was only finished with designing them at that speed."
-    }
-   ]
-  },
-  {
-   "name": "part-4-s5",
-   "turns": [
-    {
-     "speaker": "Speaker",
+     "speaker": "Woman",
      "voice": "en-nz-advisor-2",
-     "text": "I'd expected to love the silence, and I did, for about a month. Then I started inventing excuses to drop in at the surgery. It wasn't the animals I was after. It was the gossip by the kettle, and Marta singing badly to the dogs. Which was awkward, because the whole point of stopping was to work out whether to leave. After twelve years as a vet I had this nagging doubt, and you can't think that through at nine at night with your boots still on."
+     "text": "Are we still playing tennis tomorrow?"
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-za-advisor-2",
+     "text": "I looked at the forecast. It will rain in the morning, but it should be dry after lunch."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-nz-advisor-2",
+     "text": "Then let's play in the afternoon."
     }
    ]
   },
   {
-   "name": "part-1-e1",
+   "name": "part-1-d4",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Woman",
-     "voice": "en-au-advisor-5",
-     "text": "So, a month of four-day weeks. I'll tell you what I didn't see coming: how calm I'd be. I'd assumed we'd cram five days into four and crawl into the weekend wrecked. And the workload hasn't shrunk, believe me."
-    },
-    {
      "speaker": "Man",
-     "voice": "en-in-advisor-1",
-     "text": "But you're getting through it?"
+     "voice": "en-in-advisor-3",
+     "text": "Did you get my message? My train has been cancelled."
     },
     {
      "speaker": "Woman",
-     "voice": "en-au-advisor-5",
-     "text": "Mainly because meetings have been cut to the bone, which we should have done years ago."
+     "voice": "en-gb-advisor-6",
+     "text": "Oh no. How will you get here?"
     },
     {
      "speaker": "Man",
-     "voice": "en-in-advisor-1",
-     "text": "I'm all for that. And the clients haven't complained, whatever people predicted. What bothers me is the new starters. They used to pick things up just by overhearing us. Now every hour is so packed that nobody looks up."
+     "voice": "en-in-advisor-3",
+     "text": "I'll take the bus, but it takes twice as long. Can you pick me up from the bus station?"
     },
     {
      "speaker": "Woman",
-     "voice": "en-au-advisor-5",
-     "text": "They can book time with us."
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-in-advisor-1",
-     "text": "You can't book time to ask something you don't know you need to ask."
+     "voice": "en-gb-advisor-6",
+     "text": "Of course. Just tell me when to come."
     }
    ]
   },
   {
-   "name": "part-1-e2",
+   "name": "part-1-d5",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
+     "speaker": "Woman",
+     "voice": "en-ca-advisor-3",
+     "text": "I've made some coffee. Would you like a cup?"
+    },
+    {
      "speaker": "Man",
-     "voice": "en-ie-advisor-1",
-     "text": "Did you stick with that adaptation to the end?"
+     "voice": "en-ie-advisor-6",
+     "text": "I'd love one, but my doctor says I should drink less."
     },
     {
      "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "I did. People keep complaining that they moved it from the nineteen fifties to the present, and I think that was the cleverest thing in it. The book's about gossip, and phones just make gossip faster. Where it lost me was the narrator. On the page you're never sure whether to believe her. On screen you see everything for yourself, so there's nothing left to doubt."
+     "voice": "en-ca-advisor-3",
+     "text": "Would you like some orange juice instead?"
     },
     {
      "speaker": "Man",
-     "voice": "en-ie-advisor-1",
-     "text": "I hadn't thought of that. I just enjoyed the scenery. And the lead was terrific."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "She was, though I gather she's never read the book, and seems rather proud of it."
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ie-advisor-1",
-     "text": "Well, maybe that helped. If she'd gone in worshipping it, she'd have played the woman everyone thinks they already know. Instead she built her from scratch."
+     "voice": "en-ie-advisor-6",
+     "text": "Actually, just water, please."
     }
    ]
   },
   {
-   "name": "part-1-e3",
+   "name": "part-1-d6",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
      "speaker": "Man",
-     "voice": "en-nz-advisor-4",
-     "text": "You did that public speaking course, didn't you? Worth the money?"
+     "voice": "en-in-advisor-5",
+     "text": "Excuse me, I'd like to join the library."
     },
     {
      "speaker": "Woman",
-     "voice": "en-ca-advisor-2",
-     "text": "The part I'd pay for again is being filmed. I'd gone in wanting to get rid of my nerves, and they told us on day one that wasn't going to happen. I nearly walked out. Then I watched myself, and the shaking I could feel so clearly was practically invisible. That did more for me than any breathing exercise, or all that striding about they made us do."
+     "voice": "en-us-advisor-2",
+     "text": "Of course. Do you live in this town?"
     },
     {
      "speaker": "Man",
-     "voice": "en-nz-advisor-4",
-     "text": "I keep putting it off. I'm convinced I'd be the worst in the room."
+     "voice": "en-in-advisor-5",
+     "text": "I study here, but my family's home is in Leeds."
     },
     {
      "speaker": "Woman",
-     "voice": "en-ca-advisor-2",
-     "text": "That's the last thing to worry about. Worry about afterwards. Unless you keep using it, it all goes. I've watched three people from my group slide straight back. As for being the worst, there was a man who runs a whole company, and he read every word off a card."
+     "voice": "en-us-advisor-2",
+     "text": "Then you need to show me something from your university, like a student card."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-in-advisor-5",
+     "text": "I've got that with me."
+    }
+   ]
+  },
+  {
+   "name": "part-1-d7",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Woman",
+     "voice": "en-za-advisor-6",
+     "text": "How was your holiday in Spain?"
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-au-advisor-3",
+     "text": "Great. The food was the best part, I think. The hotel was fine, but it was a long way from the beach, so we took a bus every day."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-za-advisor-6",
+     "text": "That sounds tiring."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-au-advisor-3",
+     "text": "Not really. We were on holiday!"
     }
    ]
   }
