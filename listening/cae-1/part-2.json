@@ -1,0 +1,108 @@
+{
+ "title": "CAE Listening Test 1 Part 2",
+ "name": "Listening for a Living",
+ "intro": "You will hear a man called Tom Hale talking about his work as a sound recordist. For questions 7–14, complete the sentences with a word or short phrase. Write the word exactly as you hear it. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "cae-listening-test-1-part-2-words",
+ "type": "gaps",
+ "audio": "part-2.mp3",
+ "script": [
+  [
+   "Tom",
+   "I was a surveyor for nine years, so when people hear what I do now and assume I must have trained as a musician, I have to disappoint them. I can't play a note."
+  ],
+  [
+   "Tom",
+   "What got me hooked wasn't birdsong, which is how a lot of recordists start. I'd gone out to test a cheap microphone on a frozen lake near my parents' house, meaning to stay five minutes, and the ice began to creak and ping like something alive. I was there until I couldn't feel my feet."
+  ],
+  [
+   "Tom",
+   "People always ask about equipment. Headphones. That's where the money should go, which upsets anyone hoping to hear about microphones. A modest recorder will do a surprising amount, but only if you can hear what it's doing."
+  ],
+  [
+   "Tom",
+   "You might imagine that the weather is my great enemy. Wind is certainly a nuisance, and rain is worse, but I can shelter from those. What I can't get away from is aircraft. In some of the loveliest valleys there's one every four minutes, and your ear forgives it far more readily than a recording does."
+  ],
+  [
+   "Tom",
+   "The job I'm proudest of was a medieval market for a museum in York. They'd originally talked about a battle, which would have been easier, frankly, because battles are just loud. A market has to sound busy without turning into mud."
+  ],
+  [
+   "Tom",
+   "And what did visitors remark on? I'd spent weeks getting the blacksmith right, and there's a very good argument over the price of fish. Nobody mentioned either. It was the geese. I added them on the last afternoon."
+  ],
+  [
+   "Tom",
+   "I run workshops now, and the first thing I do is hand out paper and ask everyone to draw a map of what they can hear. Not a list. A map forces you to decide where things are and how far away, and people discover they've been sitting beside a ticking radiator for ten minutes without noticing."
+  ],
+  [
+   "Tom",
+   "As for my next recording project, friends keep suggesting the rainforest, and I wouldn't say no. But it's been done, beautifully. A nurse wrote to me about the night shift, and how she could tell what was happening on her ward without leaving the desk. So I'm starting in a hospital in the spring."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 7,
+   "before": "Before recording sound for a living, Tom was a",
+   "after": "",
+   "keys": [
+    "surveyor"
+   ]
+  },
+  {
+   "n": 8,
+   "before": "The first sound that made him take recording seriously was made by",
+   "after": "",
+   "keys": [
+    "ice"
+   ]
+  },
+  {
+   "n": 9,
+   "before": "He advises beginners to spend their money on good",
+   "after": "",
+   "keys": [
+    "headphones"
+   ]
+  },
+  {
+   "n": 10,
+   "before": "The problem he finds hardest to avoid is noise from",
+   "after": "",
+   "keys": [
+    "aircraft"
+   ]
+  },
+  {
+   "n": 11,
+   "before": "The work he is proudest of recreated the sound of a medieval",
+   "after": "",
+   "keys": [
+    "market"
+   ]
+  },
+  {
+   "n": 12,
+   "before": "Visitors to the museum mostly talked about the",
+   "after": "",
+   "keys": [
+    "geese"
+   ]
+  },
+  {
+   "n": 13,
+   "before": "At the start of his workshops, people are asked to draw a",
+   "after": "",
+   "keys": [
+    "map"
+   ]
+  },
+  {
+   "n": 14,
+   "before": "His next project will be recorded in a",
+   "after": "",
+   "keys": [
+    "hospital"
+   ]
+  }
+ ]
+}

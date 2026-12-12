@@ -1,0 +1,155 @@
+{
+ "title": "CAE Listening Test 1 Part 1",
+ "name": "Second Thoughts",
+ "intro": "You will hear three different extracts. For questions 1–6, choose the answer (A, B or C) which fits best according to what you hear. There are two questions about each extract. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "cae-listening-test-1-part-1-words",
+ "type": "mc",
+ "extracts": [
+  {
+   "title": "Extract One: two colleagues discussing a four-day week",
+   "audio": "part-1-e1.mp3",
+   "script": [
+    [
+     "Woman",
+     "So, a month of four-day weeks. I'll tell you what I didn't see coming: how calm I'd be. I'd assumed we'd cram five days into four and crawl into the weekend wrecked. And the workload hasn't shrunk, believe me."
+    ],
+    [
+     "Man",
+     "But you're getting through it?"
+    ],
+    [
+     "Woman",
+     "Mainly because meetings have been cut to the bone, which we should have done years ago."
+    ],
+    [
+     "Man",
+     "I'm all for that. And the clients haven't complained, whatever people predicted. What bothers me is the new starters. They used to pick things up just by overhearing us. Now every hour is so packed that nobody looks up."
+    ],
+    [
+     "Woman",
+     "They can book time with us."
+    ],
+    [
+     "Man",
+     "You can't book time to ask something you don't know you need to ask."
+    ]
+   ]
+  },
+  {
+   "title": "Extract Two: two friends discussing a television adaptation of a novel",
+   "audio": "part-1-e2.mp3",
+   "script": [
+    [
+     "Man",
+     "Did you stick with that adaptation to the end?"
+    ],
+    [
+     "Woman",
+     "I did. People keep complaining that they moved it from the nineteen fifties to the present, and I think that was the cleverest thing in it. The book's about gossip, and phones just make gossip faster. Where it lost me was the narrator. On the page you're never sure whether to believe her. On screen you see everything for yourself, so there's nothing left to doubt."
+    ],
+    [
+     "Man",
+     "I hadn't thought of that. I just enjoyed the scenery. And the lead was terrific."
+    ],
+    [
+     "Woman",
+     "She was, though I gather she's never read the book, and seems rather proud of it."
+    ],
+    [
+     "Man",
+     "Well, maybe that helped. If she'd gone in worshipping it, she'd have played the woman everyone thinks they already know. Instead she built her from scratch."
+    ]
+   ]
+  },
+  {
+   "title": "Extract Three: two people talking about a public speaking course",
+   "audio": "part-1-e3.mp3",
+   "script": [
+    [
+     "Man",
+     "You did that public speaking course, didn't you? Worth the money?"
+    ],
+    [
+     "Woman",
+     "The part I'd pay for again is being filmed. I'd gone in wanting to get rid of my nerves, and they told us on day one that wasn't going to happen. I nearly walked out. Then I watched myself, and the shaking I could feel so clearly was practically invisible. That did more for me than any breathing exercise, or all that striding about they made us do."
+    ],
+    [
+     "Man",
+     "I keep putting it off. I'm convinced I'd be the worst in the room."
+    ],
+    [
+     "Woman",
+     "That's the last thing to worry about. Worry about afterwards. Unless you keep using it, it all goes. I've watched three people from my group slide straight back. As for being the worst, there was a man who runs a whole company, and he read every word off a card."
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "extract": 0,
+   "q": "What has surprised the woman about the trial?",
+   "options": [
+    "how relaxed she has felt",
+    "how much her workload has fallen",
+    "how tired she is at the weekend"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "extract": 0,
+   "q": "What concerns the man?",
+   "options": [
+    "the reaction of clients",
+    "what newer staff are missing out on",
+    "the lack of meetings"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "extract": 1,
+   "q": "What does the woman criticise about the adaptation?",
+   "options": [
+    "the change of period",
+    "the loss of any doubt about the narrator",
+    "the performance of the main actress"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "extract": 1,
+   "q": "What does the man suggest about the actress not having read the novel?",
+   "options": [
+    "It may have worked in her favour.",
+    "It showed a lack of respect.",
+    "It explains some weaknesses in her acting."
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "extract": 2,
+   "q": "What did the woman find most helpful?",
+   "options": [
+    "learning how to stop feeling nervous",
+    "seeing herself as others saw her",
+    "practising how to move around"
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "extract": 2,
+   "q": "What does she warn the man about?",
+   "options": [
+    "Others may be more experienced than he is.",
+    "Any progress could easily be lost.",
+    "Some activities may embarrass him."
+   ],
+   "key": 1
+  }
+ ]
+}

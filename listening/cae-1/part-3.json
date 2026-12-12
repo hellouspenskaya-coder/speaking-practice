@@ -1,0 +1,126 @@
+{
+ "title": "CAE Listening Test 1 Part 3",
+ "name": "In Defence of Boredom",
+ "intro": "You will hear an interview with Dr Priya Nair, a psychologist who studies boredom. For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "cae-listening-test-1-part-3-words",
+ "type": "mc",
+ "audio": "part-3.mp3",
+ "script": [
+  [
+   "Interviewer",
+   "Dr Nair, boredom. It's not the most obvious thing to build a career on. Did it come from personal experience?"
+  ],
+  [
+   "Dr Nair",
+   "I wish I could point to some terrible job. I've certainly had a few. In fact a first-year student asked me why, if boredom is so unpleasant, we evolved to feel it at all. I gave a vague answer, and it irritated me for weeks."
+  ],
+  [
+   "Interviewer",
+   "So what is it for?"
+  ],
+  [
+   "Dr Nair",
+   "The simplest way to put it is that it's a signal: what you're doing may not be worth what it's costing you. It isn't a sign of an empty mind, and it certainly isn't laziness, though that's the usual charge. Nor is it a kind of rest. Anyone who's been bored knows how restless it feels."
+  ],
+  [
+   "Interviewer",
+   "You became well known for leaving people alone in a room."
+  ],
+  [
+   "Dr Nair",
+   "With nothing but a button that gave an unpleasant noise, yes. The headline everyone repeated was that people would rather suffer than do nothing. Some did press it, but that had been shown before. What struck me was the forecasts. Beforehand, nearly everyone told us that fifteen quiet minutes would be a treat."
+  ],
+  [
+   "Interviewer",
+   "Presumably phones have made all this much worse."
+  ],
+  [
+   "Dr Nair",
+   "I'm not convinced they make us any more bored, and I'm tired of hearing that nobody can cope any longer. What a phone does is answer the signal so fast that we never learn what it was about. Was the task pointless? Were you lonely? You'll never know. You've watched a video of a dog."
+  ],
+  [
+   "Interviewer",
+   "What should a parent say to a child who announces that they're bored?"
+  ],
+  [
+   "Dr Nair",
+   "Very little, and that's the hard part. Don't rush in with five suggestions, and please don't give a speech about how marvellous boredom is. Stay friendly, stay nearby, and let the child be the one who comes up with something."
+  ],
+  [
+   "Interviewer",
+   "And where will you go from here?"
+  ],
+  [
+   "Dr Nair",
+   "People expect me to say offices, and there's money in that. Schools too. But I visited a care home last year where residents sat facing a television none of them had chosen. A child can usually get up and change things. These people couldn't, and I can't stop thinking about it."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 15,
+   "q": "What led Dr Nair to study boredom?",
+   "options": [
+    "a dull job she once had",
+    "a lack of earlier research",
+    "a question she was unable to answer",
+    "something she noticed in her patients"
+   ],
+   "key": 2
+  },
+  {
+   "n": 16,
+   "q": "According to Dr Nair, the purpose of boredom is to",
+   "options": [
+    "make us question how we are spending our time.",
+    "show us that we lack imagination.",
+    "give the mind a chance to rest.",
+    "help us to concentrate harder."
+   ],
+   "key": 0
+  },
+  {
+   "n": 17,
+   "q": "What does she say was most interesting about her experiment?",
+   "options": [
+    "how many people chose to do something unpleasant",
+    "how wrong people were about how they would cope",
+    "how differently men and women behaved",
+    "how quickly people stopped taking part"
+   ],
+   "key": 1
+  },
+  {
+   "n": 18,
+   "q": "What is Dr Nair's view of smartphones?",
+   "options": [
+    "They have made us unable to put up with boredom.",
+    "They stop us finding out why we are bored.",
+    "They are a sensible answer to it in most cases.",
+    "They are a bigger problem for the young."
+   ],
+   "key": 1
+  },
+  {
+   "n": 19,
+   "q": "What does she advise parents of a bored child to do?",
+   "options": [
+    "explain why boredom is good for them",
+    "suggest a choice of activities",
+    "hold back from solving the problem",
+    "leave the child completely alone"
+   ],
+   "key": 2
+  },
+  {
+   "n": 20,
+   "q": "What would Dr Nair like to investigate next?",
+   "options": [
+    "boredom at work",
+    "boredom in schools",
+    "boredom among elderly people in care",
+    "boredom in different cultures"
+   ],
+   "key": 2
+  }
+ ]
+}

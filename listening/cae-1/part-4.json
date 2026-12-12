@@ -1,0 +1,109 @@
+{
+ "title": "CAE Listening Test 1 Part 4",
+ "name": "Time Off",
+ "intro": "You will hear five short extracts in which people are talking about taking a long break from work. While you listen, you must complete both tasks. For each speaker, choose a letter in Task One (questions 21–25) and a letter in Task Two (questions 26–30). Listen to each speaker twice.",
+ "words": "cae-listening-test-1-part-4-words",
+ "type": "dual",
+ "tasks": [
+  {
+   "title": "Task One",
+   "short": "Why did the speaker take the break?",
+   "options": [
+    "to look after a relative",
+    "to recover from exhaustion",
+    "to finish a creative project",
+    "to go on a long journey",
+    "to decide about their future career",
+    "because their employer proposed it",
+    "to learn a practical skill",
+    "to be with their young children"
+   ]
+  },
+  {
+   "title": "Task Two",
+   "short": "What surprised the speaker?",
+   "options": [
+    "how little money they needed",
+    "how much they missed their colleagues",
+    "how easily work carried on without them",
+    "how much they needed a routine",
+    "how other people responded",
+    "how much their health improved",
+    "how their enthusiasm for their field came back",
+    "how quickly the time passed"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "label": "Speaker 1",
+   "n1": 21,
+   "n2": 26,
+   "key1": 5,
+   "key2": 3,
+   "audio": "part-4-s1.mp3",
+   "script": [
+    [
+     "Speaker 1",
+     "The thing nobody warns you about is Tuesday. Day after day with nothing fixed in it. By the third week I was drawing up a timetable like a schoolboy, and I only felt like myself once I had one. I'd had grand ideas about walking across Spain, which came to nothing. Funny, really, because I hadn't even been after time off. Orders were slow, and the firm offered six months on reduced pay to anyone willing, and I thought, well, somebody should."
+    ]
+   ]
+  },
+  {
+   "label": "Speaker 2",
+   "n1": 22,
+   "n2": 27,
+   "key1": 0,
+   "key2": 2,
+   "audio": "part-4-s2.mp3",
+   "script": [
+    [
+     "Speaker 2",
+     "My mother broke her hip in the spring and my brother lives abroad, so there wasn't much to discuss. I took four months. People kept telling me I'd finally have time to paint. I didn't open the box. What did catch me off guard was news from the office. I'd left pages and pages of instructions, convinced the whole department would grind to a halt. They scrapped two of my systems in the first fortnight, and the new ones are better."
+    ]
+   ]
+  },
+  {
+   "label": "Speaker 3",
+   "n1": 23,
+   "n2": 28,
+   "key1": 6,
+   "key2": 4,
+   "audio": "part-4-s3.mp3",
+   "script": [
+    [
+     "Speaker 3",
+     "I'd braced myself for my boss to be difficult, and she couldn't have been nicer. It was my friends who were odd. Some talked as though I'd been sacked and was being brave about it. One stopped inviting me to anything that cost money, which was kind and faintly insulting. I'm an accountant, you see, and I'd gone off to a boatyard to find out how you bend wood. I wasn't looking for a new life. I just wanted, for once, to make something I could knock on."
+    ]
+   ]
+  },
+  {
+   "label": "Speaker 4",
+   "n1": 24,
+   "n2": 29,
+   "key1": 1,
+   "key2": 6,
+   "audio": "part-4-s4.mp3",
+   "script": [
+    [
+     "Speaker 4",
+     "By January I was sitting in the car park unable to make myself go in, so it wasn't much of a decision, and my doctor put it more bluntly than I would have. I went to my sister's by the sea and slept. People said I looked better long before I felt it. What I'd never have predicted was that by August I'd be reading architecture journals for fun. I'd been certain I was finished with buildings. It turned out I was only finished with designing them at that speed."
+    ]
+   ]
+  },
+  {
+   "label": "Speaker 5",
+   "n1": 25,
+   "n2": 30,
+   "key1": 4,
+   "key2": 1,
+   "audio": "part-4-s5.mp3",
+   "script": [
+    [
+     "Speaker 5",
+     "I'd expected to love the silence, and I did, for about a month. Then I started inventing excuses to drop in at the surgery. It wasn't the animals I was after. It was the gossip by the kettle, and Marta singing badly to the dogs. Which was awkward, because the whole point of stopping was to work out whether to leave. After twelve years as a vet I had this nagging doubt, and you can't think that through at nine at night with your boots still on."
+    ]
+   ]
+  }
+ ]
+}

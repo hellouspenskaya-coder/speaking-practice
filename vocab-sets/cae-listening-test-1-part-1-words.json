@@ -1,0 +1,167 @@
+{
+  "topic": "CAE Listening Test 1 Part 1 Words",
+  "level": "C1",
+  "modes": [
+    "multipleChoice",
+    "contextGap",
+    "fillLetters"
+  ],
+  "antonymPairs": [],
+  "items": [
+    {
+      "id": "item_1",
+      "type": "phrase",
+      "text": "see something coming",
+      "definition": "to expect something before it happens",
+      "example": "Nobody saw the crisis coming.",
+      "phonetic": "",
+      "chunks": [
+        "see",
+        "something",
+        "coming"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Nobody saw the crisis coming.",
+      "gapForm": "saw the crisis coming",
+      "gapRivals": [],
+      "isVerb": false
+    },
+    {
+      "id": "item_2",
+      "type": "word",
+      "text": "cram",
+      "definition": "to force a lot of things into a small space or time",
+      "example": "She tried to cram a week's work into two days.",
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "She tried to cram a week's work into two days.",
+      "gapForm": "cram",
+      "gapRivals": [],
+      "isVerb": false
+    },
+    {
+      "id": "item_3",
+      "type": "phrase",
+      "text": "cut to the bone",
+      "definition": "reduced as much as possible",
+      "example": "The budget has been cut to the bone.",
+      "phonetic": "",
+      "chunks": [
+        "cut",
+        "to",
+        "the",
+        "bone"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The budget has been cut to the bone.",
+      "gapForm": "cut to the bone",
+      "gapRivals": [],
+      "isVerb": false
+    },
+    {
+      "id": "item_4",
+      "type": "phrase",
+      "text": "I gather",
+      "definition": "I understand this from what I have been told",
+      "example": "I gather the train is delayed again.",
+      "phonetic": "",
+      "chunks": [
+        "I",
+        "gather"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I gather the train is delayed again.",
+      "gapForm": "I gather",
+      "gapRivals": [],
+      "isVerb": false
+    },
+    {
+      "id": "item_5",
+      "type": "phrase",
+      "text": "from scratch",
+      "definition": "from the very beginning, using nothing that existed before",
+      "example": "He built the whole website from scratch.",
+      "phonetic": "",
+      "chunks": [
+        "from",
+        "scratch"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "He built the whole website from scratch.",
+      "gapForm": "from scratch",
+      "gapRivals": [],
+      "isVerb": false
+    },
+    {
+      "id": "item_6",
+      "type": "phrase",
+      "text": "put something off",
+      "definition": "to delay something until a later time",
+      "example": "Stop putting off that phone call.",
+      "phonetic": "",
+      "chunks": [
+        "put",
+        "something",
+        "off"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Stop putting off that phone call.",
+      "gapForm": "putting off",
+      "gapRivals": [],
+      "isVerb": false
+    },
+    {
+      "id": "item_7",
+      "type": "phrase",
+      "text": "slide back",
+      "definition": "to return to a worse earlier state",
+      "example": "After the holidays I slid back into my old habits.",
+      "phonetic": "",
+      "chunks": [
+        "slide",
+        "back"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "After the holidays I slid back into my old habits.",
+      "gapForm": "slid back",
+      "gapRivals": [],
+      "isVerb": false
+    }
+  ]
+}
