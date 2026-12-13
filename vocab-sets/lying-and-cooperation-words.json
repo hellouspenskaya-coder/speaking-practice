@@ -389,6 +389,161 @@
       "text": "arms race",
       "definition": "A competition in which each side keeps improving its methods to stay ahead of the other.",
       "example": "Better liars create pressure for better detectors, like an arms race."
+    },
+    {
+      "phonetic": "",
+      "chunks": [
+        "the",
+        "shadow",
+        "that",
+        "trust",
+        "casts"
+      ],
+      "phraseSplitIndex": 2,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_11",
+      "type": "phrase",
+      "text": "the shadow that trust casts",
+      "definition": "A bad side effect that appears naturally alongside something good, in the way a shadow appears when there is light.",
+      "example": "Some biologists see deception as the shadow that trust casts."
+    },
+    {
+      "phonetic": "",
+      "chunks": [
+        "shut",
+        "out"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_12",
+      "type": "phrase",
+      "text": "shut out",
+      "definition": "To deliberately stop someone from taking part in something or from getting a share of it.",
+      "example": "A cheat who is noticed is soon shut out of the group's deals."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "crude",
+          "pos": "adjective"
+        },
+        {
+          "form": "crudely",
+          "pos": "adverb"
+        },
+        {
+          "form": "crudeness",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "He explained his plan so ___ that nobody took it seriously.",
+      "wordFormationAnswer": "crudely",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_13",
+      "type": "word",
+      "text": "crude",
+      "definition": "Simple and lacking skill or care; not carefully worked out.",
+      "example": "A crude cheat takes what he wants and gives nothing back."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "mere",
+          "pos": "adjective"
+        },
+        {
+          "form": "merely",
+          "pos": "adverb"
+        }
+      ],
+      "wordFormationSentence": "It was not a plan but a ___ idea that nobody had tested.",
+      "wordFormationAnswer": "mere",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_14",
+      "type": "word",
+      "text": "merely",
+      "definition": "Only, and nothing more or more important.",
+      "example": "It is wrong to see honesty and deception as opposites that merely share a society."
     }
   ],
   "stories": [
@@ -398,11 +553,19 @@
           "src": "builder",
           "label": "Fill each gap with the right word",
           "strip": [],
-          "text": "In a small trading group, one man had a perfect {1}: he had paid every debt on time. Another man simply took goods and never gave anything back, so the others stopped trading with him. The third man preferred {2}. He found a more {3} way to cheat: he began to {4} his past, saying he had helped people who had never even met him. His {5} approach worked, and soon he could {6} an honest partner. The group was now in an {7}: the more skilful his lies became, the more carefully they had to watch him. They feared that anger might {8}, and that they would {9} innocent people by mistake. Some thinkers say that this kind of cheating is simply a {10} of living together.",
+          "text": "In a small trading group, one man had a perfect {1}: he had paid every debt on time. Another man was a {2} cheat who simply took goods and never gave anything back, so he was {3} of every deal. The third man preferred {4}. He found a more {5} way to cheat: he began to {6} his past, saying he had helped people who had never even met him. His {7} approach worked, and soon he could {8} an honest partner. The group was now in an {9}: the more skilful his lies became, the more carefully they had to watch him. They feared that anger might {10}, and that they would {11} innocent people by mistake. Some thinkers say that this kind of cheating is not {12} a moral failure but a {13} of living together: it is {14}.",
           "gaps": [
             {
               "a": "track record",
               "b": "track record"
+            },
+            {
+              "a": "crude",
+              "b": "crude"
+            },
+            {
+              "a": "shut out",
+              "b": "shut out"
             },
             {
               "a": "deception",
@@ -437,8 +600,16 @@
               "b": "discriminate against"
             },
             {
+              "a": "merely",
+              "b": "merely"
+            },
+            {
               "a": "by-product",
               "b": "by-product"
+            },
+            {
+              "a": "the shadow that trust casts",
+              "b": "the shadow that trust casts"
             }
           ]
         }
