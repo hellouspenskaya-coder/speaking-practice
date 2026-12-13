@@ -25,7 +25,19 @@
  },
  "part-4": {
   "model": "gemini-3.8-flash-tts",
-  "error": "429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 21h11m32s or upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}"
+  "seconds": 81.38,
+  "wpm": 193,
+  "match": 0.962,
+  "extra": 10,
+  "heard": "Welcome to the packing team. Today, I'll show you how we pack parcels so that they arrive in one piece. It looks easy, but about 1 and 20 parcels still arrive damaged, and nearly all of them are packing mistakes. First, choose the right box. It should be about 5 centimeters bigger than the product on every side. Some people use a box that is only 2 centimeters bigger, but then there's no room for protection. Then, fill the empty space with paper or bubble wrap. Don't use the small polystyrene balls. We stopped using them last year because they're bad for the environment. For glass or china, use two layers of bubble wrap and write fragile on three sides of the box. Close the box with tape, use the shape of the letter h on the bottom, not the letter x , because h makes the box stronger. Next, the label. Put it on the largest side of the box, never over the tape. A label must show the address, the postcode, and a barcode that the scanner reads. The phone number is optional, but we print it if the customer gives it. If the parcel contains batteries or perfume, you must also add an orange sticker for dangerous goods. The red sticker is only for the heavy goods line, so don't use it here. Last, weigh the parcel and write the weight on the label. Anything over 30 kg goes to the heavy goods line, not here. Any questions? Good. Please take your gloves and let's start with some practice boxes."
+ },
+ "part-5": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 107.41,
+  "wpm": 185,
+  "match": 0.973,
+  "extra": 10,
+  "heard": "Marek, you work in the cold chain. What does that mean? It means that products must stay cold all the way from the factory to the customer without a break. If the chain breaks even for an hour, the product can be spoiled. What kind of products? In my company, mainly vaccines and insulin. They must be kept between 2 and 8 degrees. Other companies carry ice cream or fish, and for them, minus 18 is normal. Is it difficult to keep medicine at that temperature? Not difficult, but it needs discipline. A fridge in a pharmacy is easy. The problem is the long journey. Sometimes it takes 40 hours from the factory to a hospital in another country. How do you do it? Our trucks have refrigerated trailers. But that's only part of the answer. Each box also has a small sensor. It measures the temperature every 5 minutes. When the box arrives, the customer plugs it into a computer, and the computer shows the whole journey. And who checks that everything is correct? Every month an outside company audits our trucks and records. Last year, they found only two small problems, both with paperwork. What happens if the temperature goes too high? The whole box is thrown away. It's expensive, but we can't take any risks with medicine. Last summer, we lost a lorry full of vaccines because the cooling unit stopped on the motorway in 30 degree heat. Since then, we always check the unit before leaving, and we give drivers a second battery. Is the work difficult for the drivers? They need training. They must never leave the doors open for long while unloading. In fact, the biggest danger isn't the road, it's the loading dock. A warm dock can ruin a product in 10 minutes. Will anything change in the future? Yes. We are testing new boxes that keep the temperature for 5 days without electricity. They would help especially in summer, and in countries with bad roads."
  },
  "part-6-m1": {
   "model": "gemini-3.8-flash-lite-tts",
@@ -75,6 +87,38 @@
   "extra": 0,
   "heard": "Hello, this is Mrs. Berg. My parcel was due yesterday. I understand about the snow, but nobody told me anything. Next time, please send me a text message. I just want to know when I'll get it."
  },
+ "part-7": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 92.24,
+  "wpm": 180,
+  "match": 0.978,
+  "extra": 6,
+  "heard": "Ben, what do I do with this box? It's open. That's a return. About one in five orders comes back to us. First check the return form inside. If the form is missing, look for the order number on the label. Here it is, reason for return: too small. Right. Now check the item. Is it clean? Is the tag still on? The tag is on, but there's a small mark on the sleeve. Does it wash off? Try this cloth. No, it's ink. It's not coming off. Then we can't sell it as new. Put it in the yellow box for second-quality goods. We sell those in our outlet shop at a lower price. If it's perfect, it goes in the green box and then back to the shelf. And what about broken things? Electronic items with a fault go to the repair team and the rest is recycled. Never throw anything in the bin before you ask me. Why do we recycle and not just throw things away? It's the law, and the metal and plastic can be used again. Last year we recycled nearly 9 t. What happens with the customer's money? When we scan the item, the system sends the refund automatically, usually within 3 days. You don't have to do anything. What if the customer wants a different size instead of the money? Then it's an exchange. The new item is sent from the shop, but that's not our job. The customer service team does that. Easy. How long do customers have to return things?  30 d. After that we don't accept them. Except faulty goods, which have 2 years guarantee."
+ },
+ "part-8": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 93.88,
+  "wpm": 175,
+  "match": 0.982,
+  "extra": 4,
+  "heard": "Hello everyone, and welcome. Before you start working in our warehouse, you must know the main safety rules. This takes about 10 minutes, and there's a short test afterwards. The most important rule is about forklifts. Forklifts always have priority. When you hear a horn, stop and let the forklift pass. Walk only on the green paths, not on the yellow ones, because those are for the forklifts, and never go between the racks while a forklift is working. Next, protective equipment. Everybody wears a yellow vest and safety shoes with steel toes. In the office area, you don't need a helmet, but in the loading zone, you must also wear a helmet, because boxes sometimes fall from the high racks. Gloves are available in the room next to reception, free of charge. Don't go to the warehouse shop; it's closed on Mondays. Now, lifting. Never lift more than 25 kg alone, and bend your knees, not your back. If a box is heavier, ask for help, or use a trolley. Finally, emergencies. If you hear the alarm, leave the building by the nearest exit, and go to the meeting point, which is the car park behind the building, not the one in front. Don't use the lift. The first-aid kit is on the wall near the office, next to the fire extinguisher. For accidents, call the safety manager. His number is on the card you'll get today. And one more thing, if you see anything dangerous, like a broken pallet or oil on the floor, tell your supervisor at once. Nobody will be angry with you. Stay safe, and thank you."
+ },
+ "part-9-s1": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 13.17,
+  "wpm": 169,
+  "match": 1,
+  "extra": 0,
+  "heard": "From November till January, we work six days a week. We move twice as many boxes and by the evening, my legs and my back really hurt. I like the overtime pay, but I need my Sundays."
+ },
+ "part-9-s2": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 11.98,
+  "wpm": 200,
+  "match": 1,
+  "extra": 0,
+  "heard": "This is a tough time for the trucks. They run all day. There's ice on the roads. And last week, two of ours broke down in one day. We're always waiting for the mechanic, and the parcels wait with us."
+ },
  "part-9-s3": {
   "model": "gemini-3.8-flash-lite-tts",
   "seconds": 10.32,
@@ -93,6 +137,18 @@
  },
  "part-9-s5": {
   "model": "gemini-3.8-flash-lite-tts",
-  "error": "429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 21h3m17s or upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}"
+  "seconds": 11.57,
+  "wpm": 182,
+  "match": 1,
+  "extra": 0,
+  "heard": "It's my first season here. Everyone is very kind, but I'm afraid of making mistakes. The training was only two hours and the labels have so many codes. I'd like a longer course next year."
+ },
+ "part-10": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 99.73,
+  "wpm": 172,
+  "match": 0.962,
+  "extra": 8,
+  "heard": "Good morning, Danius. Please sit down. Tell me, why do you want to work for our company? Well, I've worked in a small warehouse for 4 years, and I'd like to work in a bigger one with more modern systems. Your company also has a very good reputation. What are your main duties at the moment? I organize the daily work of six people. I check the deliveries, and I make the schedule. Sometimes, I also drive the forklift when somebody is ill. How long have you been a team leader? 2 years. Before that, I was an ordinary warehouse worker, and my first job was in a shop. What was the biggest problem you've solved? Last winter, our system broke down for 2 days. I printed all the orders, and organized the team in pairs, so we still sent out almost every parcel on time. The customers never knew. Impressive. And what's your weakness? I'm too careful. I sometimes check things twice, and it takes time. But I'm learning to trust my team. How do you deal with conflicts in the team? I talk to people separately first, not in front of everybody. Usually, it's a small misunderstanding, and one conversation is enough. The team leader works shifts, including some weekends. Is that a problem? Not at all, my children are grown up, so I'm flexible. Which languages do you speak? Lithuanian, Russian and English. My English is quite good, but I'm still improving it. I need it for emails with drivers from abroad. And what salary are you hoping for? Around €1,800 a  month, but I'm open to discussion. Thank you. We'll contact you by the end of next week."
  }
 }
