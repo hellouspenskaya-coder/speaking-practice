@@ -393,43 +393,6 @@
     {
       "phonetic": "",
       "chunks": [
-        "the",
-        "shadow",
-        "that",
-        "trust",
-        "casts"
-      ],
-      "phraseSplitIndex": 2,
-      "image": null,
-      "audio": null,
-      "imageHint": "",
-      "imageQuery": "",
-      "illustrable": false,
-      "wantsImage": false,
-      "requiresPreposition": false,
-      "correctPreposition": "",
-      "prepositionSentence": "",
-      "wordFamily": [],
-      "wordFormationSentence": "",
-      "wordFormationAnswer": "",
-      "isCollocation": false,
-      "collocationSentence": "",
-      "collocationAnswer": "",
-      "collocationDistractors": [],
-      "isVerb": false,
-      "pastSimple": "",
-      "pastParticiple": "",
-      "verbSentence": "",
-      "verbAnswer": "",
-      "id": "item_11",
-      "type": "phrase",
-      "text": "the shadow that trust casts",
-      "definition": "A bad side effect that appears naturally alongside something good, in the way a shadow appears when there is light.",
-      "example": "Some biologists see deception as the shadow that trust casts."
-    },
-    {
-      "phonetic": "",
-      "chunks": [
         "shut",
         "out"
       ],
@@ -455,7 +418,7 @@
       "pastParticiple": "",
       "verbSentence": "",
       "verbAnswer": "",
-      "id": "item_12",
+      "id": "item_11",
       "type": "phrase",
       "text": "shut out",
       "definition": "To deliberately stop someone from taking part in something or from getting a share of it.",
@@ -499,7 +462,7 @@
       "pastParticiple": "",
       "verbSentence": "",
       "verbAnswer": "",
-      "id": "item_13",
+      "id": "item_12",
       "type": "word",
       "text": "crude",
       "definition": "Simple and lacking skill or care; not carefully worked out.",
@@ -539,7 +502,7 @@
       "pastParticiple": "",
       "verbSentence": "",
       "verbAnswer": "",
-      "id": "item_14",
+      "id": "item_13",
       "type": "word",
       "text": "merely",
       "definition": "Only, and nothing more or more important.",
@@ -553,7 +516,7 @@
           "src": "builder",
           "label": "Fill each gap with the right word",
           "strip": [],
-          "text": "In a small trading group, one man had a perfect {1}: he had paid every debt on time. Another man was a {2} cheat who simply took goods and never gave anything back, so he was {3} of every deal. The third man preferred {4}. He found a more {5} way to cheat: he began to {6} his past, saying he had helped people who had never even met him. His {7} approach worked, and soon he could {8} an honest partner. The group was now in an {9}: the more skilful his lies became, the more carefully they had to watch him. They feared that anger might {10}, and that they would {11} innocent people by mistake. Some thinkers say that this kind of cheating is not {12} a moral failure but a {13} of living together: it is {14}.",
+          "text": "In a small trading group, one man had a perfect {1}: he had paid every debt on time. Another man was a {2} cheat who simply took goods and never gave anything back, so he was {3} of every deal. The third man preferred {4}. He found a more {5} way to cheat: he began to {6} his past, saying he had helped people who had never even met him. His {7} approach worked, and soon he could {8} an honest partner. The group was now in an {9}: the more skilful his lies became, the more carefully they had to watch him. They feared that anger might {10}, and that they would {11} innocent people by mistake. Some thinkers say that this kind of cheating is not {12} a moral failure but a {13} of living together.",
           "gaps": [
             {
               "a": "track record",
@@ -606,10 +569,6 @@
             {
               "a": "by-product",
               "b": "by-product"
-            },
-            {
-              "a": "the shadow that trust casts",
-              "b": "the shadow that trust casts"
             }
           ]
         }
