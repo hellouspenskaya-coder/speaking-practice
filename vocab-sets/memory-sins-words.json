@@ -1,0 +1,261 @@
+{
+  "topic": "Memory and its errors",
+  "level": "C1",
+  "modes": [
+    "multipleChoice",
+    "multipleChoiceReverse",
+    "matchingDef",
+    "fillLetters",
+    "phraseBuilder",
+    "phraseMatch"
+  ],
+  "antonymPairs": [],
+  "items": [
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "distort",
+          "pos": "verb"
+        },
+        {
+          "form": "distortion",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "Strong emotions can ___ our memory of past events.",
+      "wordFormationAnswer": "distort",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_1",
+      "type": "word",
+      "text": "distortion",
+      "definition": "A change that makes something different from the way it really was, so that it is no longer accurate.",
+      "example": "Over the years, the memory of the accident suffered a serious distortion."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "suppress",
+          "pos": "verb"
+        },
+        {
+          "form": "suppression",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": true,
+      "pastSimple": "suppressed",
+      "pastParticiple": "suppressed",
+      "verbSentence": "She ___ a smile when the manager made his joke.",
+      "verbAnswer": "suppressed",
+      "id": "item_2",
+      "type": "word",
+      "text": "suppress",
+      "definition": "To stop yourself from thinking, feeling or showing something.",
+      "example": "It is surprisingly hard to suppress an unwanted memory on purpose."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "access",
+          "pos": "noun"
+        },
+        {
+          "form": "accessible",
+          "pos": "adjective"
+        },
+        {
+          "form": "inaccessible",
+          "pos": "adjective"
+        }
+      ],
+      "wordFormationSentence": "Researchers study the ___ of stored information when we try to recall a name.",
+      "wordFormationAnswer": "accessibility",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_3",
+      "type": "word",
+      "text": "inaccessible",
+      "definition": "Impossible or very difficult to reach, get to or retrieve.",
+      "example": "The name felt inaccessible, although I knew that I had it stored somewhere."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "intrude",
+          "pos": "verb"
+        },
+        {
+          "form": "intrusive",
+          "pos": "adjective"
+        },
+        {
+          "form": "intrusion",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "The report described the sudden ___ of unwanted memories.",
+      "wordFormationAnswer": "intrusion",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_4",
+      "type": "word",
+      "text": "intrusive",
+      "definition": "Coming into your mind or life without being wanted.",
+      "example": "Intrusive memories of a bad event can return again and again."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "adapt",
+          "pos": "verb"
+        },
+        {
+          "form": "adaptive",
+          "pos": "adjective"
+        },
+        {
+          "form": "adaptation",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "Evolution favours ___ to a changing environment.",
+      "wordFormationAnswer": "adaptation",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_5",
+      "type": "word",
+      "text": "adaptive",
+      "definition": "Useful because it helps someone or something to cope with new situations or conditions.",
+      "example": "Many errors of memory may be an adaptive side effect of a flexible system."
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "builder",
+          "label": "Fill each gap with the right word",
+          "strip": [],
+          "text": "Nobody can remember everything, and the errors of memory fall into two broad groups. The first kind is forgetting: a name that feels {1} even though we know that we have stored it, or a fact that we cannot recall because we tried to {2} it. The second kind is {3}, where the memory exists but is wrong. A third problem is the {4} memory, which keeps returning although we would prefer to forget it. Yet many scientists now argue that such errors are a side effect of a system that is basically {5}.",
+          "gaps": [
+            {
+              "a": "inaccessible",
+              "b": "inaccessible"
+            },
+            {
+              "a": "suppress",
+              "b": "suppress"
+            },
+            {
+              "a": "distortion",
+              "b": "distortion"
+            },
+            {
+              "a": "intrusive",
+              "b": "intrusive"
+            },
+            {
+              "a": "adaptive",
+              "b": "adaptive"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
