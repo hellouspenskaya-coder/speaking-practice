@@ -634,12 +634,13 @@
   },
   {
    "name": "teens-b1/part-10",
-   "model": "gemini-3.8-flash-tts",
+   "model": "gemini-3.1-flash-tts-preview",
    "turns": [
     {
      "speaker": "Vlogger",
-     "voice": "en-us-advisor-10",
-     "text": "Hi, everybody, welcome back to my channel. Today I want to tell you about the best trip of my life. Last summer my family went to Portugal. At first I didn't want to go, because I thought it would be boring: just museums and churches with my parents. I wanted to stay at home with my friends. But I was wrong. We stayed in Lisbon for four days. The old trams are amazing. You can ride them up the steep hills, and the street food is incredible. My favourite was a custard tart. I ate ten in one day, and my dad had to carry me home! My sister preferred the fried fish, but I didn't like it very much. Then we drove south to a small town on the coast, where I tried surfing for the first time. The teacher was a funny man called Rui, and he said I was a natural. That's not true. I fell in the water about thirty times, but by the end of the week I could stand on the board for ten seconds. The only bad thing was that my phone fell into the sea on the last day, so I had no photos of the beach. But maybe that was good, because I really looked at things instead of filming them. My mum says that was the first time she saw me without my phone for a whole day. Next summer, I want to go to Italy, and I hope my parents agree. Please write in the comments where you went on holiday, and don't forget to subscribe. See you next week!"
+     "voice": "Aoede",
+     "text": "Hi, everybody, welcome back to my channel. Today I want to tell you about the best trip of my life. Last summer my family went to Portugal. At first I didn't want to go, because I thought it would be boring: just museums and churches with my parents. I wanted to stay at home with my friends. But I was wrong. We stayed in Lisbon for four days. The old trams are amazing. You can ride them up the steep hills, and the street food is incredible. My favourite was a custard tart. I ate ten in one day, and my dad had to carry me home! My sister preferred the fried fish, but I didn't like it very much. Then we drove south to a small town on the coast, where I tried surfing for the first time. The teacher was a funny man called Rui, and he said I was a natural. That's not true. I fell in the water about thirty times, but by the end of the week I could stand on the board for ten seconds. The only bad thing was that my phone fell into the sea on the last day, so I had no photos of the beach. But maybe that was good, because I really looked at things instead of filming them. My mum says that was the first time she saw me without my phone for a whole day. Next summer, I want to go to Italy, and I hope my parents agree. Please write in the comments where you went on holiday, and don't forget to subscribe. See you next week!",
+     "prompt": "Read this as a friendly British teenage travel vlogger, at a calm and fairly slow pace for English learners."
     }
    ]
   },
