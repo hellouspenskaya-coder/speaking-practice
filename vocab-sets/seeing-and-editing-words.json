@@ -1,0 +1,265 @@
+{
+  "topic": "Seeing and editing",
+  "level": "C1",
+  "modes": [
+    "multipleChoice",
+    "multipleChoiceReverse",
+    "matchingDef",
+    "fillLetters",
+    "phraseBuilder",
+    "phraseMatch"
+  ],
+  "antonymPairs": [],
+  "items": [
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "seam",
+          "pos": "noun"
+        },
+        {
+          "form": "seamless",
+          "pos": "adjective"
+        },
+        {
+          "form": "seamlessly",
+          "pos": "adverb"
+        }
+      ],
+      "wordFormationSentence": "The two scenes were joined so well that the change passed ___.",
+      "wordFormationAnswer": "seamlessly",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_1",
+      "type": "word",
+      "text": "seamless",
+      "definition": "Smooth and continuous, with no breaks or gaps that can be noticed.",
+      "example": "A good editor makes the story feel seamless, so that we forget there are cuts."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "continue",
+          "pos": "verb"
+        },
+        {
+          "form": "continuous",
+          "pos": "adjective"
+        },
+        {
+          "form": "continuity",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "The film shows the action as a ___ flow, although it was shot in pieces.",
+      "wordFormationAnswer": "continuous",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_2",
+      "type": "word",
+      "text": "continuity",
+      "definition": "A smooth, unbroken flow of events, so that nothing seems to be missing or to change suddenly.",
+      "example": "Viewers expect continuity of time, place and action from one shot to the next."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "mask",
+          "pos": "verb"
+        },
+        {
+          "form": "mask",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": true,
+      "pastSimple": "masked",
+      "pastParticiple": "masked",
+      "verbSentence": "Loud music ___ the sound of the engine.",
+      "verbAnswer": "masked",
+      "id": "item_3",
+      "type": "word",
+      "text": "mask",
+      "definition": "To hide something so that it is not noticed.",
+      "example": "A sudden movement can mask a cut and make it harder to notice."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "spontaneous",
+          "pos": "adjective"
+        },
+        {
+          "form": "spontaneously",
+          "pos": "adverb"
+        },
+        {
+          "form": "spontaneity",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "Her ___ reaction made everyone in the room laugh.",
+      "wordFormationAnswer": "spontaneous",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_4",
+      "type": "word",
+      "text": "spontaneously",
+      "definition": "Without being planned, asked for or prompted.",
+      "example": "About a third of the viewers noticed some of the changes spontaneously."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "nature",
+          "pos": "noun"
+        },
+        {
+          "form": "natural",
+          "pos": "adjective"
+        },
+        {
+          "form": "naturalistic",
+          "pos": "adjective"
+        }
+      ],
+      "wordFormationSentence": "The team wanted to study how people behave in their ___ environment.",
+      "wordFormationAnswer": "natural",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_5",
+      "type": "word",
+      "text": "naturalistic",
+      "definition": "Close to real, everyday life rather than to an artificial test or situation.",
+      "example": "Eye tracking allows scientists to study naturalistic viewing instead of laboratory tasks."
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "builder",
+          "label": "Fill each gap with the right word",
+          "strip": [],
+          "text": "A well-edited film feels {1}: we hardly notice that the action was shot in many separate pieces. Editors create the feeling of {2} by cutting when attention is already moving elsewhere, so that a sudden gesture can {3} the cut. In one experiment, some viewers noticed changes between shots {4}, without being asked to look for them. Researchers now use eye tracking to study such {5} viewing.",
+          "gaps": [
+            {
+              "a": "seamless",
+              "b": "seamless"
+            },
+            {
+              "a": "continuity",
+              "b": "continuity"
+            },
+            {
+              "a": "mask",
+              "b": "mask"
+            },
+            {
+              "a": "spontaneously",
+              "b": "spontaneously"
+            },
+            {
+              "a": "naturalistic",
+              "b": "naturalistic"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
