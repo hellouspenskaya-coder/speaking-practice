@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Superlative adjectives",
+  "level": "A2",
+  "intro": "Superlative adjectives: the tallest, the most interesting, the best.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct option.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "She is the ___ girl in our class.",
+          "options": [
+            "tallest",
+            "taller",
+            "most tall"
+          ],
+          "answer": 0,
+          "why": "short adjective: the + adjective + -est."
+        },
+        {
+          "q": "This is the ___ film I have ever seen.",
+          "options": [
+            "boringest",
+            "most boring",
+            "more boring"
+          ],
+          "answer": 1,
+          "why": "long adjective: the most + adjective."
+        },
+        {
+          "q": "Mount Everest is the ___ mountain in the world.",
+          "options": [
+            "higher",
+            "most high",
+            "highest"
+          ],
+          "answer": 2,
+          "why": "short adjective: the highest."
+        },
+        {
+          "q": "He is the ___ player in the team.",
+          "options": [
+            "best",
+            "goodest",
+            "most good"
+          ],
+          "answer": 0,
+          "why": "irregular: good - the best."
+        },
+        {
+          "q": "That was the ___ meal I have ever had.",
+          "options": [
+            "baddest",
+            "worst",
+            "most bad"
+          ],
+          "answer": 1,
+          "why": "irregular: bad - the worst."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Put the adjective in brackets into the superlative form. Do not forget the.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Jonas is",
+          "hint": "old",
+          "post": "person in my family.",
+          "answer": "the oldest",
+          "why": "short adjective: the + -est."
+        },
+        {
+          "pre": "This is",
+          "hint": "expensive",
+          "post": "restaurant in town.",
+          "answer": "the most expensive",
+          "why": "long adjective: the most + adjective."
+        },
+        {
+          "pre": "Winter is",
+          "hint": "cold",
+          "post": "season of the year.",
+          "answer": "the coldest",
+          "why": "short adjective: the + -est."
+        },
+        {
+          "pre": "Which is",
+          "hint": "big",
+          "post": "city in Lithuania?",
+          "answer": "the biggest",
+          "why": "double the last letter: the biggest."
+        },
+        {
+          "pre": "She is",
+          "hint": "good",
+          "post": "singer in our school.",
+          "answer": "the best",
+          "why": "irregular: good - the best."
+        },
+        {
+          "pre": "That was",
+          "hint": "funny",
+          "post": "story of the evening.",
+          "answer": "the funniest",
+          "why": "adjective ending in -y: change y to i: the funniest."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "He is the most tall boy in the class.",
+          "corrected": "He is the tallest boy in the class.",
+          "why": "short adjective: the tallest."
+        },
+        {
+          "sentence": "This is the more interesting book I have read.",
+          "corrected": "This is the most interesting book I have read.",
+          "why": "superlative of a long adjective: the most interesting."
+        },
+        {
+          "sentence": "Lina is the best student of her class.",
+          "corrected": "Lina is the best student in her class.",
+          "why": "after a superlative we use in + a group or place (in her class)."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct form, 1 for meaning and use",
+      "prompt": "Write two sentences:",
+      "items": [
+        {
+          "prompt": "Write one sentence about the tallest, oldest or youngest person you know.",
+          "criteria": "Accept any correct superlative with the (the tallest / the oldest / the youngest).",
+          "example": "My grandfather is the oldest person in my family."
+        },
+        {
+          "prompt": "Write one sentence about the best or the worst place you have visited.",
+          "criteria": "Accept any correct superlative with the (the best / the worst).",
+          "example": "Rome is the best city I have ever visited."
+        }
+      ]
+    }
+  ]
+}

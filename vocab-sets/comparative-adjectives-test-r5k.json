@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Comparative adjectives",
+  "level": "A2",
+  "intro": "Comparative adjectives: taller than, more interesting than, better than.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct option.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "My brother is ___ than me.",
+          "options": [
+            "taller",
+            "more tall",
+            "tallest"
+          ],
+          "answer": 0,
+          "why": "short adjective: add -er (taller)."
+        },
+        {
+          "q": "This book is ___ than that one.",
+          "options": [
+            "interestinger",
+            "more interesting",
+            "most interesting"
+          ],
+          "answer": 1,
+          "why": "long adjective: more + adjective (more interesting)."
+        },
+        {
+          "q": "Today is ___ than yesterday. I'm wearing a coat.",
+          "options": [
+            "more cold",
+            "coldest",
+            "colder"
+          ],
+          "answer": 2,
+          "why": "short adjective: cold - colder."
+        },
+        {
+          "q": "Her English is ___ than mine.",
+          "options": [
+            "better",
+            "gooder",
+            "more good"
+          ],
+          "answer": 0,
+          "why": "irregular: good - better."
+        },
+        {
+          "q": "My flat is ___ than your flat. It has two rooms and yours has three.",
+          "options": [
+            "more small",
+            "smaller",
+            "littler"
+          ],
+          "answer": 1,
+          "why": "short adjective: small - smaller."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Put the adjective in brackets into the comparative form.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "My new phone is",
+          "hint": "big",
+          "post": "than my old phone.",
+          "answer": "bigger",
+          "why": "short adjective: double the last letter and add -er."
+        },
+        {
+          "pre": "London is",
+          "hint": "expensive",
+          "post": "than Kaunas.",
+          "answer": "more expensive",
+          "why": "long adjective: more + adjective."
+        },
+        {
+          "pre": "Her hair is",
+          "hint": "long",
+          "post": "than my hair.",
+          "answer": "longer",
+          "why": "short adjective: add -er."
+        },
+        {
+          "pre": "Today the weather is",
+          "hint": "good",
+          "post": "than yesterday.",
+          "answer": "better",
+          "why": "irregular: good - better."
+        },
+        {
+          "pre": "This exercise is",
+          "hint": "easy",
+          "post": "than the last one.",
+          "answer": "easier",
+          "why": "adjective ending in -y: change y to i and add -er."
+        },
+        {
+          "pre": "A bus is",
+          "hint": "slow",
+          "post": "than a train.",
+          "answer": "slower",
+          "why": "short adjective: add -er."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "My sister is more tall than me.",
+          "corrected": "My sister is taller than me.",
+          "why": "short adjective: taller, not more tall."
+        },
+        {
+          "sentence": "This film is more good than that one.",
+          "corrected": "This film is better than that one.",
+          "why": "irregular: good - better."
+        },
+        {
+          "sentence": "Vilnius is bigger that Kaunas.",
+          "corrected": "Vilnius is bigger than Kaunas.",
+          "why": "we use than after a comparative."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct form, 1 for meaning and use",
+      "prompt": "Write two sentences:",
+      "items": [
+        {
+          "prompt": "Compare two people in your family. Use older, younger, taller or shorter.",
+          "criteria": "Accept any correct comparative with than.",
+          "example": "My brother is older than me."
+        },
+        {
+          "prompt": "Compare two places or two things. Use more + adjective + than.",
+          "criteria": "Accept any correct sentence with more + a long adjective + than.",
+          "example": "Paris is more expensive than Vilnius."
+        }
+      ]
+    }
+  ]
+}
