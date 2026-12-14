@@ -2,7 +2,7 @@
   "kind": "grammarTest",
   "topic": "Verbs with prepositions",
   "level": "B1",
-  "intro": "Verbs + prepositions: look at / for, listen to, wait for, depend on, talk about, agree with, arrive at / in and more.",
+  "intro": "Verbs + prepositions: look at / for, listen to, wait for, depend on, talk about, agree with, arrive at / in and more. The last part has ten speaking questions: fill in the prepositions first, then answer aloud.",
   "parts": [
     {
       "type": "choice",
@@ -151,6 +151,84 @@
           "prompt": "Write one sentence with speak to, write to or arrive at / in.",
           "criteria": "Accept any correct sentence with the right preposition (speak to, write to, arrive at a small place, arrive in a city).",
           "example": "I will speak to my teacher after the lesson."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Speaking questions. Write the missing preposition. Later, answer each question aloud.",
+      "max": 10,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "What kind of music do you listen",
+          "hint": "",
+          "post": "when you study?",
+          "answer": "to",
+          "why": "listen to."
+        },
+        {
+          "pre": "What do you usually talk",
+          "hint": "",
+          "post": "with your friends?",
+          "answer": "about",
+          "why": "talk about."
+        },
+        {
+          "pre": "What does your mood depend",
+          "hint": "",
+          "post": "the weather, sleep or other people?",
+          "answer": "on",
+          "why": "depend on."
+        },
+        {
+          "pre": "Who do you agree",
+          "hint": "",
+          "post": "most often in your family?",
+          "answer": "with",
+          "why": "agree with + a person."
+        },
+        {
+          "pre": "Do you believe",
+          "hint": "",
+          "post": "luck? Why or why not?",
+          "answer": "in",
+          "why": "believe in."
+        },
+        {
+          "pre": "What do you hate waiting",
+          "hint": "",
+          "post": "most of all?",
+          "answer": "for",
+          "why": "wait for."
+        },
+        {
+          "pre": "Do you prefer to pay",
+          "hint": "",
+          "post": "things by card or in cash?",
+          "answer": "for",
+          "why": "pay for."
+        },
+        {
+          "pre": "Who do you ask to help you",
+          "hint": "",
+          "post": "difficult things?",
+          "answer": "with",
+          "why": "help (someone) with something."
+        },
+        {
+          "pre": "How do you feel when you arrive",
+          "hint": "",
+          "post": "a new city?",
+          "answer": "in",
+          "why": "arrive in + a city or country."
+        },
+        {
+          "pre": "What do you look",
+          "hint": "",
+          "post": "when you are bored on a bus?",
+          "answer": "at",
+          "why": "look at = to turn your eyes to something."
         }
       ]
     }
