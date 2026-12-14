@@ -72,8 +72,12 @@
   "heard": "Hello everyone and welcome to the Active Teens Sports Camp. I’m Mr. Kovac, and I’ll tell you about the week. The camp starts on the 7th of July. Last year, it started on the 5th, but this year the bus company needed two more days. It ends on the 13th, in the forest near Trakai. Every day begins with a morning run. It was at 7:00 in the old program, but now it is at 7:30, followed by breakfast at 8:30. In the mornings, you can choose between football, basketball, and swimming. In the afternoons, there are workshops: nutrition, first aid, and, on Wednesday, a visit from a famous Olympic swimmer. She will tell you about her training and answer your questions. You will sleep in tents, four people in each tent. Boys and girls sleep in different parts of the camp. There is no Wi-Fi, but you can use your phone for one hour every evening after dinner. Please bring a sleeping bag, sports shoes, and a water bottle. Do not bring expensive things because we can’t be responsible for them. The price is €220 and it includes all meals and the bus from Kaunas. Your parents must pay by the end of May, not June, because we have to order the food early. If you have a food allergy, please tell me before the camp starts, and we will prepare something special. You can write to me at the address on the form. I’m looking forward to seeing you all."
  },
  "teens-b1/part-10": {
-  "model": "gemini-3.8-flash-tts",
-  "error": "429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 15h46m3s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+  "model": "gemini-3.1-flash-tts-preview",
+  "seconds": 108.589208,
+  "wpm": 150,
+  "match": 0.989,
+  "extra": 3,
+  "heard": "Hi everybody, welcome back to my channel. Today, I want to tell you about the best trip of my life. Last summer, my family went to Portugal. At first, I didn't want to go, because I thought it would be boring. Just museums and churches with my parents. I wanted to stay at home with my friends, but I was wrong. We stayed in Lisbon for four days. The old trams are amazing. You can ride them up the steep hills, and the street food is incredible. My favorite was a custard tart. I ate ten in one day, and my dad had to carry me home. My sister preferred the fried fish, but I didn't like it very much. Then, we drove south to a small town on the coast, where I tried surfing for the first time. The teacher was a funny man called Rui, and he said I was a natural. That's not true. I fell in the water about 30 times, but by the end of the week, I could stand on the board for 10 seconds. The only bad thing was that my phone fell into the sea on the last day, so I had no photos of the beach. But maybe that was good, because I really looked at things instead of filming them. My mum says that was the first time she saw me without my phone for a whole day. Next summer, I want to go to Italy, and I hope my parents agree. Please write in the comments where you went on holiday, and don't forget to subscribe. See you next week."
  },
  "teens-a2/part-1": {
   "model": "gemini-3.8-flash-lite-tts",
@@ -103,7 +107,9 @@
   "model": "gemini-3.8-flash-lite-tts",
   "seconds": 34.23,
   "wpm": 179,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+  "match": 0.941,
+  "extra": 6,
+  "heard": "Dan, have you thought about your birthday? It's on Saturday. Yes, mum. I'd like a party at home with five friends. Five friends is fine. What time should they come? At 2:00. We'll play games and then we'll eat. What would you like for lunch? Hot dogs, please, and a chocolate cake. Okay. Do you want to invite your cousin, Eva? No, mum. She's only seven. She'll be bored. My friends are 13 and 14. Fine. What about music? Max will bring his speaker. Good. And please clean your room before Saturday. Oh, mum. Okay, I'll do it on Friday evening."
  },
  "teens-a2/part-5": {
   "model": "gemini-3.8-flash-lite-tts",
