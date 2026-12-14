@@ -1,0 +1,110 @@
+{
+ "title": "Teens Listening A2 4",
+ "name": "Birthday Plans",
+ "intro": "You will hear a boy talking to his mum about his birthday. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-4-words",
+ "type": "mc",
+ "audio": "part-4.mp3",
+ "script": [
+  [
+   "Mum",
+   "Dan, have you thought about your birthday? It's on Saturday."
+  ],
+  [
+   "Dan",
+   "Yes, Mum. I'd like a party at home with five friends."
+  ],
+  [
+   "Mum",
+   "Five friends is fine. What time should they come?"
+  ],
+  [
+   "Dan",
+   "At two o'clock. We'll play games, and then we'll eat."
+  ],
+  [
+   "Mum",
+   "What would you like for lunch?"
+  ],
+  [
+   "Dan",
+   "Hot dogs, please. And a chocolate cake."
+  ],
+  [
+   "Mum",
+   "OK. Do you want to invite your cousin Eva?"
+  ],
+  [
+   "Dan",
+   "No, Mum. She's only seven. She'll be bored. My friends are thirteen and fourteen."
+  ],
+  [
+   "Mum",
+   "Fine. What about music?"
+  ],
+  [
+   "Dan",
+   "Max will bring his speaker."
+  ],
+  [
+   "Mum",
+   "Good. And please clean your room before Saturday!"
+  ],
+  [
+   "Dan",
+   "Oh, Mum! OK, I'll do it on Friday evening."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "When is Dan's birthday?",
+   "options": [
+    "on Friday",
+    "on Saturday",
+    "on Sunday"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "How many friends will come?",
+   "options": [
+    "three",
+    "four",
+    "five"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "What time does the party start?",
+   "options": [
+    "at two",
+    "at three",
+    "at four"
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "Why doesn't Dan invite Eva?",
+   "options": [
+    "She's busy.",
+    "She lives far away.",
+    "She's too young."
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "When will Dan clean his room?",
+   "options": [
+    "on Saturday morning",
+    "on Friday evening",
+    "on Sunday"
+   ],
+   "key": 1
+  }
+ ]
+}

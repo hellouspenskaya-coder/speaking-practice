@@ -1,0 +1,128 @@
+{
+ "title": "Teens Listening B1 7",
+ "name": "A Streamer's Day",
+ "intro": "You will hear an interview with a young streamer called Kai. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-7-words",
+ "type": "mc",
+ "audio": "part-7.mp3",
+ "script": [
+  [
+   "Interviewer",
+   "Kai, you're seventeen, and you stream games for about three thousand followers. How did it start?"
+  ],
+  [
+   "Kai",
+   "By accident, really. I recorded a game with a friend as a joke, put it online, and a few people started to watch. At first I thought I would stop after a month."
+  ],
+  [
+   "Interviewer",
+   "And now?"
+  ],
+  [
+   "Kai",
+   "Now I stream three evenings a week, two or three hours each. People think it's all fun, but it takes a lot of preparation. I check the game, test the microphone, and plan what to say."
+  ],
+  [
+   "Interviewer",
+   "What about school?"
+  ],
+  [
+   "Kai",
+   "School comes first. My parents made that very clear. If my marks go down, no streaming. So I do my homework in the afternoon, before I start. Sometimes I even finish my essays on the bus."
+  ],
+  [
+   "Interviewer",
+   "Do you earn money?"
+  ],
+  [
+   "Kai",
+   "A little. Mostly from followers who support me every month, and sometimes a company sends me a game to test. But it's not a real job yet. Last month I earned about eighty euros, which is not much for so many hours."
+  ],
+  [
+   "Interviewer",
+   "What's the worst part?"
+  ],
+  [
+   "Kai",
+   "Negative comments. Some people write really rude things about my voice, or my face, or how I play. At the beginning it hurt. Now I've learned to ignore them, or to block them."
+  ],
+  [
+   "Interviewer",
+   "And what are your plans for the future?"
+  ],
+  [
+   "Kai",
+   "I want to study computer science. Streaming is a hobby, but maybe it will help me find a job in the gaming industry one day. I'd love to design games, not only play them."
+  ],
+  [
+   "Interviewer",
+   "Any advice for teenagers who want to start?"
+  ],
+  [
+   "Kai",
+   "Be yourself, and don't copy others. Everybody can see when you're not real. And never give out personal information online: not your address, not your school. That's very important."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How old is Kai?",
+   "options": [
+    "sixteen",
+    "seventeen",
+    "eighteen"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "How did he start streaming?",
+   "options": [
+    "By accident.",
+    "It was a school project.",
+    "A company asked him."
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "What does he do before each stream?",
+   "options": [
+    "He sleeps for an hour.",
+    "He eats dinner with his followers.",
+    "He prepares and tests his equipment."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What happens if his marks go down?",
+   "options": [
+    "He changes school.",
+    "He can't stream.",
+    "He gets less pocket money."
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What does he say about money?",
+   "options": [
+    "He earns a little.",
+    "Streaming is his main job.",
+    "He earns nothing."
+   ],
+   "key": 0
+  },
+  {
+   "n": 6,
+   "q": "What is his advice?",
+   "options": [
+    "copy successful streamers",
+    "buy a better microphone",
+    "be yourself and protect personal information"
+   ],
+   "key": 2
+  }
+ ]
+}

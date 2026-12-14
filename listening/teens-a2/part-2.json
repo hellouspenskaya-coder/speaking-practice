@@ -1,0 +1,114 @@
+{
+ "title": "Teens Listening A2 2",
+ "name": "Street Food Market",
+ "intro": "You will hear a girl ordering food at a market. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-2-words",
+ "type": "mc",
+ "audio": "part-2.mp3",
+ "script": [
+  [
+   "Vendor",
+   "Hello! What would you like?"
+  ],
+  [
+   "Lena",
+   "Hi. What's the special today?"
+  ],
+  [
+   "Vendor",
+   "Today we have chicken wraps with salad. They're four euros fifty."
+  ],
+  [
+   "Lena",
+   "And what's in the burger?"
+  ],
+  [
+   "Vendor",
+   "Beef, cheese, tomato and onion. It costs five euros."
+  ],
+  [
+   "Lena",
+   "I don't like onion. Can I have it without onion?"
+  ],
+  [
+   "Vendor",
+   "Of course. Would you like chips?"
+  ],
+  [
+   "Lena",
+   "Yes, a small portion, please. How much is that?"
+  ],
+  [
+   "Vendor",
+   "Two euros. So, one burger and small chips, that's seven euros."
+  ],
+  [
+   "Lena",
+   "And a drink? Do you have orange juice?"
+  ],
+  [
+   "Vendor",
+   "No, sorry. Only water and cola. The water is one euro."
+  ],
+  [
+   "Lena",
+   "Water, please. Here's ten euros."
+  ],
+  [
+   "Vendor",
+   "Thank you. Eight euros altogether. Here's your change, two euros. Enjoy!"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What is the special today?",
+   "options": [
+    "a burger with chips",
+    "a chicken wrap",
+    "a salad"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What does Lena not want in her burger?",
+   "options": [
+    "cheese",
+    "tomato",
+    "onion"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "How much are the chips?",
+   "options": [
+    "two euros",
+    "three euros",
+    "five euros"
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "Which drink does Lena order?",
+   "options": [
+    "cola",
+    "water",
+    "orange juice"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "How much change does Lena get?",
+   "options": [
+    "two euros",
+    "three euros",
+    "ten euros"
+   ],
+   "key": 0
+  }
+ ]
+}

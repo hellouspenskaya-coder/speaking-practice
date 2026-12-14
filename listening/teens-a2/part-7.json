@@ -1,0 +1,106 @@
+{
+ "title": "Teens Listening A2 7",
+ "name": "A Family Trip",
+ "intro": "You will hear a man buying train tickets. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-7-words",
+ "type": "mc",
+ "audio": "part-7.mp3",
+ "script": [
+  [
+   "Seller",
+   "Good morning. How can I help?"
+  ],
+  [
+   "Dad",
+   "Hello. Four tickets to Riga for tomorrow, please. Two adults and two children."
+  ],
+  [
+   "Seller",
+   "Children under fourteen pay half price. How old are your children?"
+  ],
+  [
+   "Dad",
+   "Twelve and fifteen."
+  ],
+  [
+   "Seller",
+   "Then only the twelve-year-old gets a half-price ticket. That's three full tickets and one half. Seventy euros altogether."
+  ],
+  [
+   "Dad",
+   "OK. Is there a train at seven?"
+  ],
+  [
+   "Seller",
+   "The seven o'clock is full. There's one at seven forty-five, from platform four."
+  ],
+  [
+   "Dad",
+   "That's fine. Do we need to change trains?"
+  ],
+  [
+   "Seller",
+   "No, it's direct. The journey takes four hours."
+  ],
+  [
+   "Dad",
+   "Great. Can I pay by card?"
+  ],
+  [
+   "Seller",
+   "Of course."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Where are the family going?",
+   "options": [
+    "to Riga",
+    "to Tallinn",
+    "to Warsaw"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "Which child gets a half-price ticket?",
+   "options": [
+    "the fifteen-year-old",
+    "the twelve-year-old",
+    "both children"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "How much do they pay altogether?",
+   "options": [
+    "fifty euros",
+    "sixty euros",
+    "seventy euros"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "Which platform does the train leave from?",
+   "options": [
+    "platform four",
+    "platform two",
+    "platform three"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "How long is the journey?",
+   "options": [
+    "two hours",
+    "four hours",
+    "six hours"
+   ],
+   "key": 1
+  }
+ ]
+}

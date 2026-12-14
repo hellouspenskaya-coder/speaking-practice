@@ -1,0 +1,132 @@
+{
+ "title": "Teens Listening B1 2",
+ "name": "Homework Excuses",
+ "intro": "You will hear a teacher talking to a student called Dan. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-2-words",
+ "type": "mc",
+ "audio": "part-2.mp3",
+ "script": [
+  [
+   "Ms Green",
+   "Dan, can I speak to you for a moment? Your history homework isn't in again."
+  ],
+  [
+   "Dan",
+   "Oh. I did it, Miss, but I left it at home."
+  ],
+  [
+   "Ms Green",
+   "That's the second time this month. Can you bring it tomorrow?"
+  ],
+  [
+   "Dan",
+   "Well, actually, it's not only that. My printer broke yesterday, and then my little sister spilled juice on the last page."
+  ],
+  [
+   "Ms Green",
+   "Dan. Last week it was your dog."
+  ],
+  [
+   "Dan",
+   "That was true! He really did eat my notebook."
+  ],
+  [
+   "Ms Green",
+   "Maybe. But I think the truth is different. I saw you at the sports hall on Tuesday evening, and the football team told me you train four times a week."
+  ],
+  [
+   "Dan",
+   "Yes. We train on Monday, Tuesday, Thursday and Saturday, and after that I'm exhausted. I just fall asleep."
+  ],
+  [
+   "Ms Green",
+   "Thank you for being honest. That's what I wanted to hear. Here's what we'll do. You can hand it in on Friday, but the mark will be lower, because other students handed theirs in on time."
+  ],
+  [
+   "Dan",
+   "How much lower?"
+  ],
+  [
+   "Ms Green",
+   "One grade. Also, I'd like you to talk to your coach about the schedule. Perhaps you can skip one training a week before exams."
+  ],
+  [
+   "Dan",
+   "I'll ask him, but he's strict. He says football is about being there every time."
+  ],
+  [
+   "Ms Green",
+   "Then I'll write to your parents as well. Don't worry, it's not a complaint. I just want everybody to know."
+  ],
+  [
+   "Dan",
+   "OK. Can I at least email the homework?"
+  ],
+  [
+   "Ms Green",
+   "Yes, by Friday at noon. Not later, please, because I mark on Friday afternoons. And Dan, if you ever have a problem, tell me early. I can help, but not when it's too late."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What is Ms Green's problem?",
+   "options": [
+    "Dan was late for school.",
+    "Dan didn't hand in his homework.",
+    "Dan was rude to a teacher."
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What happened to the last page of the homework, Dan says?",
+   "options": [
+    "His sister spilled juice on it.",
+    "His dog ate it.",
+    "He lost it on the bus."
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "How often does Dan train?",
+   "options": [
+    "twice a week",
+    "three times a week",
+    "four times a week"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What will happen to Dan's mark?",
+   "options": [
+    "It will be one grade lower.",
+    "It will be the same.",
+    "He will get no mark."
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "What does Ms Green suggest about training?",
+   "options": [
+    "to stop playing football",
+    "to skip one training a week before exams",
+    "to train in the mornings"
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "When must Dan email the homework?",
+   "options": [
+    "Thursday evening",
+    "Friday afternoon",
+    "Friday at noon"
+   ],
+   "key": 2
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "title": "Teens Listening B1 4",
+ "name": "Concert Tickets",
+ "intro": "You will hear a girl phoning a box office. For questions 1–6, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-4-words",
+ "type": "gaps",
+ "audio": "part-4.mp3",
+ "script": [
+  [
+   "Clerk",
+   "Arena box office, good morning. How can I help?"
+  ],
+  [
+   "Lena",
+   "Hello. I'd like to buy tickets for the Skyline concert. It's on the twentieth of March, isn't it?"
+  ],
+  [
+   "Clerk",
+   "It was, but they moved it by one day because of the stage. It's now on the twenty-first, a Saturday."
+  ],
+  [
+   "Lena",
+   "Oh, good that I asked. Two tickets, please, for me and my friend. How much are they?"
+  ],
+  [
+   "Clerk",
+   "There are two kinds. Seats are sixty-two euros each, and standing tickets cost forty-five."
+  ],
+  [
+   "Lena",
+   "Forty-five is better. We'll take standing, please. Is there a student discount?"
+  ],
+  [
+   "Clerk",
+   "Yes, ten percent, if you show your student card at the entrance. Last year it was fifteen, but we had to change that."
+  ],
+  [
+   "Lena",
+   "OK, ten is fine. What time does it start? Eight?"
+  ],
+  [
+   "Clerk",
+   "The doors open at seven, not half past six as it says on the poster. The band starts at eight thirty, and there is a support act at the beginning."
+  ],
+  [
+   "Lena",
+   "Great. Can we leave bags at the entrance?"
+  ],
+  [
+   "Clerk",
+   "Only small ones. A cloakroom costs two euros. Can I have your name and email address?"
+  ],
+  [
+   "Lena",
+   "Lena Petrauskaite. L-E-N-A. And can I pay online?"
+  ],
+  [
+   "Clerk",
+   "Yes, on our website, and you'll get the tickets as a message. Or you can pick the tickets up here at the box office. We're open from nine to five on weekdays. On Saturdays only until two."
+  ],
+  [
+   "Lena",
+   "Thanks. I'll pay online tonight. Is the arena far from the bus station?"
+  ],
+  [
+   "Clerk",
+   "About ten minutes on foot. Enjoy the concert!"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "The concert is now on",
+   "after": "March.",
+   "keys": [
+    "21",
+    "21st",
+    "twenty first"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "Standing tickets cost",
+   "after": "euros.",
+   "keys": [
+    "45",
+    "45th",
+    "forty five"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "The student discount is",
+   "after": "percent.",
+   "keys": [
+    "10",
+    "10th",
+    "ten"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "The doors open at",
+   "after": "",
+   "keys": [
+    "7",
+    "7th",
+    "seven"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "The band starts at",
+   "after": "",
+   "keys": [
+    "8.30",
+    "8:30",
+    "eight thirty",
+    "half past eight"
+   ]
+  },
+  {
+   "n": 6,
+   "before": "On weekdays the box office is open from nine to",
+   "after": "",
+   "keys": [
+    "5",
+    "5th",
+    "five"
+   ]
+  }
+ ]
+}

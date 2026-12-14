@@ -1,0 +1,73 @@
+{
+ "title": "Teens Listening B1 9",
+ "name": "Sports Camp",
+ "intro": "You will hear an organiser talking about a summer sports camp. For questions 1–6, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-9-words",
+ "type": "gaps",
+ "audio": "part-9.mp3",
+ "script": [
+  [
+   "Organiser",
+   "Hello, everyone, and welcome to the Active Teens Sports Camp. I'm Mr Kovač, and I'll tell you about the week. The camp starts on the seventh of July. Last year it started on the fifth, but this year the bus company needed two more days. It ends on the thirteenth, in the forest near Trakai. Every day begins with a morning run. It was at seven in the old programme, but now it is at seven thirty, followed by breakfast at eight thirty. In the mornings you can choose between football, basketball and swimming. In the afternoons there are workshops: nutrition, first aid and, on Wednesday, a visit from a famous Olympic swimmer. She will tell you about her training and answer your questions. You will sleep in tents, four people in each tent. Boys and girls sleep in different parts of the camp. There is no Wi-Fi, but you can use your phone for one hour every evening, after dinner. Please bring a sleeping bag, sports shoes and a water bottle. Do not bring expensive things, because we can't be responsible for them. The price is two hundred and twenty euros, and it includes all meals and the bus from Kaunas. Your parents must pay by the end of May, not June, because we have to order the food early. If you have a food allergy, please tell me before the camp starts, and we will prepare something special. You can write to me at the address on the form. I'm looking forward to seeing you all!"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "The camp starts on",
+   "after": "July.",
+   "keys": [
+    "7",
+    "7th",
+    "seventh"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "The morning run is at",
+   "after": "",
+   "keys": [
+    "7.30",
+    "7:30",
+    "seven thirty",
+    "half past seven"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "On Wednesday an Olympic",
+   "after": "visits the camp.",
+   "keys": [
+    "swimmer"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "There are",
+   "after": "people in each tent.",
+   "keys": [
+    "4",
+    "4th",
+    "four"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "The camp costs",
+   "after": "euros.",
+   "keys": [
+    "220",
+    "220th",
+    "two hundred and twenty"
+   ]
+  },
+  {
+   "n": 6,
+   "before": "Parents must pay by the end of",
+   "after": "",
+   "keys": [
+    "may"
+   ]
+  }
+ ]
+}

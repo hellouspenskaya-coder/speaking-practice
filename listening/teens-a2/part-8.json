@@ -1,0 +1,106 @@
+{
+ "title": "Teens Listening A2 8",
+ "name": "Homework Time",
+ "intro": "You will hear a boy talking to his mum. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-8-words",
+ "type": "mc",
+ "audio": "part-8.mp3",
+ "script": [
+  [
+   "Mum",
+   "Tom, have you done your homework?"
+  ],
+  [
+   "Tom",
+   "Not yet. I'll do it later."
+  ],
+  [
+   "Mum",
+   "You said that yesterday. It's already six o'clock."
+  ],
+  [
+   "Tom",
+   "I only have a little. Some maths exercises and an English text."
+  ],
+  [
+   "Mum",
+   "And the history project?"
+  ],
+  [
+   "Tom",
+   "It isn't due until Monday."
+  ],
+  [
+   "Mum",
+   "Tom, you must start now."
+  ],
+  [
+   "Tom",
+   "But I'm tired, Mum. We had sports at school today."
+  ],
+  [
+   "Mum",
+   "Then do the maths now and the English after dinner. And no phone until you finish."
+  ],
+  [
+   "Tom",
+   "But I need my phone for the English text. It's online!"
+  ],
+  [
+   "Mum",
+   "Then use the laptop. Dinner is at seven."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What time is it?",
+   "options": [
+    "five o'clock",
+    "six o'clock",
+    "seven o'clock"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What homework has Tom got?",
+   "options": [
+    "maths and English",
+    "maths and history",
+    "English and science"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "When is the history project due?",
+   "options": [
+    "tomorrow",
+    "on Monday",
+    "next month"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "Why is Tom tired?",
+   "options": [
+    "He had sports at school.",
+    "He didn't sleep.",
+    "He worked in the garden."
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "What will Tom use for his English text?",
+   "options": [
+    "his phone",
+    "a book",
+    "the laptop"
+   ],
+   "key": 2
+  }
+ ]
+}

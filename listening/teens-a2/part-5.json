@@ -1,0 +1,62 @@
+{
+ "title": "Teens Listening A2 5",
+ "name": "Match Day",
+ "intro": "You will hear a school announcement. For questions 1–5, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-5-words",
+ "type": "gaps",
+ "audio": "part-5.mp3",
+ "script": [
+  [
+   "Teacher",
+   "Attention, all students. This Friday there is a football match between our school and Green Park School. The match starts at three forty-five on the school field. If it rains, we will play in the sports hall. Tickets are free, but you must get one from the school office by Thursday. Our team captain is Peter, and the goalkeeper is a girl, Anna! Please wear blue and white to support the team. A bus for fans leaves at three fifteen. After the match there will be juice and sandwiches for everybody."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "Our school plays against",
+   "after": "School.",
+   "keys": [
+    "green park"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "The match starts at",
+   "after": "",
+   "keys": [
+    "3.45",
+    "3:45",
+    "three forty five",
+    "quarter to four"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "Get your ticket from the",
+   "after": "",
+   "keys": [
+    "office"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "Wear blue and",
+   "after": "",
+   "keys": [
+    "white"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "The bus for fans leaves at",
+   "after": "",
+   "keys": [
+    "3.15",
+    "3:15",
+    "three fifteen",
+    "quarter past three"
+   ]
+  }
+ ]
+}

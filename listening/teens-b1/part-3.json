@@ -1,0 +1,148 @@
+{
+ "title": "Teens Listening B1 3",
+ "name": "Road Trip",
+ "intro": "You will hear a family in a car. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-3-words",
+ "type": "mc",
+ "audio": "part-3.mp3",
+ "script": [
+  [
+   "Tom",
+   "Are we there yet?"
+  ],
+  [
+   "Dad",
+   "Not yet. We've been driving for two hours, and we have another three to go."
+  ],
+  [
+   "Lena",
+   "Three hours? You said it was a four-hour drive!"
+  ],
+  [
+   "Dad",
+   "I did, but there was a traffic jam near the border, so we lost almost an hour. We'll arrive at six, not five."
+  ],
+  [
+   "Mum",
+   "Let's stop at the next service station. I need a coffee, and the dog needs a walk."
+  ],
+  [
+   "Tom",
+   "Can we get burgers there? I'm starving."
+  ],
+  [
+   "Mum",
+   "We've got sandwiches in the bag. Let's save money. Hotels are expensive enough."
+  ],
+  [
+   "Lena",
+   "Sandwiches again? Dad, please! This is a holiday."
+  ],
+  [
+   "Dad",
+   "OK, OK. Burgers it is. But only if you both promise not to complain about the music for the next hour."
+  ],
+  [
+   "Tom",
+   "Deal. Can I put on my playlist? My phone is on ten percent, but it's enough for an hour."
+  ],
+  [
+   "Lena",
+   "No way! It's my turn to choose. You had the last two hours before we left."
+  ],
+  [
+   "Tom",
+   "That's not true! You listened to your podcast the whole way yesterday."
+  ],
+  [
+   "Mum",
+   "Stop arguing, both of you. We'll listen to the radio. I'm too tired for anything else. And when we arrive, there's a surprise."
+  ],
+  [
+   "Tom",
+   "What surprise? Tell us!"
+  ],
+  [
+   "Mum",
+   "I can't. But I'll give you a hint: you'll need your swimming things tonight."
+  ],
+  [
+   "Lena",
+   "So there's a pool? Great! Is it outside?"
+  ],
+  [
+   "Dad",
+   "It's inside, but the water slide goes outside through a window. Mum saw the pictures online."
+  ],
+  [
+   "Tom",
+   "Dad, drive faster!"
+  ],
+  [
+   "Dad",
+   "No chance. Look at that traffic."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "When will the family arrive now?",
+   "options": [
+    "at five",
+    "at six",
+    "at seven"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "Why is the trip longer than planned?",
+   "options": [
+    "a closed road",
+    "bad weather",
+    "a traffic jam"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "What do the children want to eat at the service station?",
+   "options": [
+    "sandwiches",
+    "burgers",
+    "pizza"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "What does Dad ask the children to promise?",
+   "options": [
+    "not to complain about the music",
+    "to sleep for an hour",
+    "to stop eating"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "Why can't Tom play music for long?",
+   "options": [
+    "His phone is almost empty.",
+    "The speakers are broken.",
+    "Lena doesn't allow it."
+   ],
+   "key": 0
+  },
+  {
+   "n": 6,
+   "q": "What is the surprise at the hotel?",
+   "options": [
+    "a free dinner",
+    "a pool with a water slide",
+    "a game room"
+   ],
+   "key": 1
+  }
+ ]
+}

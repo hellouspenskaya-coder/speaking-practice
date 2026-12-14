@@ -1,649 +1,1125 @@
 {
- "out": "listening/logistics-b1",
+ "out": "listening",
  "model": "gemini-3.8-flash-tts",
  "checkModel": "gemini-flash-lite-latest",
  "items": [
   {
-   "name": "part-1",
+   "name": "teens-b1/part-1",
    "model": "gemini-3.8-flash-tts",
    "turns": [
     {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-2",
-     "text": "Fast Track Couriers, Tom speaking. How can I help?"
-    },
-    {
-     "speaker": "Karen",
-     "voice": "en-ie-advisor-5",
-     "text": "Hello. I'm calling about a parcel. I ordered a lamp last Monday and it was supposed to arrive on Thursday, but it still isn't here."
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-2",
-     "text": "I'm sorry about that. Can you give me the tracking number, please?"
-    },
-    {
-     "speaker": "Karen",
-     "voice": "en-ie-advisor-5",
-     "text": "Yes, it's T R four seven nine, two one eight."
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-2",
-     "text": "Thank you, let me check. Yes, I can see it. The parcel left our warehouse on Wednesday, but it was sent to the wrong depot, in Klaipėda."
-    },
-    {
-     "speaker": "Karen",
-     "voice": "en-ie-advisor-5",
-     "text": "Oh no. So where is it now?"
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-2",
-     "text": "It's on a truck back to Kaunas. It should arrive at the local depot tomorrow morning."
-    },
-    {
-     "speaker": "Karen",
-     "voice": "en-ie-advisor-5",
-     "text": "Could the driver bring it to my office instead? I'm on Vilniaus Street."
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-2",
-     "text": "Let me look at the route. Unfortunately, not tomorrow. The driver's route is already full, and the next free day is Monday."
-    },
-    {
-     "speaker": "Karen",
-     "voice": "en-ie-advisor-5",
-     "text": "Monday is too late for me. Can I collect it myself? I work near the depot, so it's easier for me."
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-2",
-     "text": "Of course. Normally the driver delivers in the afternoon, but you can collect it after ten. You'll need to show an ID."
-    },
-    {
-     "speaker": "Karen",
-     "voice": "en-ie-advisor-5",
-     "text": "Do I need to bring the order email as well?"
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-2",
-     "text": "No, the email isn't necessary, only the ID. And please remember that the depot closes at six."
-    },
-    {
-     "speaker": "Karen",
-     "voice": "en-ie-advisor-5",
-     "text": "Fine. Is there any compensation? I paid fifteen euros for express delivery."
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-2",
-     "text": "Yes. Because of our mistake, I'll pay the delivery fee back to your card. It takes about five working days."
-    },
-    {
-     "speaker": "Karen",
-     "voice": "en-ie-advisor-5",
-     "text": "Good. One more thing. My neighbour was at home on Thursday and nobody knocked, but the website said \"customer not available\"."
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-2",
-     "text": "That's a mistake in our system. I'll make a note of it. Is there anything else?"
-    },
-    {
-     "speaker": "Karen",
-     "voice": "en-ie-advisor-5",
-     "text": "Actually, yes. What if the lamp is broken when I open the box?"
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-gb-advisor-2",
-     "text": "Then take a photo and send it to us within seven days. Everything is insured, so you'll get a new lamp or your money back."
-    },
-    {
-     "speaker": "Karen",
-     "voice": "en-ie-advisor-5",
-     "text": "Good, that's all. Thank you."
-    }
-   ]
-  },
-  {
-   "name": "part-2",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Peter",
-     "voice": "en-au-advisor-3",
-     "text": "Good morning, Mia, and welcome. Let me explain how loading works here, because it's different from your old company. Your truck is number twelve. Yesterday it was number eleven, but that one is at the garage, so please check the number on the board. You'll be at dock four. Dock three is for the foreign trucks, so don't go there. First, check the paperwork. The delivery note lists everything on your truck. The first list said twenty-two pallets, but we added two this morning, so today it's twenty-four pallets. Now, how do we load? Heavy pallets go at the front, near the cab, and light ones at the back. Some drivers think it's better the other way round, but it isn't. If the heavy pallets are at the back, the truck becomes difficult to steer. Never put a fragile pallet on the bottom, and never put one pallet on top of another unless the label says you can. Everything must be strapped down. The old rule was three straps, but since last year we use at least four straps for each pallet. Don't forget this, because the police sometimes check. A forklift driver will load the truck, and you must stand behind the yellow line while he works. It's not only a rule, it's really dangerous in there. When the truck is full, count the pallets again and sign the delivery note. Then take a photo of the load and send it to the office. Your first delivery today is in Panevėžys, and you should leave before nine thirty. The roads there are being repaired, so there may be some delays. If there's a problem with the load, don't phone the old office number. Call me on extension two one six. I'm here until five. Any questions? No? Then let's go and meet your forklift driver."
-    }
-   ]
-  },
-  {
-   "name": "part-3",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-7",
-     "text": "Rita, you drive an international truck. What does a normal week look like?"
-    },
-    {
-     "speaker": "Rita",
-     "voice": "en-za-advisor-6",
-     "text": "I usually leave home on Monday at four in the morning, and I'm back on Friday evening. In between, I sleep in the truck."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-7",
-     "text": "Isn't that tiring?"
-    },
-    {
-     "speaker": "Rita",
-     "voice": "en-za-advisor-6",
-     "text": "Of course, but there are strict rules. By law I can drive for nine hours a day, with a forty-five-minute break after four and a half hours. A small machine in the truck, called a tachograph, records everything, so I can't cheat even if I want to."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-7",
-     "text": "Where do you usually go?"
-    },
-    {
-     "speaker": "Rita",
-     "voice": "en-za-advisor-6",
-     "text": "Mostly Germany and the Netherlands. We carry car parts and furniture. Last year I also drove to Italy twice, which I loved, because the mountains are beautiful."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-7",
-     "text": "Do you ever take your family with you?"
-    },
-    {
-     "speaker": "Rita",
-     "voice": "en-za-advisor-6",
-     "text": "Once. My son came with me for a week last summer. He loved the big truck, but he was bored after two days, so never again."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-7",
-     "text": "What's the hardest part?"
-    },
-    {
-     "speaker": "Rita",
-     "voice": "en-za-advisor-6",
-     "text": "Not the driving. The hardest part is finding a safe place to park at night. In some countries the car parks are full by six, so I plan carefully and book a place in advance with an app."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-7",
-     "text": "How do you cope when you're alone for so many days?"
-    },
-    {
-     "speaker": "Rita",
-     "voice": "en-za-advisor-6",
-     "text": "I listen to audiobooks and I call my husband every evening. I also cook in the truck. I have a small gas cooker, so I don't have to eat in cafés every day."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-7",
-     "text": "And the best part?"
-    },
-    {
-     "speaker": "Rita",
-     "voice": "en-za-advisor-6",
-     "text": "Freedom. Nobody is standing behind me. And I've learnt a little German, Dutch and Polish on the way."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-7",
-     "text": "Would you advise young women to become drivers?"
-    },
-    {
-     "speaker": "Rita",
-     "voice": "en-za-advisor-6",
-     "text": "Yes, if they like independence. Companies need drivers and the pay is good. But think about your family first."
-    }
-   ]
-  },
-  {
-   "name": "part-4",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Olga",
-     "voice": "en-nz-advisor-2",
-     "text": "Welcome to the packing team. Today I'll show you how we pack parcels so that they arrive in one piece. It looks easy, but about one in twenty parcels still arrives damaged, and nearly all of them are packing mistakes. First, choose the right box. It should be about five centimetres bigger than the product on every side. Some people use a box that is only two centimetres bigger, but then there's no room for protection. Then fill the empty space with paper or bubble wrap. Don't use the small polystyrene balls. We stopped using them last year because they're bad for the environment. For glass or china, use two layers of bubble wrap and write FRAGILE on three sides of the box. Close the box with tape. Use the shape of the letter H on the bottom, not the letter X, because H makes the box stronger. Next, the label. Put it on the largest side of the box, never over the tape. A label must show the address, the postcode, and a barcode that the scanner reads. The phone number is optional, but we print it if the customer gives it. If the parcel contains batteries or perfume, you must also add an orange sticker for dangerous goods. The red sticker is only for the heavy goods line, so don't use it here. Last, weigh the parcel and write the weight on the label. Anything over thirty kilograms goes to the heavy goods line, not here. Any questions? Good. Please take your gloves, and let's start with some practice boxes."
-    }
-   ]
-  },
-  {
-   "name": "part-5",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-3",
-     "text": "Marek, you work in the cold chain. What does that mean?"
-    },
-    {
-     "speaker": "Marek",
-     "voice": "en-in-advisor-3",
-     "text": "It means that products must stay cold all the way from the factory to the customer, without a break. If the chain breaks, even for an hour, the product can be spoiled."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-3",
-     "text": "What kind of products?"
-    },
-    {
-     "speaker": "Marek",
-     "voice": "en-in-advisor-3",
-     "text": "In my company, mainly vaccines and insulin. They must be kept between two and eight degrees. Other companies carry ice cream or fish, and for them minus eighteen is normal."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-3",
-     "text": "Is it difficult to keep medicine at that temperature?"
-    },
-    {
-     "speaker": "Marek",
-     "voice": "en-in-advisor-3",
-     "text": "Not difficult, but it needs discipline. A fridge in a pharmacy is easy. The problem is the long journey. Sometimes it takes forty hours from the factory to a hospital in another country."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-3",
-     "text": "How do you do it?"
-    },
-    {
-     "speaker": "Marek",
-     "voice": "en-in-advisor-3",
-     "text": "Our trucks have refrigerated trailers, but that's only part of the answer. Each box also has a small sensor. It measures the temperature every five minutes. When the box arrives, the customer plugs it into a computer, and the computer shows the whole journey."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-3",
-     "text": "And who checks that everything is correct?"
-    },
-    {
-     "speaker": "Marek",
-     "voice": "en-in-advisor-3",
-     "text": "Every month an outside company audits our trucks and records. Last year they found only two small problems, both with paperwork."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-3",
-     "text": "What happens if the temperature goes too high?"
-    },
-    {
-     "speaker": "Marek",
-     "voice": "en-in-advisor-3",
-     "text": "The whole box is thrown away. It's expensive, but we can't take any risks with medicine. Last summer we lost a lorry full of vaccines, because the cooling unit stopped on the motorway in thirty-degree heat. Since then we always check the unit before leaving, and we give drivers a second battery."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-3",
-     "text": "Is the work difficult for the drivers?"
-    },
-    {
-     "speaker": "Marek",
-     "voice": "en-in-advisor-3",
-     "text": "They need training. They must never leave the doors open for long while unloading. In fact, the biggest danger isn't the road, it's the loading dock. A warm dock can ruin a product in ten minutes."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-3",
-     "text": "Will anything change in the future?"
-    },
-    {
-     "speaker": "Marek",
-     "voice": "en-in-advisor-3",
-     "text": "Yes. We're testing new boxes that keep the temperature for five days without electricity. They would help especially in summer, and in countries with bad roads."
-    }
-   ]
-  },
-  {
-   "name": "part-6-m1",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Jonas",
-     "voice": "en-za-advisor-2",
-     "text": "Hi, it's Jonas. I'm on the A1 near Kėdainiai. There's been an accident and the road is closed, so I'll take the old road through the villages. That adds forty minutes. I'll still deliver before noon, but please tell the customer I'm going to be late."
-    }
-   ]
-  },
-  {
-   "name": "part-6-m2",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Anna",
-     "voice": "en-ie-advisor-4",
-     "text": "Good morning, this is Anna from Baltic Freight. Because of heavy snow in the north, your delivery has been moved from Tuesday to Thursday. We're very sorry for the problem. If Thursday doesn't suit you, please call us before Tuesday noon and we can arrange a different day."
-    }
-   ]
-  },
-  {
-   "name": "part-6-m3",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Man",
-     "voice": "en-au-advisor-1",
-     "text": "Have you seen the forecast? Strong wind tomorrow. The port may close."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-ca-advisor-5",
-     "text": "Then the ship will probably leave late. Should we tell the customers?"
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-au-advisor-1",
-     "text": "Not yet. The port will decide at six this evening. I'll call you then."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-ca-advisor-5",
-     "text": "OK, thanks."
-    }
-   ]
-  },
-  {
-   "name": "part-6-m4",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Pavel",
-     "voice": "en-in-advisor-1",
-     "text": "It's Pavel. The fog is very thick, and I can see only about twenty metres. I've stopped at a petrol station, and I'll wait until it gets better. Don't worry, nothing is damaged."
-    }
-   ]
-  },
-  {
-   "name": "part-6-m5",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Announcer",
+     "speaker": "Mum",
      "voice": "en-gb-advisor-4",
-     "text": "Attention, please. Because of the storm last night, there is no electricity in loading zone C. Please use zones A and B today. The forklifts can't be charged in zone C, so use hand trucks if you must work there. The power should come back after lunch."
+     "text": "Max, it's nearly eleven. Switch that game off, please."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Just one more match, Mum. We're winning, and it's the last round."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "You said that an hour ago. You've been on that screen since four o'clock, apart from dinner."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "That's not fair. I did my homework before dinner, and I even helped Dad with the dishes."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "I know, and I'm pleased about both. But your teacher wrote to us this week. She says you fall asleep in her lessons, and on Monday you forgot your maths book."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "That's because lessons are boring, not because of the game!"
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Max, please. Dad and I have talked about it. At first we thought one hour a day, but Dad said that was too strict, so we agree on a new rule: two hours during the week, and three hours at weekends."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Two hours? That's nothing! Everybody else's parents let them play all evening."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "I doubt that. I spoke to Tom's mother yesterday, and Tom is only allowed ninety minutes."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Really? He never told me. He always says he plays until midnight."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Well, he doesn't. And one more thing. From tonight, phones stay in the kitchen."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "What? I use my phone as an alarm clock! I'll be late for school."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Then we'll buy you a real alarm clock this weekend. They aren't expensive, and you can choose the colour."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Hmm. And what if I follow the rules for a month? Can I have an extra hour on Saturdays?"
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Now that's a good question. Show me four weeks without sleeping in class, and we'll talk about it. Deal?"
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Deal. But at the weekend I choose the time."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "We'll see. Now, off you go. Sleep well."
     }
    ]
   },
   {
-   "name": "part-6-m6",
+   "name": "teens-b1/part-2",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Dan, can I speak to you for a moment? Your history homework isn't in again."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Oh. I did it, Miss, but I left it at home."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "That's the second time this month. Can you bring it tomorrow?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Well, actually, it's not only that. My printer broke yesterday, and then my little sister spilled juice on the last page."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Dan. Last week it was your dog."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "That was true! He really did eat my notebook."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Maybe. But I think the truth is different. I saw you at the sports hall on Tuesday evening, and the football team told me you train four times a week."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Yes. We train on Monday, Tuesday, Thursday and Saturday, and after that I'm exhausted. I just fall asleep."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Thank you for being honest. That's what I wanted to hear. Here's what we'll do. You can hand it in on Friday, but the mark will be lower, because other students handed theirs in on time."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "How much lower?"
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "One grade. Also, I'd like you to talk to your coach about the schedule. Perhaps you can skip one training a week before exams."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "I'll ask him, but he's strict. He says football is about being there every time."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Then I'll write to your parents as well. Don't worry, it's not a complaint. I just want everybody to know."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "OK. Can I at least email the homework?"
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Yes, by Friday at noon. Not later, please, because I mark on Friday afternoons. And Dan, if you ever have a problem, tell me early. I can help, but not when it's too late."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-3",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Are we there yet?"
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Not yet. We've been driving for two hours, and we have another three to go."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Three hours? You said it was a four-hour drive!"
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "I did, but there was a traffic jam near the border, so we lost almost an hour. We'll arrive at six, not five."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Let's stop at the next service station. I need a coffee, and the dog needs a walk."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Can we get burgers there? I'm starving."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "We've got sandwiches in the bag. Let's save money. Hotels are expensive enough."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Sandwiches again? Dad, please! This is a holiday."
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "OK, OK. Burgers it is. But only if you both promise not to complain about the music for the next hour."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Deal. Can I put on my playlist? My phone is on ten percent, but it's enough for an hour."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "No way! It's my turn to choose. You had the last two hours before we left."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "That's not true! You listened to your podcast the whole way yesterday."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Stop arguing, both of you. We'll listen to the radio. I'm too tired for anything else. And when we arrive, there's a surprise."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "What surprise? Tell us!"
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "I can't. But I'll give you a hint: you'll need your swimming things tonight."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "So there's a pool? Great! Is it outside?"
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "It's inside, but the water slide goes outside through a window. Mum saw the pictures online."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Dad, drive faster!"
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "No chance. Look at that traffic."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-4",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "Arena box office, good morning. How can I help?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Hello. I'd like to buy tickets for the Skyline concert. It's on the twentieth of March, isn't it?"
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "It was, but they moved it by one day because of the stage. It's now on the twenty-first, a Saturday."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Oh, good that I asked. Two tickets, please, for me and my friend. How much are they?"
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "There are two kinds. Seats are sixty-two euros each, and standing tickets cost forty-five."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Forty-five is better. We'll take standing, please. Is there a student discount?"
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "Yes, ten percent, if you show your student card at the entrance. Last year it was fifteen, but we had to change that."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "OK, ten is fine. What time does it start? Eight?"
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "The doors open at seven, not half past six as it says on the poster. The band starts at eight thirty, and there is a support act at the beginning."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Great. Can we leave bags at the entrance?"
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "Only small ones. A cloakroom costs two euros. Can I have your name and email address?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Lena Petrauskaite. L-E-N-A. And can I pay online?"
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "Yes, on our website, and you'll get the tickets as a message. Or you can pick the tickets up here at the box office. We're open from nine to five on weekdays. On Saturdays only until two."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Thanks. I'll pay online tonight. Is the arena far from the bus station?"
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "About ten minutes on foot. Enjoy the concert!"
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-5",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Head teacher",
+     "voice": "en-gb-tutor-14",
+     "text": "Good morning, everybody. I know you won't like this announcement, but please listen carefully. From the first of February there will be a new phone rule at our school. We first planned it for the fifteenth of January, but the teachers asked for more time to prepare. During lessons, phones must be switched off and kept in your bag, not in your pocket or on the desk. The only exception is when a teacher asks you to use a phone for a task, for example as a dictionary. During breaks you may use your phone, but only in the school yard or in the canteen, not in the corridors, because the corridors are too crowded. If a teacher sees your phone in a lesson, he or she will take it to the office, and you can collect it at the end of the day. After the third time, your parents will have to come to school. We know this is not easy. Some of you use your phone to listen to music while you do homework, and that's fine at home. But research from other schools shows that students concentrate better and talk to each other more in breaks. We'll see in March how it works. Then we'll ask for your opinion in a survey, and the school council will meet again in April to decide whether to keep the rule. Thank you for your help, and please tell your parents about it tonight."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-6",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Lena, can I borrow fifty euros?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "What for?"
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "There's a new console. It costs four hundred and fifty euros now, because there's a sale. Last week it was four hundred and eighty. And I've only saved two hundred and ten."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "That's a lot of money. Why don't you ask Mum and Dad?"
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "I did. Dad says I should earn half myself, and they'll pay the rest, but only if my school marks improve."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "That sounds fair to me."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "It's not fair! Tom's parents bought him one without any conditions. He didn't even ask twice."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Tom's parents are different, and you know it. Listen, I've got an idea. Our neighbour, Mrs Novak, needs somebody to walk her dog after school, and she pays five euros for each walk."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Five euros? I'd need to walk him about forty-eight times just to earn half the price!"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Yes, but that's less than two months if you go every day. Remember, you don't have to earn the rest, Mum and Dad pay for that. And you could wash cars at weekends, too. Our uncle has two."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Washing cars is boring, but it's better than waiting until my birthday. That's in October!"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "And think about it this way: when you buy it with your own money, you'll take much better care of it."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Hmm, maybe. What about you? Did you ever save up for anything?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Of course. I saved for my guitar for almost a year. Every euro I got for my birthday went into the box under my bed."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "OK, OK. I'll talk to Mrs Novak tomorrow. But don't tell Dad yet. I want to surprise him with the first money."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Good luck. And don't forget to pick up the dog's bag!"
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-7",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Kai, you're seventeen, and you stream games for about three thousand followers. How did it start?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "By accident, really. I recorded a game with a friend as a joke, put it online, and a few people started to watch. At first I thought I would stop after a month."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "And now?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Now I stream three evenings a week, two or three hours each. People think it's all fun, but it takes a lot of preparation. I check the game, test the microphone, and plan what to say."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What about school?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "School comes first. My parents made that very clear. If my marks go down, no streaming. So I do my homework in the afternoon, before I start. Sometimes I even finish my essays on the bus."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Do you earn money?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "A little. Mostly from followers who support me every month, and sometimes a company sends me a game to test. But it's not a real job yet. Last month I earned about eighty euros, which is not much for so many hours."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What's the worst part?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Negative comments. Some people write really rude things about my voice, or my face, or how I play. At the beginning it hurt. Now I've learned to ignore them, or to block them."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "And what are your plans for the future?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "I want to study computer science. Streaming is a hobby, but maybe it will help me find a job in the gaming industry one day. I'd love to design games, not only play them."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Any advice for teenagers who want to start?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Be yourself, and don't copy others. Everybody can see when you're not real. And never give out personal information online: not your address, not your school. That's very important."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-8",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "OK, so our project is about plastic in the ocean. We have to present it next Tuesday, and today is Friday, so we don't have much time."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "I think we should make a video. It's more interesting than slides."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "A video takes ages to edit. I prefer a poster. It's simpler, and we can finish it in one afternoon."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "A poster is boring, Dan. Everybody does posters, and the teacher is tired of them."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "But I can't edit videos, and my computer is very old. It stops every five minutes."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "I can edit. I did it last year for the school festival, and it was easy. I have a good programme on my laptop."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Then Tom films and edits. Dan, you could do the research and write the text. You're good at that."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "OK. But I need at least two days for the research. There are a lot of numbers, and I want them to be correct."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "That's fine. And I'll do the voice. I'm the best at speaking, and I've already written some ideas for the beginning."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "What about music? I can ask my cousin. He plays guitar and he's happy to help."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Good idea, but no loud music. People must hear the text."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "When should we meet?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Wednesday is bad for me. I have a dentist appointment, and then I'm too tired for anything."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Then Thursday after school, at my place. Bring your laptops, and Tom, bring the camera."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "And snacks!"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "OK, I'll make popcorn. But then you wash the cups afterwards."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Deal. See you Thursday."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-9",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Organiser",
+     "voice": "en-au-advisor-6",
+     "text": "Hello, everyone, and welcome to the Active Teens Sports Camp. I'm Mr Kovač, and I'll tell you about the week. The camp starts on the seventh of July. Last year it started on the fifth, but this year the bus company needed two more days. It ends on the thirteenth, in the forest near Trakai. Every day begins with a morning run. It was at seven in the old programme, but now it is at seven thirty, followed by breakfast at eight thirty. In the mornings you can choose between football, basketball and swimming. In the afternoons there are workshops: nutrition, first aid and, on Wednesday, a visit from a famous Olympic swimmer. She will tell you about her training and answer your questions. You will sleep in tents, four people in each tent. Boys and girls sleep in different parts of the camp. There is no Wi-Fi, but you can use your phone for one hour every evening, after dinner. Please bring a sleeping bag, sports shoes and a water bottle. Do not bring expensive things, because we can't be responsible for them. The price is two hundred and twenty euros, and it includes all meals and the bus from Kaunas. Your parents must pay by the end of May, not June, because we have to order the food early. If you have a food allergy, please tell me before the camp starts, and we will prepare something special. You can write to me at the address on the form. I'm looking forward to seeing you all!"
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-10",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Vlogger",
+     "voice": "en-us-advisor-10",
+     "text": "Hi, everybody, welcome back to my channel. Today I want to tell you about the best trip of my life. Last summer my family went to Portugal. At first I didn't want to go, because I thought it would be boring: just museums and churches with my parents. I wanted to stay at home with my friends. But I was wrong. We stayed in Lisbon for four days. The old trams are amazing. You can ride them up the steep hills, and the street food is incredible. My favourite was a custard tart. I ate ten in one day, and my dad had to carry me home! My sister preferred the fried fish, but I didn't like it very much. Then we drove south to a small town on the coast, where I tried surfing for the first time. The teacher was a funny man called Rui, and he said I was a natural. That's not true. I fell in the water about thirty times, but by the end of the week I could stand on the board for ten seconds. The only bad thing was that my phone fell into the sea on the last day, so I had no photos of the beach. But maybe that was good, because I really looked at things instead of filming them. My mum says that was the first time she saw me without my phone for a whole day. Next summer, I want to go to Italy, and I hope my parents agree. Please write in the comments where you went on holiday, and don't forget to subscribe. See you next week!"
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-1",
    "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Mrs Berg",
-     "voice": "en-ie-advisor-2",
-     "text": "Hello, this is Mrs Berg. My parcel was due yesterday. I understand about the snow, but nobody told me anything. Next time, please send me a text message. I just want to know when I'll get it."
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Hi, Tom. Are you free tonight?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Hi, Max. Yes, after dinner. Why?"
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Dan and I want to play the new football game online. Do you want to join us?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Great idea! What time?"
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "At seven thirty. But I must finish my homework first, so don't call me before seven."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "OK. Can I use your second controller? Mine is broken."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Yes, no problem. Come to my house at seven. My mum will make pizza."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "What kind of pizza?"
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Cheese and mushroom. But Dan doesn't like mushrooms, so Mum will make a small pizza with just cheese for him."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Perfect. I'll bring some lemonade."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Good. But remember, we must stop at nine, because tomorrow is a school day."
     }
    ]
   },
   {
-   "name": "part-7",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Nina",
-     "voice": "en-ca-advisor-6",
-     "text": "Ben, what do I do with this box? It's open."
-    },
-    {
-     "speaker": "Ben",
-     "voice": "en-au-advisor-6",
-     "text": "That's a return. About one in five orders comes back to us. First check the return form inside. If the form is missing, look for the order number on the label."
-    },
-    {
-     "speaker": "Nina",
-     "voice": "en-ca-advisor-6",
-     "text": "Here it is. Reason for return: \"too small\"."
-    },
-    {
-     "speaker": "Ben",
-     "voice": "en-au-advisor-6",
-     "text": "Right. Now check the item. Is it clean? Is the tag still on?"
-    },
-    {
-     "speaker": "Nina",
-     "voice": "en-ca-advisor-6",
-     "text": "The tag is on, but there's a small mark on the sleeve."
-    },
-    {
-     "speaker": "Ben",
-     "voice": "en-au-advisor-6",
-     "text": "Does it wash off? Try this cloth."
-    },
-    {
-     "speaker": "Nina",
-     "voice": "en-ca-advisor-6",
-     "text": "No, it's ink. It's not coming off."
-    },
-    {
-     "speaker": "Ben",
-     "voice": "en-au-advisor-6",
-     "text": "Then we can't sell it as new. Put it in the yellow box for second-quality goods. We sell those in our outlet shop at a lower price. If it's perfect, it goes in the green box and then back to the shelf."
-    },
-    {
-     "speaker": "Nina",
-     "voice": "en-ca-advisor-6",
-     "text": "And what about broken things?"
-    },
-    {
-     "speaker": "Ben",
-     "voice": "en-au-advisor-6",
-     "text": "Electronic items with a fault go to the repair team, and the rest is recycled. Never throw anything in the bin before you ask me."
-    },
-    {
-     "speaker": "Nina",
-     "voice": "en-ca-advisor-6",
-     "text": "Why do we recycle and not just throw things away?"
-    },
-    {
-     "speaker": "Ben",
-     "voice": "en-au-advisor-6",
-     "text": "It's the law, and the metal and plastic can be used again. Last year we recycled nearly nine tonnes."
-    },
-    {
-     "speaker": "Nina",
-     "voice": "en-ca-advisor-6",
-     "text": "What happens with the customer's money?"
-    },
-    {
-     "speaker": "Ben",
-     "voice": "en-au-advisor-6",
-     "text": "When we scan the item, the system sends the refund automatically, usually within three days. You don't have to do anything."
-    },
-    {
-     "speaker": "Nina",
-     "voice": "en-ca-advisor-6",
-     "text": "What if the customer wants a different size instead of the money?"
-    },
-    {
-     "speaker": "Ben",
-     "voice": "en-au-advisor-6",
-     "text": "Then it's an exchange. The new item is sent from the shop, but that's not our job. The customer service team does that."
-    },
-    {
-     "speaker": "Nina",
-     "voice": "en-ca-advisor-6",
-     "text": "Easy. How long do customers have to return things?"
-    },
-    {
-     "speaker": "Ben",
-     "voice": "en-au-advisor-6",
-     "text": "Thirty days. After that we don't accept them, except faulty goods, which have two years' guarantee."
-    }
-   ]
-  },
-  {
-   "name": "part-8",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Safety officer",
-     "voice": "en-gb-advisor-8",
-     "text": "Hello, everyone, and welcome. Before you start work in our warehouse, you must know the main safety rules. This takes about ten minutes, and there's a short test afterwards. The most important rule is about forklifts. Forklifts always have priority. When you hear a horn, stop and let the forklift pass. Walk only on the green paths, not on the yellow ones, because those are for the forklifts. And never go between the racks while a forklift is working. Next, protective equipment. Everybody wears a yellow vest and safety shoes with steel toes. In the office area you don't need a helmet, but in the loading zone you must also wear a helmet, because boxes sometimes fall from the high racks. Gloves are available in the room next to reception, free of charge. Don't go to the warehouse shop, it's closed on Mondays. Now, lifting. Never lift more than twenty-five kilograms alone, and bend your knees, not your back. If a box is heavier, ask for help or use a trolley. Finally, emergencies. If you hear the alarm, leave the building by the nearest exit and go to the meeting point, which is the car park behind the building, not the one in front. Don't use the lift. The first aid kit is on the wall near the office, next to the fire extinguisher. For accidents, call the safety manager. His number is on the card you'll get today. And one more thing. If you see anything dangerous, like a broken pallet or oil on the floor, tell your supervisor at once. Nobody will be angry with you. Stay safe, and thank you."
-    }
-   ]
-  },
-  {
-   "name": "part-9-s1",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Speaker 1",
-     "voice": "en-ie-advisor-1",
-     "text": "From November till January we work six days a week. We move twice as many boxes, and by the evening my legs and my back really hurt. I like the overtime pay, but I need my Sundays."
-    }
-   ]
-  },
-  {
-   "name": "part-9-s2",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Speaker 2",
-     "voice": "en-za-advisor-1",
-     "text": "This is a tough time for the trucks. They run all day, there's ice on the roads, and last week two of ours broke down in one day. We're always waiting for the mechanic, and the parcels wait with us."
-    }
-   ]
-  },
-  {
-   "name": "part-9-s3",
+   "name": "teens-a2/part-2",
    "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Speaker 3",
-     "voice": "en-in-advisor-5",
-     "text": "My phone doesn't stop. People ring ten times to ask where their Christmas presents are, and some of them shout at me. I understand them, but I'm not the one who lost the parcel."
+     "speaker": "Vendor",
+     "voice": "en-au-advisor-3",
+     "text": "Hello! What would you like?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Hi. What's the special today?"
+    },
+    {
+     "speaker": "Vendor",
+     "voice": "en-au-advisor-3",
+     "text": "Today we have chicken wraps with salad. They're four euros fifty."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "And what's in the burger?"
+    },
+    {
+     "speaker": "Vendor",
+     "voice": "en-au-advisor-3",
+     "text": "Beef, cheese, tomato and onion. It costs five euros."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "I don't like onion. Can I have it without onion?"
+    },
+    {
+     "speaker": "Vendor",
+     "voice": "en-au-advisor-3",
+     "text": "Of course. Would you like chips?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Yes, a small portion, please. How much is that?"
+    },
+    {
+     "speaker": "Vendor",
+     "voice": "en-au-advisor-3",
+     "text": "Two euros. So, one burger and small chips, that's seven euros."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "And a drink? Do you have orange juice?"
+    },
+    {
+     "speaker": "Vendor",
+     "voice": "en-au-advisor-3",
+     "text": "No, sorry. Only water and cola. The water is one euro."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Water, please. Here's ten euros."
+    },
+    {
+     "speaker": "Vendor",
+     "voice": "en-au-advisor-3",
+     "text": "Thank you. Eight euros altogether. Here's your change, two euros. Enjoy!"
     }
    ]
   },
   {
-   "name": "part-9-s4",
+   "name": "teens-a2/part-3",
    "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Speaker 4",
-     "voice": "en-gb-advisor-6",
-     "text": "Every autumn we hire temporary workers, and every year the same thing happens: we can't find enough people. Last week I had forty places and only twenty-five applications. So I'm calling everybody I know."
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Hi, Anna, it's Lena. You asked about my week after school. On Monday I go swimming. The lesson starts at four o'clock. On Tuesday I have a guitar lesson at five thirty. Wednesday is free, so we can meet in the park. On Thursday I help my grandmother with her shopping. On Friday evening I play basketball in the school gym. The coach is Mr Brown. On Saturday morning I always sleep until ten! So Wednesday is the best day for us. Can you come at three thirty? And bring your dog, Rex."
     }
    ]
   },
   {
-   "name": "part-9-s5",
+   "name": "teens-a2/part-4",
    "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Speaker 5",
-     "voice": "en-ca-advisor-1",
-     "text": "It's my first season here. Everyone is very kind, but I'm afraid of making mistakes. The training was only two hours, and the labels have so many codes. I'd like a longer course next year."
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Dan, have you thought about your birthday? It's on Saturday."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Yes, Mum. I'd like a party at home with five friends."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Five friends is fine. What time should they come?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "At two o'clock. We'll play games, and then we'll eat."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "What would you like for lunch?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Hot dogs, please. And a chocolate cake."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "OK. Do you want to invite your cousin Eva?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "No, Mum. She's only seven. She'll be bored. My friends are thirteen and fourteen."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Fine. What about music?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Max will bring his speaker."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Good. And please clean your room before Saturday!"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Oh, Mum! OK, I'll do it on Friday evening."
     }
    ]
   },
   {
-   "name": "part-10",
-   "model": "gemini-3.8-flash-tts",
+   "name": "teens-a2/part-5",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Interviewer",
-     "voice": "en-gb-advisor-1",
-     "text": "Good morning, Dainius. Please sit down. Tell me, why do you want to work for our company?"
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "Attention, all students. This Friday there is a football match between our school and Green Park School. The match starts at three forty-five on the school field. If it rains, we will play in the sports hall. Tickets are free, but you must get one from the school office by Thursday. Our team captain is Peter, and the goalkeeper is a girl, Anna! Please wear blue and white to support the team. A bus for fans leaves at three fifteen. After the match there will be juice and sandwiches for everybody."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-6",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "What are you listening to, Max?"
     },
     {
-     "speaker": "Dainius",
-     "voice": "en-ie-advisor-3",
-     "text": "Well, I've worked in a small warehouse for four years, and I'd like to work in a bigger one with more modern systems. Your company also has a very good reputation."
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "A new album by a rock band from Vilnius. Do you want to listen?"
     },
     {
-     "speaker": "Interviewer",
-     "voice": "en-gb-advisor-1",
-     "text": "What are your main duties at the moment?"
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Maybe. I usually listen to pop. My favourite singer is Mia Rose."
     },
     {
-     "speaker": "Dainius",
-     "voice": "en-ie-advisor-3",
-     "text": "I organise the daily work of six people. I check the deliveries and I make the schedule. Sometimes I also drive the forklift when somebody is ill."
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Mia Rose is OK, but her songs are all the same."
     },
     {
-     "speaker": "Interviewer",
-     "voice": "en-gb-advisor-1",
-     "text": "How long have you been a team leader?"
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "That's not true! She's coming to Kaunas in March. I'd love to go."
     },
     {
-     "speaker": "Dainius",
-     "voice": "en-ie-advisor-3",
-     "text": "Two years. Before that I was an ordinary warehouse worker, and my first job was in a shop."
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "How much are the tickets?"
     },
     {
-     "speaker": "Interviewer",
-     "voice": "en-gb-advisor-1",
-     "text": "What was the biggest problem you've solved?"
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Thirty-five euros. My parents will give me twenty, and I'll pay the rest."
     },
     {
-     "speaker": "Dainius",
-     "voice": "en-ie-advisor-3",
-     "text": "Last winter our system broke down for two days. I printed all the orders and organised the team in pairs, so we still sent out almost every parcel on time. The customers never knew."
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "So, fifteen euros. Do you have it?"
     },
     {
-     "speaker": "Interviewer",
-     "voice": "en-gb-advisor-1",
-     "text": "Impressive. And what's your weakness?"
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "I'll save my pocket money. Do you play any instrument?"
     },
     {
-     "speaker": "Dainius",
-     "voice": "en-ie-advisor-3",
-     "text": "I'm too careful. I sometimes check things twice, and it takes time. But I'm learning to trust my team."
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "I play the drums, but only on Sundays, because the neighbours complain."
     },
     {
-     "speaker": "Interviewer",
-     "voice": "en-gb-advisor-1",
-     "text": "How do you deal with conflicts in the team?"
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Ha! I play the piano. Maybe we can start a band!"
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-7",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "Good morning. How can I help?"
     },
     {
-     "speaker": "Dainius",
-     "voice": "en-ie-advisor-3",
-     "text": "I talk to people separately first, not in front of everybody. Usually it's a small misunderstanding, and one conversation is enough."
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Hello. Four tickets to Riga for tomorrow, please. Two adults and two children."
     },
     {
-     "speaker": "Interviewer",
-     "voice": "en-gb-advisor-1",
-     "text": "The team leader works shifts, including some weekends. Is that a problem?"
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "Children under fourteen pay half price. How old are your children?"
     },
     {
-     "speaker": "Dainius",
-     "voice": "en-ie-advisor-3",
-     "text": "Not at all. My children are grown up, so I'm flexible."
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Twelve and fifteen."
     },
     {
-     "speaker": "Interviewer",
-     "voice": "en-gb-advisor-1",
-     "text": "Which languages do you speak?"
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "Then only the twelve-year-old gets a half-price ticket. That's three full tickets and one half. Seventy euros altogether."
     },
     {
-     "speaker": "Dainius",
-     "voice": "en-ie-advisor-3",
-     "text": "Lithuanian, Russian and English. My English is quite good, but I'm still improving it. I need it for emails with drivers from abroad."
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "OK. Is there a train at seven?"
     },
     {
-     "speaker": "Interviewer",
-     "voice": "en-gb-advisor-1",
-     "text": "And what salary are you hoping for?"
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "The seven o'clock is full. There's one at seven forty-five, from platform four."
     },
     {
-     "speaker": "Dainius",
-     "voice": "en-ie-advisor-3",
-     "text": "Around one thousand eight hundred euros a month, but I'm open to discussion."
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "That's fine. Do we need to change trains?"
     },
     {
-     "speaker": "Interviewer",
-     "voice": "en-gb-advisor-1",
-     "text": "Thank you. We'll contact you by the end of next week."
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "No, it's direct. The journey takes four hours."
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Great. Can I pay by card?"
+    },
+    {
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "Of course."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-8",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Tom, have you done your homework?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Not yet. I'll do it later."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "You said that yesterday. It's already six o'clock."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "I only have a little. Some maths exercises and an English text."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "And the history project?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "It isn't due until Monday."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Tom, you must start now."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "But I'm tired, Mum. We had sports at school today."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Then do the maths now and the English after dinner. And no phone until you finish."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "But I need my phone for the English text. It's online!"
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Then use the laptop. Dinner is at seven."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-9",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Hi, Anna, it's Lena. About the weekend. My family wants to go to the lake on Saturday. We're leaving at eight in the morning, and the journey takes one hour by car. We'll have a picnic, and Dad will bring his fishing rods. It will be sunny, about twenty-two degrees. On Sunday my cousin comes to visit. We'll go to the cinema in the afternoon to see the new animated film. The film starts at four fifteen. After that we want to have an ice cream. Do you want to come with us on Sunday? Please text me before Friday evening."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-10",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Assistant",
+     "voice": "en-ca-advisor-3",
+     "text": "Can I help you?"
+    },
+    {
+     "speaker": "Boy",
+     "voice": "en-gb-assistant-4",
+     "text": "Yes, I want a new phone. My old one is too slow."
+    },
+    {
+     "speaker": "Assistant",
+     "voice": "en-ca-advisor-3",
+     "text": "How much do you want to spend?"
+    },
+    {
+     "speaker": "Boy",
+     "voice": "en-gb-assistant-4",
+     "text": "About two hundred euros. My grandparents gave me money for my birthday."
+    },
+    {
+     "speaker": "Assistant",
+     "voice": "en-ca-advisor-3",
+     "text": "This one costs a hundred and ninety. It has a good camera, and the battery lasts two days."
+    },
+    {
+     "speaker": "Boy",
+     "voice": "en-gb-assistant-4",
+     "text": "What colours do you have?"
+    },
+    {
+     "speaker": "Assistant",
+     "voice": "en-ca-advisor-3",
+     "text": "Black, blue and red."
+    },
+    {
+     "speaker": "Boy",
+     "voice": "en-gb-assistant-4",
+     "text": "Blue, please. Does it come with headphones?"
+    },
+    {
+     "speaker": "Assistant",
+     "voice": "en-ca-advisor-3",
+     "text": "No, but you can buy them for fifteen euros."
+    },
+    {
+     "speaker": "Boy",
+     "voice": "en-gb-assistant-4",
+     "text": "Hmm, that's too much. Does the phone have a guarantee?"
+    },
+    {
+     "speaker": "Assistant",
+     "voice": "en-ca-advisor-3",
+     "text": "Yes, for two years. Please keep the receipt."
+    },
+    {
+     "speaker": "Boy",
+     "voice": "en-gb-assistant-4",
+     "text": "OK, I'll take it. Can I pay with cash?"
     }
    ]
   }

@@ -1,0 +1,65 @@
+{
+ "title": "Teens Listening A2 9",
+ "name": "Weekend Plans",
+ "intro": "You will hear a voice message from a girl called Lena. For questions 1–5, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-9-words",
+ "type": "gaps",
+ "audio": "part-9.mp3",
+ "script": [
+  [
+   "Lena",
+   "Hi, Anna, it's Lena. About the weekend. My family wants to go to the lake on Saturday. We're leaving at eight in the morning, and the journey takes one hour by car. We'll have a picnic, and Dad will bring his fishing rods. It will be sunny, about twenty-two degrees. On Sunday my cousin comes to visit. We'll go to the cinema in the afternoon to see the new animated film. The film starts at four fifteen. After that we want to have an ice cream. Do you want to come with us on Sunday? Please text me before Friday evening."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "On Saturday the family leave at",
+   "after": "in the morning.",
+   "keys": [
+    "8",
+    "8th",
+    "eight"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "The journey to the lake takes",
+   "after": "hour.",
+   "keys": [
+    "1",
+    "1st",
+    "one"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "The temperature will be",
+   "after": "degrees.",
+   "keys": [
+    "22",
+    "22nd",
+    "twenty two"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "On Sunday the film starts at",
+   "after": "",
+   "keys": [
+    "4.15",
+    "4:15",
+    "four fifteen",
+    "quarter past four"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "Anna must text Lena before",
+   "after": "evening.",
+   "keys": [
+    "friday"
+   ]
+  }
+ ]
+}

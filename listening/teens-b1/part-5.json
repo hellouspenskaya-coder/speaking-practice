@@ -1,0 +1,68 @@
+{
+ "title": "Teens Listening B1 5",
+ "name": "Phones at School",
+ "intro": "You will hear a head teacher talking to students. For questions 1–6, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-5-words",
+ "type": "gaps",
+ "audio": "part-5.mp3",
+ "script": [
+  [
+   "Head teacher",
+   "Good morning, everybody. I know you won't like this announcement, but please listen carefully. From the first of February there will be a new phone rule at our school. We first planned it for the fifteenth of January, but the teachers asked for more time to prepare. During lessons, phones must be switched off and kept in your bag, not in your pocket or on the desk. The only exception is when a teacher asks you to use a phone for a task, for example as a dictionary. During breaks you may use your phone, but only in the school yard or in the canteen, not in the corridors, because the corridors are too crowded. If a teacher sees your phone in a lesson, he or she will take it to the office, and you can collect it at the end of the day. After the third time, your parents will have to come to school. We know this is not easy. Some of you use your phone to listen to music while you do homework, and that's fine at home. But research from other schools shows that students concentrate better and talk to each other more in breaks. We'll see in March how it works. Then we'll ask for your opinion in a survey, and the school council will meet again in April to decide whether to keep the rule. Thank you for your help, and please tell your parents about it tonight."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "The new rule starts on",
+   "after": "February.",
+   "keys": [
+    "1",
+    "1st",
+    "first"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "In lessons, phones are kept in your",
+   "after": "",
+   "keys": [
+    "bag"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "In breaks, you can use phones in the yard or the",
+   "after": "",
+   "keys": [
+    "canteen"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "A phone taken by a teacher goes to the",
+   "after": "",
+   "keys": [
+    "office"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "After the",
+   "after": "time, parents must come to school.",
+   "keys": [
+    "third",
+    "3rd",
+    "3"
+   ]
+  },
+  {
+   "n": 6,
+   "before": "The school will ask for students' opinion in",
+   "after": "",
+   "keys": [
+    "march"
+   ]
+  }
+ ]
+}

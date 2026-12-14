@@ -1,0 +1,136 @@
+{
+ "title": "Teens Listening B1 6",
+ "name": "Saving Up",
+ "intro": "You will hear a boy talking to his sister about money. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-6-words",
+ "type": "mc",
+ "audio": "part-6.mp3",
+ "script": [
+  [
+   "Max",
+   "Lena, can I borrow fifty euros?"
+  ],
+  [
+   "Lena",
+   "What for?"
+  ],
+  [
+   "Max",
+   "There's a new console. It costs four hundred and fifty euros now, because there's a sale. Last week it was four hundred and eighty. And I've only saved two hundred and ten."
+  ],
+  [
+   "Lena",
+   "That's a lot of money. Why don't you ask Mum and Dad?"
+  ],
+  [
+   "Max",
+   "I did. Dad says I should earn half myself, and they'll pay the rest, but only if my school marks improve."
+  ],
+  [
+   "Lena",
+   "That sounds fair to me."
+  ],
+  [
+   "Max",
+   "It's not fair! Tom's parents bought him one without any conditions. He didn't even ask twice."
+  ],
+  [
+   "Lena",
+   "Tom's parents are different, and you know it. Listen, I've got an idea. Our neighbour, Mrs Novak, needs somebody to walk her dog after school, and she pays five euros for each walk."
+  ],
+  [
+   "Max",
+   "Five euros? I'd need to walk him about forty-eight times just to earn half the price!"
+  ],
+  [
+   "Lena",
+   "Yes, but that's less than two months if you go every day. Remember, you don't have to earn the rest, Mum and Dad pay for that. And you could wash cars at weekends, too. Our uncle has two."
+  ],
+  [
+   "Max",
+   "Washing cars is boring, but it's better than waiting until my birthday. That's in October!"
+  ],
+  [
+   "Lena",
+   "And think about it this way: when you buy it with your own money, you'll take much better care of it."
+  ],
+  [
+   "Max",
+   "Hmm, maybe. What about you? Did you ever save up for anything?"
+  ],
+  [
+   "Lena",
+   "Of course. I saved for my guitar for almost a year. Every euro I got for my birthday went into the box under my bed."
+  ],
+  [
+   "Max",
+   "OK, OK. I'll talk to Mrs Novak tomorrow. But don't tell Dad yet. I want to surprise him with the first money."
+  ],
+  [
+   "Lena",
+   "Good luck. And don't forget to pick up the dog's bag!"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How much does the console cost now?",
+   "options": [
+    "480 euros",
+    "450 euros",
+    "540 euros"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "How much has Max saved?",
+   "options": [
+    "120 euros",
+    "240 euros",
+    "210 euros"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "What do his parents want?",
+   "options": [
+    "that he waits until his birthday",
+    "that he pays half and improves his marks",
+    "that he saves everything"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "How much does Mrs Novak pay for each walk?",
+   "options": [
+    "five euros",
+    "three euros",
+    "ten euros"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "How long did Lena save for her guitar?",
+   "options": [
+    "about a month",
+    "about six months",
+    "almost a year"
+   ],
+   "key": 2
+  },
+  {
+   "n": 6,
+   "q": "What does Max ask Lena not to do?",
+   "options": [
+    "ask Mrs Novak",
+    "borrow her money",
+    "tell Dad yet"
+   ],
+   "key": 2
+  }
+ ]
+}

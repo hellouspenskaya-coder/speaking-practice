@@ -1,0 +1,106 @@
+{
+ "title": "Teens Listening A2 6",
+ "name": "My Music",
+ "intro": "You will hear two friends talking about music. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-6-words",
+ "type": "mc",
+ "audio": "part-6.mp3",
+ "script": [
+  [
+   "Lena",
+   "What are you listening to, Max?"
+  ],
+  [
+   "Max",
+   "A new album by a rock band from Vilnius. Do you want to listen?"
+  ],
+  [
+   "Lena",
+   "Maybe. I usually listen to pop. My favourite singer is Mia Rose."
+  ],
+  [
+   "Max",
+   "Mia Rose is OK, but her songs are all the same."
+  ],
+  [
+   "Lena",
+   "That's not true! She's coming to Kaunas in March. I'd love to go."
+  ],
+  [
+   "Max",
+   "How much are the tickets?"
+  ],
+  [
+   "Lena",
+   "Thirty-five euros. My parents will give me twenty, and I'll pay the rest."
+  ],
+  [
+   "Max",
+   "So, fifteen euros. Do you have it?"
+  ],
+  [
+   "Lena",
+   "I'll save my pocket money. Do you play any instrument?"
+  ],
+  [
+   "Max",
+   "I play the drums, but only on Sundays, because the neighbours complain."
+  ],
+  [
+   "Lena",
+   "Ha! I play the piano. Maybe we can start a band!"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What music does Max listen to?",
+   "options": [
+    "pop",
+    "rock",
+    "jazz"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "Who is Mia Rose?",
+   "options": [
+    "a singer",
+    "Lena's friend",
+    "a band"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "When is the concert?",
+   "options": [
+    "in February",
+    "in May",
+    "in March"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "How much will Lena pay herself?",
+   "options": [
+    "fifteen euros",
+    "twenty euros",
+    "thirty-five euros"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "Why does Max play the drums only on Sundays?",
+   "options": [
+    "He is busy on other days.",
+    "The neighbours complain.",
+    "His drums are at school."
+   ],
+   "key": 1
+  }
+ ]
+}

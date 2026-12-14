@@ -1,0 +1,110 @@
+{
+ "title": "Teens Listening A2 10",
+ "name": "A New Phone",
+ "intro": "You will hear a boy buying a phone in a shop. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-10-words",
+ "type": "mc",
+ "audio": "part-10.mp3",
+ "script": [
+  [
+   "Assistant",
+   "Can I help you?"
+  ],
+  [
+   "Boy",
+   "Yes, I want a new phone. My old one is too slow."
+  ],
+  [
+   "Assistant",
+   "How much do you want to spend?"
+  ],
+  [
+   "Boy",
+   "About two hundred euros. My grandparents gave me money for my birthday."
+  ],
+  [
+   "Assistant",
+   "This one costs a hundred and ninety. It has a good camera, and the battery lasts two days."
+  ],
+  [
+   "Boy",
+   "What colours do you have?"
+  ],
+  [
+   "Assistant",
+   "Black, blue and red."
+  ],
+  [
+   "Boy",
+   "Blue, please. Does it come with headphones?"
+  ],
+  [
+   "Assistant",
+   "No, but you can buy them for fifteen euros."
+  ],
+  [
+   "Boy",
+   "Hmm, that's too much. Does the phone have a guarantee?"
+  ],
+  [
+   "Assistant",
+   "Yes, for two years. Please keep the receipt."
+  ],
+  [
+   "Boy",
+   "OK, I'll take it. Can I pay with cash?"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Why does the boy want a new phone?",
+   "options": [
+    "The old one is broken.",
+    "It is too slow.",
+    "It is too big."
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "How much does the phone cost?",
+   "options": [
+    "190 euros",
+    "200 euros",
+    "150 euros"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "Which colour does he choose?",
+   "options": [
+    "red",
+    "black",
+    "blue"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "How much are the headphones?",
+   "options": [
+    "five euros",
+    "fifteen euros",
+    "fifty euros"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "How long is the guarantee?",
+   "options": [
+    "two months",
+    "one year",
+    "two years"
+   ],
+   "key": 2
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "title": "Teens Listening B1 1",
+ "name": "Screen Time War",
+ "intro": "You will hear a boy and his mum talking about computer games. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-1-words",
+ "type": "mc",
+ "audio": "part-1.mp3",
+ "script": [
+  [
+   "Mum",
+   "Max, it's nearly eleven. Switch that game off, please."
+  ],
+  [
+   "Max",
+   "Just one more match, Mum. We're winning, and it's the last round."
+  ],
+  [
+   "Mum",
+   "You said that an hour ago. You've been on that screen since four o'clock, apart from dinner."
+  ],
+  [
+   "Max",
+   "That's not fair. I did my homework before dinner, and I even helped Dad with the dishes."
+  ],
+  [
+   "Mum",
+   "I know, and I'm pleased about both. But your teacher wrote to us this week. She says you fall asleep in her lessons, and on Monday you forgot your maths book."
+  ],
+  [
+   "Max",
+   "That's because lessons are boring, not because of the game!"
+  ],
+  [
+   "Mum",
+   "Max, please. Dad and I have talked about it. At first we thought one hour a day, but Dad said that was too strict, so we agree on a new rule: two hours during the week, and three hours at weekends."
+  ],
+  [
+   "Max",
+   "Two hours? That's nothing! Everybody else's parents let them play all evening."
+  ],
+  [
+   "Mum",
+   "I doubt that. I spoke to Tom's mother yesterday, and Tom is only allowed ninety minutes."
+  ],
+  [
+   "Max",
+   "Really? He never told me. He always says he plays until midnight."
+  ],
+  [
+   "Mum",
+   "Well, he doesn't. And one more thing. From tonight, phones stay in the kitchen."
+  ],
+  [
+   "Max",
+   "What? I use my phone as an alarm clock! I'll be late for school."
+  ],
+  [
+   "Mum",
+   "Then we'll buy you a real alarm clock this weekend. They aren't expensive, and you can choose the colour."
+  ],
+  [
+   "Max",
+   "Hmm. And what if I follow the rules for a month? Can I have an extra hour on Saturdays?"
+  ],
+  [
+   "Mum",
+   "Now that's a good question. Show me four weeks without sleeping in class, and we'll talk about it. Deal?"
+  ],
+  [
+   "Max",
+   "Deal. But at the weekend I choose the time."
+  ],
+  [
+   "Mum",
+   "We'll see. Now, off you go. Sleep well."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What has Max done to show he is being fair?",
+   "options": [
+    "He did his homework and helped with the dishes.",
+    "He tidied his room.",
+    "He went to bed early."
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "What did the teacher write to the parents?",
+   "options": [
+    "Max is rude in class.",
+    "Max falls asleep in lessons.",
+    "Max never does homework."
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What is the new rule for school days?",
+   "options": [
+    "one hour",
+    "two hours",
+    "three hours"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "What did Mum learn from Tom's mother?",
+   "options": [
+    "Tom plays until midnight.",
+    "Tom has no console.",
+    "Tom is allowed only ninety minutes."
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "What will Mum buy at the weekend?",
+   "options": [
+    "a new phone",
+    "an alarm clock",
+    "a game"
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "What does Mum say about an extra hour on Saturdays?",
+   "options": [
+    "They can talk about it after four good weeks.",
+    "Max can have it now.",
+    "It is impossible."
+   ],
+   "key": 0
+  }
+ ]
+}

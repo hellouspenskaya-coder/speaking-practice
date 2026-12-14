@@ -1,0 +1,64 @@
+{
+ "title": "Teens Listening A2 3",
+ "name": "After School",
+ "intro": "You will hear a voice message from a girl called Lena. For questions 1–5, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-3-words",
+ "type": "gaps",
+ "audio": "part-3.mp3",
+ "script": [
+  [
+   "Lena",
+   "Hi, Anna, it's Lena. You asked about my week after school. On Monday I go swimming. The lesson starts at four o'clock. On Tuesday I have a guitar lesson at five thirty. Wednesday is free, so we can meet in the park. On Thursday I help my grandmother with her shopping. On Friday evening I play basketball in the school gym. The coach is Mr Brown. On Saturday morning I always sleep until ten! So Wednesday is the best day for us. Can you come at three thirty? And bring your dog, Rex."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "Monday: Lena goes",
+   "after": "",
+   "keys": [
+    "swimming"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "Swimming lesson starts at",
+   "after": "",
+   "keys": [
+    "4",
+    "4th",
+    "four"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "Tuesday: guitar lesson at",
+   "after": "",
+   "keys": [
+    "5.30",
+    "5:30",
+    "five thirty",
+    "half past five"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "Friday: the basketball coach is Mr",
+   "after": "",
+   "keys": [
+    "brown"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "Anna and Lena will meet on Wednesday at",
+   "after": "",
+   "keys": [
+    "3.30",
+    "3:30",
+    "three thirty",
+    "half past three"
+   ]
+  }
+ ]
+}

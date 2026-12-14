@@ -1,0 +1,106 @@
+{
+ "title": "Teens Listening A2 1",
+ "name": "Game Night",
+ "intro": "You will hear two friends talking on the phone. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-1-words",
+ "type": "mc",
+ "audio": "part-1.mp3",
+ "script": [
+  [
+   "Max",
+   "Hi, Tom. Are you free tonight?"
+  ],
+  [
+   "Tom",
+   "Hi, Max. Yes, after dinner. Why?"
+  ],
+  [
+   "Max",
+   "Dan and I want to play the new football game online. Do you want to join us?"
+  ],
+  [
+   "Tom",
+   "Great idea! What time?"
+  ],
+  [
+   "Max",
+   "At seven thirty. But I must finish my homework first, so don't call me before seven."
+  ],
+  [
+   "Tom",
+   "OK. Can I use your second controller? Mine is broken."
+  ],
+  [
+   "Max",
+   "Yes, no problem. Come to my house at seven. My mum will make pizza."
+  ],
+  [
+   "Tom",
+   "What kind of pizza?"
+  ],
+  [
+   "Max",
+   "Cheese and mushroom. But Dan doesn't like mushrooms, so Mum will make a small pizza with just cheese for him."
+  ],
+  [
+   "Tom",
+   "Perfect. I'll bring some lemonade."
+  ],
+  [
+   "Max",
+   "Good. But remember, we must stop at nine, because tomorrow is a school day."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What will the boys play?",
+   "options": [
+    "a racing game",
+    "a quiz game",
+    "a football game"
+   ],
+   "key": 2
+  },
+  {
+   "n": 2,
+   "q": "What time must Tom come to Max's house?",
+   "options": [
+    "at seven",
+    "at seven thirty",
+    "at nine"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "Why does Tom need Max's controller?",
+   "options": [
+    "He lost his.",
+    "His is broken.",
+    "He has only one."
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "What pizza will Max's mum make for Dan?",
+   "options": [
+    "chicken",
+    "mushroom",
+    "cheese"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "What will Tom bring?",
+   "options": [
+    "lemonade",
+    "pizza",
+    "a controller"
+   ],
+   "key": 0
+  }
+ ]
+}

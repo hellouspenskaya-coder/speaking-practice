@@ -1,0 +1,76 @@
+{
+ "title": "Teens Listening B1 10",
+ "name": "My Best Trip",
+ "intro": "You will hear a teenage travel vlogger. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-10-words",
+ "type": "mc",
+ "audio": "part-10.mp3",
+ "script": [
+  [
+   "Vlogger",
+   "Hi, everybody, welcome back to my channel. Today I want to tell you about the best trip of my life. Last summer my family went to Portugal. At first I didn't want to go, because I thought it would be boring: just museums and churches with my parents. I wanted to stay at home with my friends. But I was wrong. We stayed in Lisbon for four days. The old trams are amazing. You can ride them up the steep hills, and the street food is incredible. My favourite was a custard tart. I ate ten in one day, and my dad had to carry me home! My sister preferred the fried fish, but I didn't like it very much. Then we drove south to a small town on the coast, where I tried surfing for the first time. The teacher was a funny man called Rui, and he said I was a natural. That's not true. I fell in the water about thirty times, but by the end of the week I could stand on the board for ten seconds. The only bad thing was that my phone fell into the sea on the last day, so I had no photos of the beach. But maybe that was good, because I really looked at things instead of filming them. My mum says that was the first time she saw me without my phone for a whole day. Next summer, I want to go to Italy, and I hope my parents agree. Please write in the comments where you went on holiday, and don't forget to subscribe. See you next week!"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Why didn't he want to go at first?",
+   "options": [
+    "It was too expensive.",
+    "He was afraid of flying.",
+    "He thought it would be boring."
+   ],
+   "key": 2
+  },
+  {
+   "n": 2,
+   "q": "How long did the family stay in Lisbon?",
+   "options": [
+    "four days",
+    "two days",
+    "a week"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "What did he like best to eat?",
+   "options": [
+    "fried fish",
+    "a custard tart",
+    "a burger"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "What did he try on the coast?",
+   "options": [
+    "diving",
+    "sailing",
+    "surfing"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "What happened to his phone?",
+   "options": [
+    "It was stolen.",
+    "It fell into the sea.",
+    "The battery died."
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "Where does he want to go next summer?",
+   "options": [
+    "Spain",
+    "Greece",
+    "Italy"
+   ],
+   "key": 2
+  }
+ ]
+}

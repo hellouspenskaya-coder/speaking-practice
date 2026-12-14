@@ -1,0 +1,140 @@
+{
+ "title": "Teens Listening B1 8",
+ "name": "Group Project",
+ "intro": "You will hear three students planning a school project. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-8-words",
+ "type": "mc",
+ "audio": "part-8.mp3",
+ "script": [
+  [
+   "Lena",
+   "OK, so our project is about plastic in the ocean. We have to present it next Tuesday, and today is Friday, so we don't have much time."
+  ],
+  [
+   "Tom",
+   "I think we should make a video. It's more interesting than slides."
+  ],
+  [
+   "Dan",
+   "A video takes ages to edit. I prefer a poster. It's simpler, and we can finish it in one afternoon."
+  ],
+  [
+   "Lena",
+   "A poster is boring, Dan. Everybody does posters, and the teacher is tired of them."
+  ],
+  [
+   "Dan",
+   "But I can't edit videos, and my computer is very old. It stops every five minutes."
+  ],
+  [
+   "Tom",
+   "I can edit. I did it last year for the school festival, and it was easy. I have a good programme on my laptop."
+  ],
+  [
+   "Lena",
+   "Then Tom films and edits. Dan, you could do the research and write the text. You're good at that."
+  ],
+  [
+   "Dan",
+   "OK. But I need at least two days for the research. There are a lot of numbers, and I want them to be correct."
+  ],
+  [
+   "Lena",
+   "That's fine. And I'll do the voice. I'm the best at speaking, and I've already written some ideas for the beginning."
+  ],
+  [
+   "Tom",
+   "What about music? I can ask my cousin. He plays guitar and he's happy to help."
+  ],
+  [
+   "Lena",
+   "Good idea, but no loud music. People must hear the text."
+  ],
+  [
+   "Tom",
+   "When should we meet?"
+  ],
+  [
+   "Dan",
+   "Wednesday is bad for me. I have a dentist appointment, and then I'm too tired for anything."
+  ],
+  [
+   "Lena",
+   "Then Thursday after school, at my place. Bring your laptops, and Tom, bring the camera."
+  ],
+  [
+   "Tom",
+   "And snacks!"
+  ],
+  [
+   "Lena",
+   "OK, I'll make popcorn. But then you wash the cups afterwards."
+  ],
+  [
+   "Dan",
+   "Deal. See you Thursday."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What is the project about?",
+   "options": [
+    "plastic in the ocean",
+    "climate change",
+    "recycling at school"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "When is the presentation?",
+   "options": [
+    "next Monday",
+    "next Tuesday",
+    "next Friday"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "Why does Dan prefer a poster?",
+   "options": [
+    "It is cheaper.",
+    "It is more modern.",
+    "It is simpler."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "Who will edit the video?",
+   "options": [
+    "Dan",
+    "Tom",
+    "Lena"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What will Dan do?",
+   "options": [
+    "the filming",
+    "the voice",
+    "the research and the text"
+   ],
+   "key": 2
+  },
+  {
+   "n": 6,
+   "q": "When will they meet?",
+   "options": [
+    "on Wednesday",
+    "on Thursday",
+    "on Friday"
+   ],
+   "key": 1
+  }
+ ]
+}
