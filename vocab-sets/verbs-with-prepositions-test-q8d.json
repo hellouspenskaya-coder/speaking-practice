@@ -2,7 +2,7 @@
   "kind": "grammarTest",
   "topic": "Verbs with prepositions",
   "level": "B1",
-  "intro": "Verbs + prepositions: look at / for, listen to, wait for, depend on, talk about, agree with, arrive at / in and more. The last part has ten speaking questions: fill in the prepositions first, then answer aloud.",
+  "intro": "Verbs + prepositions: look at / for, listen to, wait for, depend on, talk about, agree with, arrive at / in and more. The last part has ten speaking questions with a missing preposition.",
   "parts": [
     {
       "type": "choice",
@@ -156,14 +156,14 @@
     },
     {
       "type": "gap",
-      "title": "Speaking questions. Write the missing preposition. Later, answer each question aloud.",
+      "title": "Speaking questions. Write the missing preposition.",
       "max": 10,
       "pointsLabel": "1 point each",
       "items": [
         {
-          "pre": "What kind of music do you listen",
+          "pre": "Do you listen",
           "hint": "",
-          "post": "when you study?",
+          "post": "music when you study? What kind?",
           "answer": "to",
           "why": "listen to."
         },
@@ -182,11 +182,11 @@
           "why": "depend on."
         },
         {
-          "pre": "Who do you agree",
+          "pre": "Who do you disagree",
           "hint": "",
           "post": "most often in your family?",
           "answer": "with",
-          "why": "agree with + a person."
+          "why": "disagree with + a person."
         },
         {
           "pre": "Do you believe",
