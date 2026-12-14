@@ -1,0 +1,132 @@
+{
+ "title": "Teens Listening B1 18",
+ "name": "Sleepover Rules",
+ "intro": "You will hear a girl and her mother talking about a sleepover. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-18-words",
+ "type": "mc",
+ "audio": "part-18.mp3",
+ "script": [
+  [
+   "Lena",
+   "Mum, can Sara sleep over on Friday? Her parents are away."
+  ],
+  [
+   "Mum",
+   "Of course, but we need to talk about the rules first. Last time you stayed up until four."
+  ],
+  [
+   "Lena",
+   "That was only once! And we were watching a series."
+  ],
+  [
+   "Mum",
+   "The rule is lights out at midnight. You can watch one film, not three."
+  ],
+  [
+   "Lena",
+   "Midnight? That's so early. Can it be one o'clock?"
+  ],
+  [
+   "Mum",
+   "Twelve thirty, and that's my final offer. Also, phones stay downstairs when you go to sleep."
+  ],
+  [
+   "Lena",
+   "But I use my phone as an alarm!"
+  ],
+  [
+   "Mum",
+   "Then I'll wake you. And I'm not cooking for four people. Sara's cousin is coming too, isn't she?"
+  ],
+  [
+   "Lena",
+   "No, just Sara. You're thinking of the party in March."
+  ],
+  [
+   "Mum",
+   "Right. So pizza for two. I'll order it, and you pay for the drinks."
+  ],
+  [
+   "Lena",
+   "OK. Can we use the living room? The sofa is bigger than my bed."
+  ],
+  [
+   "Mum",
+   "Yes, but no food on the sofa, after what you did last time with the chocolate."
+  ],
+  [
+   "Lena",
+   "Fine! Anything else?"
+  ],
+  [
+   "Mum",
+   "Dad and I will be at Grandma's until ten, so you'll be alone for a while. Don't open the door to anyone, and call me if anything happens. And please tidy up before Sara's mother picks her up on Saturday at eleven."
+  ],
+  [
+   "Lena",
+   "I promise. Thank you, Mum!"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Why does Lena want Sara to stay?",
+   "options": [
+    "It is Sara's birthday.",
+    "They have a school project.",
+    "Sara's parents are away."
+   ],
+   "key": 2
+  },
+  {
+   "n": 2,
+   "q": "What time must the lights be out?",
+   "options": [
+    "at midnight",
+    "at half past twelve",
+    "at one o'clock"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What must happen to the phones at bedtime?",
+   "options": [
+    "They must stay downstairs.",
+    "They must be in the bags.",
+    "They must be switched off."
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "Who pays for what?",
+   "options": [
+    "Mum pays for everything.",
+    "Sara buys the pizza.",
+    "Lena pays for the drinks."
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "What are they NOT allowed to do in the living room?",
+   "options": [
+    "watch a film",
+    "eat on the sofa",
+    "sleep"
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "Where will Mum and Dad be on Friday evening?",
+   "options": [
+    "at the cinema",
+    "at home",
+    "at Grandma's"
+   ],
+   "key": 2
+  }
+ ]
+}

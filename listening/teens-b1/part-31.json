@@ -1,0 +1,76 @@
+{
+ "title": "Teens Listening B1 31",
+ "name": "Museum Tour",
+ "intro": "You will hear a guide at the start of a museum tour. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-31-words",
+ "type": "mc",
+ "audio": "part-31.mp3",
+ "script": [
+  [
+   "Organiser",
+   "Good morning, everyone, and welcome to the City History Museum. My name is Peter, and I'll be your guide for the next ninety minutes. Before we start, a few rules. Please don't touch the objects, even if they look strong. Photography is allowed, but without a flash, because the light damages old paper. Bags must go in the lockers by the entrance, and you'll need a one-euro coin, which you get back at the end. We begin on the ground floor with the Roman section. The oldest object there is a coin from two thousand years ago, found by a farmer in 1965 while he was ploughing his field. On the first floor you'll see the medieval armour. Notice that it's much smaller than you'd expect. People were shorter then, mostly because of poor food. My favourite room is on the second floor: the old schoolroom. You can sit at a wooden desk and write with a pen and ink, just like children did a hundred years ago. Be careful: the ink is real, and it makes a big mess! At eleven thirty we'll finish in the café, where there's a discount for tour groups. There's also a quiz with a prize for the best team, so listen carefully. If you need the toilet during the tour, just tell me, and we'll stop. Right, any questions? No? Then let's begin."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How long will the tour last?",
+   "options": [
+    "sixty minutes",
+    "ninety minutes",
+    "two hours"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "Why can't visitors use a flash?",
+   "options": [
+    "It annoys other visitors.",
+    "It breaks the cameras.",
+    "The light can damage old paper."
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "What do visitors need for the lockers?",
+   "options": [
+    "a one-euro coin",
+    "a key from the desk",
+    "a ticket"
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "Who found the oldest object?",
+   "options": [
+    "a student",
+    "a guide",
+    "a farmer"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "Why is the medieval armour so small?",
+   "options": [
+    "It was made for children.",
+    "People were shorter in those times.",
+    "It has been damaged."
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "What can visitors do in the old schoolroom?",
+   "options": [
+    "write with real ink",
+    "touch the old books",
+    "play old games"
+   ],
+   "key": 0
+  }
+ ]
+}

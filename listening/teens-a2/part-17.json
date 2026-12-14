@@ -1,0 +1,94 @@
+{
+ "title": "Teens Listening A2 17",
+ "name": "Pizza Delivery",
+ "intro": "You will hear a man phoning a pizza restaurant. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-17-words",
+ "type": "mc",
+ "audio": "part-17.mp3",
+ "script": [
+  [
+   "Assistant",
+   "Pizza Palace, good evening."
+  ],
+  [
+   "Dad",
+   "Hello. I ordered two pizzas an hour ago, but they haven't arrived."
+  ],
+  [
+   "Assistant",
+   "What's your name and address, please?"
+  ],
+  [
+   "Dad",
+   "Tom Brown, twelve Green Street."
+  ],
+  [
+   "Assistant",
+   "I'm sorry. I can see the problem. The driver went to Green Road, not Green Street."
+  ],
+  [
+   "Dad",
+   "Oh no. We ordered one cheese pizza and one with ham."
+  ],
+  [
+   "Assistant",
+   "Yes. The driver will be with you in ten minutes. And we'll give you a free drink."
+  ],
+  [
+   "Dad",
+   "Thank you. Cola, please."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "When did the man order the pizzas?",
+   "options": [
+    "ten minutes ago",
+    "an hour ago",
+    "yesterday"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What is his address?",
+   "options": [
+    "twelve Green Street",
+    "twelve Green Road",
+    "twenty Green Street"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "What was the problem?",
+   "options": [
+    "The pizzas were cold.",
+    "The driver was ill.",
+    "The driver went to the wrong street."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What kind of pizzas did he order?",
+   "options": [
+    "cheese and ham",
+    "cheese and mushroom",
+    "ham and pineapple"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "What will the restaurant give him?",
+   "options": [
+    "a free pizza",
+    "a free drink",
+    "his money back"
+   ],
+   "key": 1
+  }
+ ]
+}

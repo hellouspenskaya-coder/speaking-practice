@@ -1,0 +1,106 @@
+{
+ "title": "Teens Listening A2 19",
+ "name": "New Student",
+ "intro": "You will hear two students talking at school. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-19-words",
+ "type": "mc",
+ "audio": "part-19.mp3",
+ "script": [
+  [
+   "Tom",
+   "Hi, you're new, aren't you?"
+  ],
+  [
+   "Dan",
+   "Yes, I'm Dan. I moved here from Poland last week."
+  ],
+  [
+   "Tom",
+   "Cool. What's your favourite subject?"
+  ],
+  [
+   "Dan",
+   "Maths. And PE. I hate history."
+  ],
+  [
+   "Tom",
+   "Me too! Do you play any sport?"
+  ],
+  [
+   "Dan",
+   "I play table tennis."
+  ],
+  [
+   "Tom",
+   "We have a club on Mondays. Do you want to come?"
+  ],
+  [
+   "Dan",
+   "Yes, please."
+  ],
+  [
+   "Tom",
+   "And where do you live?"
+  ],
+  [
+   "Dan",
+   "Near the park, on Pine Street."
+  ],
+  [
+   "Tom",
+   "Me too! Let's walk home together."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Where did Dan live before?",
+   "options": [
+    "in Germany",
+    "in Latvia",
+    "in Poland"
+   ],
+   "key": 2
+  },
+  {
+   "n": 2,
+   "q": "What is Dan's favourite subject?",
+   "options": [
+    "maths",
+    "history",
+    "English"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "Which subject does Dan not like?",
+   "options": [
+    "PE",
+    "history",
+    "maths"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "Which sport does Dan play?",
+   "options": [
+    "football",
+    "swimming",
+    "table tennis"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "When is the club?",
+   "options": [
+    "on Mondays",
+    "on Tuesdays",
+    "on Fridays"
+   ],
+   "key": 0
+  }
+ ]
+}

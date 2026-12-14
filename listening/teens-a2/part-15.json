@@ -1,0 +1,94 @@
+{
+ "title": "Teens Listening A2 15",
+ "name": "Bike Ride",
+ "intro": "You will hear a boy talking to his dad on the phone. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-15-words",
+ "type": "mc",
+ "audio": "part-15.mp3",
+ "script": [
+  [
+   "Dan",
+   "Dad, how do I get to the lake by bike?"
+  ],
+  [
+   "Dad",
+   "Go along Park Street until the traffic lights. Turn left and cross the bridge."
+  ],
+  [
+   "Dan",
+   "OK. And then?"
+  ],
+  [
+   "Dad",
+   "After the bridge there's a petrol station. Turn right there and go straight for one kilometre."
+  ],
+  [
+   "Dan",
+   "Is the lake near the school?"
+  ],
+  [
+   "Dad",
+   "No, it's at the back of the big supermarket. Don't ride fast near the school, please."
+  ],
+  [
+   "Dan",
+   "Is it far?"
+  ],
+  [
+   "Dad",
+   "About twenty minutes by bike. Call me when you get there."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Where does Dan turn left?",
+   "options": [
+    "at the traffic lights",
+    "at the bridge",
+    "at the school"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "What must he cross?",
+   "options": [
+    "a river",
+    "a bridge",
+    "a park"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "Where does he turn right?",
+   "options": [
+    "at the supermarket",
+    "at the lake",
+    "at the petrol station"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "Where is the lake?",
+   "options": [
+    "behind the supermarket",
+    "next to the school",
+    "in the park"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "How long is the ride?",
+   "options": [
+    "about ten minutes",
+    "about twenty minutes",
+    "about an hour"
+   ],
+   "key": 1
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "title": "Teens Listening B1 25",
+ "name": "Festival Weekend",
+ "intro": "You will hear two friends planning a music festival weekend. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-25-words",
+ "type": "mc",
+ "audio": "part-25.mp3",
+ "script": [
+  [
+   "Dan",
+   "Kai, did you manage to get tickets for the music festival?"
+  ],
+  [
+   "Kai",
+   "Sort of. The day tickets were sold out, so I bought the weekend pass for ninety euro. It includes camping."
+  ],
+  [
+   "Dan",
+   "Ninety? That's a lot. But camping sounds fun. Who's coming?"
+  ],
+  [
+   "Kai",
+   "Me, you, Tom and his cousin. Tom's dad will drive us there on Friday after school and pick us up on Sunday."
+  ],
+  [
+   "Dan",
+   "Great. What bands are playing?"
+  ],
+  [
+   "Kai",
+   "Friday has the Blue Wolves and some local DJs. Saturday is much bigger, with three headliners, including Nova, the band you like."
+  ],
+  [
+   "Dan",
+   "Nova! They're my favourite. Do we have to take our own tents?"
+  ],
+  [
+   "Kai",
+   "Yes. Tom's got a four-person tent, but we need sleeping bags and mats. You can borrow mine, I have two."
+  ],
+  [
+   "Dan",
+   "Perfect. What about food?"
+  ],
+  [
+   "Kai",
+   "There are plenty of food trucks, but they're expensive, so we'll bring snacks. And no glass bottles are allowed, only plastic."
+  ],
+  [
+   "Dan",
+   "What if it rains?"
+  ],
+  [
+   "Kai",
+   "It's a festival, we'll get wet. But bring a raincoat, and wellies if you have any."
+  ],
+  [
+   "Dan",
+   "My mum won't be happy about camping for two nights without adults, though."
+  ],
+  [
+   "Kai",
+   "Tom's dad will stay in a caravan in the family area, right next to our campsite. I'll tell your mum."
+  ],
+  [
+   "Dan",
+   "That would help. I'll bring my power bank too, because phone charging costs five euro."
+  ],
+  [
+   "Kai",
+   "Smart. See you on Friday!"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Why did Kai buy a weekend pass?",
+   "options": [
+    "It was cheaper than day tickets.",
+    "Day tickets had sold out.",
+    "Tom's cousin wanted it."
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "How much did the pass cost?",
+   "options": [
+    "sixty euro",
+    "one hundred and twenty euro",
+    "ninety euro"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "Which day has the biggest bands?",
+   "options": [
+    "Friday",
+    "Saturday",
+    "Sunday"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "What will Kai lend Dan?",
+   "options": [
+    "a tent",
+    "a raincoat",
+    "a sleeping bag and a mat"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "What is NOT allowed at the festival?",
+   "options": [
+    "glass bottles",
+    "plastic bottles",
+    "snacks from home"
+   ],
+   "key": 0
+  },
+  {
+   "n": 6,
+   "q": "What will make Dan's mum feel better?",
+   "options": [
+    "Tom's father will be close to the campsite.",
+    "The tent is very big.",
+    "Dan's phone will be charged."
+   ],
+   "key": 0
+  }
+ ]
+}

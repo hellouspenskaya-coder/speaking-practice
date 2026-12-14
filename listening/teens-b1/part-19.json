@@ -1,0 +1,76 @@
+{
+ "title": "Teens Listening B1 19",
+ "name": "Beach Clean-up",
+ "intro": "You will hear an organiser talking to volunteers at the start of a beach clean-up. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-19-words",
+ "type": "mc",
+ "audio": "part-19.mp3",
+ "script": [
+  [
+   "Organiser",
+   "Good morning, everybody, and thank you for coming to the beach clean-up. My name's Karen, and I'll explain how today works. We have two hours, from ten to twelve, and we'll work in groups of five. Each group gets gloves, a bucket and a bag. Please put plastic in the green bag and everything else in the grey one. Don't touch broken glass or anything sharp. If you find something like that, call one of us in the yellow jackets, and we'll deal with it. Last year, volunteers collected eight hundred kilos of rubbish on this beach, and most of it was cigarette ends, bottle tops and fishing rope. This year we'd like to beat that record. The group with the most rubbish gets a prize, but there's a surprise: we also give a prize for the strangest object, so keep your eyes open. Last time, someone found a doll's house and a kitchen chair! Water and snacks are in the white tent near the car park, and the toilets are behind it. If the weather turns bad, we'll stop early and move into the sports hall. At twelve we'll weigh everything together, and at one there's a free barbecue, with veggie burgers for those who want them. Finally, please put on sun cream, as there's no shade on the beach. Does anybody have any questions? No? Great. Then find your group leader and let's get started."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How long will the clean-up last?",
+   "options": [
+    "one hour",
+    "two hours",
+    "three hours"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What should go in the green bag?",
+   "options": [
+    "glass",
+    "paper",
+    "plastic"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "What should volunteers do if they find something sharp?",
+   "options": [
+    "pick it up carefully",
+    "bury it in the sand",
+    "call a person in a yellow jacket"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What did most of last year's rubbish consist of?",
+   "options": [
+    "furniture and toys",
+    "small items such as cigarette ends and bottle tops",
+    "glass bottles and cans"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "Which prize is a surprise?",
+   "options": [
+    "the one for the strangest object",
+    "the one for the fastest group",
+    "the one for the best team name"
+   ],
+   "key": 0
+  },
+  {
+   "n": 6,
+   "q": "What happens at one o'clock?",
+   "options": [
+    "The rubbish is weighed.",
+    "There is a barbecue.",
+    "The groups go home."
+   ],
+   "key": 1
+  }
+ ]
+}

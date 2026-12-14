@@ -1,0 +1,132 @@
+{
+ "title": "Teens Listening B1 29",
+ "name": "Phone Plan",
+ "intro": "You will hear a boy talking to a shop assistant about a phone plan. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-29-words",
+ "type": "mc",
+ "audio": "part-29.mp3",
+ "script": [
+  [
+   "Seller",
+   "Hello, welcome to Mobile World. How can I help?"
+  ],
+  [
+   "Max",
+   "Hi. I'd like to change my phone plan. At the moment I pay fifteen euro a month, but I always run out of data in about two weeks."
+  ],
+  [
+   "Seller",
+   "How much data do you have now?"
+  ],
+  [
+   "Max",
+   "Three gigabytes."
+  ],
+  [
+   "Seller",
+   "That's very little. How do you use your phone mostly?"
+  ],
+  [
+   "Max",
+   "Videos, music and games. At home I use Wi-Fi, but at school there isn't any."
+  ],
+  [
+   "Seller",
+   "I see. We have three plans. The cheapest costs ten euro and gives you five gigabytes. The middle one costs eighteen euro, with twenty gigabytes. The top one has unlimited data for thirty euro, but you have to sign a two-year contract."
+  ],
+  [
+   "Max",
+   "Two years? That's too long. And my parents pay, so I need to ask them."
+  ],
+  [
+   "Seller",
+   "Understandable. The middle plan has no contract, and you can cancel at any time. There's also a student discount of two euro a month."
+  ],
+  [
+   "Max",
+   "So sixteen euro for twenty gigabytes. That sounds fair. Are there any hidden costs?"
+  ],
+  [
+   "Seller",
+   "Calls abroad are extra, and so is roaming outside Europe. Inside Europe, it's free."
+  ],
+  [
+   "Max",
+   "We go to Poland every summer, so that's fine. How long does the change take?"
+  ],
+  [
+   "Seller",
+   "Five minutes, but I need a parent's ID if you're under eighteen."
+  ],
+  [
+   "Max",
+   "My dad's coming at five to pick me up. Can I come back then?"
+  ],
+  [
+   "Seller",
+   "Sure. I'll keep the offer for you until we close at six."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What problem does Max have with his present plan?",
+   "options": [
+    "He has no data left after about two weeks.",
+    "His phone is too old.",
+    "The monthly bill is too high."
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "Where can't Max use Wi-Fi?",
+   "options": [
+    "at home",
+    "on the bus",
+    "at school"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "Why doesn't Max want the unlimited plan?",
+   "options": [
+    "It is too slow.",
+    "It needs a long contract.",
+    "His friends don't use it."
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "How much would the middle plan cost Max?",
+   "options": [
+    "eighteen euro",
+    "sixteen euro",
+    "twenty euro"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What costs extra?",
+   "options": [
+    "texts inside Europe",
+    "using the phone in Poland",
+    "calls to other countries"
+   ],
+   "key": 2
+  },
+  {
+   "n": 6,
+   "q": "What does Max need to bring back to the shop?",
+   "options": [
+    "a parent with an ID",
+    "his birth certificate",
+    "his old SIM card"
+   ],
+   "key": 0
+  }
+ ]
+}

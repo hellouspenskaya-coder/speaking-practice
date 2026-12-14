@@ -1,0 +1,136 @@
+{
+ "title": "Teens Listening B1 28",
+ "name": "Teen Radio Show",
+ "intro": "You will hear a radio interview with a boy who runs a school radio show. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-28-words",
+ "type": "mc",
+ "audio": "part-28.mp3",
+ "script": [
+  [
+   "Interviewer",
+   "Today my guest is Kai, who runs the school radio show. Kai, how did it start?"
+  ],
+  [
+   "Kai",
+   "Two years ago I was bored in the lunch break, and I asked the head teacher whether I could play music in the canteen. She said yes, but only if I also read the news."
+  ],
+  [
+   "Interviewer",
+   "So it became a real show?"
+  ],
+  [
+   "Kai",
+   "Slowly. Now we have six presenters, and we broadcast every Wednesday and Friday at half past twelve."
+  ],
+  [
+   "Interviewer",
+   "What's your favourite part?"
+  ],
+  [
+   "Kai",
+   "Interviews. Last month I talked to a local footballer, and I was so nervous that I forgot my first question."
+  ],
+  [
+   "Interviewer",
+   "What happened?"
+  ],
+  [
+   "Kai",
+   "I asked him about his breakfast instead! He laughed, and it turned into the best interview of the year."
+  ],
+  [
+   "Interviewer",
+   "Do you plan the show?"
+  ],
+  [
+   "Kai",
+   "Of course. We make a list of topics on Monday, write short scripts on Tuesday, and record a test on Wednesday morning. The rules are simple: no swearing, and no gossip about teachers."
+  ],
+  [
+   "Interviewer",
+   "Is it difficult to be popular?"
+  ],
+  [
+   "Kai",
+   "Not really. Many students complain about the music, but when I ask them to suggest songs, they never do!"
+  ],
+  [
+   "Interviewer",
+   "What do you want to do after school?"
+  ],
+  [
+   "Kai",
+   "Work in radio, maybe. A real station has offered me two weeks of work experience in July, and I'm so excited about it."
+  ],
+  [
+   "Interviewer",
+   "What advice do you have for beginners?"
+  ],
+  [
+   "Kai",
+   "Don't speak too fast, and smile while you talk. People can hear it."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How did the radio show begin?",
+   "options": [
+    "Kai asked to play music in the canteen.",
+    "A teacher asked Kai to start it.",
+    "It was a prize in a competition."
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "What condition did the head teacher set?",
+   "options": [
+    "Kai had to pay for the equipment.",
+    "Kai also had to read the news.",
+    "Kai could only play classical music."
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "When is the show broadcast?",
+   "options": [
+    "on Monday and Tuesday",
+    "on Tuesday and Thursday",
+    "on Wednesday and Friday"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What went wrong during the interview with the footballer?",
+   "options": [
+    "The microphone stopped working.",
+    "The footballer arrived late.",
+    "Kai forgot his first question."
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "What happens on Wednesday morning?",
+   "options": [
+    "The team records a test.",
+    "The team writes the scripts.",
+    "The team chooses the topics."
+   ],
+   "key": 0
+  },
+  {
+   "n": 6,
+   "q": "What has a real radio station offered Kai?",
+   "options": [
+    "a part-time job",
+    "two weeks of work experience",
+    "his own programme"
+   ],
+   "key": 1
+  }
+ ]
+}

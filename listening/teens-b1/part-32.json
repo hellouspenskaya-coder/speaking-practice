@@ -1,0 +1,132 @@
+{
+ "title": "Teens Listening B1 32",
+ "name": "Winter Trip",
+ "intro": "You will hear a girl asking her mother to let her go on a school ski trip. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-32-words",
+ "type": "mc",
+ "audio": "part-32.mp3",
+ "script": [
+  [
+   "Lena",
+   "Mum, the school is organising a ski trip in February, and I'd really like to go."
+  ],
+  [
+   "Mum",
+   "How long is it?"
+  ],
+  [
+   "Lena",
+   "Six days, from the tenth to the sixteenth, in the Alps. We'd travel overnight by coach."
+  ],
+  [
+   "Mum",
+   "And how much is it?"
+  ],
+  [
+   "Lena",
+   "Four hundred and eighty euro, which includes the hotel, the lessons and the ski pass. But we have to rent the equipment, and that's another hundred and twenty."
+  ],
+  [
+   "Mum",
+   "That's a lot. Have you skied before?"
+  ],
+  [
+   "Lena",
+   "Once, when I was ten, with Dad. I fell a lot, but I loved it. There are beginner groups, so I'd be fine."
+  ],
+  [
+   "Mum",
+   "What about school? You'd miss a few days."
+  ],
+  [
+   "Lena",
+   "Only Monday to Wednesday of the second week, because the first four days are in the half-term holiday. And the teachers say they'll give us extra work, but not too much."
+  ],
+  [
+   "Mum",
+   "Who's going as a supervisor?"
+  ],
+  [
+   "Lena",
+   "Mr Jones and Ms Green, plus a medical assistant. There's also a meeting for parents on the twelfth of January."
+  ],
+  [
+   "Mum",
+   "I'll come. I have a few worries, to be honest, like the overnight coach."
+  ],
+  [
+   "Lena",
+   "It's safe! The driver has to stop every two hours. Please, Mum, it's the last school trip before exams."
+  ],
+  [
+   "Mum",
+   "Let me talk to your father. If we agree, we'll pay half now and half in January. Would you give up your birthday present?"
+  ],
+  [
+   "Lena",
+   "Absolutely! I'd rather have the trip."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How long is the trip?",
+   "options": [
+    "four days",
+    "six days",
+    "ten days"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "How will the group travel?",
+   "options": [
+    "by train",
+    "by plane",
+    "by coach, overnight"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "What is NOT included in the price of four hundred and eighty euro?",
+   "options": [
+    "hiring the equipment",
+    "the hotel",
+    "the lessons"
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "What does Lena say about her skiing experience?",
+   "options": [
+    "She has never skied.",
+    "She has skied once and fell often.",
+    "She is quite an expert."
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "When is the meeting for parents?",
+   "options": [
+    "on the second of January",
+    "on the twelfth of February",
+    "on the twelfth of January"
+   ],
+   "key": 2
+  },
+  {
+   "n": 6,
+   "q": "What would Lena give up for the trip?",
+   "options": [
+    "her holiday",
+    "her phone",
+    "her birthday present"
+   ],
+   "key": 2
+  }
+ ]
+}

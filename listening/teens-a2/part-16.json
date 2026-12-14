@@ -1,0 +1,61 @@
+{
+ "title": "Teens Listening A2 16",
+ "name": "School Trip",
+ "intro": "You will hear a teacher talking about a school trip. For questions 1–5, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-16-words",
+ "type": "gaps",
+ "audio": "part-16.mp3",
+ "script": [
+  [
+   "Teacher",
+   "Listen, everyone. Next Wednesday we're going to the science museum. The bus leaves school at eight fifteen, so don't be late. The trip costs six euro, and you must pay by Friday. Bring a packed lunch and a bottle of water, but no sweets, please. We'll come back at three o'clock. Your group leader is Mrs Hall. If you are ill, phone the school office."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "Next",
+   "after": "we are going to the science museum.",
+   "keys": [
+    "wednesday"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "The bus leaves school at",
+   "after": "",
+   "keys": [
+    "8.15",
+    "8:15",
+    "eight fifteen",
+    "quarter past eight"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "The trip costs",
+   "after": "euro.",
+   "keys": [
+    "6",
+    "6th",
+    "six"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "Bring a packed",
+   "after": "and a bottle of water.",
+   "keys": [
+    "lunch"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "The group leader is Mrs",
+   "after": "",
+   "keys": [
+    "hall"
+   ]
+  }
+ ]
+}

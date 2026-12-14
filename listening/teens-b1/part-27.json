@@ -1,0 +1,136 @@
+{
+ "title": "Teens Listening B1 27",
+ "name": "Football Fan Club",
+ "intro": "You will hear two friends talking about a new school club. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-27-words",
+ "type": "mc",
+ "audio": "part-27.mp3",
+ "script": [
+  [
+   "Tom",
+   "Dan, have you heard? Mr Jones is starting a football fan club at school."
+  ],
+  [
+   "Dan",
+   "Really? What would we do in it?"
+  ],
+  [
+   "Tom",
+   "Watch matches on the big screen in the sports hall once a month, and travel to one real match each term. He says the first one is City against Rovers."
+  ],
+  [
+   "Dan",
+   "City? I support Rovers. We'd be in the wrong section!"
+  ],
+  [
+   "Tom",
+   "Ha! Maybe not. He said we could sit in the neutral area. Anyway, the club costs twenty euro a year."
+  ],
+  [
+   "Dan",
+   "Twenty? What do we get for that?"
+  ],
+  [
+   "Tom",
+   "A scarf, a T-shirt, and cheaper tickets, about ten euro less."
+  ],
+  [
+   "Dan",
+   "Not bad. But my dad says I can't go to away games without a parent."
+  ],
+  [
+   "Tom",
+   "Mr Jones said a teacher goes with each group, plus a parent helper. My dad has already volunteered."
+  ],
+  [
+   "Dan",
+   "Great. How do we join?"
+  ],
+  [
+   "Tom",
+   "There's a form on the noticeboard. You need a parent's signature, and you must hand it in before the end of the month."
+  ],
+  [
+   "Dan",
+   "That's in a week. Can we make a banner for the first meeting?"
+  ],
+  [
+   "Tom",
+   "Yes! The art teacher will give us the paint. We have to decide on a name for the club first, though."
+  ],
+  [
+   "Dan",
+   "How about The Late Goals?"
+  ],
+  [
+   "Tom",
+   "Funny, but Mr Jones wants something serious, like United Fans. Let's vote at the first meeting, on Wednesday."
+  ],
+  [
+   "Dan",
+   "Count me in. I'll bring biscuits."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How often will members watch matches at school?",
+   "options": [
+    "every week",
+    "once a month",
+    "once a term"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "Why does Dan joke about the wrong section?",
+   "options": [
+    "He supports a different team from the one Tom likes.",
+    "He has no ticket.",
+    "He is afraid of crowds."
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "What do members get for twenty euro?",
+   "options": [
+    "free tickets",
+    "a football",
+    "a scarf, a T-shirt and cheaper tickets"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "Who will go with each group to a match?",
+   "options": [
+    "only a teacher",
+    "a teacher and a parent helper",
+    "Mr Jones's family"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What must be done before the end of the month?",
+   "options": [
+    "hand in a signed form",
+    "pay the money",
+    "paint a banner"
+   ],
+   "key": 0
+  },
+  {
+   "n": 6,
+   "q": "What will happen at the first meeting?",
+   "options": [
+    "They will paint a banner.",
+    "They will watch a match.",
+    "They will choose a name by voting."
+   ],
+   "key": 2
+  }
+ ]
+}

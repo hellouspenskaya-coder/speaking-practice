@@ -1,0 +1,76 @@
+{
+ "title": "Teens Listening B1 13",
+ "name": "Street Food Festival",
+ "intro": "You will hear a vlogger talking about a food festival. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-13-words",
+ "type": "mc",
+ "audio": "part-13.mp3",
+ "script": [
+  [
+   "Vlogger",
+   "Hi everyone, and welcome back to my channel! Today I'm at the Street Food Festival in the old town, and honestly, I've never seen so many people in one place. The festival started on Friday and finishes tomorrow evening, so you still have time to come. Entry is free, but you pay for each meal. I started at the Korean stall, where they sell spicy chicken in a paper cone. It's four euro, and it was so hot that I needed three cups of water. Then my friend recommended a Mexican van that has the longest queue here. I waited twenty minutes for one taco, and to be fair, it was worth it, the sauce was amazing. The surprise of the day was a stall selling sweet potato chips with honey, which sounds strange but tastes really good. For vegetarians, there's a whole corner with falafel and vegetable burgers, and I tried a mushroom burger that was better than most meat ones. Prices go from three to eight euro, so bring cash, because only half of the stalls accept cards. If you like music, there's a small stage near the fountain, and tonight a local band plays at seven. The only thing I didn't enjoy is the rubbish: the bins fill up quickly and people leave plastic everywhere. The organisers promised to empty them every hour, but I haven't seen anyone do it yet. Anyway, my favourite today was the honey chips. Tell me in the comments what I should try tomorrow, and don't forget to like and subscribe!"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How much does it cost to enter the festival?",
+   "options": [
+    "It is free.",
+    "three euro",
+    "eight euro"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "Why did he drink so much water?",
+   "options": [
+    "The weather was very hot.",
+    "The chicken was very spicy.",
+    "He walked a long way."
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What did he think about the Mexican taco?",
+   "options": [
+    "It was not worth the wait.",
+    "It was too small.",
+    "It was worth waiting for."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What surprised him most?",
+   "options": [
+    "the mushroom burger",
+    "the falafel",
+    "the sweet potato chips with honey"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "What does he say about paying?",
+   "options": [
+    "Everything is cash only.",
+    "Some of the stalls don't take cards.",
+    "Cards are accepted everywhere."
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "What does he complain about?",
+   "options": [
+    "the loud music",
+    "the rubbish",
+    "the high prices"
+   ],
+   "key": 1
+  }
+ ]
+}

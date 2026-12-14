@@ -1,0 +1,86 @@
+{
+ "title": "Teens Listening A2 18",
+ "name": "Training Change",
+ "intro": "You will hear a coach talking to a boy. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-18-words",
+ "type": "mc",
+ "audio": "part-18.mp3",
+ "script": [
+  [
+   "Coach",
+   "Listen, boys. Training changes next week. Tuesday training is cancelled because the hall is closed. We'll train on Wednesday at six instead, and on Friday at five as usual. Bring your own water."
+  ],
+  [
+   "Dan",
+   "Can I come late on Wednesday? I have a guitar lesson until half past five."
+  ],
+  [
+   "Coach",
+   "Yes, but not later than six fifteen."
+  ],
+  [
+   "Dan",
+   "OK. Is there a match on Saturday?"
+  ],
+  [
+   "Coach",
+   "Yes, against Blue Lake, at ten o'clock."
+  ],
+  [
+   "Dan",
+   "Great! I'll be there early."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Which training is cancelled?",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Friday"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "Why is it cancelled?",
+   "options": [
+    "The coach is ill.",
+    "The hall is closed.",
+    "It is too cold."
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What time is training on Wednesday?",
+   "options": [
+    "at five",
+    "at six",
+    "at seven"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "Why will Dan be late on Wednesday?",
+   "options": [
+    "He has a music lesson.",
+    "He has a dentist appointment.",
+    "He has extra homework."
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "What time is the match on Saturday?",
+   "options": [
+    "at nine",
+    "at ten",
+    "at eleven"
+   ],
+   "key": 1
+  }
+ ]
+}

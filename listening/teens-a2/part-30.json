@@ -1,0 +1,90 @@
+{
+ "title": "Teens Listening A2 30",
+ "name": "Hotel Check-in",
+ "intro": "You will hear a man talking to a hotel receptionist. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-30-words",
+ "type": "mc",
+ "audio": "part-30.mp3",
+ "script": [
+  [
+   "Receptionist",
+   "Good afternoon. Can I help you?"
+  ],
+  [
+   "Dad",
+   "Yes, we have a booking under the name Brown, for four people."
+  ],
+  [
+   "Receptionist",
+   "Yes, a family room for three nights. It's room two one four, on the second floor."
+  ],
+  [
+   "Dad",
+   "What time is breakfast?"
+  ],
+  [
+   "Receptionist",
+   "From seven to ten, in the restaurant."
+  ],
+  [
+   "Dad",
+   "Is there a pool?"
+  ],
+  [
+   "Receptionist",
+   "Yes, on the roof. And the Wi-Fi is free. The password is on your key card."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How many people are in the family?",
+   "options": [
+    "three",
+    "four",
+    "five"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "How long will they stay?",
+   "options": [
+    "two nights",
+    "three nights",
+    "a week"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What is their room number?",
+   "options": [
+    "124",
+    "241",
+    "214"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "When does breakfast finish?",
+   "options": [
+    "at nine",
+    "at ten",
+    "at eleven"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "Where is the Wi-Fi password?",
+   "options": [
+    "on the key card",
+    "on the door",
+    "at the desk"
+   ],
+   "key": 0
+  }
+ ]
+}

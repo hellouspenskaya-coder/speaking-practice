@@ -1,0 +1,132 @@
+{
+ "title": "Teens Listening B1 16",
+ "name": "Lost Luggage",
+ "intro": "You will hear a girl talking to an airport clerk. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-16-words",
+ "type": "mc",
+ "audio": "part-16.mp3",
+ "script": [
+  [
+   "Clerk",
+   "Good evening. How can I help?"
+  ],
+  [
+   "Lena",
+   "Hi. My suitcase hasn't arrived. We landed from Rome an hour ago, and I waited at the belt until everyone had left."
+  ],
+  [
+   "Clerk",
+   "I'm sorry about that. Can I see your luggage tag?"
+  ],
+  [
+   "Lena",
+   "Here. It's a big blue suitcase with a yellow ribbon on the handle."
+  ],
+  [
+   "Clerk",
+   "Thank you. Let me check. It seems it was sent to Madrid by mistake, because the tags look very similar."
+  ],
+  [
+   "Lena",
+   "Madrid? My football boots are in there, and I have a match the day after tomorrow!"
+  ],
+  [
+   "Clerk",
+   "It will come on the first flight tomorrow, which lands at nine fifteen. We'll deliver it to your address by lunchtime."
+  ],
+  [
+   "Lena",
+   "I'm staying with my grandparents in the countryside, about forty kilometres from here."
+  ],
+  [
+   "Clerk",
+   "That's not a problem. Our driver covers that area. Please write the address here, and a phone number."
+  ],
+  [
+   "Lena",
+   "Can I buy some clothes? I only have what I'm wearing and my hand luggage."
+  ],
+  [
+   "Clerk",
+   "We can give you up to fifty euro for essentials, but you must keep the receipts. If you throw them away, we can't refund you."
+  ],
+  [
+   "Lena",
+   "OK. And will the airline pay for the boots if they don't arrive?"
+  ],
+  [
+   "Clerk",
+   "If the case isn't delivered within three days, it's registered as lost, and you can make a claim online. But that's rare. Most bags are found within a day."
+  ],
+  [
+   "Lena",
+   "I hope so. Thank you for your help."
+  ],
+  [
+   "Clerk",
+   "You're welcome. Here's your reference number. Please keep it safe."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Where did Lena fly from?",
+   "options": [
+    "Madrid",
+    "London",
+    "Rome"
+   ],
+   "key": 2
+  },
+  {
+   "n": 2,
+   "q": "How can she recognise her suitcase?",
+   "options": [
+    "It is blue with a yellow ribbon.",
+    "It is red with a sticker.",
+    "It is black and very big."
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "What happened to the suitcase?",
+   "options": [
+    "Somebody stole it.",
+    "It was damaged on the plane.",
+    "It went to the wrong city."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "Why is it urgent for Lena?",
+   "options": [
+    "Her passport is inside.",
+    "She has a match in two days.",
+    "Her phone is inside."
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "How will she get the suitcase?",
+   "options": [
+    "It will be brought to her house around midday.",
+    "She must collect it at the airport.",
+    "It will be posted next week."
+   ],
+   "key": 0
+  },
+  {
+   "n": 6,
+   "q": "What must she do to get money back for clothes?",
+   "options": [
+    "phone the airline every day",
+    "fill in a form at the desk",
+    "keep all the receipts"
+   ],
+   "key": 2
+  }
+ ]
+}

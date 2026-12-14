@@ -1,0 +1,63 @@
+{
+ "title": "Teens Listening A2 29",
+ "name": "Sports Day",
+ "intro": "You will hear a teacher talking about Sports Day. For questions 1–5, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-29-words",
+ "type": "gaps",
+ "audio": "part-29.mp3",
+ "script": [
+  [
+   "Teacher",
+   "Good morning, everybody. Sports Day is on Friday, the ninth of June. We start at nine thirty on the school field. There are races, a long jump and a football match. Every class has a different colour. Class 7B is yellow. Please bring a hat and a bottle of water. Parents can come at eleven. After the games we have a picnic lunch in the yard."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "Sports Day is on",
+   "after": "June.",
+   "keys": [
+    "9",
+    "9th",
+    "ninth"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "It starts at",
+   "after": "",
+   "keys": [
+    "9.30",
+    "9:30",
+    "nine thirty",
+    "half past nine"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "Class 7B is",
+   "after": "",
+   "keys": [
+    "yellow"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "Parents can come at",
+   "after": "",
+   "keys": [
+    "11",
+    "11th",
+    "eleven"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "The picnic lunch is in the",
+   "after": "",
+   "keys": [
+    "yard"
+   ]
+  }
+ ]
+}

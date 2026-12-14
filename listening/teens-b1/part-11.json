@@ -1,0 +1,128 @@
+{
+ "title": "Teens Listening B1 11",
+ "name": "Parents Say No",
+ "intro": "You will hear a boy talking to his mother about a concert. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-11-words",
+ "type": "mc",
+ "audio": "part-11.mp3",
+ "script": [
+  [
+   "Max",
+   "Mum, can I talk to you about Saturday? Tom's got tickets for the Blue Wolves concert in Vilnius, and he asked me to go with him."
+  ],
+  [
+   "Mum",
+   "In Vilnius? That's a long way, Max. How would you get home?"
+  ],
+  [
+   "Max",
+   "There's a train at eleven forty, and it gets back at one thirty. Tom's older brother is coming with us, so we won't be alone."
+  ],
+  [
+   "Mum",
+   "One thirty in the morning? Absolutely not. You know the rule: you must be home by midnight."
+  ],
+  [
+   "Max",
+   "But the concert finishes at ten thirty! I can't leave early, the last songs are always the best part."
+  ],
+  [
+   "Mum",
+   "What about a hotel? Then you could take the first train on Sunday."
+  ],
+  [
+   "Max",
+   "Tom's brother says that's too expensive. The tickets already cost sixty euro each, and I've saved only seventy."
+  ],
+  [
+   "Mum",
+   "Then it's not only the time, it's also the money. Have you asked your dad?"
+  ],
+  [
+   "Max",
+   "Dad said it was up to you. He thinks it's fine if an adult comes with us."
+  ],
+  [
+   "Mum",
+   "Hmm. Who is this brother, exactly? I've never met him."
+  ],
+  [
+   "Max",
+   "Mum, you met him at Tom's birthday party. He's the tall one with the red car."
+  ],
+  [
+   "Mum",
+   "Oh, him! He seemed sensible. Tell you what: if his mother phones me tonight and your grandmother can pick you up from the station, I'll think about it."
+  ],
+  [
+   "Max",
+   "Seriously? Thanks, Mum! I'll text Tom right now."
+  ],
+  [
+   "Mum",
+   "I didn't say yes. I said I'd think about it. And you'll pay ten euro towards the ticket from your pocket money."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Why does Max want to talk to his mother?",
+   "options": [
+    "He needs some money for school.",
+    "He would like to go to a concert in another city.",
+    "He wants her to drive him to a party."
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "Why is the late train a problem?",
+   "options": [
+    "It arrives after the time he must be home.",
+    "It is always very crowded.",
+    "It doesn't stop at his town."
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "Why doesn't Max want to leave the concert early?",
+   "options": [
+    "He has a special seat.",
+    "Tom's brother is on the stage.",
+    "The final songs are the most exciting."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "Why can't they stay in a hotel?",
+   "options": [
+    "It would cost too much.",
+    "All the hotels are full.",
+    "Mum hates hotels."
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "What is Dad's opinion?",
+   "options": [
+    "It is a bad idea.",
+    "It is acceptable if an adult goes too.",
+    "He wants to go as well."
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "What must happen before Mum decides?",
+   "options": [
+    "Max must save more money.",
+    "Tom's brother must visit their house.",
+    "Tom's mother must phone, and Grandma must be able to collect Max."
+   ],
+   "key": 2
+  }
+ ]
+}

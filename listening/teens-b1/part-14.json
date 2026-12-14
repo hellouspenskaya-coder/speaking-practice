@@ -1,0 +1,124 @@
+{
+ "title": "Teens Listening B1 14",
+ "name": "Choosing a Holiday",
+ "intro": "You will hear a girl talking to her father about the summer holiday. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-14-words",
+ "type": "mc",
+ "audio": "part-14.mp3",
+ "script": [
+  [
+   "Lena",
+   "Dad, I've looked at the three options for the summer. Can we decide tonight?"
+  ],
+  [
+   "Dad",
+   "Go on, tell me."
+  ],
+  [
+   "Lena",
+   "Option one is Croatia: beaches, boat trips, and the flight is only two hours. Option two is a cycling tour in the Alps. Option three is a city break in Rome."
+  ],
+  [
+   "Dad",
+   "Croatia sounds nice, but August is the most expensive month, and Mum doesn't like crowded beaches."
+  ],
+  [
+   "Lena",
+   "True. The cycling trip is cheaper, but I read the programme and we'd cycle sixty kilometres a day. I'd be exhausted by day two!"
+  ],
+  [
+   "Dad",
+   "Hmm, I'm not that fit either. What about Rome?"
+  ],
+  [
+   "Lena",
+   "Rome is boiling hot in August, sometimes thirty-eight degrees. There's a cooler week at the end of September, but then I'd miss lessons."
+  ],
+  [
+   "Dad",
+   "Your mother won't allow that. How about Croatia in June? Prices are lower, and the sea is warm enough."
+  ],
+  [
+   "Lena",
+   "My exams finish on the twentieth of June, so we could leave on the twenty-second."
+  ],
+  [
+   "Dad",
+   "Perfect. The flights would be about a hundred euro each, I think."
+  ],
+  [
+   "Lena",
+   "And we could stay in the apartment my aunt recommended, near a small village instead of a big resort."
+  ],
+  [
+   "Dad",
+   "That sounds ideal. Let's show Mum the plan after dinner. But Lena, I'm paying only for the apartment and the flights. The boat trips are on you."
+  ],
+  [
+   "Lena",
+   "Deal! I'll use my birthday money."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What does Lena want to do?",
+   "options": [
+    "ask Dad for money",
+    "choose a holiday that evening",
+    "book the flights at once"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What is the problem with Croatia in August?",
+   "options": [
+    "It costs more than other months and is crowded.",
+    "It is too far away.",
+    "There are no beaches."
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "Why does Lena reject the cycling tour?",
+   "options": [
+    "It would be too dangerous.",
+    "It would be too tiring.",
+    "It is too expensive."
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "Why don't they choose Rome?",
+   "options": [
+    "There are no flights.",
+    "Dad doesn't like cities.",
+    "It is too hot in August, and the cooler dates would mean missing school."
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "When will they leave for Croatia?",
+   "options": [
+    "on 20 June",
+    "on 22 June",
+    "in August"
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "What will Lena pay for herself?",
+   "options": [
+    "the flights",
+    "the apartment",
+    "the boat trips"
+   ],
+   "key": 2
+  }
+ ]
+}

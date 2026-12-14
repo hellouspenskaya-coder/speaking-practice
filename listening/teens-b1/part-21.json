@@ -1,0 +1,128 @@
+{
+ "title": "Teens Listening B1 21",
+ "name": "Skateboarding",
+ "intro": "You will hear two friends talking about skateboarding. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-21-words",
+ "type": "mc",
+ "audio": "part-21.mp3",
+ "script": [
+  [
+   "Kai",
+   "Hey Dan, did you see the new skatepark by the river?"
+  ],
+  [
+   "Dan",
+   "Yes! I went on Saturday. It's huge, but it was full of little kids, so I couldn't do any tricks."
+  ],
+  [
+   "Kai",
+   "Early morning is the best time. I was there at seven on Sunday, and it was empty."
+  ],
+  [
+   "Dan",
+   "Seven on a Sunday? You're crazy. I prefer to sleep. Anyway, I'm still learning to do an ollie."
+  ],
+  [
+   "Kai",
+   "Really? It took me about three months. The trick is to put your back foot on the edge of the board and jump at the same time."
+  ],
+  [
+   "Dan",
+   "I always forget that part. And I fell twice. My knee still hurts."
+  ],
+  [
+   "Kai",
+   "Do you wear a helmet and knee pads?"
+  ],
+  [
+   "Dan",
+   "A helmet, yes. Pads? No, they're too hot."
+  ],
+  [
+   "Kai",
+   "Bad idea. My cousin broke his wrist last year, and he couldn't play the guitar for a month."
+  ],
+  [
+   "Dan",
+   "OK, OK. I'll buy pads. Do you know a good shop?"
+  ],
+  [
+   "Kai",
+   "Don't buy the cheap ones from the supermarket. There's a skate shop near the station, and they have a sale until Friday."
+  ],
+  [
+   "Dan",
+   "Great. Do you want to come with me, and then go to the park?"
+  ],
+  [
+   "Kai",
+   "I can't today. I'm helping my sister move house. But tomorrow after school is fine."
+  ],
+  [
+   "Dan",
+   "Perfect. See you at the gate at four."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Why couldn't Dan do tricks on Saturday?",
+   "options": [
+    "The skatepark was closed.",
+    "It was raining.",
+    "There were too many small children."
+   ],
+   "key": 2
+  },
+  {
+   "n": 2,
+   "q": "When was the skatepark empty?",
+   "options": [
+    "on Sunday at seven",
+    "on Saturday afternoon",
+    "on Friday evening"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "What advice does Kai give about the ollie?",
+   "options": [
+    "Look down at your feet.",
+    "Use a bigger board.",
+    "Jump at the same time as you put your back foot on the edge."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "Why doesn't Dan wear knee pads?",
+   "options": [
+    "They are too expensive.",
+    "They are too hot.",
+    "He forgot to buy them."
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What happened to Kai's cousin?",
+   "options": [
+    "He lost his board.",
+    "He broke his wrist.",
+    "He won a prize."
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "Why can't Kai go to the shop today?",
+   "options": [
+    "He has homework.",
+    "He is working.",
+    "He is helping his sister."
+   ],
+   "key": 2
+  }
+ ]
+}

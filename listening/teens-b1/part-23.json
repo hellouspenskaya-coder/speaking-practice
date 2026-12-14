@@ -1,0 +1,132 @@
+{
+ "title": "Teens Listening B1 23",
+ "name": "Babysitting Job",
+ "intro": "You will hear a woman explaining a job to a girl. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-23-words",
+ "type": "mc",
+ "audio": "part-23.mp3",
+ "script": [
+  [
+   "Ms Green",
+   "Thanks for coming, Lena. As I said on the phone, I need someone on Saturday evening, from six to eleven."
+  ],
+  [
+   "Lena",
+   "No problem. How old are the children?"
+  ],
+  [
+   "Ms Green",
+   "Oliver is seven and Emma is four. Emma goes to bed at half past seven and Oliver at eight."
+  ],
+  [
+   "Lena",
+   "What do they eat?"
+  ],
+  [
+   "Ms Green",
+   "I'll leave pasta in the fridge. Emma doesn't like tomato, so there's just butter on hers. And no sweets after dinner."
+  ],
+  [
+   "Lena",
+   "OK. Do they have any special routines?"
+  ],
+  [
+   "Ms Green",
+   "Emma needs a story before sleep, always the same one about a rabbit. Oliver reads by himself, but he'll try to stay up until nine. Don't let him."
+  ],
+  [
+   "Lena",
+   "And what if there's an emergency?"
+  ],
+  [
+   "Ms Green",
+   "My number is on the fridge, and the neighbour, Mr Adams, lives at number twelve. He's always at home. Please don't invite friends, and no phone while the children are awake."
+  ],
+  [
+   "Lena",
+   "That makes sense. How much do you pay?"
+  ],
+  [
+   "Ms Green",
+   "Eight euro an hour. So forty for the evening, and I'll add ten if we come home after eleven."
+  ],
+  [
+   "Lena",
+   "That's fine. Is there Wi-Fi?"
+  ],
+  [
+   "Ms Green",
+   "Yes, the password is on the router, but please use it only after the children are asleep."
+  ],
+  [
+   "Lena",
+   "Great. I'll be here at a quarter to six."
+  ],
+  [
+   "Ms Green",
+   "Wonderful. Oh, and Oliver loves chess, so you might play a game before dinner."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "When does Ms Green need Lena?",
+   "options": [
+    "on Saturday evening",
+    "on Friday night",
+    "on Sunday afternoon"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "Who goes to bed first?",
+   "options": [
+    "Oliver",
+    "Emma",
+    "They go at the same time."
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What doesn't Emma like?",
+   "options": [
+    "pasta",
+    "butter",
+    "tomato"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What is Oliver likely to do?",
+   "options": [
+    "refuse to eat",
+    "try to stay up late",
+    "refuse to read"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What mustn't Lena do?",
+   "options": [
+    "play chess",
+    "tell stories",
+    "use her phone while the children are awake"
+   ],
+   "key": 2
+  },
+  {
+   "n": 6,
+   "q": "How much will she earn if the family is home by eleven?",
+   "options": [
+    "forty euro",
+    "fifty euro",
+    "eight euro"
+   ],
+   "key": 0
+  }
+ ]
+}

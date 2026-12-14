@@ -1,0 +1,132 @@
+{
+ "title": "Teens Listening B1 22",
+ "name": "Hiking with Parents",
+ "intro": "You will hear a boy and his father planning a hike. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-22-words",
+ "type": "mc",
+ "audio": "part-22.mp3",
+ "script": [
+  [
+   "Dad",
+   "Tom, put the map away for a minute. We need to decide which path to take."
+  ],
+  [
+   "Tom",
+   "The one on the left looks shorter, Dad. It's only six kilometres to the lake."
+  ],
+  [
+   "Dad",
+   "Shorter, but steep. The right one is nine kilometres, but it goes through the forest and it's much easier on the knees. And Mum's knee is still sore."
+  ],
+  [
+   "Tom",
+   "Mum would hate nine kilometres. Besides, we started late. It's already eleven."
+  ],
+  [
+   "Dad",
+   "True. Let's check the weather, though. The forecast said rain after three."
+  ],
+  [
+   "Tom",
+   "Then take the short path, and we'll be at the lake by one. We can eat there and come back down before it rains."
+  ],
+  [
+   "Dad",
+   "Fine, but I don't like going up steep slopes in the wet. If it gets cloudy earlier, we turn back. Agreed?"
+  ],
+  [
+   "Tom",
+   "Agreed. Did you bring the sandwiches?"
+  ],
+  [
+   "Dad",
+   "Yes, ham and cheese, plus two bottles of water. I left the third one in the car, I'm afraid."
+  ],
+  [
+   "Tom",
+   "Dad! That's not enough for three people."
+  ],
+  [
+   "Dad",
+   "There's a stream near the lake. We can fill the bottles there, as long as we use the tablets."
+  ],
+  [
+   "Tom",
+   "Tablets? Gross. I'd rather buy a bottle at the hut."
+  ],
+  [
+   "Dad",
+   "The hut is closed on Mondays, Tom. Look, there's a sign."
+  ],
+  [
+   "Tom",
+   "OK, tablets it is. Come on, Mum is waiting by the gate!"
+  ],
+  [
+   "Dad",
+   "Don't forget your jacket. It gets windy on top."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What is the difference between the two paths?",
+   "options": [
+    "The right path is longer but easier.",
+    "The right path is steeper.",
+    "The left path goes through a forest."
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "Why do they choose the left path?",
+   "options": [
+    "It has the best views.",
+    "They started late and Mum's knee hurts.",
+    "The forest path is closed."
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "When is rain expected?",
+   "options": [
+    "in the morning",
+    "at night",
+    "in the afternoon, after three"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What will they do if clouds appear earlier?",
+   "options": [
+    "carry on to the lake",
+    "go back down",
+    "wait in the forest"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What has Dad forgotten?",
+   "options": [
+    "one bottle of water",
+    "the sandwiches",
+    "the jackets"
+   ],
+   "key": 0
+  },
+  {
+   "n": 6,
+   "q": "Why can't Tom buy water at the hut?",
+   "options": [
+    "It is too expensive.",
+    "There is no hut.",
+    "It is closed today."
+   ],
+   "key": 2
+  }
+ ]
+}

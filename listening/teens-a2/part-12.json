@@ -1,0 +1,102 @@
+{
+ "title": "Teens Listening A2 12",
+ "name": "At the Doctor",
+ "intro": "You will hear a woman phoning the doctor's office. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-12-words",
+ "type": "mc",
+ "audio": "part-12.mp3",
+ "script": [
+  [
+   "Receptionist",
+   "Doctor Kane's office. Can I help you?"
+  ],
+  [
+   "Mum",
+   "Hello. I'd like an appointment for my son. He has a sore throat and a headache."
+  ],
+  [
+   "Receptionist",
+   "How long has he been ill?"
+  ],
+  [
+   "Mum",
+   "Since Sunday, so three days now."
+  ],
+  [
+   "Receptionist",
+   "Does he have a temperature?"
+  ],
+  [
+   "Mum",
+   "Yes, thirty-eight degrees."
+  ],
+  [
+   "Receptionist",
+   "The doctor can see him on Thursday at ten past four."
+  ],
+  [
+   "Mum",
+   "That's fine. He finishes school at three."
+  ],
+  [
+   "Receptionist",
+   "Please bring his health card. And he should drink a lot of water."
+  ],
+  [
+   "Mum",
+   "Thank you. See you on Thursday."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What is wrong with the boy?",
+   "options": [
+    "He has a sore throat and a headache.",
+    "He has a broken arm.",
+    "He has a sore leg."
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "How long has he been ill?",
+   "options": [
+    "one day",
+    "two days",
+    "three days"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "What is his temperature?",
+   "options": [
+    "36 degrees",
+    "38 degrees",
+    "39 degrees"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "What time is the appointment?",
+   "options": [
+    "4.10",
+    "4.15",
+    "3.10"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "What must the boy bring?",
+   "options": [
+    "his school bag",
+    "some medicine",
+    "his health card"
+   ],
+   "key": 2
+  }
+ ]
+}

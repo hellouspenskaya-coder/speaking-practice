@@ -1,0 +1,64 @@
+{
+ "title": "Teens Listening A2 31",
+ "name": "Airport",
+ "intro": "You will hear an announcement at an airport. For questions 1–5, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-31-words",
+ "type": "gaps",
+ "audio": "part-31.mp3",
+ "script": [
+  [
+   "Announcer",
+   "Attention, please. Flight BA four five two to London is now boarding at gate twelve. Passengers must have their passports and boarding passes ready. The flight leaves at ten forty-five. Passengers for the flight to Rome: your flight is delayed by one hour. Thank you."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "The flight to",
+   "after": "is now boarding.",
+   "keys": [
+    "london"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "The gate number is",
+   "after": "",
+   "keys": [
+    "12",
+    "12th",
+    "twelve"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "The flight leaves at",
+   "after": "",
+   "keys": [
+    "10.45",
+    "10:45",
+    "ten forty five",
+    "quarter to eleven"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "Passengers must have their passports and",
+   "after": "ready.",
+   "keys": [
+    "boarding passes",
+    "boarding pass"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "The flight to Rome is delayed by",
+   "after": "hour.",
+   "keys": [
+    "1",
+    "1st",
+    "one"
+   ]
+  }
+ ]
+}

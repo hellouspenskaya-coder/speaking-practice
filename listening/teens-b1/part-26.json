@@ -1,0 +1,136 @@
+{
+ "title": "Teens Listening B1 26",
+ "name": "Cooking Competition",
+ "intro": "You will hear an interview with a girl who won a school cooking competition. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-26-words",
+ "type": "mc",
+ "audio": "part-26.mp3",
+ "script": [
+  [
+   "Interviewer",
+   "Lena, congratulations on winning the school cooking competition! How do you feel?"
+  ],
+  [
+   "Lena",
+   "Honestly, I'm still shocked. I thought the boy with the chocolate cake would win."
+  ],
+  [
+   "Interviewer",
+   "What did you cook?"
+  ],
+  [
+   "Lena",
+   "A vegetable lasagne, but with sweet potato instead of pasta. My grandmother taught me the sauce when I was ten."
+  ],
+  [
+   "Interviewer",
+   "Did anything go wrong?"
+  ],
+  [
+   "Lena",
+   "Yes! Ten minutes before the end, I realised I had forgotten the salt in the sauce. I panicked, but the judge said later that it tasted just right."
+  ],
+  [
+   "Interviewer",
+   "The judges had a very strict checklist, didn't they?"
+  ],
+  [
+   "Lena",
+   "Right. Taste counted for forty percent, the look of the plate for thirty, and cleanliness for thirty. I lost points for cleanliness because I spilled flour on the table."
+  ],
+  [
+   "Interviewer",
+   "How long did you prepare?"
+  ],
+  [
+   "Lena",
+   "About three weeks. I tried the recipe eight times at home, and my family ate lasagne every night!"
+  ],
+  [
+   "Interviewer",
+   "What's the prize?"
+  ],
+  [
+   "Lena",
+   "A cooking course in the town centre, and a set of professional knives."
+  ],
+  [
+   "Interviewer",
+   "Would you like to be a chef?"
+  ],
+  [
+   "Lena",
+   "Maybe, but first I want to finish school. I think cooking is better as a hobby, because chefs work very long hours."
+  ],
+  [
+   "Interviewer",
+   "Any advice for next year's participants?"
+  ],
+  [
+   "Lena",
+   "Practise a lot, keep calm, and clean as you go."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Who did Lena expect to win?",
+   "options": [
+    "herself",
+    "a boy who made a chocolate cake",
+    "a girl who made pizza"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What was special about her lasagne?",
+   "options": [
+    "It had no cheese.",
+    "It was served cold.",
+    "She used sweet potato instead of pasta."
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "What nearly went wrong?",
+   "options": [
+    "She burned the dish.",
+    "She forgot to put in the salt.",
+    "She lost her recipe."
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "Why did she lose points?",
+   "options": [
+    "The sauce was too salty.",
+    "Her dish was late.",
+    "She made a mess on the table."
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "How did she prepare?",
+   "options": [
+    "She watched cooking videos.",
+    "She cooked the dish eight times at home.",
+    "She went to a cooking course."
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "What does she think about becoming a chef?",
+   "options": [
+    "She will start straight away.",
+    "It might be better as a hobby because of the long hours.",
+    "She doesn't like cooking much."
+   ],
+   "key": 1
+  }
+ ]
+}

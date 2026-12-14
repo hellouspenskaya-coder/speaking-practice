@@ -1,0 +1,98 @@
+{
+ "title": "Teens Listening A2 26",
+ "name": "A Birthday Present",
+ "intro": "You will hear a boy and his mum talking about a present. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-26-words",
+ "type": "mc",
+ "audio": "part-26.mp3",
+ "script": [
+  [
+   "Dan",
+   "Mum, what can I buy Dad for his birthday?"
+  ],
+  [
+   "Mum",
+   "What does he like?"
+  ],
+  [
+   "Dan",
+   "Cycling and music."
+  ],
+  [
+   "Mum",
+   "A new bell for his bike is cheap."
+  ],
+  [
+   "Dan",
+   "He has a bell. What about a cap?"
+  ],
+  [
+   "Mum",
+   "He has three. How about a book about the Tour de France?"
+  ],
+  [
+   "Dan",
+   "Good idea! How much is it?"
+  ],
+  [
+   "Mum",
+   "About fifteen euro."
+  ],
+  [
+   "Dan",
+   "I have twenty. I'll buy it on Saturday, and I'll make a card."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What does Dad like?",
+   "options": [
+    "cooking and music",
+    "cycling and music",
+    "football and films"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What does Dad already have?",
+   "options": [
+    "a bell",
+    "a book",
+    "a helmet"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "What present does Dan choose?",
+   "options": [
+    "a cap",
+    "a bell",
+    "a book"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "How much is the present?",
+   "options": [
+    "about fifteen euro",
+    "about twenty euro",
+    "about fifty euro"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "When will Dan buy it?",
+   "options": [
+    "on Friday",
+    "on Saturday",
+    "on Sunday"
+   ],
+   "key": 1
+  }
+ ]
+}

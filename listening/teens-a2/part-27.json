@@ -1,0 +1,90 @@
+{
+ "title": "Teens Listening A2 27",
+ "name": "Late for School",
+ "intro": "You will hear a teacher talking to a boy. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-27-words",
+ "type": "mc",
+ "audio": "part-27.mp3",
+ "script": [
+  [
+   "Teacher",
+   "Tom, you're late again."
+  ],
+  [
+   "Tom",
+   "Sorry. The bus didn't come."
+  ],
+  [
+   "Teacher",
+   "What time did you leave home?"
+  ],
+  [
+   "Tom",
+   "At a quarter to eight. I waited twenty minutes."
+  ],
+  [
+   "Teacher",
+   "And then?"
+  ],
+  [
+   "Tom",
+   "I walked, and it started to rain."
+  ],
+  [
+   "Teacher",
+   "Next time take the other bus, number twelve. Now sit down and open your book at page forty."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Why was Tom late?",
+   "options": [
+    "He woke up late.",
+    "He lost his key.",
+    "His bus didn't come."
+   ],
+   "key": 2
+  },
+  {
+   "n": 2,
+   "q": "What time did he leave home?",
+   "options": [
+    "7.45",
+    "7.15",
+    "8.15"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "How long did he wait?",
+   "options": [
+    "ten minutes",
+    "twenty minutes",
+    "an hour"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "What happened when he walked?",
+   "options": [
+    "It started to rain.",
+    "He met a friend.",
+    "He fell."
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "Which bus should he take next time?",
+   "options": [
+    "number two",
+    "number twenty",
+    "number twelve"
+   ],
+   "key": 2
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "title": "Teens Listening A2 24",
+ "name": "School Library",
+ "intro": "You will hear a girl talking to the school librarian. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-24-words",
+ "type": "mc",
+ "audio": "part-24.mp3",
+ "script": [
+  [
+   "Lena",
+   "Hello. I'm looking for a book about space."
+  ],
+  [
+   "Librarian",
+   "Science books are on the second floor, on the left."
+  ],
+  [
+   "Lena",
+   "Can I take two books?"
+  ],
+  [
+   "Librarian",
+   "You can take three, for two weeks."
+  ],
+  [
+   "Lena",
+   "What happens if I'm late?"
+  ],
+  [
+   "Librarian",
+   "Then you pay ten cents a day."
+  ],
+  [
+   "Lena",
+   "OK. Is there a quiet place to read?"
+  ],
+  [
+   "Librarian",
+   "Yes, room four. But please don't eat or drink there."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What book is Lena looking for?",
+   "options": [
+    "a book about animals",
+    "a book about space",
+    "a book about sport"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "Where are the science books?",
+   "options": [
+    "on the first floor",
+    "on the second floor, on the left",
+    "on the second floor, on the right"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "How many books can Lena take?",
+   "options": [
+    "two",
+    "three",
+    "five"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "What happens if she is late?",
+   "options": [
+    "She pays ten cents a day.",
+    "She cannot borrow books again.",
+    "She pays one euro."
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "What can't she do in room four?",
+   "options": [
+    "read",
+    "work",
+    "eat or drink"
+   ],
+   "key": 2
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "title": "Teens Listening A2 13",
+ "name": "Weather Plans",
+ "intro": "You will hear a voice message from a girl called Lena. For questions 1–5, complete the notes. Write ONE WORD or a NUMBER in each gap. Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-13-words",
+ "type": "gaps",
+ "audio": "part-13.mp3",
+ "script": [
+  [
+   "Lena",
+   "Hi, Anna, it's Lena. Are we still going to the park on Saturday? I checked the weather. In the morning it will be cloudy, and only twelve degrees. In the afternoon the sun will come out, and it will be sixteen. On Sunday it will rain all day, so don't plan anything outside. Please bring a jacket and a bottle of water. Let's meet at the main gate at two o'clock. My brother will come too, and he'll bring his football."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "before": "On Saturday morning the weather will be",
+   "after": "",
+   "keys": [
+    "cloudy"
+   ]
+  },
+  {
+   "n": 2,
+   "before": "In the afternoon it will be",
+   "after": "degrees.",
+   "keys": [
+    "16",
+    "16th",
+    "sixteen"
+   ]
+  },
+  {
+   "n": 3,
+   "before": "On Sunday it will",
+   "after": "all day.",
+   "keys": [
+    "rain"
+   ]
+  },
+  {
+   "n": 4,
+   "before": "Bring a jacket and a bottle of",
+   "after": "",
+   "keys": [
+    "water"
+   ]
+  },
+  {
+   "n": 5,
+   "before": "Meet at the main gate at",
+   "after": "",
+   "keys": [
+    "2",
+    "2nd",
+    "two",
+    "two o'clock"
+   ]
+  }
+ ]
+}

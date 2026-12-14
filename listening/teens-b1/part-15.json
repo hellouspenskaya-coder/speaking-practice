@@ -1,0 +1,128 @@
+{
+ "title": "Teens Listening B1 15",
+ "name": "School Uniform",
+ "intro": "You will hear a student talking to her head teacher about the school uniform. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-15-words",
+ "type": "mc",
+ "audio": "part-15.mp3",
+ "script": [
+  [
+   "Head teacher",
+   "Thank you for coming, Lena. As head of the student council, you wanted to talk about the uniform."
+  ],
+  [
+   "Lena",
+   "Yes. Many students feel the blazer is uncomfortable, especially in summer. Last term, thirty people signed a petition."
+  ],
+  [
+   "Head teacher",
+   "I read it. But there are good reasons for a uniform. It makes everyone look equal, so nobody feels bad about expensive clothes."
+  ],
+  [
+   "Lena",
+   "I understand, but the blazer costs eighty euro, and some families can hardly afford it, especially if they have two children at school."
+  ],
+  [
+   "Head teacher",
+   "That's a fair point. What do you suggest?"
+  ],
+  [
+   "Lena",
+   "Keep the uniform, but allow a polo shirt and light trousers in summer, and let us wear the blazer only for special events."
+  ],
+  [
+   "Head teacher",
+   "The polo shirt could work. But the school logo must be on it. And we'd need the parents' opinion before changing anything."
+  ],
+  [
+   "Lena",
+   "We could send a short survey. I've already written the questions. It would take a week."
+  ],
+  [
+   "Head teacher",
+   "Last year a similar idea failed because only a few parents replied, so please make it easy to fill in on a phone."
+  ],
+  [
+   "Lena",
+   "I'll keep it to five questions."
+  ],
+  [
+   "Head teacher",
+   "Very well. If most parents agree, I'll bring it to the school board in November. They meet on the ninth."
+  ],
+  [
+   "Lena",
+   "Thank you! And what if they say no?"
+  ],
+  [
+   "Head teacher",
+   "Then we might try one month as a trial, but I can't promise anything. And remember, trainers are still not allowed, uniform or not."
+  ],
+  [
+   "Lena",
+   "Of course. I'll start on the survey tomorrow."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What problem does Lena mention first?",
+   "options": [
+    "The blazer is uncomfortable in hot weather.",
+    "The colour is ugly.",
+    "The skirts are too short."
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "What reason for having a uniform does the head teacher give?",
+   "options": [
+    "It saves time in the morning.",
+    "It makes students look equal.",
+    "Parents asked for it."
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "Why is the blazer a problem for some families?",
+   "options": [
+    "It is too expensive for them.",
+    "It wears out quickly.",
+    "It is hard to find."
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "What does Lena suggest?",
+   "options": [
+    "getting rid of the uniform",
+    "new colours for the blazer",
+    "lighter clothes in summer and the blazer only for special events"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "What must happen before any change?",
+   "options": [
+    "The teachers must vote.",
+    "The parents must be asked.",
+    "The students must sign again."
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "What will the head teacher do if most parents agree?",
+   "options": [
+    "change the rules immediately",
+    "take the idea to the school board in November",
+    "start a one-month trial"
+   ],
+   "key": 1
+  }
+ ]
+}

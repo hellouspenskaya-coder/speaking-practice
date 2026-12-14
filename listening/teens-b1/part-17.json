@@ -1,0 +1,132 @@
+{
+ "title": "Teens Listening B1 17",
+ "name": "Quitting Guitar",
+ "intro": "You will hear a boy talking to his father about his guitar lessons. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-17-words",
+ "type": "mc",
+ "audio": "part-17.mp3",
+ "script": [
+  [
+   "Dan",
+   "Dad, can we talk? I've been thinking about my guitar lessons."
+  ],
+  [
+   "Dad",
+   "Of course. Is there a problem with your teacher?"
+  ],
+  [
+   "Dan",
+   "No, Mr Brooks is great. It's just that I don't enjoy it any more. I practise for twenty minutes, it feels like homework, and my fingers hurt."
+  ],
+  [
+   "Dad",
+   "You wanted to learn for two years, and we bought you an expensive guitar."
+  ],
+  [
+   "Dan",
+   "I know, and I'm sorry. But I'd rather use the time for basketball. The team practises on Thursdays, at the same time as my lesson."
+  ],
+  [
+   "Dad",
+   "Hmm. I don't think you should give up completely. Remember how happy you were when you played at Grandma's birthday?"
+  ],
+  [
+   "Dan",
+   "That was fun because I played a song I chose myself. Mr Brooks only gives me exercises and old classical pieces."
+  ],
+  [
+   "Dad",
+   "Have you told him that?"
+  ],
+  [
+   "Dan",
+   "Not yet. I was afraid he'd be disappointed."
+  ],
+  [
+   "Dad",
+   "Teachers prefer honesty. Why don't you ask for pop songs, or play with other kids? There's a youth band at the community centre."
+  ],
+  [
+   "Dan",
+   "A band? I never thought about that. But what about basketball?"
+  ],
+  [
+   "Dad",
+   "The band meets on Sundays, so you could do both."
+  ],
+  [
+   "Dan",
+   "I'd like to try. But if I hate it, I'm quitting."
+  ],
+  [
+   "Dad",
+   "Fair enough. Give it a month, then we'll decide. I'll only sell the guitar if you really want to stop."
+  ],
+  [
+   "Dan",
+   "Deal. Thanks, Dad."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What does Dan say about his lessons?",
+   "options": [
+    "His teacher is unkind.",
+    "He doesn't enjoy them any more.",
+    "They cost too much."
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What would Dan prefer to do on Thursdays?",
+   "options": [
+    "play basketball",
+    "learn the drums",
+    "do extra homework"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "Why did Dan enjoy playing at Grandma's birthday?",
+   "options": [
+    "Lots of people came.",
+    "He had a new guitar.",
+    "He played a song of his own choice."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What was Dan afraid of?",
+   "options": [
+    "that his father would be angry",
+    "that his teacher would be disappointed",
+    "that he would lose his friends"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What does Dad suggest?",
+   "options": [
+    "asking for pop songs or joining a youth band",
+    "changing to a new teacher",
+    "practising for an hour every day"
+   ],
+   "key": 0
+  },
+  {
+   "n": 6,
+   "q": "What do they agree?",
+   "options": [
+    "Dan will sell his guitar.",
+    "Dan will stop playing basketball.",
+    "Dan will try the band for a month."
+   ],
+   "key": 2
+  }
+ ]
+}

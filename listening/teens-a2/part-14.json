@@ -1,0 +1,102 @@
+{
+ "title": "Teens Listening A2 14",
+ "name": "Shopping for Clothes",
+ "intro": "You will hear a girl and her mum in a clothes shop. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-14-words",
+ "type": "mc",
+ "audio": "part-14.mp3",
+ "script": [
+  [
+   "Lena",
+   "Mum, can I try this jumper on?"
+  ],
+  [
+   "Mum",
+   "Yes, the changing rooms are over there. How much is it?"
+  ],
+  [
+   "Lena",
+   "Thirty-five euro."
+  ],
+  [
+   "Mum",
+   "That's expensive. There's a sale on the second floor. Let's look there first."
+  ],
+  [
+   "Lena",
+   "OK. Oh, look! The same jumper, but it's only twenty euro."
+  ],
+  [
+   "Mum",
+   "Good. What size do you need?"
+  ],
+  [
+   "Lena",
+   "Small. And I'd like the green one, not the grey one."
+  ],
+  [
+   "Mum",
+   "Try it on. Does it fit?"
+  ],
+  [
+   "Lena",
+   "Yes, it's perfect. Do I need new trainers too?"
+  ],
+  [
+   "Mum",
+   "No, you got new ones in the summer. Let's pay."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What does Lena want to do first?",
+   "options": [
+    "pay for a jumper",
+    "try on a jumper",
+    "buy trainers"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "How much is the jumper at the beginning?",
+   "options": [
+    "20 euro",
+    "25 euro",
+    "35 euro"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "Where is the sale?",
+   "options": [
+    "on the first floor",
+    "on the second floor",
+    "on the third floor"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "Which jumper does Lena choose?",
+   "options": [
+    "the grey one",
+    "the green one",
+    "the blue one"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What does Mum say about trainers?",
+   "options": [
+    "Lena has new ones already.",
+    "They are too expensive.",
+    "The shop has none."
+   ],
+   "key": 0
+  }
+ ]
+}

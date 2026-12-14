@@ -1,0 +1,136 @@
+{
+ "title": "Teens Listening B1 30",
+ "name": "Exchange Student",
+ "intro": "You will hear a teacher talking to a boy who has come back from a school exchange. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-30-words",
+ "type": "mc",
+ "audio": "part-30.mp3",
+ "script": [
+  [
+   "Ms Green",
+   "Welcome back, Dan! How was your month in Germany?"
+  ],
+  [
+   "Dan",
+   "Amazing, but harder than I expected. In the first week I understood almost nothing, even though I'd studied German for three years."
+  ],
+  [
+   "Ms Green",
+   "Why was it so difficult?"
+  ],
+  [
+   "Dan",
+   "People speak fast, and they use dialect. My host family lived near Munich, and they said things like Servus instead of hello. At school I only understood the maths lessons, because numbers are the same."
+  ],
+  [
+   "Ms Green",
+   "Did that change?"
+  ],
+  [
+   "Dan",
+   "After about ten days. I started listening to the radio at breakfast, and my host brother helped me with vocabulary. By the third week I even made jokes."
+  ],
+  [
+   "Ms Green",
+   "What about the food?"
+  ],
+  [
+   "Dan",
+   "Fantastic. I loved the pretzels, but I couldn't eat the white sausages. They're served for breakfast, and I didn't dare to try them."
+  ],
+  [
+   "Ms Green",
+   "What was your host family like?"
+  ],
+  [
+   "Dan",
+   "Very kind. Their house was big, and they had two dogs. The only problem was the rule that everyone must be home by eight, even at weekends."
+  ],
+  [
+   "Ms Green",
+   "Would you do it again?"
+  ],
+  [
+   "Dan",
+   "Definitely. Actually, my host brother is coming here in April for a month, and he'll stay with us."
+  ],
+  [
+   "Ms Green",
+   "Wonderful. Could you show him the school?"
+  ],
+  [
+   "Dan",
+   "Of course, and I'd like him to join our basketball team too."
+  ],
+  [
+   "Ms Green",
+   "Good idea. Please write a short report for the school newsletter."
+  ],
+  [
+   "Dan",
+   "I'll do it by the end of next week."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What was difficult for Dan at first?",
+   "options": [
+    "He couldn't find the school.",
+    "He understood very little of what people said.",
+    "He felt homesick."
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "Which lessons did he understand easily?",
+   "options": [
+    "maths",
+    "history",
+    "music"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "What helped him improve?",
+   "options": [
+    "listening to the radio and getting help from his host brother",
+    "extra lessons after school",
+    "watching films in German"
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "What didn't Dan try?",
+   "options": [
+    "pretzels",
+    "chocolate cake",
+    "white sausages"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "What did he dislike about the family's rules?",
+   "options": [
+    "having no screens at dinner",
+    "having to be home by eight, even at weekends",
+    "helping in the kitchen"
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "What will happen in April?",
+   "options": [
+    "Dan will travel again.",
+    "Dan's host brother will come to stay.",
+    "Dan will give a talk at school."
+   ],
+   "key": 1
+  }
+ ]
+}

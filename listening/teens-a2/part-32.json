@@ -1,0 +1,98 @@
+{
+ "title": "Teens Listening A2 32",
+ "name": "Talent Show",
+ "intro": "You will hear two friends talking about a school show. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-32-words",
+ "type": "mc",
+ "audio": "part-32.mp3",
+ "script": [
+  [
+   "Lena",
+   "Tom, are you going to the talent show?"
+  ],
+  [
+   "Tom",
+   "Maybe. Are you?"
+  ],
+  [
+   "Lena",
+   "Yes, I'll sing a pop song in English."
+  ],
+  [
+   "Tom",
+   "Nice. I can't sing, but I can do magic tricks."
+  ],
+  [
+   "Lena",
+   "Really? Show me!"
+  ],
+  [
+   "Tom",
+   "Not now. The show is on Thursday at seven, in the hall."
+  ],
+  [
+   "Lena",
+   "Tickets cost two euro."
+  ],
+  [
+   "Tom",
+   "I'll bring my little brother."
+  ],
+  [
+   "Lena",
+   "He can sit with my mum."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What will Lena do in the show?",
+   "options": [
+    "dance",
+    "play the piano",
+    "sing"
+   ],
+   "key": 2
+  },
+  {
+   "n": 2,
+   "q": "What kind of song will she sing?",
+   "options": [
+    "rock",
+    "pop",
+    "jazz"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What can Tom do?",
+   "options": [
+    "magic tricks",
+    "juggle",
+    "play the guitar"
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "When is the show?",
+   "options": [
+    "on Tuesday at seven",
+    "on Thursday at six",
+    "on Thursday at seven"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "How much is a ticket?",
+   "options": [
+    "two euro",
+    "twelve euro",
+    "free"
+   ],
+   "key": 0
+  }
+ ]
+}

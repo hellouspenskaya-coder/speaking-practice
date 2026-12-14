@@ -1,0 +1,98 @@
+{
+ "title": "Teens Listening A2 20",
+ "name": "Game Shop",
+ "intro": "You will hear a boy buying a computer game. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-a2-20-words",
+ "type": "mc",
+ "audio": "part-20.mp3",
+ "script": [
+  [
+   "Max",
+   "Hello. Do you have the new racing game?"
+  ],
+  [
+   "Assistant",
+   "Yes. Is it for the console or for the computer?"
+  ],
+  [
+   "Max",
+   "The console. How much is it?"
+  ],
+  [
+   "Assistant",
+   "Fifty euro, but it's forty with a student card."
+  ],
+  [
+   "Max",
+   "I have a student card. Here it is."
+  ],
+  [
+   "Assistant",
+   "Great. Do you want a bag?"
+  ],
+  [
+   "Max",
+   "No, thanks. Is there a second controller too?"
+  ],
+  [
+   "Assistant",
+   "Yes, it's twenty-five euro."
+  ],
+  [
+   "Max",
+   "Just the game, please. Can I pay by card?"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Which game does Max want?",
+   "options": [
+    "a racing game",
+    "a football game",
+    "a quiz game"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "What is the game for?",
+   "options": [
+    "a computer",
+    "a phone",
+    "a console"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "How much does Max pay for the game?",
+   "options": [
+    "25 euro",
+    "40 euro",
+    "50 euro"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "Does Max want a bag?",
+   "options": [
+    "Yes, a big one.",
+    "Yes, a small one.",
+    "No."
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "What will Max buy?",
+   "options": [
+    "the game and a controller",
+    "only the game",
+    "only a controller"
+   ],
+   "key": 1
+  }
+ ]
+}

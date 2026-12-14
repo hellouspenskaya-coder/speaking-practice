@@ -1,0 +1,76 @@
+{
+ "title": "Teens Listening B1 24",
+ "name": "Online Safety",
+ "intro": "You will hear a teacher giving a talk about staying safe online. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-24-words",
+ "type": "mc",
+ "audio": "part-24.mp3",
+ "script": [
+  [
+   "Teacher",
+   "Good morning, everyone. Today's lesson is about staying safe online, and I'd like to start with a story. Last year, a student at another school received a message from someone who said he was a famous gamer. He offered free skins if she sent a photo and her home address. She almost did it, but luckily she told her older brother, who recognised the scam. The first rule is simple: never share personal information with someone you don't know in real life, even if they seem friendly. The second rule is about passwords. Most people use short passwords, such as their name and birth year, which hackers can guess in a few seconds. A better idea is a sentence of four random words, like purple bicycle noisy cheese. It's easy to remember, but very hard to crack. Also, never use one password for everything. If one site is hacked, all your accounts are in danger. The third rule is about photos. Before you post a picture, ask yourself: would I be happy if my grandmother, or my future boss, saw this? Once something is online, it's almost impossible to delete completely. Finally, if something upsets you, whether it's a message or a video, don't answer. Take a screenshot, block the person and tell an adult you trust. You won't be in trouble. Next week a police officer is visiting to answer your questions, so write them down and give them to me by Friday."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What did the girl in the story almost do?",
+   "options": [
+    "send her photo and address to a stranger",
+    "buy some game skins",
+    "meet the gamer"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "Who helped her?",
+   "options": [
+    "her teacher",
+    "her older brother",
+    "a police officer"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What is wrong with most passwords?",
+   "options": [
+    "They are too long.",
+    "They are written down.",
+    "They are short and easy to guess."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What does the speaker recommend?",
+   "options": [
+    "a phrase of four random words",
+    "a name and a birth year",
+    "the same password everywhere"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "What should you ask yourself before posting a photo?",
+   "options": [
+    "How many likes will it get?",
+    "Would a grandmother or a boss be happy to see it?",
+    "Is the picture sharp enough?"
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "What should students do by Friday?",
+   "options": [
+    "change all their passwords",
+    "delete their accounts",
+    "write down questions for the police officer"
+   ],
+   "key": 2
+  }
+ ]
+}

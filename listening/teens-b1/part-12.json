@@ -1,0 +1,132 @@
+{
+ "title": "Teens Listening B1 12",
+ "name": "Gaming Tournament",
+ "intro": "You will hear a boy phoning about a gaming tournament. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-12-words",
+ "type": "mc",
+ "audio": "part-12.mp3",
+ "script": [
+  [
+   "Organiser",
+   "Hello, Gaming Hall, Rita speaking."
+  ],
+  [
+   "Dan",
+   "Hi, I'm calling about the tournament next month. I'd like to enter, but the website is a bit confusing."
+  ],
+  [
+   "Organiser",
+   "No problem. It takes place on the fourteenth of March. The doors open at nine, but the first matches begin at ten."
+  ],
+  [
+   "Dan",
+   "Do I need to come with a team?"
+  ],
+  [
+   "Organiser",
+   "In the football game you play alone. In the racing game you need a partner. Most people prefer the team events, to be honest."
+  ],
+  [
+   "Dan",
+   "OK, I'll play alone. How much is it?"
+  ],
+  [
+   "Organiser",
+   "Twelve euro if you register before the first of March. After that it's eighteen. Players under fifteen get a discount, so you'd pay eight."
+  ],
+  [
+   "Dan",
+   "I'm fourteen. Can I bring my own controller?"
+  ],
+  [
+   "Organiser",
+   "Yes, but only a wired one, because wireless controllers can disturb other players. We provide the consoles, the screens and the headphones."
+  ],
+  [
+   "Dan",
+   "What are the prizes?"
+  ],
+  [
+   "Organiser",
+   "The winner gets a gaming chair, and second place gets a headset. There's also a prize for the best sportsmanship, which is a gift voucher."
+  ],
+  [
+   "Dan",
+   "Cool. Can my mum watch?"
+  ],
+  [
+   "Organiser",
+   "Of course. Spectators enter free, and there's a café on the first floor. One more thing: all players must show an ID or a school card."
+  ],
+  [
+   "Dan",
+   "I have my school card. I'll register tonight. Thanks!"
+  ],
+  [
+   "Organiser",
+   "See you there, and good luck!"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Why is Dan phoning?",
+   "options": [
+    "The website doesn't work.",
+    "He wants to enter the tournament but finds the website unclear.",
+    "He wants to cancel his place."
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "When do the first matches start?",
+   "options": [
+    "at nine",
+    "at ten",
+    "at eleven"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What is different about the racing game?",
+   "options": [
+    "It is more expensive.",
+    "It is only for adults.",
+    "Players need a partner."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "How much will Dan pay?",
+   "options": [
+    "twelve euro",
+    "eighteen euro",
+    "eight euro"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "What kind of controller can players NOT use?",
+   "options": [
+    "a wireless one",
+    "a wired one",
+    "one from the organisers"
+   ],
+   "key": 0
+  },
+  {
+   "n": 6,
+   "q": "What will the prize for good sportsmanship be?",
+   "options": [
+    "a gaming chair",
+    "a headset",
+    "a gift voucher"
+   ],
+   "key": 2
+  }
+ ]
+}

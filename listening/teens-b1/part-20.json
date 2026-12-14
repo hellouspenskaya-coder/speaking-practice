@@ -1,0 +1,132 @@
+{
+ "title": "Teens Listening B1 20",
+ "name": "Exam Stress",
+ "intro": "You will hear a teacher talking to a student about studying. For questions 1–6, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "teens-listening-b1-20-words",
+ "type": "mc",
+ "audio": "part-20.mp3",
+ "script": [
+  [
+   "Ms Green",
+   "Tom, thanks for staying. I wanted to talk about your last test. Your result was lower than usual."
+  ],
+  [
+   "Tom",
+   "I know. I studied for hours, but my mind went blank."
+  ],
+  [
+   "Ms Green",
+   "It happens to many students. How have you been preparing?"
+  ],
+  [
+   "Tom",
+   "I read my notes again and again, and I stay up until two in the morning. Then I'm too tired."
+  ],
+  [
+   "Ms Green",
+   "Reading again and again isn't very effective. It's better to test yourself with questions, and to take short breaks."
+  ],
+  [
+   "Tom",
+   "Breaks? I thought that wastes time."
+  ],
+  [
+   "Ms Green",
+   "The opposite. After about forty minutes, concentration drops. Try studying for forty minutes, then walk or stretch for ten."
+  ],
+  [
+   "Tom",
+   "OK. And sleep?"
+  ],
+  [
+   "Ms Green",
+   "Very important. Teenagers need around nine hours. Your brain stores information while you sleep."
+  ],
+  [
+   "Tom",
+   "Nine hours? That's impossible with my football training."
+  ],
+  [
+   "Ms Green",
+   "Then plan carefully. Study straight after school, before training, when you're fresher, not late at night."
+  ],
+  [
+   "Tom",
+   "I never thought of that. I always study after dinner."
+  ],
+  [
+   "Ms Green",
+   "Also, tell your friends you're studying, and put your phone in another room. I've seen students lose an hour to messages."
+  ],
+  [
+   "Tom",
+   "Guilty! I'll try all of that. What about the next test on Friday?"
+  ],
+  [
+   "Ms Green",
+   "Don't try to learn everything. Pick the three most important topics and practise those."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Why does Ms Green speak to Tom?",
+   "options": [
+    "He was rude in class.",
+    "He missed a lesson.",
+    "His test result was lower than normal."
+   ],
+   "key": 2
+  },
+  {
+   "n": 2,
+   "q": "What went wrong during the test?",
+   "options": [
+    "He ran out of time.",
+    "He couldn't remember anything.",
+    "He forgot his pen."
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What does Ms Green say about reading notes many times?",
+   "options": [
+    "It is not a very effective method.",
+    "It is the best way to learn.",
+    "It is too quick."
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "What does she recommend about breaks?",
+   "options": [
+    "Skip them before a test.",
+    "Take one long break.",
+    "Take a short break after forty minutes."
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "Why does Tom find nine hours of sleep difficult?",
+   "options": [
+    "He plays computer games.",
+    "He has football training.",
+    "His room is noisy."
+   ],
+   "key": 1
+  },
+  {
+   "n": 6,
+   "q": "What does she advise for Friday's test?",
+   "options": [
+    "Study all night.",
+    "Choose three main topics.",
+    "Ask a friend for help."
+   ],
+   "key": 1
+  }
+ ]
+}
