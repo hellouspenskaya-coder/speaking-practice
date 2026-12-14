@@ -1,0 +1,245 @@
+{
+  "topic": "Memory and misinformation",
+  "level": "C1",
+  "modes": [
+    "multipleChoice",
+    "multipleChoiceReverse",
+    "matchingDef",
+    "fillLetters",
+    "phraseBuilder",
+    "phraseMatch"
+  ],
+  "antonymPairs": [],
+  "items": [
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "mislead",
+          "pos": "verb"
+        },
+        {
+          "form": "misleading",
+          "pos": "adjective"
+        }
+      ],
+      "wordFormationSentence": "The witness was ___ by the way the question was worded.",
+      "wordFormationAnswer": "misled",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_1",
+      "type": "word",
+      "text": "misleading",
+      "definition": "Giving a wrong idea or impression, so that people believe something that is not true.",
+      "example": "A single misleading question can change what a witness remembers."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "susceptible",
+          "pos": "adjective"
+        },
+        {
+          "form": "susceptibility",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "Researchers measured each person's ___ to false suggestions.",
+      "wordFormationAnswer": "susceptibility",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_2",
+      "type": "word",
+      "text": "susceptible",
+      "definition": "Easily influenced or affected by something.",
+      "example": "Young children are more susceptible to suggestion than adults."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "fade",
+          "pos": "verb"
+        },
+        {
+          "form": "faded",
+          "pos": "adjective"
+        }
+      ],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": true,
+      "pastSimple": "faded",
+      "pastParticiple": "faded",
+      "verbSentence": "Over the years the colours in the old photograph ___.",
+      "verbAnswer": "faded",
+      "id": "item_3",
+      "type": "word",
+      "text": "fade",
+      "definition": "To become weaker or less clear over time.",
+      "example": "As the original memory fades, it is easier to replace it with a false detail."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "plant",
+          "pos": "verb"
+        }
+      ],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": true,
+      "pastSimple": "planted",
+      "pastParticiple": "planted",
+      "verbSentence": "The detective ___ a doubt in the jury's mind.",
+      "verbAnswer": "planted",
+      "id": "item_4",
+      "type": "word",
+      "text": "plant",
+      "definition": "To put an idea or a belief into someone's mind, often without them knowing it.",
+      "example": "Researchers managed to plant a false childhood memory in many of their participants."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "misattribute",
+          "pos": "verb"
+        },
+        {
+          "form": "misattribution",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "The experiment showed how easily ___ of a source can happen.",
+      "wordFormationAnswer": "misattribution",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": true,
+      "pastSimple": "misattributed",
+      "pastParticiple": "misattributed",
+      "verbSentence": "He ___ the quotation to the wrong author.",
+      "verbAnswer": "misattributed",
+      "id": "item_5",
+      "type": "word",
+      "text": "misattribute",
+      "definition": "To give the wrong source or cause for something, for example to remember hearing something as seeing it.",
+      "example": "People often misattribute a suggestion to their own experience."
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "builder",
+          "label": "Fill each gap with the right word",
+          "strip": [],
+          "text": "After the accident, the police officer asked a {1} question, and the witness began to doubt what she had seen. Young children are especially {2} to this kind of pressure, and so are older adults. As the original memory begins to {3}, it becomes easier for a false detail to take its place. Researchers have even managed to {4} entire events that never happened. Afterwards, people often {5} the suggestion to their own experience and sincerely believe they remember it.",
+          "gaps": [
+            {
+              "a": "misleading",
+              "b": "misleading"
+            },
+            {
+              "a": "susceptible",
+              "b": "susceptible"
+            },
+            {
+              "a": "fade",
+              "b": "fade"
+            },
+            {
+              "a": "plant",
+              "b": "plant"
+            },
+            {
+              "a": "misattribute",
+              "b": "misattribute"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
