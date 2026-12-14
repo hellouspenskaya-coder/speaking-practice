@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Verbs with prepositions",
+  "level": "B1",
+  "intro": "Verbs + prepositions: look at / for, listen to, wait for, depend on, talk about, agree with, arrive at / in and more.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct preposition.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Please don't laugh ___ my English.",
+          "options": [
+            "at",
+            "with",
+            "for"
+          ],
+          "answer": 0,
+          "why": "laugh at = to make fun of someone or something."
+        },
+        {
+          "q": "I'm waiting ___ the bus. It is late.",
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "answer": 1,
+          "why": "wait for + something or someone."
+        },
+        {
+          "q": "She is applying ___ a job in a bank.",
+          "options": [
+            "to",
+            "with",
+            "for"
+          ],
+          "answer": 2,
+          "why": "apply for a job."
+        },
+        {
+          "q": "We arrived ___ Vilnius at noon.",
+          "options": [
+            "in",
+            "at",
+            "to"
+          ],
+          "answer": 0,
+          "why": "arrive in + a city or country (arrive at + a smaller place, like a station)."
+        },
+        {
+          "q": "I agree ___ you. That is a good idea.",
+          "options": [
+            "to",
+            "with",
+            "for"
+          ],
+          "answer": 1,
+          "why": "agree with + a person."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing preposition.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Can you listen",
+          "hint": "",
+          "post": "this song and tell me what you think?",
+          "answer": "to",
+          "why": "listen to."
+        },
+        {
+          "pre": "My success will depend",
+          "hint": "",
+          "post": "how much I study.",
+          "answer": "on",
+          "why": "depend on."
+        },
+        {
+          "pre": "She is looking",
+          "hint": "",
+          "post": "her keys. She can't find them.",
+          "answer": "for",
+          "why": "look for = to try to find."
+        },
+        {
+          "pre": "He always pays",
+          "hint": "",
+          "post": "the coffee.",
+          "answer": "for",
+          "why": "pay for."
+        },
+        {
+          "pre": "We talked",
+          "hint": "",
+          "post": "our plans for the summer.",
+          "answer": "about",
+          "why": "talk about."
+        },
+        {
+          "pre": "I need to study",
+          "hint": "",
+          "post": "my maths exam next week.",
+          "answer": "for",
+          "why": "study for an exam."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "She smiled to me when I came in.",
+          "corrected": "She smiled at me when I came in.",
+          "why": "smile at someone."
+        },
+        {
+          "sentence": "Do you believe on ghosts?",
+          "corrected": "Do you believe in ghosts?",
+          "why": "believe in."
+        },
+        {
+          "sentence": "Can you help me for my homework?",
+          "corrected": "Can you help me with my homework?",
+          "why": "help (someone) with something."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for the correct preposition, 1 for meaning and use",
+      "prompt": "Write two sentences:",
+      "items": [
+        {
+          "prompt": "Write one sentence with wait for or look for.",
+          "criteria": "Accept any correct sentence with wait for / look for and the right preposition.",
+          "example": "I am looking for a new flat."
+        },
+        {
+          "prompt": "Write one sentence with speak to, write to or arrive at / in.",
+          "criteria": "Accept any correct sentence with the right preposition (speak to, write to, arrive at a small place, arrive in a city).",
+          "example": "I will speak to my teacher after the lesson."
+        }
+      ]
+    }
+  ]
+}
