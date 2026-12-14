@@ -281,7 +281,7 @@
         },
         {
           "pre": "I've bought some paint. I",
-          "hint": "paint",
+          "hint": "be going to / paint",
           "post": "my room this weekend.",
           "answer": "am going to paint",
           "why": "a plan: be going to."
