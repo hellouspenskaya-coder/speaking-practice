@@ -1,0 +1,257 @@
+{
+  "topic": "Memory and attachment",
+  "level": "C1",
+  "modes": [
+    "multipleChoice",
+    "multipleChoiceReverse",
+    "matchingDef",
+    "fillLetters",
+    "phraseBuilder",
+    "phraseMatch"
+  ],
+  "antonymPairs": [],
+  "items": [
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "distress",
+          "pos": "noun"
+        },
+        {
+          "form": "distressed",
+          "pos": "adjective"
+        },
+        {
+          "form": "distressing",
+          "pos": "adjective"
+        }
+      ],
+      "wordFormationSentence": "The news about the accident left her deeply ___.",
+      "wordFormationAnswer": "distressed",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_1",
+      "type": "word",
+      "text": "distress",
+      "definition": "A feeling of great worry, sadness or pain.",
+      "example": "The couple argued, and both of them were in visible distress."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "filter",
+          "pos": "verb"
+        },
+        {
+          "form": "filter",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": true,
+      "pastSimple": "filtered",
+      "pastParticiple": "filtered",
+      "verbSentence": "He ___ the news through his own prejudices.",
+      "verbAnswer": "filtered",
+      "id": "item_2",
+      "type": "word",
+      "text": "filter",
+      "definition": "To pass something through a screen of beliefs or feelings so that only some of it is kept or noticed.",
+      "example": "We filter our memories through what we believe about ourselves."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "reinforce",
+          "pos": "verb"
+        },
+        {
+          "form": "reinforcement",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "Praise acts as a ___ of good behaviour.",
+      "wordFormationAnswer": "reinforcement",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": true,
+      "pastSimple": "reinforced",
+      "pastParticiple": "reinforced",
+      "verbSentence": "The second experiment ___ the findings of the first.",
+      "verbAnswer": "reinforced",
+      "id": "item_3",
+      "type": "word",
+      "text": "reinforce",
+      "definition": "To make an idea, habit or feeling stronger.",
+      "example": "Biased memories can reinforce the way we see our relationships."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "robust",
+          "pos": "adjective"
+        },
+        {
+          "form": "robustness",
+          "pos": "noun"
+        }
+      ],
+      "wordFormationSentence": "Scientists tested the ___ of the finding with new samples.",
+      "wordFormationAnswer": "robustness",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_4",
+      "type": "word",
+      "text": "robust",
+      "definition": "Strong and not easily changed or broken, especially of a result that holds under different conditions.",
+      "example": "The effect was robust: it remained even after the researchers controlled for other factors."
+    },
+    {
+      "phonetic": "",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [
+        {
+          "form": "correlate",
+          "pos": "verb"
+        },
+        {
+          "form": "correlation",
+          "pos": "noun"
+        },
+        {
+          "form": "correlational",
+          "pos": "adjective"
+        }
+      ],
+      "wordFormationSentence": "There is a strong ___ between stress and forgetting.",
+      "wordFormationAnswer": "correlation",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "id": "item_5",
+      "type": "word",
+      "text": "correlational",
+      "definition": "Showing that two things are connected, but not that one causes the other.",
+      "example": "Because the study was correlational, it cannot prove that distress changes memory."
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "builder",
+          "label": "Fill each gap with the right word",
+          "strip": [],
+          "text": "The study was {1}, so it could show that two things went together but not that one caused the other. When couples argued, those who were in {2} often changed their memory of the quarrel. They seemed to {3} their recollections through their beliefs about themselves, and such distortions may {4} the existing patterns. Still, the findings were {5}: they held even after other factors had been controlled for.",
+          "gaps": [
+            {
+              "a": "correlational",
+              "b": "correlational"
+            },
+            {
+              "a": "distress",
+              "b": "distress"
+            },
+            {
+              "a": "filter",
+              "b": "filter"
+            },
+            {
+              "a": "reinforce",
+              "b": "reinforce"
+            },
+            {
+              "a": "robust",
+              "b": "robust"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
