@@ -1,0 +1,1249 @@
+{
+ "out": "listening",
+ "model": "gemini-3.8-flash-tts",
+ "checkModel": "gemini-flash-lite-latest",
+ "items": [
+  {
+   "name": "teens-b1/part-19",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Organiser",
+     "voice": "en-au-advisor-6",
+     "text": "Good morning, everybody, and thank you for coming to the beach clean-up. My name's Karen, and I'll explain how today works. We have two hours, from ten to twelve, and we'll work in groups of five. Each group gets gloves, a bucket and a bag. Please put plastic in the green bag and everything else in the grey one. Don't touch broken glass or anything sharp. If you find something like that, call one of us in the yellow jackets, and we'll deal with it. Last year, volunteers collected eight hundred kilos of rubbish on this beach, and most of it was cigarette ends, bottle tops and fishing rope. This year we'd like to beat that record. The group with the most rubbish gets a prize, but there's a surprise: we also give a prize for the strangest object, so keep your eyes open. Last time, someone found a doll's house and a kitchen chair! Water and snacks are in the white tent near the car park, and the toilets are behind it. If the weather turns bad, we'll stop early and move into the sports hall. At twelve we'll weigh everything together, and at one there's a free barbecue, with veggie burgers for those who want them. Finally, please put on sun cream, as there's no shade on the beach. Does anybody have any questions? No? Great. Then find your group leader and let's get started."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-20",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Tom, thanks for staying. I wanted to talk about your last test. Your result was lower than usual."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "I know. I studied for hours, but my mind went blank."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "It happens to many students. How have you been preparing?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "I read my notes again and again, and I stay up until two in the morning. Then I'm too tired."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Reading again and again isn't very effective. It's better to test yourself with questions, and to take short breaks."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Breaks? I thought that wastes time."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "The opposite. After about forty minutes, concentration drops. Try studying for forty minutes, then walk or stretch for ten."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "OK. And sleep?"
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Very important. Teenagers need around nine hours. Your brain stores information while you sleep."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Nine hours? That's impossible with my football training."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Then plan carefully. Study straight after school, before training, when you're fresher, not late at night."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "I never thought of that. I always study after dinner."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Also, tell your friends you're studying, and put your phone in another room. I've seen students lose an hour to messages."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Guilty! I'll try all of that. What about the next test on Friday?"
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Don't try to learn everything. Pick the three most important topics and practise those."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-21",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Hey Dan, did you see the new skatepark by the river?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Yes! I went on Saturday. It's huge, but it was full of little kids, so I couldn't do any tricks."
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Early morning is the best time. I was there at seven on Sunday, and it was empty."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Seven on a Sunday? You're crazy. I prefer to sleep. Anyway, I'm still learning to do an ollie."
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Really? It took me about three months. The trick is to put your back foot on the edge of the board and jump at the same time."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "I always forget that part. And I fell twice. My knee still hurts."
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Do you wear a helmet and knee pads?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "A helmet, yes. Pads? No, they're too hot."
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Bad idea. My cousin broke his wrist last year, and he couldn't play the guitar for a month."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "OK, OK. I'll buy pads. Do you know a good shop?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Don't buy the cheap ones from the supermarket. There's a skate shop near the station, and they have a sale until Friday."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Great. Do you want to come with me, and then go to the park?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "I can't today. I'm helping my sister move house. But tomorrow after school is fine."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Perfect. See you at the gate at four."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-22",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Tom, put the map away for a minute. We need to decide which path to take."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "The one on the left looks shorter, Dad. It's only six kilometres to the lake."
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Shorter, but steep. The right one is nine kilometres, but it goes through the forest and it's much easier on the knees. And Mum's knee is still sore."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Mum would hate nine kilometres. Besides, we started late. It's already eleven."
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "True. Let's check the weather, though. The forecast said rain after three."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Then take the short path, and we'll be at the lake by one. We can eat there and come back down before it rains."
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Fine, but I don't like going up steep slopes in the wet. If it gets cloudy earlier, we turn back. Agreed?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Agreed. Did you bring the sandwiches?"
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Yes, ham and cheese, plus two bottles of water. I left the third one in the car, I'm afraid."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Dad! That's not enough for three people."
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "There's a stream near the lake. We can fill the bottles there, as long as we use the tablets."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Tablets? Gross. I'd rather buy a bottle at the hut."
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "The hut is closed on Mondays, Tom. Look, there's a sign."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "OK, tablets it is. Come on, Mum is waiting by the gate!"
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Don't forget your jacket. It gets windy on top."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-23",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Thanks for coming, Lena. As I said on the phone, I need someone on Saturday evening, from six to eleven."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "No problem. How old are the children?"
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Oliver is seven and Emma is four. Emma goes to bed at half past seven and Oliver at eight."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "What do they eat?"
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "I'll leave pasta in the fridge. Emma doesn't like tomato, so there's just butter on hers. And no sweets after dinner."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "OK. Do they have any special routines?"
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Emma needs a story before sleep, always the same one about a rabbit. Oliver reads by himself, but he'll try to stay up until nine. Don't let him."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "And what if there's an emergency?"
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "My number is on the fridge, and the neighbour, Mr Adams, lives at number twelve. He's always at home. Please don't invite friends, and no phone while the children are awake."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "That makes sense. How much do you pay?"
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Eight euro an hour. So forty for the evening, and I'll add ten if we come home after eleven."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "That's fine. Is there Wi-Fi?"
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Yes, the password is on the router, but please use it only after the children are asleep."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Great. I'll be here at a quarter to six."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Wonderful. Oh, and Oliver loves chess, so you might play a game before dinner."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-24",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "Good morning, everyone. Today's lesson is about staying safe online, and I'd like to start with a story. Last year, a student at another school received a message from someone who said he was a famous gamer. He offered free skins if she sent a photo and her home address. She almost did it, but luckily she told her older brother, who recognised the scam. The first rule is simple: never share personal information with someone you don't know in real life, even if they seem friendly. The second rule is about passwords. Most people use short passwords, such as their name and birth year, which hackers can guess in a few seconds. A better idea is a sentence of four random words, like purple bicycle noisy cheese. It's easy to remember, but very hard to crack. Also, never use one password for everything. If one site is hacked, all your accounts are in danger. The third rule is about photos. Before you post a picture, ask yourself: would I be happy if my grandmother, or my future boss, saw this? Once something is online, it's almost impossible to delete completely. Finally, if something upsets you, whether it's a message or a video, don't answer. Take a screenshot, block the person and tell an adult you trust. You won't be in trouble. Next week a police officer is visiting to answer your questions, so write them down and give them to me by Friday."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-25",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Kai, did you manage to get tickets for the music festival?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Sort of. The day tickets were sold out, so I bought the weekend pass for ninety euro. It includes camping."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Ninety? That's a lot. But camping sounds fun. Who's coming?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Me, you, Tom and his cousin. Tom's dad will drive us there on Friday after school and pick us up on Sunday."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Great. What bands are playing?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Friday has the Blue Wolves and some local DJs. Saturday is much bigger, with three headliners, including Nova, the band you like."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Nova! They're my favourite. Do we have to take our own tents?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Yes. Tom's got a four-person tent, but we need sleeping bags and mats. You can borrow mine, I have two."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Perfect. What about food?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "There are plenty of food trucks, but they're expensive, so we'll bring snacks. And no glass bottles are allowed, only plastic."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "What if it rains?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "It's a festival, we'll get wet. But bring a raincoat, and wellies if you have any."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "My mum won't be happy about camping for two nights without adults, though."
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Tom's dad will stay in a caravan in the family area, right next to our campsite. I'll tell your mum."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "That would help. I'll bring my power bank too, because phone charging costs five euro."
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Smart. See you on Friday!"
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-26",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Lena, congratulations on winning the school cooking competition! How do you feel?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Honestly, I'm still shocked. I thought the boy with the chocolate cake would win."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What did you cook?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "A vegetable lasagne, but with sweet potato instead of pasta. My grandmother taught me the sauce when I was ten."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Did anything go wrong?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Yes! Ten minutes before the end, I realised I had forgotten the salt in the sauce. I panicked, but the judge said later that it tasted just right."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "The judges had a very strict checklist, didn't they?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Right. Taste counted for forty percent, the look of the plate for thirty, and cleanliness for thirty. I lost points for cleanliness because I spilled flour on the table."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "How long did you prepare?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "About three weeks. I tried the recipe eight times at home, and my family ate lasagne every night!"
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What's the prize?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "A cooking course in the town centre, and a set of professional knives."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Would you like to be a chef?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Maybe, but first I want to finish school. I think cooking is better as a hobby, because chefs work very long hours."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Any advice for next year's participants?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Practise a lot, keep calm, and clean as you go."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-27",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Dan, have you heard? Mr Jones is starting a football fan club at school."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Really? What would we do in it?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Watch matches on the big screen in the sports hall once a month, and travel to one real match each term. He says the first one is City against Rovers."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "City? I support Rovers. We'd be in the wrong section!"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Ha! Maybe not. He said we could sit in the neutral area. Anyway, the club costs twenty euro a year."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Twenty? What do we get for that?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "A scarf, a T-shirt, and cheaper tickets, about ten euro less."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Not bad. But my dad says I can't go to away games without a parent."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Mr Jones said a teacher goes with each group, plus a parent helper. My dad has already volunteered."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Great. How do we join?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "There's a form on the noticeboard. You need a parent's signature, and you must hand it in before the end of the month."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "That's in a week. Can we make a banner for the first meeting?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Yes! The art teacher will give us the paint. We have to decide on a name for the club first, though."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "How about The Late Goals?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Funny, but Mr Jones wants something serious, like United Fans. Let's vote at the first meeting, on Wednesday."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Count me in. I'll bring biscuits."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-28",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Today my guest is Kai, who runs the school radio show. Kai, how did it start?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Two years ago I was bored in the lunch break, and I asked the head teacher whether I could play music in the canteen. She said yes, but only if I also read the news."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "So it became a real show?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Slowly. Now we have six presenters, and we broadcast every Wednesday and Friday at half past twelve."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What's your favourite part?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Interviews. Last month I talked to a local footballer, and I was so nervous that I forgot my first question."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What happened?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "I asked him about his breakfast instead! He laughed, and it turned into the best interview of the year."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Do you plan the show?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Of course. We make a list of topics on Monday, write short scripts on Tuesday, and record a test on Wednesday morning. The rules are simple: no swearing, and no gossip about teachers."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Is it difficult to be popular?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Not really. Many students complain about the music, but when I ask them to suggest songs, they never do!"
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What do you want to do after school?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Work in radio, maybe. A real station has offered me two weeks of work experience in July, and I'm so excited about it."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What advice do you have for beginners?"
+    },
+    {
+     "speaker": "Kai",
+     "voice": "en-us-assistant-10",
+     "text": "Don't speak too fast, and smile while you talk. People can hear it."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-29",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "Hello, welcome to Mobile World. How can I help?"
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Hi. I'd like to change my phone plan. At the moment I pay fifteen euro a month, but I always run out of data in about two weeks."
+    },
+    {
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "How much data do you have now?"
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Three gigabytes."
+    },
+    {
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "That's very little. How do you use your phone mostly?"
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Videos, music and games. At home I use Wi-Fi, but at school there isn't any."
+    },
+    {
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "I see. We have three plans. The cheapest costs ten euro and gives you five gigabytes. The middle one costs eighteen euro, with twenty gigabytes. The top one has unlimited data for thirty euro, but you have to sign a two-year contract."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "Two years? That's too long. And my parents pay, so I need to ask them."
+    },
+    {
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "Understandable. The middle plan has no contract, and you can cancel at any time. There's also a student discount of two euro a month."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "So sixteen euro for twenty gigabytes. That sounds fair. Are there any hidden costs?"
+    },
+    {
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "Calls abroad are extra, and so is roaming outside Europe. Inside Europe, it's free."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "We go to Poland every summer, so that's fine. How long does the change take?"
+    },
+    {
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "Five minutes, but I need a parent's ID if you're under eighteen."
+    },
+    {
+     "speaker": "Max",
+     "voice": "en-gb-assistant-10",
+     "text": "My dad's coming at five to pick me up. Can I come back then?"
+    },
+    {
+     "speaker": "Seller",
+     "voice": "en-ca-advisor-7",
+     "text": "Sure. I'll keep the offer for you until we close at six."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-30",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Welcome back, Dan! How was your month in Germany?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Amazing, but harder than I expected. In the first week I understood almost nothing, even though I'd studied German for three years."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Why was it so difficult?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "People speak fast, and they use dialect. My host family lived near Munich, and they said things like Servus instead of hello. At school I only understood the maths lessons, because numbers are the same."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Did that change?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "After about ten days. I started listening to the radio at breakfast, and my host brother helped me with vocabulary. By the third week I even made jokes."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "What about the food?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Fantastic. I loved the pretzels, but I couldn't eat the white sausages. They're served for breakfast, and I didn't dare to try them."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "What was your host family like?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Very kind. Their house was big, and they had two dogs. The only problem was the rule that everyone must be home by eight, even at weekends."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Would you do it again?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Definitely. Actually, my host brother is coming here in April for a month, and he'll stay with us."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Wonderful. Could you show him the school?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Of course, and I'd like him to join our basketball team too."
+    },
+    {
+     "speaker": "Ms Green",
+     "voice": "en-ie-advisor-5",
+     "text": "Good idea. Please write a short report for the school newsletter."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "I'll do it by the end of next week."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-31",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Organiser",
+     "voice": "en-au-advisor-6",
+     "text": "Good morning, everyone, and welcome to the City History Museum. My name is Peter, and I'll be your guide for the next ninety minutes. Before we start, a few rules. Please don't touch the objects, even if they look strong. Photography is allowed, but without a flash, because the light damages old paper. Bags must go in the lockers by the entrance, and you'll need a one-euro coin, which you get back at the end. We begin on the ground floor with the Roman section. The oldest object there is a coin from two thousand years ago, found by a farmer in 1965 while he was ploughing his field. On the first floor you'll see the medieval armour. Notice that it's much smaller than you'd expect. People were shorter then, mostly because of poor food. My favourite room is on the second floor: the old schoolroom. You can sit at a wooden desk and write with a pen and ink, just like children did a hundred years ago. Be careful: the ink is real, and it makes a big mess! At eleven thirty we'll finish in the café, where there's a discount for tour groups. There's also a quiz with a prize for the best team, so listen carefully. If you need the toilet during the tour, just tell me, and we'll stop. Right, any questions? No? Then let's begin."
+    }
+   ]
+  },
+  {
+   "name": "teens-b1/part-32",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Mum, the school is organising a ski trip in February, and I'd really like to go."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "How long is it?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Six days, from the tenth to the sixteenth, in the Alps. We'd travel overnight by coach."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "And how much is it?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Four hundred and eighty euro, which includes the hotel, the lessons and the ski pass. But we have to rent the equipment, and that's another hundred and twenty."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "That's a lot. Have you skied before?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Once, when I was ten, with Dad. I fell a lot, but I loved it. There are beginner groups, so I'd be fine."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "What about school? You'd miss a few days."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Only Monday to Wednesday of the second week, because the first four days are in the half-term holiday. And the teachers say they'll give us extra work, but not too much."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Who's going as a supervisor?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Mr Jones and Ms Green, plus a medical assistant. There's also a meeting for parents on the twelfth of January."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "I'll come. I have a few worries, to be honest, like the overnight coach."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "It's safe! The driver has to stop every two hours. Please, Mum, it's the last school trip before exams."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "Let me talk to your father. If we agree, we'll pay half now and half in January. Would you give up your birthday present?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Absolutely! I'd rather have the trip."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-25",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Lifeguard",
+     "voice": "en-nz-tutor-2",
+     "text": "Welcome. Before you swim, please take a shower."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "OK. Can I wear my watch in the water?"
+    },
+    {
+     "speaker": "Lifeguard",
+     "voice": "en-nz-tutor-2",
+     "text": "No, leave it in a locker. You need a coin for it. One euro."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Is the deep end open?"
+    },
+    {
+     "speaker": "Lifeguard",
+     "voice": "en-nz-tutor-2",
+     "text": "Yes, but you can't go there if you are younger than twelve."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "I'm thirteen."
+    },
+    {
+     "speaker": "Lifeguard",
+     "voice": "en-nz-tutor-2",
+     "text": "Fine. And please don't run or jump from the side. The pool closes at eight."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-26",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Mum, what can I buy Dad for his birthday?"
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "What does he like?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Cycling and music."
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "A new bell for his bike is cheap."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "He has a bell. What about a cap?"
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "He has three. How about a book about the Tour de France?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Good idea! How much is it?"
+    },
+    {
+     "speaker": "Mum",
+     "voice": "en-gb-advisor-4",
+     "text": "About fifteen euro."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "I have twenty. I'll buy it on Saturday, and I'll make a card."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-27",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "Tom, you're late again."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Sorry. The bus didn't come."
+    },
+    {
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "What time did you leave home?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "At a quarter to eight. I waited twenty minutes."
+    },
+    {
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "And then?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "I walked, and it started to rain."
+    },
+    {
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "Next time take the other bus, number twelve. Now sit down and open your book at page forty."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-28",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Waiter",
+     "voice": "en-ie-concierge-2",
+     "text": "Hi, are you ready to order?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Yes. A cheese sandwich and a hot chocolate, please."
+    },
+    {
+     "speaker": "Waiter",
+     "voice": "en-ie-concierge-2",
+     "text": "Sorry, we have no cheese sandwiches today. Only ham or egg."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Egg, then."
+    },
+    {
+     "speaker": "Waiter",
+     "voice": "en-ie-concierge-2",
+     "text": "With chips or with salad?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Salad, please. And can I have the hot chocolate without cream?"
+    },
+    {
+     "speaker": "Waiter",
+     "voice": "en-ie-concierge-2",
+     "text": "Of course. Anything else?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "A piece of apple pie for my sister. She's at the table by the window."
+    },
+    {
+     "speaker": "Waiter",
+     "voice": "en-ie-concierge-2",
+     "text": "That's seven euro fifty altogether."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-29",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "Good morning, everybody. Sports Day is on Friday, the ninth of June. We start at nine thirty on the school field. There are races, a long jump and a football match. Every class has a different colour. Class 7B is yellow. Please bring a hat and a bottle of water. Parents can come at eleven. After the games we have a picnic lunch in the yard."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-30",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Receptionist",
+     "voice": "en-gb-concierge-5",
+     "text": "Good afternoon. Can I help you?"
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Yes, we have a booking under the name Brown, for four people."
+    },
+    {
+     "speaker": "Receptionist",
+     "voice": "en-gb-concierge-5",
+     "text": "Yes, a family room for three nights. It's room two one four, on the second floor."
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "What time is breakfast?"
+    },
+    {
+     "speaker": "Receptionist",
+     "voice": "en-gb-concierge-5",
+     "text": "From seven to ten, in the restaurant."
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Is there a pool?"
+    },
+    {
+     "speaker": "Receptionist",
+     "voice": "en-gb-concierge-5",
+     "text": "Yes, on the roof. And the Wi-Fi is free. The password is on your key card."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-31",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Announcer",
+     "voice": "en-nz-tutor-6",
+     "text": "Attention, please. Flight BA four five two to London is now boarding at gate twelve. Passengers must have their passports and boarding passes ready. The flight leaves at ten forty-five. Passengers for the flight to Rome: your flight is delayed by one hour. Thank you."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-32",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Tom, are you going to the talent show?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Maybe. Are you?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Yes, I'll sing a pop song in English."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Nice. I can't sing, but I can do magic tricks."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Really? Show me!"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Not now. The show is on Thursday at seven, in the hall."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Tickets cost two euro."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "I'll bring my little brother."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "He can sit with my mum."
+    }
+   ]
+  }
+ ]
+}
