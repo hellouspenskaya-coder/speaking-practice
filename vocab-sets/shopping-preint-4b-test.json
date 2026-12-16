@@ -186,7 +186,11 @@
           "hint": "n…",
           "post": "delivery important to you when you buy online?",
           "answer": "next-day",
-          "why": "next-day delivery."
+          "why": "next-day delivery.",
+          "alt": [
+            "next day",
+            "nextday"
+          ]
         }
       ]
     }
