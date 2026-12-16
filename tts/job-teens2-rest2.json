@@ -1,0 +1,213 @@
+{
+ "out": "listening",
+ "model": "gemini-3.8-flash-tts",
+ "checkModel": "gemini-flash-lite-latest",
+ "items": [
+  {
+   "name": "teens-a2/part-27",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "Tom, you're late again."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Sorry. The bus didn't come."
+    },
+    {
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "What time did you leave home?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "At a quarter to eight. I waited twenty minutes."
+    },
+    {
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "And then?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "I walked, and it started to rain."
+    },
+    {
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "Next time take the other bus, number twelve. Now sit down and open your book at page forty."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-28",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Waiter",
+     "voice": "en-ie-concierge-2",
+     "text": "Hi, are you ready to order?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Yes. A cheese sandwich and a hot chocolate, please."
+    },
+    {
+     "speaker": "Waiter",
+     "voice": "en-ie-concierge-2",
+     "text": "Sorry, we have no cheese sandwiches today. Only ham or egg."
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Egg, then."
+    },
+    {
+     "speaker": "Waiter",
+     "voice": "en-ie-concierge-2",
+     "text": "With chips or with salad?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "Salad, please. And can I have the hot chocolate without cream?"
+    },
+    {
+     "speaker": "Waiter",
+     "voice": "en-ie-concierge-2",
+     "text": "Of course. Anything else?"
+    },
+    {
+     "speaker": "Dan",
+     "voice": "en-gb-assistant-8",
+     "text": "A piece of apple pie for my sister. She's at the table by the window."
+    },
+    {
+     "speaker": "Waiter",
+     "voice": "en-ie-concierge-2",
+     "text": "That's seven euro fifty altogether."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-29",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Teacher",
+     "voice": "en-gb-tutor-4",
+     "text": "Good morning, everybody. Sports Day is on Friday, the ninth of June. We start at nine thirty on the school field. There are races, a long jump and a football match. Every class has a different colour. Class 7B is yellow. Please bring a hat and a bottle of water. Parents can come at eleven. After the games we have a picnic lunch in the yard."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-30",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Receptionist",
+     "voice": "en-gb-concierge-5",
+     "text": "Good afternoon. Can I help you?"
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Yes, we have a booking under the name Brown, for four people."
+    },
+    {
+     "speaker": "Receptionist",
+     "voice": "en-gb-concierge-5",
+     "text": "Yes, a family room for three nights. It's room two one four, on the second floor."
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "What time is breakfast?"
+    },
+    {
+     "speaker": "Receptionist",
+     "voice": "en-gb-concierge-5",
+     "text": "From seven to ten, in the restaurant."
+    },
+    {
+     "speaker": "Dad",
+     "voice": "en-gb-advisor-3",
+     "text": "Is there a pool?"
+    },
+    {
+     "speaker": "Receptionist",
+     "voice": "en-gb-concierge-5",
+     "text": "Yes, on the roof. And the Wi-Fi is free. The password is on your key card."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-31",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Announcer",
+     "voice": "en-nz-tutor-6",
+     "text": "Attention, please. Flight BA four five two to London is now boarding at gate twelve. Passengers must have their passports and boarding passes ready. The flight leaves at ten forty-five. Passengers for the flight to Rome: your flight is delayed by one hour. Thank you."
+    }
+   ]
+  },
+  {
+   "name": "teens-a2/part-32",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Tom, are you going to the talent show?"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Maybe. Are you?"
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Yes, I'll sing a pop song in English."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Nice. I can't sing, but I can do magic tricks."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Really? Show me!"
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "Not now. The show is on Thursday at seven, in the hall."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "Tickets cost two euro."
+    },
+    {
+     "speaker": "Tom",
+     "voice": "en-ie-assistant-7",
+     "text": "I'll bring my little brother."
+    },
+    {
+     "speaker": "Lena",
+     "voice": "en-gb-assistant-12",
+     "text": "He can sit with my mum."
+    }
+   ]
+  }
+ ]
+}
