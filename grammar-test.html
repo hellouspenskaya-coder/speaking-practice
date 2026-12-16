@@ -50,6 +50,10 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
 .res.ok{border-color:var(--ok)}.res.bad{border-color:#c0392b}
 .res .t{flex:1;min-width:0}.res .m{font-weight:700}.res.ok .m{color:var(--ok)}.res.bad .m{color:#c0392b}
 .res .none{color:var(--muted)}
+.res.clickable{cursor:pointer}
+.res .ans{display:none;margin-top:4px;color:#1e7a46;font-size:.92em}
+.res .ans.open{display:block}
+.res + .ghost,.scoreline + .ghost{margin:4px 0 6px}
 .scoreline{font-size:19px;font-weight:600;margin:0 0 6px}
 .msg{text-align:center;padding:60px 0}
 .key{display:none}
@@ -339,11 +343,24 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
     app.appendChild(scoreEl);
     var right = 0, total = 0, hasWrite = false, counter = 1;
 
-    function row(sec, n, text, ok) {
+    var reveals = [];
+    function addReveal(r, t, ans) {
+      if (!ans) return;
+      var a = el('div', 'ans');
+      a.appendChild(el('b', null, ans.text));
+      if (ans.why) a.appendChild(document.createTextNode(' ' + ans.why));
+      t.appendChild(a);
+      r.classList.add('clickable');
+      r.title = 'Click to show or hide the answer';
+      r.addEventListener('click', function () { a.classList.toggle('open'); });
+      reveals.push(a);
+    }
+    function row(sec, n, text, ok, ans) {
       var r = el('div', 'res ' + (ok === null ? '' : ok ? 'ok' : 'bad'));
       var t = el('div', 't');
       t.appendChild(el('span', 'num', n + '.'));
       if (text) t.appendChild(document.createTextNode(text)); else t.appendChild(el('span', 'none', '—'));
+      addReveal(r, t, ans);
       r.appendChild(t);
       if (ok !== null) r.appendChild(el('span', 'm', ok ? '✓' : '✗'));
       sec.appendChild(r);
@@ -360,21 +377,21 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
           var chosen = (typeof k === 'number' && k >= 0) ? it.options[k] : '';
           var ok = chosen !== '' && k === it.answer;
           total++; if (ok) right++;
-          row(sec, n, it.q.replace('___', chosen ? '[' + chosen + ']' : '[ — ]'), ok);
+          row(sec, n, it.q.replace('___', chosen ? '[' + chosen + ']' : '[ — ]'), ok, { text: 'Answer: ' + it.options[it.answer] + '.', why: it.why });
         });
       } else if (part.type === 'gap') {
         part.items.forEach(function (it, j) {
           var n = counter++, v = String(given[j] || '');
           var ok = v !== '' && [it.answer].concat(it.alt || []).some(function (a) { return same(v, a); });
           total++; if (ok) right++;
-          row(sec, n, [it.pre, v ? '[' + v + ']' : '[ — ]', it.post].filter(Boolean).join(' '), ok);
+          row(sec, n, [it.pre, v ? '[' + v + ']' : '[ — ]', it.post].filter(Boolean).join(' '), ok, { text: 'Answer: ' + it.answer + (it.alt && it.alt.length ? ' (also: ' + it.alt.join(', ') + ')' : '') + '.', why: it.why });
         });
       } else if (part.type === 'fix') {
         part.items.forEach(function (it, j) {
           var n = counter++, v = String(given[j] || '');
           var ok = v !== '' && [it.corrected].concat(it.alt || []).some(function (a) { return same(v, a); });
           total++; if (ok) right++;
-          row(sec, n, v, ok);
+          row(sec, n, v, ok, { text: 'Answer: ' + it.corrected, why: it.why });
         });
       } else if (part.type === 'write') {
         hasWrite = true;
@@ -386,13 +403,26 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
           var r = el('div', 'res');
           var t = el('div', 't');
           if (v) t.textContent = v; else t.appendChild(el('span', 'none', '—'));
+          var wa = [];
+          if (it.example) wa.push('Example: ' + it.example);
+          if (it.criteria) wa.push(it.criteria);
+          addReveal(r, t, wa.length ? { text: wa.join(' '), why: '' } : null);
           r.appendChild(t); box.appendChild(r); sec.appendChild(box);
         });
       }
       app.appendChild(sec);
     });
+    var allBtn = el('button', 'ghost', 'Show all answers');
+    allBtn.type = 'button';
+    var allOpen = false;
+    allBtn.addEventListener('click', function () {
+      allOpen = !allOpen;
+      reveals.forEach(function (a) { a.classList.toggle('open', allOpen); });
+      allBtn.textContent = allOpen ? 'Hide answers' : 'Show all answers';
+    });
+    scoreEl.parentNode.insertBefore(allBtn, scoreEl.nextSibling);
     scoreEl.textContent = right + ' / ' + total + ' correct' + (hasWrite ? ' (the writing part is not scored here)' : '');
-    app.appendChild(el('p', 'hint', 'Read-only view. Nothing is saved anywhere.'));
+    app.appendChild(el('p', 'hint', 'Read-only view. Click a row to show its answer. Nothing is saved anywhere.'));
   }
 
   // Teacher's key: hidden on screen, always the last page when printing.
