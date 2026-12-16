@@ -147,11 +147,11 @@
       "pointsLabel": "1 point each",
       "items": [
         {
-          "pre": "Do you prefer shopping in a real shop or on a",
+          "pre": "Do you have a favourite",
           "hint": "w…",
-          "post": "?",
+          "post": "for buying clothes online?",
           "answer": "website",
-          "why": "website = a place on the internet."
+          "why": "website = a place on the internet; a favourite website for buying clothes."
         },
         {
           "pre": "Do you often buy things in the",
