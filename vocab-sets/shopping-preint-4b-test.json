@@ -1,0 +1,194 @@
+{
+  "kind": "grammarTest",
+  "topic": "Shopping PreInt 4B",
+  "level": "A2",
+  "intro": "Vocabulary from Shopping: in a shop, shop talk and online shopping. 20 points. Part 4 is a speaking warm-up.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct option.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Can I ___ this dress in the changing room?",
+          "options": [
+            "try on",
+            "try out",
+            "take back"
+          ],
+          "answer": 0,
+          "why": "try on = put on clothes to see if they fit and look good."
+        },
+        {
+          "q": "These jeans are too small. They don't ___ me.",
+          "options": [
+            "fit",
+            "suit",
+            "size"
+          ],
+          "answer": 0,
+          "why": "fit = be the right size for you."
+        },
+        {
+          "q": "That green jacket really ___ you!",
+          "options": [
+            "suits",
+            "wears",
+            "sizes"
+          ],
+          "answer": 0,
+          "why": "suit = look good on you."
+        },
+        {
+          "q": "I'm sorry, I want to ___ these trousers. They're too short.",
+          "options": [
+            "take back",
+            "try on",
+            "put away"
+          ],
+          "answer": 0,
+          "why": "take back = return something to the shop."
+        },
+        {
+          "q": "Keep the ___ if you want to return the shirt.",
+          "options": [
+            "receipt",
+            "customer",
+            "trolley"
+          ],
+          "answer": 0,
+          "why": "a receipt shows what you bought and how much you paid."
+        },
+        {
+          "q": "I paid extra for ___ delivery, so it arrived the next morning.",
+          "options": [
+            "next-day",
+            "debit",
+            "auction"
+          ],
+          "answer": 0,
+          "why": "next-day delivery = it arrives the day after you order."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word or words. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "I put the milk and the bread in my",
+          "hint": "b…",
+          "post": "and went to the checkout.",
+          "answer": "basket",
+          "why": "a basket is a container with a handle that you carry in a shop."
+        },
+        {
+          "pre": "She always buys clothes in the",
+          "hint": "s…",
+          "post": "when everything is 50% off.",
+          "answer": "sales",
+          "why": "the sales = a time of year when shops sell things at lower prices."
+        },
+        {
+          "pre": "The",
+          "hint": "s… a…",
+          "post": "helped me to find the right size.",
+          "answer": "shop assistant",
+          "why": "a shop assistant works in a shop and helps customers."
+        },
+        {
+          "pre": "I pay with my",
+          "hint": "d…",
+          "post": "card, not with a credit card.",
+          "answer": "debit",
+          "why": "a debit card takes money directly from your bank account."
+        },
+        {
+          "pre": "When you are ready to pay, click on 'proceed to",
+          "hint": "c…",
+          "post": "'.",
+          "answer": "checkout",
+          "why": "the checkout is the last page where you pay."
+        },
+        {
+          "pre": "I put all the shopping in the",
+          "hint": "t…",
+          "post": "and pushed it to my car.",
+          "answer": "trolley",
+          "why": "a trolley is a metal basket on wheels."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "This shirt don't fit me.",
+          "corrected": "This shirt doesn't fit me.",
+          "why": "This shirt = it, so we say doesn't, not don't."
+        },
+        {
+          "sentence": "That jacket really suit you!",
+          "corrected": "That jacket really suits you!",
+          "why": "That jacket = it, so the verb needs -s: suits."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Complete the questions. Then ask and answer them with your teacher.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Do you prefer shopping in a real shop or on a",
+          "hint": "w…",
+          "post": "?",
+          "answer": "website",
+          "why": "website = a place on the internet."
+        },
+        {
+          "pre": "Do you often buy things in the",
+          "hint": "s…",
+          "post": "?",
+          "answer": "sales",
+          "why": "the sales = a time when shops sell things cheaper."
+        },
+        {
+          "pre": "Do you usually pay by",
+          "hint": "d…",
+          "post": "card or in cash?",
+          "answer": "debit",
+          "why": "debit card."
+        },
+        {
+          "pre": "Have you ever bought anything at an online",
+          "hint": "a…",
+          "post": "?",
+          "answer": "auction",
+          "why": "auction = a sale where the highest price wins."
+        },
+        {
+          "pre": "Do you always keep the",
+          "hint": "r…",
+          "post": "after you buy something?",
+          "answer": "receipt",
+          "why": "a receipt shows what you paid."
+        },
+        {
+          "pre": "Is",
+          "hint": "n…",
+          "post": "delivery important to you when you buy online?",
+          "answer": "next-day",
+          "why": "next-day delivery."
+        }
+      ]
+    }
+  ]
+}
