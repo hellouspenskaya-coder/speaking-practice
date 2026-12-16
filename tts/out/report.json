@@ -1,180 +1,122 @@
 {
- "teens-b1/part-11": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 83.63,
-  "wpm": 176,
-  "match": 0.947,
-  "extra": 11,
-  "heard": "Mum, can I talk to you about Saturday? Tom's got tickets for the Blue Wolves concert in Vilnius, and he asked me to go with him. In Vilnius? That's a long way, Max. How would you get home? There's a train at 11:40, and it gets back at 1:30. Tom's older brother is coming with us, so we won't be alone. 1:30 in the morning? Absolutely not. You know the rule, you must be home by midnight. But the concert finishes at 10:30. I can't leave early. The last songs are always the best part. What about a hotel? Then you could take the first train on Sunday. Tom's brother says that's too expensive. The tickets already cost 60 € each, and I've saved only 70. Then it's not only the time, it's also the money. Have you asked your dad? Dad said it was up to you. He thinks it's fine if an adult comes with us. Hmm. Who is this brother, exactly? I've never met him. Mum, you met him at Tom's birthday party. He's the tall one with the red car. Oh, him. He seemed sensible. Tell you what, if his mother phones me tonight, and your grandmother can pick you up from the station, I'll think about it. Seriously? Thanks, Mum. I'll text Tom right now. I didn't say yes. I said I'd think about it. And you'll pay 10 € towards the ticket from your pocket money."
- },
- "teens-b1/part-12": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 76.5,
-  "wpm": 169,
-  "match": 0.958,
-  "extra": 8,
-  "heard": "Hello, Gaming Hall, Rita speaking. Hi. I'm calling about the tournament next month. I'd like to enter, but the website is a bit confusing. No problem. It takes place on the 14th of March. The doors open at nine, but the first matches begin at 10. Do I need to come with a team? In the football game, you play alone. In the racing game, you need a partner. Most people prefer the team events, to be honest. Okay, I'll play alone. How much is it? €12 if you register before the first of March. After that, it's 18. Players under 15 get a discount, so you'd pay eight. I'm 14. Can I bring my own controller? Yes, but only a wired one, because wireless controllers can disturb other players. We provide the consoles, the screens, and the headphones. What are the prizes? The winner gets a gaming chair, and second place gets a headset. There's also a prize for the best sportsmanship, which is a gift voucher. Cool. Can my mum watch? Of course, spectators enter free, and there's a cafe on the first floor. One more thing, all players must show an ID or a school card. I have my school card. I'll register tonight. Thanks. See you there, and good luck."
- },
- "teens-b1/part-13": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 83.59,
-  "wpm": 186,
-  "match": 0.961,
-  "extra": 8,
-  "heard": "Hi everyone, and welcome to my channel. Today I'm at the street food festival in the old town, and honestly, I've never seen so many people in one place. The festival started on Friday and finishes tomorrow evening, so you still have time to come. Entry is free, but you pay for each meal. I started at the Korean stall where they sell spicy chicken in a paper cone. It's €4, and it was so hot that I needed three cups of water. Then my friend recommended a Mexican van that has the longest queue here. I waited 20 minutes for one taco, and to be fair, it was worth it. The sauce was amazing. The surprise of the day was a stall selling sweet potato chips with honey, which sounds strange, but tastes really good. For vegetarians, there's a whole corner with falafel and vegetable burgers, and I tried a mushroom burger that was better than most meat ones. Prices go from €3 to €8, so bring cash because only half of the stalls accept cards. If you like music, there's a small stage near the fountain, and tonight a local band plays at 7:00. The only thing I didn't enjoy is the rubbish. The bins fill up quickly, and people leave plastic everywhere. The organizers promised to empty them every hour, but I haven't seen anyone do it yet. Anyway, my favorite today was the honey chips. Tell me in the comments what I should try tomorrow, and don't forget to like and subscribe."
- },
- "teens-b1/part-14": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 77.77,
-  "wpm": 171,
-  "match": 0.937,
-  "extra": 8,
-  "heard": "Dad, I've looked at the three options for the summer. Can we decide tonight? Go on. Tell me. Option one is Croatia: beaches, boat trips, and the flight's only two hours. Option two is a cycling tour in the Alps. Option three is a city break in Rome. Croatia sounds nice, but August is the most expensive month and mum doesn't like crowded beaches. True. The cycling trip is cheaper, but I read the program and we'd cycle 60 km a day. I'd be exhausted by day two. Hmm, I'm not that fit either. What about Rome? Rome is boiling hot in August, sometimes 38°. There's a cooler week at the end of September, but then I'd miss lessons. Your mother won't allow that. How about Croatia in June? Prices are lower and the sea is warm enough. My exams finish on the 20th of June, so we could leave on the 22nd. Perfect. The flights would be about €100 each, I think. And we could stay in the apartment my aunt recommended. Near a small village instead of a big resort. That sounds ideal. Let's show mum the plan after dinner. But, Lena, I'm paying only for the apartment and the flights. The boat trips are on you. Deal. I'll use my birthday money."
- },
- "teens-b1/part-15": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 85.45,
-  "wpm": 169,
-  "match": 0.983,
-  "extra": 3,
-  "heard": "Thank you for coming, Lena. As head of the student council, you wanted to talk about the uniform? Yes. Many students feel the blazer is uncomfortable, especially in summer. Last term, 30 people signed a petition. I read it, but there are good reasons for a uniform. It makes everyone look equal, so nobody feels bad about expensive clothes. I understand, but the blazer costs €80, and some families can hardly afford it, especially if they have two children at school. That's a fair point. What do you suggest? Keep the uniform, but allow a polo shirt and light trousers in summer, and let us wear the blazer only for special events. The polo shirt could work, but the school logo must be on it, and we'd need the parents' opinion before changing anything. We could send a short survey. I've already written the questions. It would take a week. Last year, a similar idea failed because only a few parents replied. So please make it easy to fill in on a phone. I'll keep it to five questions. Very well. If most parents agree, I'll bring it to the school board in November. They meet on the 9th. Thank you. And what if they say no? Then we might try one month as a trial, but I can't promise anything. And remember, trainers are still not allowed, uniform or not. Of course. I'll start on the survey tomorrow."
- },
- "teens-b1/part-16": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 78.56,
-  "wpm": 183,
-  "match": 0.962,
-  "extra": 9,
-  "heard": "Good evening. How can I help? Hi, my suitcase hasn't arrived. We landed from Rome an hour ago, and I waited at the belt until everyone had left. I'm sorry about that. Can I see your luggage tag? Here. It's a big blue suitcase with a yellow ribbon on the handle. Thank you. Let me check. It seems it was sent to Madrid by mistake because the tags look very similar. Madrid? My football boots are in there, and I have a match the day after tomorrow. It will come on the first flight tomorrow, which lands at 9:15. We'll deliver it to your address by lunchtime. I'm staying with my grandparents in the countryside about 40 km from here. That's not a problem. Our driver covers that area. Please write the address here and a phone number. Can I buy some clothes? I only have what I'm wearing and my hand luggage. We can give you up to €50 for essentials, but you must keep the receipts. If you throw them away, we can't refund you. Okay. And will the airline pay for the boots if they don't arrive? If the case isn't delivered within 3 days, it's registered as lost, and you can make a claim online. But that's rare. Most bags are found within a day. I hope so. Thank you for your help. You're welcome. Here is your reference number. Please keep it safe."
- },
- "teens-b1/part-17": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 77.05,
-  "wpm": 170,
-  "match": 0.963,
-  "extra": 6,
-  "heard": "Dad, can we talk? I've been thinking about my guitar lessons. Of course. Is there a problem with your teacher? No, Mr. Brooks is great. It's just that I don't enjoy it anymore. I practice for 20 minutes, it feels like homework, and my fingers hurt. You wanted to learn for two years, and we bought you an expensive guitar. I know, and I'm sorry, but I'd rather use the time for basketball. The team practices on Thursdays at the same time as my lesson. Hmm, I don't think you should give up completely. Remember how happy you were when you played at Grandma's birthday? That was fun, because I played a song I chose myself. Mr. Brooks only gives me exercises and old classical pieces. Have you told him that? Not yet. I was afraid you'd be disappointed. Teachers prefer honesty. Why don't you ask for pop songs or play with other kids? There's a youth band at the community center. A band? Never thought about that. But what about basketball? The band meets on Sundays, so you could do both. I'd like to try, but if I hate it, I'm quitting. Fair enough. Give it a month, then we'll decide. I'll only sell the guitar if you really want to stop. Deal? Thanks, Dad."
- },
- "teens-b1/part-18": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 71.48,
-  "wpm": 175,
-  "match": 0.942,
-  "extra": 16,
-  "heard": "Mum, can Sarah sleep over on Friday? Her parents are away. Of course. But we need to talk about the rules first. Last time you stayed up until 4:00. Well, that was only once. And we were watching a series. The rule is lights out at midnight. You can watch one film. Not three. Midnight? That's so early. Can it be 1:00? 12:30. And that's my final offer. Also, phones stay downstairs when you go to sleep. But I use my phone as an alarm. Then I'll wake you. And I'm not cooking for four people. Sarah's cousin is coming too, isn't she? No, just Sarah. You're thinking of the party in March. Right. So, pizza for two. I'll order it and you pay for the drinks. Okay. Can we use the living room? The sofa is bigger than my bed. Yes, but no food on the sofa. After what you did last time with the chocolate. Fine. Anything else? Dad and I will be at Grandma's until 10:00, so you'll be alone for a while. Don't open the door to anyone and call me if anything happens. And please tidy up before Sarah's mother picks her up on Saturday at 11:00. I promise. Thank you, Mum."
- },
  "teens-b1/part-19": {
   "model": "gemini-3.8-flash-tts",
-  "error": "429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 23h17m43s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+  "seconds": 74.58,
+  "wpm": 191,
+  "match": 0.962,
+  "extra": 9,
+  "heard": "Good morning everybody, and thank you for coming to the beach cleanup. My name's Karen, and I'll explain how today works. We have two hours from 10 to 12, and we'll work in groups of five. Each group gets gloves, a bucket, and a bag. Please put plastic in the green bag and everything else in the gray one. Don't touch broken glass or anything sharp. If you find something like that, call one of us in the yellow jackets and we'll deal with it. Last year, volunteers collected 800 kilos of rubbish on this beach, and most of it was cigarette ends, bottle tops and fishing rope. This year we'd like to beat that record. The group with the most rubbish gets a prize, but there's a surprise. We also give a prize for the strangest object, so keep your eyes open. Last time someone found a doll's house and a kitchen chair. Water and snacks are in the white tent near the car park, and the toilets are behind it. If the weather turns bad, we'll stop early and move into the sports hall. At 12:00, we'll weigh everything together, and at 1:00, there's a free barbecue, with veggie burgers for those who want them. Finally, please put on sun cream, as there's no shade on the beach. Does anybody have any questions? No? Great. Then find your group leader and let's get started."
  },
- "teens-a2/part-11": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 32.55,
-  "wpm": 184,
-  "match": 0.95,
-  "extra": 5,
-  "heard": "Good morning, Max. How can I help? Hello. I've lost my phone. I think I left it in the gym yesterday. What does it look like? It's black with a blue case. There's a football sticker on the back. Let me check the box. Yes, a girl found a phone this morning, but it has a red case. No, that isn't mine. Mine has a blue case. Then come back after lunch. The cleaner brings things from the gym at 1:00. Okay. I'll come at 1:15. Can I leave my name and number? Of course. Write them here."
+ "teens-b1/part-20": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 76,
+  "wpm": 159,
+  "match": 0.965,
+  "extra": 7,
+  "heard": "Tom, thanks for staying. I wanted to talk about your last test. Your result was lower than usual. I know. I studied for hours, but my mind went blank. It happens to many students. How have you been preparing? I read my notes again and again, and I stay up until two in the morning. Then I'm too tired. Reading again and again isn't very effective. It's better to test yourself with questions, and to take short breaks. Breaks? I thought that wastes time. The opposite. After about 40 minutes, concentration drops. Try studying for 40 minutes, then walk or stretch for 10. Okay. And sleep? Very important. Teenagers need around 9 hours. Your brain stores information while you sleep. 9 hours? That's impossible with my football training. Then plan carefully. Study straight after school, before training, when you're fresher, not late at night. I never thought of that. I always study after dinner. Also, tell your friends you're studying and put your phone in another room. I've seen students lose an hour to messages. Guilty. I'll try all of that. What about the next test on Friday? Don't try to learn everything. Pick the three most important topics and practice those."
  },
- "teens-a2/part-12": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 27.35,
-  "wpm": 178,
-  "match": 0.926,
-  "extra": 5,
-  "heard": "Doctor Kane's office, can I help you? Hello, I'd like an appointment for my son. He has a sore throat and a headache. How long has he been ill? Since Sunday, so three days now. Does he have a temperature? Yes, 38 degrees. The doctor can see him on Thursday at 4:10. That's fine. He finishes school at 3:00. Please bring his health card, and he should drink a lot of water. Thank you. See you on Thursday."
- },
- "teens-a2/part-13": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 26.05,
-  "wpm": 187,
-  "match": 0.951,
-  "extra": 4,
-  "heard": "Hi Anna it's Lena. Are we still going to the park on Saturday? I checked the weather. In the morning it will be cloudy and only 12 degrees. In the afternoon the sun will come out and it will be 16. On Sunday it will rain all day so don't plan anything outside. Please bring a jacket and a bottle of water. Let's meet at the main gate at 2:00. My brother will come too and he'll bring his football."
- },
- "teens-a2/part-14": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 31.76,
-  "wpm": 164,
-  "match": 0.92,
-  "extra": 4,
-  "heard": "Mum, can I try this jumper on? Yes, the changing rooms are over there. How much is it? €35. That's expensive. There's a sale on the second floor. Let's look there first. Okay. Oh, look, the same jumper, but it's only €20. Good. What size do you need? Small. And I'd like the green one, not the grey one. Try it on. Does it fit? Yes, it's perfect. Do I need new trainers, too? No, you've got new ones in the summer. Let's pay."
- },
- "teens-a2/part-15": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 25.06,
-  "wpm": 189,
-  "match": 0.949,
-  "extra": 4,
-  "heard": "Dad, how do I get to the lake by bike? Go along Park Street until the traffic lights. Turn left and cross the bridge. Okay, and then? After the bridge, there's a petrol station. Turn right there and go straight for 1 km. Is the lake near the school? No, it's at the back of the big supermarket. Don't ride fast near the school, please. Is it far? About 20 minutes by bike. Call me when you get there."
- },
- "teens-a2/part-16": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 22.39,
-  "wpm": 174,
-  "match": 0.908,
-  "extra": 5,
-  "heard": "Listen everyone. Next Wednesday we're going to the science museum. The bus leaves school at 8:15, so don't be late. The trip costs €6 and you must pay by Friday. Bring a packed lunch and a bottle of water, but no sweets please. We'll come back at 3:00. Your group leader is Mrs. Hall. If you are ill, phone the school office."
- },
- "teens-a2/part-17": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 29.13,
-  "wpm": 154,
-  "match": 0.973,
-  "extra": 3,
-  "heard": "Pizza Palace, good evening. Hello, I ordered two pizzas an hour ago, but they haven't arrived. What's your name and address, please? Tom Brown, 12 Green Street. Oh, I'm sorry, I can see the problem. The driver went to Green Road, not Green Street. Oh, no. We ordered one cheese pizza and one with ham. Yes, the driver will be with you in 10 minutes, and we'll give you a free drink. Thank you. Cola, please."
- },
- "teens-a2/part-18": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 30.22,
-  "wpm": 147,
-  "match": 0.851,
-  "extra": 12,
-  "heard": "Listen, boys. Training changes next week. Tuesday training is canceled because the hall is closed. We'll train on Wednesday at 6:00 instead, and on Friday at 5:00 as usual. Bring your own water. Can I come late on Wednesday? I have a guitar lesson until 5:30. Yes, but not later than 6:15. Okay. Is there a match on Saturday? Yes, against Blue Lake at 10:00. Great. I'll be there early."
- },
- "teens-a2/part-19": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 19.49,
-  "wpm": 206,
-  "match": 0.985,
-  "extra": 2,
-  "heard": "Hi, you're new, aren't you? Yes, I'm Dan. I moved here from Poland last week. Cool. What's your favourite subject? Maths. And P.E. I hate history. Me too. Do you play any sport? I play table tennis. We have a club on Mondays. Do you want to come? Yes, please. And where do you live? Near the park on Pine Street. Me too. Let's walk home together."
- },
- "teens-a2/part-20": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 24.14,
-  "wpm": 171,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "teens-a2/part-21": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 23.04,
-  "wpm": 188,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "teens-a2/part-22": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 30.22,
-  "wpm": 153,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "teens-a2/part-23": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 18.07,
-  "wpm": 219,
-  "match": 0.909,
-  "extra": 6,
-  "heard": "Hi Anna, it's Max. I'm calling about the camp. It starts on the 26th of June and last 10 days. It's in the mountains, near a river, and we'll sleep in tents. There are 12 boys in our group. Please bring a torch, a warm sweater, and some sun cream. My mum will drive us there at 9:00 in the morning. Call me back tonight."
- },
- "teens-a2/part-24": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 22.07,
-  "wpm": 163,
+ "teens-b1/part-21": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 64.01,
+  "wpm": 197,
   "match": 0.967,
-  "extra": 2,
-  "heard": "Hello, I'm looking for a book about space. Science books are on the second floor, on the left. Can I take two books? You can take three for two weeks. What happens if I'm late? Then you pay 10 cents a day. Okay. Is there a quiet place to read? Yes, room four, but please don't eat or drink there."
+  "extra": 9,
+  "heard": "Hey Dan, did you see the new skatepark by the river? Yes, I went on Saturday. It's huge, but it was full of little kids, so I couldn't do any tricks. Early morning is the best time. I was there at 7:00 on Sunday, and it was empty. 7:00 on a Sunday? You're crazy. I prefer to sleep. Anyway, I'm still learning to do an ollie. Really? It took me about three months. The trick is to put your back foot on the edge of the board and jump at the same time. I always forget that part, and I've fell twice. My knee still hurts. Do you wear a helmet and knee pads? Helmet, yes. Pads? No, they're too hot. Bad idea. My cousin broke his wrist last year, and he couldn't play the guitar for a month. Okay, okay, I'll buy pads. Do you know a good shop? Don't buy the cheap ones from the supermarket. There's a skate shop near the station, and they have a sale until Friday. Great. Do you want to come with me and then go to the park? I can't today. I'm helping my sister move house, but tomorrow after school is fine. Perfect. See you at the gate at 4:00."
+ },
+ "teens-b1/part-22": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 63.52,
+  "wpm": 209,
+  "match": 0.941,
+  "extra": 13,
+  "heard": "Tom, put the map away for a minute. We need to decide which path to take. The one on the left looks shorter, that. It's only six kilometers to the lake. Shorter, but steep. The right one is 9 km, but it goes through the forest and it's much easier on the knees. And mum's knees still sore. Mum would hate 9 km. Besides, we started late. It's already 11. True. Let's check the weather, though. The forecast said rain after three. Then take the short path and we'll be at the lake by 1:00. We can eat there and come back down before it rains. Fine, but I don't like going up steep slopes in the wet. If it gets cloudy earlier, we turn back. Agreed? Agreed. Did you bring the sandwiches? Yes, ham and cheese. Plus two bottles of water. I left the third one in the car, I'm afraid. Dad, that's not enough for three people. There's a stream near the lake. We can fill the bottles there, as long as we use the tablets. Tablets? Gross. I'd rather buy a bottle at the hut. The hut is closed on Mondays, Tom. Look, there's a sign. Okay, tablets it is. Come on, mom was waiting by the gate. Don't forget your jacket, it gets windy on top."
+ },
+ "teens-b1/part-23": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 71.69,
+  "wpm": 181,
+  "match": 0.903,
+  "extra": 19,
+  "heard": "Thanks for coming, Lena. As I said on the phone, I need someone on Saturday evening, from 6 to 11. No problem. How old are the children? Oliver is seven, and Emma is four. Emma goes to bed at 7:30 and Oliver at 8:00. What do they eat? I leave pasta in the fridge. Emma doesn't like tomatoes, so there's just butter on hers. And no sweets after dinner. Okay. Do they have any special routines? Emma needs a story before sleep. Always the same one about a rabbit. Oliver reads by himself, but he'll try to stay up until 9:00. Don't let him. And what if there's an emergency? My number is on the fridge, and the neighbor, Mr. Adams, lives at number 12. He's always at home. Please don't invite friends, and no phone while the children are awake. That makes sense. How much do you pay? €8 an hour, so 40 for the evening. And I'll add 10 if we come home after 11. That's fine. Is there Wi-Fi? Yes, the password is on the router, but please use it only after the children are asleep. Great. I'll be here at 6:45. Wonderful. Oh, and Oliver loves chess, so you might play a game before dinner."
+ },
+ "teens-b1/part-24": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 92.43,
+  "wpm": 158,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "teens-b1/part-25": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 75.7,
+  "wpm": 175,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "teens-b1/part-26": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 70.17,
+  "wpm": 174,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "teens-b1/part-27": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 60.97,
+  "wpm": 220,
+  "match": 0.96,
+  "extra": 8,
+  "heard": "Dan, have you heard? Mr. Jones is starting a football fan club at school. Really? What would we doing in it? Watch matches on the big screen in the sports hall once a month and travel to one real match each term. He says the first one is City against Rovers. City? I support Rovers. We'd be in the wrong section. Huh? Maybe not. He said we could sit in the neutral area. Anyway, the club costs €20 a year. 20? What do we get for that? A scarf, a t-shirt, and cheaper tickets, about €10 less. Not bad. But my dad says I can't go to away games without a parent. Mr. Jones said a teacher goes with each group plus a parent helper. My dad has already volunteered. Great. How do we join? There's a form on the notice board. You need a parent signature, and you must hand it in before the end of the month. That's in a week. Can we make a banner for the first meeting? Yes! The art teacher will give us the paint. We have to decide on a name for the club first, though. How about The Late Goals? Funny, but Mr. Jones wants something serious, like United Fans. Let's vote at the first meeting on Wednesday. Count me in. I'll bring biscuits."
+ },
+ "teens-b1/part-28": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 77.05,
+  "wpm": 181,
+  "match": 0.983,
+  "extra": 3,
+  "heard": "Today my guest is Kai, who runs the school radio show. Kai, how did it start? Two years ago, I was bored in the lunch break, and I asked the head teacher whether I could play music in the canteen. She said yes, but only if I also read the news. So it became a real show, slowly. Now we have six presenters, and we broadcast every Wednesday and Friday at 12:30. What's your favorite part? Interviews. Last month, I talked to a local footballer, and I was so nervous that I forgot my first question. What happened? I asked him about his breakfast instead. He laughed, and it turned into the best interview of the year. Do you plan the show? Of course. We make a list of topics on Monday, write short scripts on Tuesday, and record a test on Wednesday morning. The rules are simple. No swearing, and no gossip about teachers. Is it difficult to be popular? Not really. Many students complain about the music, but when I ask them to suggest songs, they never do. What do you want to do after school? Work in radio, maybe. A real station has offered me two weeks of work experience in July, and I'm so excited about it. What advice do you have for beginners? Don't speak too fast, and smile while you talk. People can hear it."
+ },
+ "teens-b1/part-29": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 74.51,
+  "wpm": 189,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "teens-b1/part-30": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 69.89,
+  "wpm": 192,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "teens-b1/part-31": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 75.61,
+  "wpm": 183,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "teens-b1/part-32": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 75.06,
+  "wpm": 181,
+  "match": 0.925,
+  "extra": 11,
+  "heard": "Mum, the school is organizing a ski trip in February, and I really like to go. How long is it? 6 days, from the 10th to the 16th. In the Alps, we'd travel overnight by coach. And how much is it? €480, which includes the hotel, the lessons, and the ski pass. But we have to rent the equipment, and that's another 120. That's a lot. Have you skied before? Once, when I was 10, with Dad, I fell a lot, but I loved it. There are beginner groups, so I'll be fine. What about school? You'd miss a few days. Only Monday to Wednesday of the second week, because the first four days are in the half-term holiday, and the teachers say they'll give us extra work, but not too much. Who's going as a supervisor? Mr. Jones and Miss Green, plus a medical assistant. There's also a meeting for parents on the 12th of January. I'll come. I have a few worries, to be honest, like the overnight coach. It's safe. The driver has to stop every two hours. Please, Mum, it's the last school trip before exams. Let me talk to your father. If we agree, we'll pay half now and half in January. Would you give up your birthday present? Absolutely. I'd rather have the trip."
  },
  "teens-a2/part-25": {
   "model": "gemini-3.8-flash-lite-tts",
-  "error": "429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 23h12m32s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+  "seconds": 18.93,
+  "wpm": 206,
+  "match": 0.892,
+  "extra": 6,
+  "heard": "Welcome,  before you swim, please take a shower. Okay, can I wear my watch in the water? No, leave it in the locker. You need a coin for it. €1. Is the deep end open? Yes, but you can't go there if you are younger than 12. I'm 13. Fine. And please don't run or jump from the side. The pool closes at 8."
+ },
+ "teens-a2/part-26": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 22.14,
+  "wpm": 179,
+  "match": 0.939,
+  "extra": 3,
+  "heard": "Mom, what can I buy dad for his birthday? What does he like? Cycling and music. A new bell for his bike is cheap. He has a bell. What about a cap? He has three. How about a book about the Tour de France? Good idea. How much is it? About 15 €. I have 20. I'll buy it on Saturday and I'll make a card."
+ },
+ "teens-a2/part-27": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "error": "429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 23h12m41s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
  }
 }
