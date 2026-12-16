@@ -1,0 +1,169 @@
+{
+  "kind": "grammarTest",
+  "topic": "Past Modals: Deduction and Speculation",
+  "level": "B2",
+  "intro": "must have / can't have / might (may, could) have + past participle: how sure are you about the past?",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct option.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The ground is wet this morning. It ___ during the night.",
+          "options": [
+            "must have rained",
+            "can't have rained",
+            "should rain"
+          ],
+          "answer": 0,
+          "why": "must have + past participle = I am almost sure it happened (the evidence: wet ground)."
+        },
+        {
+          "q": "Tom was in Paris all week, so he ___ at the party on Friday.",
+          "options": [
+            "must have been",
+            "can't have been",
+            "can't be"
+          ],
+          "answer": 1,
+          "why": "can't have + past participle = I am almost sure it did not happen."
+        },
+        {
+          "q": "I can't find my glasses. I ___ them on the train, but I'm not sure.",
+          "options": [
+            "must leave",
+            "can't have left",
+            "might have left"
+          ],
+          "answer": 2,
+          "why": "might have + past participle = it is possible, but I am not sure."
+        },
+        {
+          "q": "The cake is gone and there is chocolate on Ben's face. He ___ it!",
+          "options": [
+            "must have eaten",
+            "can't have eaten",
+            "might eat"
+          ],
+          "answer": 0,
+          "why": "strong evidence (chocolate on his face): must have eaten."
+        },
+        {
+          "q": "She looks very surprised. She ___ about the news.",
+          "options": [
+            "must have known",
+            "can't have known",
+            "should know"
+          ],
+          "answer": 1,
+          "why": "her surprise shows she did not know: can't have known."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Complete each sentence with a past modal (must / can't / might + have + past participle) and the verb in brackets.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The lights were off and nobody answered the door, so they",
+          "hint": "be",
+          "post": "away for the weekend. I'm almost sure.",
+          "answer": "must have been",
+          "why": "almost sure = must have + past participle."
+        },
+        {
+          "pre": "Mia was on holiday yesterday, so she",
+          "hint": "write",
+          "post": "that email. It's impossible.",
+          "answer": "can't have written",
+          "why": "impossible = can't have + past participle.",
+          "alt": [
+            "couldn't have written"
+          ]
+        },
+        {
+          "pre": "I don't know where Peter is. He",
+          "hint": "go",
+          "post": "home early, but I'm not sure.",
+          "answer": "might have gone",
+          "why": "not sure = might have + past participle.",
+          "alt": [
+            "may have gone",
+            "could have gone"
+          ]
+        },
+        {
+          "pre": "Look at the broken window and the open door! Somebody",
+          "hint": "break",
+          "post": "into the house.",
+          "answer": "must have broken",
+          "why": "strong evidence: must have + past participle."
+        },
+        {
+          "pre": "She isn't answering her phone. She",
+          "hint": "forget",
+          "post": "to charge it, perhaps.",
+          "answer": "might have forgotten",
+          "why": "perhaps = might have + past participle.",
+          "alt": [
+            "may have forgotten",
+            "could have forgotten"
+          ]
+        },
+        {
+          "pre": "Everyone is laughing. The joke",
+          "hint": "be",
+          "post": "very funny.",
+          "answer": "must have been",
+          "why": "strong evidence (everyone is laughing): must have been."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "She must has forgotten her keys.",
+          "corrected": "She must have forgotten her keys.",
+          "why": "after a modal verb we use have, not has."
+        },
+        {
+          "sentence": "He can't have been at the party, because I saw him there.",
+          "corrected": "He must have been at the party, because I saw him there.",
+          "why": "I saw him there, so I am sure he was there: must have been, not can't have been."
+        },
+        {
+          "sentence": "They might have go home already.",
+          "corrected": "They might have gone home already.",
+          "why": "modal + have + past participle (gone)."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct form, 1 for meaning and use",
+      "prompt": "Write two sentences:",
+      "items": [
+        {
+          "prompt": "Your friend is late and does not answer the phone. Write one sentence with might have (a guess).",
+          "criteria": "Accept any correct sentence: might / may / could have + past participle.",
+          "example": "He might have missed the bus."
+        },
+        {
+          "prompt": "Write one sentence with must have + a past participle about something you are almost sure happened.",
+          "criteria": "Accept any correct sentence with must have + past participle and a logical reason or situation.",
+          "example": "The streets are empty, so everyone must have gone home."
+        }
+      ]
+    }
+  ]
+}

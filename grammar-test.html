@@ -365,7 +365,7 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
       } else if (part.type === 'gap') {
         part.items.forEach(function (it, j) {
           var n = counter++, v = String(given[j] || '');
-          var ok = v !== '' && same(v, it.answer);
+          var ok = v !== '' && [it.answer].concat(it.alt || []).some(function (a) { return same(v, a); });
           total++; if (ok) right++;
           row(sec, n, [it.pre, v ? '[' + v + ']' : '[ — ]', it.post].filter(Boolean).join(' '), ok);
         });
