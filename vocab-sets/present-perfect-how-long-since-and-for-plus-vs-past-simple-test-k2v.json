@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Present Perfect: how long (since and for), plus vs Past Simple",
+  "level": "B1",
+  "intro": "Present Perfect with how long, since and for; Present Perfect or Past Simple?",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct option.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "We have lived in this flat ___ January.",
+          "options": [
+            "since",
+            "for",
+            "ago"
+          ],
+          "answer": 0,
+          "why": "since + a point in time (January)."
+        },
+        {
+          "q": "Maria has worked at the hospital ___ six years.",
+          "options": [
+            "since",
+            "for",
+            "ago"
+          ],
+          "answer": 1,
+          "why": "for + a period of time (six years)."
+        },
+        {
+          "q": "___ have you known Sara? She is your best friend now.",
+          "options": [
+            "How much",
+            "When",
+            "How long"
+          ],
+          "answer": 2,
+          "why": "How long asks about a period of time up to now."
+        },
+        {
+          "q": "I ___ this phone since my birthday.",
+          "options": [
+            "have had",
+            "had",
+            "am having"
+          ],
+          "answer": 0,
+          "why": "Present Perfect (have had) + since: the situation continues now."
+        },
+        {
+          "q": "We ___ to Spain last summer.",
+          "options": [
+            "have been",
+            "went",
+            "have gone"
+          ],
+          "answer": 1,
+          "why": "last summer is a finished time: Past Simple."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Put the verb in brackets into the Present Perfect or the Past Simple.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Tom",
+          "hint": "live",
+          "post": "in London since 2019, and he still likes it.",
+          "answer": "has lived",
+          "why": "since + situation continues: Present Perfect."
+        },
+        {
+          "pre": "How long",
+          "hint": "you / know",
+          "post": "Sara? You still see her every week.",
+          "answer": "have you known",
+          "why": "How long + still true now: Present Perfect question."
+        },
+        {
+          "pre": "My grandmother",
+          "hint": "be",
+          "post": "ill since Monday.",
+          "answer": "has been",
+          "why": "since Monday + still ill: Present Perfect."
+        },
+        {
+          "pre": "Last year we",
+          "hint": "stay",
+          "post": "in a small hotel near the sea.",
+          "answer": "stayed",
+          "why": "last year is a finished time: Past Simple."
+        },
+        {
+          "pre": "They",
+          "hint": "move",
+          "post": "into this house in March.",
+          "answer": "moved",
+          "why": "in March is a finished time: Past Simple."
+        },
+        {
+          "pre": "Our teacher",
+          "hint": "have",
+          "post": "the same car for ten years, and she still loves it.",
+          "answer": "has had",
+          "why": "for ten years + still true now: Present Perfect."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "I live in this town since 2015.",
+          "corrected": "I have lived in this town since 2015.",
+          "why": "since + a situation that continues now needs the Present Perfect."
+        },
+        {
+          "sentence": "She has worked at the bank since five years.",
+          "corrected": "She has worked at the bank for five years.",
+          "why": "for + a period of time (five years); since + a point in time."
+        },
+        {
+          "sentence": "They have moved into the flat in March.",
+          "corrected": "They moved into the flat in March.",
+          "why": "in March is a finished time: Past Simple."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct form, 1 for meaning and use",
+      "prompt": "Write two sentences:",
+      "items": [
+        {
+          "prompt": "Write one sentence about how long you have lived in your town or flat. Use since or for.",
+          "criteria": "Accept any correct Present Perfect sentence with since + a point in time or for + a period.",
+          "example": "I have lived in Kaunas for ten years."
+        },
+        {
+          "prompt": "Write one question to a friend. Start with: How long have you ...?",
+          "criteria": "Accept any correct question: How long have / has + subject + past participle ...?",
+          "example": "How long have you known your best friend?"
+        }
+      ]
+    }
+  ]
+}
