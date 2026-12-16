@@ -1,0 +1,210 @@
+{
+  "kind": "grammarTest",
+  "topic": "Confusing Verbs PreInt 8B",
+  "level": "B1",
+  "intro": "Confusing verbs from Parts 1 and 2: wear / carry, win / earn, know / meet, hope / expect, wait / watch, look, miss / lose, bring / take, say / tell, lend / borrow, hear / listen to. 22 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 8,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "He is ___ a blue jacket and black jeans today.",
+          "options": [
+            "wearing",
+            "carrying",
+            "winning"
+          ],
+          "answer": 0,
+          "why": "wear = to have clothes on your body."
+        },
+        {
+          "q": "My mother ___ a good salary at the bank.",
+          "options": [
+            "wins",
+            "earns",
+            "carries"
+          ],
+          "answer": 1,
+          "why": "earn = to get money for the work you do."
+        },
+        {
+          "q": "I'd like to ___ your sister. Can you introduce us?",
+          "options": [
+            "know",
+            "hope",
+            "meet"
+          ],
+          "answer": 2,
+          "why": "meet = to see someone for the first time."
+        },
+        {
+          "q": "I ___ you feel better soon. Get well!",
+          "options": [
+            "hope",
+            "expect",
+            "wait"
+          ],
+          "answer": 0,
+          "why": "hope = to want something good to happen."
+        },
+        {
+          "q": "We ___ for the bus for twenty minutes.",
+          "options": [
+            "watched",
+            "waited",
+            "expected"
+          ],
+          "answer": 1,
+          "why": "wait for = to stay in a place until something comes."
+        },
+        {
+          "q": "You ___ tired. Did you sleep well?",
+          "options": [
+            "look at",
+            "look like",
+            "look"
+          ],
+          "answer": 2,
+          "why": "look + adjective = to seem."
+        },
+        {
+          "q": "He ___ his father. They have the same eyes and the same smile.",
+          "options": [
+            "looks like",
+            "looks at",
+            "looks"
+          ],
+          "answer": 0,
+          "why": "look like + noun = to have a similar appearance."
+        },
+        {
+          "q": "I ___ the last train, so I took a taxi.",
+          "options": [
+            "lost",
+            "missed",
+            "found"
+          ],
+          "answer": 1,
+          "why": "miss = to arrive too late for a bus, train or class."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Choose the correct verb and write it in the right form.",
+      "max": 8,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Can I",
+          "hint": "lend / borrow",
+          "post": "your pen, please?",
+          "answer": "borrow",
+          "why": "borrow = to take something for a short time."
+        },
+        {
+          "pre": "Could you",
+          "hint": "lend / borrow",
+          "post": "me some money until Friday?",
+          "answer": "lend",
+          "why": "lend = to give something for a short time."
+        },
+        {
+          "pre": "Don't forget to",
+          "hint": "say / tell",
+          "post": "thank you to your host.",
+          "answer": "say",
+          "why": "say goes with the words you say: say thank you."
+        },
+        {
+          "pre": "Please",
+          "hint": "say / tell",
+          "post": "me the truth.",
+          "answer": "tell",
+          "why": "tell goes with the person: tell me."
+        },
+        {
+          "pre": "I'm",
+          "hint": "look for / find",
+          "post": "my keys. They are not on the table.",
+          "answer": "looking for",
+          "why": "look for = to try to find."
+        },
+        {
+          "pre": "I can't",
+          "hint": "hear / listen to",
+          "post": "you. The music is too loud.",
+          "answer": "hear",
+          "why": "hear = to notice a sound with your ears."
+        },
+        {
+          "pre": "I like to",
+          "hint": "hear / listen to",
+          "post": "music on the train.",
+          "answer": "listen to",
+          "why": "listen to = to pay attention to a sound on purpose."
+        },
+        {
+          "pre": "Please",
+          "hint": "bring / take",
+          "post": "your dictionaries to class tomorrow.",
+          "answer": "bring",
+          "why": "bring = to take something to the place where the speaker is."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 4,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "I like to listen music on the train.",
+          "corrected": "I like to listen to music on the train.",
+          "why": "listen to + what you listen to."
+        },
+        {
+          "sentence": "She said me that she was tired.",
+          "corrected": "She told me that she was tired.",
+          "why": "tell + the person (told me); say is used without the person.",
+          "alt": [
+            "She said that she was tired."
+          ]
+        },
+        {
+          "sentence": "Can you borrow me your pen? I forgot mine.",
+          "corrected": "Can you lend me your pen? I forgot mine.",
+          "why": "you give the pen: lend; I take the pen: borrow."
+        },
+        {
+          "sentence": "I'm looking my glasses. Have you seen them?",
+          "corrected": "I'm looking for my glasses. Have you seen them?",
+          "why": "look for = to try to find."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct form, 1 for meaning and use",
+      "prompt": "Write two sentences:",
+      "items": [
+        {
+          "prompt": "Write one sentence with borrow or lend.",
+          "criteria": "Accept any correct sentence where borrow / lend is used in the right direction.",
+          "example": "Can I borrow your dictionary for a moment?"
+        },
+        {
+          "prompt": "Write one sentence with miss or lose.",
+          "criteria": "Accept any correct sentence: miss a bus / train / class; lose a thing or a game.",
+          "example": "I missed the bus this morning."
+        }
+      ]
+    }
+  ]
+}
