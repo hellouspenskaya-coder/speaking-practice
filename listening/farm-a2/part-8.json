@@ -1,0 +1,106 @@
+{
+ "title": "Farm Listening A2 8",
+ "name": "At the Bank",
+ "intro": "You will hear a farmer talking to a bank clerk about a loan. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "farm-listening-a2-8-words",
+ "type": "mc",
+ "audio": "part-8.mp3",
+ "script": [
+  [
+   "Clerk",
+   "Good morning. How can I help?"
+  ],
+  [
+   "Farmer",
+   "I'd like to borrow money for a new greenhouse. It costs thirty thousand euro."
+  ],
+  [
+   "Clerk",
+   "How much savings do you have?"
+  ],
+  [
+   "Farmer",
+   "I have five thousand euro in my account."
+  ],
+  [
+   "Clerk",
+   "Then you need twenty-five thousand. Our loan is for ten years. The monthly payment is about two hundred and fifty euro."
+  ],
+  [
+   "Farmer",
+   "That's OK. What about the rate?"
+  ],
+  [
+   "Clerk",
+   "At the moment it is four percent a year."
+  ],
+  [
+   "Farmer",
+   "Do I have to bring any documents?"
+  ],
+  [
+   "Clerk",
+   "Yes. Please bring your business plan and your tax papers from last year. You can apply online, too. When we have everything, you will sign the contract here."
+  ],
+  [
+   "Farmer",
+   "How long will it take?"
+  ],
+  [
+   "Clerk",
+   "About two weeks."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What does the farmer want to buy?",
+   "options": [
+    "a tractor",
+    "a greenhouse",
+    "a house"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "How much does it cost?",
+   "options": [
+    "thirty thousand euro",
+    "twenty-five thousand euro",
+    "five thousand euro"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "How much savings does the farmer have?",
+   "options": [
+    "ten thousand euro",
+    "twenty-five thousand euro",
+    "five thousand euro"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "How much is the monthly payment?",
+   "options": [
+    "about one hundred euro",
+    "about two hundred and fifty euro",
+    "about five hundred euro"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "How long will it take to get the loan?",
+   "options": [
+    "about two weeks",
+    "about two months",
+    "about two days"
+   ],
+   "key": 0
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "title": "Farm Listening A2 5",
+ "name": "Delivery to the Supermarket",
+ "intro": "You will hear a farmer phoning a supermarket warehouse. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "farm-listening-a2-5-words",
+ "type": "mc",
+ "audio": "part-5.mp3",
+ "script": [
+  [
+   "Dispatcher",
+   "Fresh Foods warehouse, good morning."
+  ],
+  [
+   "Farmer",
+   "Hello, this is Martin from Green Valley Farm. I have an order for tomorrow: two hundred crates of tomatoes."
+  ],
+  [
+   "Dispatcher",
+   "Yes, I see it. What time will your lorry arrive?"
+  ],
+  [
+   "Farmer",
+   "At six in the morning."
+  ],
+  [
+   "Dispatcher",
+   "Sorry, six is too early. Our warehouse opens at seven. Can you come at half past seven?"
+  ],
+  [
+   "Farmer",
+   "OK. And do you need labels on the crates?"
+  ],
+  [
+   "Dispatcher",
+   "Yes. Please put a label with the date and the name of your farm on every crate. The supermarket checks the quality of the tomatoes. If they are not fresh, they send them back."
+  ],
+  [
+   "Farmer",
+   "Don't worry. We pick them this afternoon."
+  ],
+  [
+   "Dispatcher",
+   "Perfect. Two workers will help you to unload the lorry."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How many crates of tomatoes are there?",
+   "options": [
+    "two hundred",
+    "one hundred",
+    "twenty"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "What time will the lorry arrive?",
+   "options": [
+    "at six",
+    "at half past seven",
+    "at eight"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "Why can't the lorry come at six?",
+   "options": [
+    "The workers are ill.",
+    "The road is closed.",
+    "The warehouse opens at seven."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What must be on every label?",
+   "options": [
+    "the date and the name of the farm",
+    "the price and the weight",
+    "the farmer's phone number"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "When will the farmer pick the tomatoes?",
+   "options": [
+    "tomorrow morning",
+    "tonight",
+    "this afternoon"
+   ],
+   "key": 2
+  }
+ ]
+}

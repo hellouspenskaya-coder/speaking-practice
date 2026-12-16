@@ -1,0 +1,98 @@
+{
+ "title": "Farm Listening A2 3",
+ "name": "Potato Prices",
+ "intro": "You will hear a shop owner talking to a farmer about the price of potatoes. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "farm-listening-a2-3-words",
+ "type": "mc",
+ "audio": "part-3.mp3",
+ "script": [
+  [
+   "Buyer",
+   "Hello, Jonas. How much is a sack of potatoes today?"
+  ],
+  [
+   "Farmer",
+   "Today it's twelve euro for a sack of twenty-five kilos. Last month it was fifteen."
+  ],
+  [
+   "Buyer",
+   "Why did the price go down?"
+  ],
+  [
+   "Farmer",
+   "It's the season. Everyone has new potatoes now, and local farmers have a lot. Also, some shops buy cheap potatoes from other countries. Imported potatoes are very cheap this year."
+  ],
+  [
+   "Buyer",
+   "So is it bad for you?"
+  ],
+  [
+   "Farmer",
+   "A little. But in winter the price goes up again, because there are fewer potatoes."
+  ],
+  [
+   "Buyer",
+   "Then I'll buy ten sacks now and keep them in my store room."
+  ],
+  [
+   "Farmer",
+   "Good idea. If you take ten, I'll give you a bargain: eleven euro per sack."
+  ],
+  [
+   "Buyer",
+   "Deal."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How much is a sack today?",
+   "options": [
+    "eleven euro",
+    "twelve euro",
+    "fifteen euro"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "How many kilos are in a sack?",
+   "options": [
+    "twenty-five",
+    "fifteen",
+    "twelve"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "Why is the price low now?",
+   "options": [
+    "The weather was bad.",
+    "There are many local potatoes now.",
+    "Farmers stopped selling."
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "What happens to the price in winter?",
+   "options": [
+    "It goes up.",
+    "It goes down.",
+    "It stays the same."
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "How many sacks will the buyer take?",
+   "options": [
+    "five",
+    "ten",
+    "twenty"
+   ],
+   "key": 1
+  }
+ ]
+}

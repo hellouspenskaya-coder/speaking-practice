@@ -1,0 +1,102 @@
+{
+ "title": "Farm Listening A2 1",
+ "name": "A New Dairy Farmer",
+ "intro": "You will hear a radio interview with a young dairy farmer. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "farm-listening-a2-1-words",
+ "type": "mc",
+ "audio": "part-1.mp3",
+ "script": [
+  [
+   "Interviewer",
+   "Mr Lukas, you started your farm two years ago. How big is it?"
+  ],
+  [
+   "Farmer",
+   "It's small. I have forty hectares and a herd of fifty cows."
+  ],
+  [
+   "Interviewer",
+   "That sounds like a lot of work. What does a normal day look like?"
+  ],
+  [
+   "Farmer",
+   "I get up at five. First I feed the cows, then I milk them. We milk them twice a day, so I do it again in the evening."
+  ],
+  [
+   "Interviewer",
+   "Do you work alone?"
+  ],
+  [
+   "Farmer",
+   "No, my brother helps me. He drives the tractor and he looks after the calves. We also have a big barn for the animals in winter."
+  ],
+  [
+   "Interviewer",
+   "And where does the milk go?"
+  ],
+  [
+   "Farmer",
+   "A truck collects it every second day and takes it to a dairy in Kaunas."
+  ],
+  [
+   "Interviewer",
+   "Is it a happy job?"
+  ],
+  [
+   "Farmer",
+   "Yes, but it's hard. I never have a holiday. Maybe next year I'll take one week."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How many cows does the farmer have?",
+   "options": [
+    "thirty",
+    "fifty",
+    "forty"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "What time does he get up?",
+   "options": [
+    "at five",
+    "at six",
+    "at four"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "Who takes the milk to the dairy?",
+   "options": [
+    "his brother",
+    "a truck",
+    "the farmer"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "When do the animals stay in the barn?",
+   "options": [
+    "in winter",
+    "at night",
+    "in summer"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "What will he maybe do next year?",
+   "options": [
+    "buy more cows",
+    "take a week's holiday",
+    "sell the farm"
+   ],
+   "key": 1
+  }
+ ]
+}

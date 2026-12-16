@@ -1,0 +1,90 @@
+{
+ "title": "Farm Listening A2 7",
+ "name": "Cooperative Meeting",
+ "intro": "You will hear part of a meeting of a farmers' group. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "farm-listening-a2-7-words",
+ "type": "mc",
+ "audio": "part-7.mp3",
+ "script": [
+  [
+   "Organiser",
+   "Good evening, everybody. Welcome to our meeting. This is the agenda: first, the new storage building. Second, a shared tractor. Third, our Christmas party."
+  ],
+  [
+   "Farmer",
+   "Can I suggest something about the tractor? Many of us only need one for two months. Why don't we buy one and share it?"
+  ],
+  [
+   "Organiser",
+   "Good idea. How much does a used tractor cost?"
+  ],
+  [
+   "Farmer",
+   "About twenty thousand euro. Ten members can pay two thousand euro each."
+  ],
+  [
+   "Organiser",
+   "I agree. But who will drive it, and who will repair it?"
+  ],
+  [
+   "Farmer",
+   "My neighbour Algis is a mechanic. He can look after it."
+  ],
+  [
+   "Organiser",
+   "Wonderful. Let's discuss the building after the break. We meet again in fifteen minutes."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What is the first point on the agenda?",
+   "options": [
+    "the Christmas party",
+    "a shared tractor",
+    "the new storage building"
+   ],
+   "key": 2
+  },
+  {
+   "n": 2,
+   "q": "Why does the farmer want to share a tractor?",
+   "options": [
+    "Many farmers need one for only two months.",
+    "It is very cheap.",
+    "Nobody can drive."
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "How much does each member pay?",
+   "options": [
+    "ten thousand euro",
+    "two thousand euro",
+    "twenty thousand euro"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "Who will look after the tractor?",
+   "options": [
+    "the farmer",
+    "the organiser",
+    "Algis"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "When will they meet again?",
+   "options": [
+    "in the morning",
+    "in fifteen minutes",
+    "next week"
+   ],
+   "key": 1
+  }
+ ]
+}

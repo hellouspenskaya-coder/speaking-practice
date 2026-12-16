@@ -1,0 +1,102 @@
+{
+ "title": "Farm Listening A2 9",
+ "name": "Moving to the Countryside",
+ "intro": "You will hear a couple talking about a house in a village. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "farm-listening-a2-9-words",
+ "type": "mc",
+ "audio": "part-9.mp3",
+ "script": [
+  [
+   "Woman",
+   "Look at this house, Paulius. It's in a village, forty kilometres from the city."
+  ],
+  [
+   "Man",
+   "It's beautiful, and it has a big garden. But I'm worried about the commute. I drive to work every day."
+  ],
+  [
+   "Woman",
+   "Forty minutes in the morning and forty in the evening. It's not too bad. And we can listen to music."
+  ],
+  [
+   "Man",
+   "True. What else? Is there a shop?"
+  ],
+  [
+   "Woman",
+   "There's a small village shop, but the supermarket is ten kilometres away. The school bus stops near the house."
+  ],
+  [
+   "Man",
+   "Nice. The children can go to school by bus. What about the neighbours?"
+  ],
+  [
+   "Woman",
+   "There are only two houses nearby. It's very quiet, and the air is so fresh."
+  ],
+  [
+   "Man",
+   "And we'll have more space for the dog."
+  ],
+  [
+   "Woman",
+   "So? Shall we call the owner?"
+  ],
+  [
+   "Man",
+   "Yes, let's go and see it on Saturday."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "How far is the village from the city?",
+   "options": [
+    "forty kilometres",
+    "ten kilometres",
+    "four kilometres"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "What is the man worried about?",
+   "options": [
+    "the neighbours",
+    "the garden",
+    "the commute"
+   ],
+   "key": 2
+  },
+  {
+   "n": 3,
+   "q": "Where is the supermarket?",
+   "options": [
+    "in the village",
+    "ten kilometres away",
+    "forty kilometres away"
+   ],
+   "key": 1
+  },
+  {
+   "n": 4,
+   "q": "How will the children go to school?",
+   "options": [
+    "by bus",
+    "by car",
+    "on foot"
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "When will they see the house?",
+   "options": [
+    "on Friday",
+    "on Saturday",
+    "on Sunday"
+   ],
+   "key": 1
+  }
+ ]
+}

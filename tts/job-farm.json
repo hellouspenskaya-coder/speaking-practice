@@ -1,0 +1,547 @@
+{
+ "out": "listening",
+ "model": "gemini-3.8-flash-tts",
+ "checkModel": "gemini-flash-lite-latest",
+ "items": [
+  {
+   "name": "farm-a2/part-1",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Mr Lukas, you started your farm two years ago. How big is it?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "It's small. I have forty hectares and a herd of fifty cows."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "That sounds like a lot of work. What does a normal day look like?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "I get up at five. First I feed the cows, then I milk them. We milk them twice a day, so I do it again in the evening."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Do you work alone?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "No, my brother helps me. He drives the tractor and he looks after the calves. We also have a big barn for the animals in winter."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "And where does the milk go?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "A truck collects it every second day and takes it to a dairy in Kaunas."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Is it a happy job?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Yes, but it's hard. I never have a holiday. Maybe next year I'll take one week."
+    }
+   ]
+  },
+  {
+   "name": "farm-a2/part-2",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Good morning. I'm worried about my costs. Everything is more expensive this year."
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "en-ie-advisor-5",
+     "text": "Let's look at your bills. What is the biggest problem?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Fuel. I now pay one euro eighty for a litre. Last year it was one euro forty."
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "en-ie-advisor-5",
+     "text": "And electricity?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "The bill for the milking machines is twice as high as before."
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "en-ie-advisor-5",
+     "text": "Can you afford a new machine? A modern one uses less electricity."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Not now. But my old machine needs a repair every month. A new spare part costs ninety euro."
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "en-ie-advisor-5",
+     "text": "Then I suggest this. First, repair the old machine one more time. Second, cut costs on fuel: use the tractor only when you really need it. And third, save some money every month for a new machine."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "That makes sense. Thank you."
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "en-ie-advisor-5",
+     "text": "Come back in three months and we'll check the bills again."
+    }
+   ]
+  },
+  {
+   "name": "farm-a2/part-3",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Buyer",
+     "voice": "en-au-advisor-3",
+     "text": "Hello, Jonas. How much is a sack of potatoes today?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Today it's twelve euro for a sack of twenty-five kilos. Last month it was fifteen."
+    },
+    {
+     "speaker": "Buyer",
+     "voice": "en-au-advisor-3",
+     "text": "Why did the price go down?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "It's the season. Everyone has new potatoes now, and local farmers have a lot. Also, some shops buy cheap potatoes from other countries. Imported potatoes are very cheap this year."
+    },
+    {
+     "speaker": "Buyer",
+     "voice": "en-au-advisor-3",
+     "text": "So is it bad for you?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "A little. But in winter the price goes up again, because there are fewer potatoes."
+    },
+    {
+     "speaker": "Buyer",
+     "voice": "en-au-advisor-3",
+     "text": "Then I'll buy ten sacks now and keep them in my store room."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Good idea. If you take ten, I'll give you a bargain: eleven euro per sack."
+    },
+    {
+     "speaker": "Buyer",
+     "voice": "en-au-advisor-3",
+     "text": "Deal."
+    }
+   ]
+  },
+  {
+   "name": "farm-a2/part-4",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Woman",
+     "voice": "en-gb-advisor-4",
+     "text": "Peter, did you see the forecast? There will be frost tonight."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "Yes. It's terrible. My apple trees have flowers now."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-gb-advisor-4",
+     "text": "How cold will it be?"
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "Minus four. If it's colder than minus two, the flowers die and we have no apples in autumn."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-gb-advisor-4",
+     "text": "Can you do something?"
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "I'll light small fires between the trees, and my son will cover the youngest trees with plastic."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-gb-advisor-4",
+     "text": "Last year the storm broke our greenhouse. And then the flood in June spoiled all the strawberries."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "I remember. Spring is always a worry."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-gb-advisor-4",
+     "text": "Let's check the trees together tomorrow morning. I'll call you."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "Good. Call me at seven."
+    }
+   ]
+  },
+  {
+   "name": "farm-a2/part-5",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Dispatcher",
+     "voice": "en-gb-concierge-5",
+     "text": "Fresh Foods warehouse, good morning."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Hello, this is Martin from Green Valley Farm. I have an order for tomorrow: two hundred crates of tomatoes."
+    },
+    {
+     "speaker": "Dispatcher",
+     "voice": "en-gb-concierge-5",
+     "text": "Yes, I see it. What time will your lorry arrive?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "At six in the morning."
+    },
+    {
+     "speaker": "Dispatcher",
+     "voice": "en-gb-concierge-5",
+     "text": "Sorry, six is too early. Our warehouse opens at seven. Can you come at half past seven?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "OK. And do you need labels on the crates?"
+    },
+    {
+     "speaker": "Dispatcher",
+     "voice": "en-gb-concierge-5",
+     "text": "Yes. Please put a label with the date and the name of your farm on every crate. The supermarket checks the quality of the tomatoes. If they are not fresh, they send them back."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Don't worry. We pick them this afternoon."
+    },
+    {
+     "speaker": "Dispatcher",
+     "voice": "en-gb-concierge-5",
+     "text": "Perfect. Two workers will help you to unload the lorry."
+    }
+   ]
+  },
+  {
+   "name": "farm-a2/part-6",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Buyer",
+     "voice": "en-au-advisor-3",
+     "text": "Hello, Mr Petras. We want to buy your honey for our shops in Germany."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "That's great news. How much do you need?"
+    },
+    {
+     "speaker": "Buyer",
+     "voice": "en-au-advisor-3",
+     "text": "Five hundred jars every month. Can you do this?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Yes, I can. My bees make enough honey. But I need to know the price."
+    },
+    {
+     "speaker": "Buyer",
+     "voice": "en-au-advisor-3",
+     "text": "We pay four euro for one jar. You pack the jars in boxes of twelve."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "OK. What about the paperwork? I have never exported anything before."
+    },
+    {
+     "speaker": "Buyer",
+     "voice": "en-au-advisor-3",
+     "text": "Don't worry. We have a transport company. They will do the customs forms. You only sign the order and give them the shipment on Friday."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "When do you need the first delivery?"
+    },
+    {
+     "speaker": "Buyer",
+     "voice": "en-au-advisor-3",
+     "text": "The deadline is the end of the month."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "That's fine. I'll start to pack tomorrow."
+    }
+   ]
+  },
+  {
+   "name": "farm-a2/part-7",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Organiser",
+     "voice": "en-au-advisor-6",
+     "text": "Good evening, everybody. Welcome to our meeting. This is the agenda: first, the new storage building. Second, a shared tractor. Third, our Christmas party."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Can I suggest something about the tractor? Many of us only need one for two months. Why don't we buy one and share it?"
+    },
+    {
+     "speaker": "Organiser",
+     "voice": "en-au-advisor-6",
+     "text": "Good idea. How much does a used tractor cost?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "About twenty thousand euro. Ten members can pay two thousand euro each."
+    },
+    {
+     "speaker": "Organiser",
+     "voice": "en-au-advisor-6",
+     "text": "I agree. But who will drive it, and who will repair it?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "My neighbour Algis is a mechanic. He can look after it."
+    },
+    {
+     "speaker": "Organiser",
+     "voice": "en-au-advisor-6",
+     "text": "Wonderful. Let's discuss the building after the break. We meet again in fifteen minutes."
+    }
+   ]
+  },
+  {
+   "name": "farm-a2/part-8",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "Good morning. How can I help?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "I'd like to borrow money for a new greenhouse. It costs thirty thousand euro."
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "How much savings do you have?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "I have five thousand euro in my account."
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "Then you need twenty-five thousand. Our loan is for ten years. The monthly payment is about two hundred and fifty euro."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "That's OK. What about the rate?"
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "At the moment it is four percent a year."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Do I have to bring any documents?"
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "Yes. Please bring your business plan and your tax papers from last year. You can apply online, too. When we have everything, you will sign the contract here."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "How long will it take?"
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "en-ca-advisor-3",
+     "text": "About two weeks."
+    }
+   ]
+  },
+  {
+   "name": "farm-a2/part-9",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Woman",
+     "voice": "en-gb-advisor-4",
+     "text": "Look at this house, Paulius. It's in a village, forty kilometres from the city."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "It's beautiful, and it has a big garden. But I'm worried about the commute. I drive to work every day."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-gb-advisor-4",
+     "text": "Forty minutes in the morning and forty in the evening. It's not too bad. And we can listen to music."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "True. What else? Is there a shop?"
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-gb-advisor-4",
+     "text": "There's a small village shop, but the supermarket is ten kilometres away. The school bus stops near the house."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "Nice. The children can go to school by bus. What about the neighbours?"
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-gb-advisor-4",
+     "text": "There are only two houses nearby. It's very quiet, and the air is so fresh."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "And we'll have more space for the dog."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-gb-advisor-4",
+     "text": "So? Shall we call the owner?"
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-ca-advisor-7",
+     "text": "Yes, let's go and see it on Saturday."
+    }
+   ]
+  },
+  {
+   "name": "farm-a2/part-10",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Adviser",
+     "voice": "en-ie-advisor-5",
+     "text": "Chamber of Agriculture helpline, how can I help?"
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Hello. I want to ask about a grant. I'd like to buy solar panels for my farm."
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "en-ie-advisor-5",
+     "text": "Yes, we have a grant for that. The state pays forty percent."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Great. How do I get it?"
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "en-ie-advisor-5",
+     "text": "First you need to fill in a form and send three documents: your land papers, an offer from the company, and your bank details."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Can I send them by email?"
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "en-ie-advisor-5",
+     "text": "Yes, but you also need to come to our office for an appointment. We have time on Tuesday at ten or on Thursday at two."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Thursday, please."
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "en-ie-advisor-5",
+     "text": "OK. I'm writing it down. I'll also send you a leaflet about a free training course for young farmers."
+    },
+    {
+     "speaker": "Farmer",
+     "voice": "en-gb-advisor-3",
+     "text": "Thank you very much."
+    }
+   ]
+  }
+ ]
+}

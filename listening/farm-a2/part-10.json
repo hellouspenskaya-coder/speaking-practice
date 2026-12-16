@@ -1,0 +1,102 @@
+{
+ "title": "Farm Listening A2 10",
+ "name": "Help for Farmers",
+ "intro": "You will hear a farmer phoning a helpline of the Chamber of Agriculture. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "farm-listening-a2-10-words",
+ "type": "mc",
+ "audio": "part-10.mp3",
+ "script": [
+  [
+   "Adviser",
+   "Chamber of Agriculture helpline, how can I help?"
+  ],
+  [
+   "Farmer",
+   "Hello. I want to ask about a grant. I'd like to buy solar panels for my farm."
+  ],
+  [
+   "Adviser",
+   "Yes, we have a grant for that. The state pays forty percent."
+  ],
+  [
+   "Farmer",
+   "Great. How do I get it?"
+  ],
+  [
+   "Adviser",
+   "First you need to fill in a form and send three documents: your land papers, an offer from the company, and your bank details."
+  ],
+  [
+   "Farmer",
+   "Can I send them by email?"
+  ],
+  [
+   "Adviser",
+   "Yes, but you also need to come to our office for an appointment. We have time on Tuesday at ten or on Thursday at two."
+  ],
+  [
+   "Farmer",
+   "Thursday, please."
+  ],
+  [
+   "Adviser",
+   "OK. I'm writing it down. I'll also send you a leaflet about a free training course for young farmers."
+  ],
+  [
+   "Farmer",
+   "Thank you very much."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What does the farmer want to buy?",
+   "options": [
+    "a tractor",
+    "solar panels",
+    "a new barn"
+   ],
+   "key": 1
+  },
+  {
+   "n": 2,
+   "q": "How much will the state pay?",
+   "options": [
+    "forty percent",
+    "fourteen percent",
+    "fifty percent"
+   ],
+   "key": 0
+  },
+  {
+   "n": 3,
+   "q": "How many documents does the farmer need to send?",
+   "options": [
+    "two",
+    "four",
+    "three"
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "When is the appointment?",
+   "options": [
+    "Tuesday at ten",
+    "Thursday at two",
+    "Thursday at ten"
+   ],
+   "key": 1
+  },
+  {
+   "n": 5,
+   "q": "What will the adviser send?",
+   "options": [
+    "a leaflet about a training course",
+    "the grant money",
+    "the form"
+   ],
+   "key": 0
+  }
+ ]
+}

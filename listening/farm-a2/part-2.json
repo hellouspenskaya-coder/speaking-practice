@@ -1,0 +1,102 @@
+{
+ "title": "Farm Listening A2 2",
+ "name": "Rising Costs",
+ "intro": "You will hear a farmer talking to an adviser about his costs. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "farm-listening-a2-2-words",
+ "type": "mc",
+ "audio": "part-2.mp3",
+ "script": [
+  [
+   "Farmer",
+   "Good morning. I'm worried about my costs. Everything is more expensive this year."
+  ],
+  [
+   "Adviser",
+   "Let's look at your bills. What is the biggest problem?"
+  ],
+  [
+   "Farmer",
+   "Fuel. I now pay one euro eighty for a litre. Last year it was one euro forty."
+  ],
+  [
+   "Adviser",
+   "And electricity?"
+  ],
+  [
+   "Farmer",
+   "The bill for the milking machines is twice as high as before."
+  ],
+  [
+   "Adviser",
+   "Can you afford a new machine? A modern one uses less electricity."
+  ],
+  [
+   "Farmer",
+   "Not now. But my old machine needs a repair every month. A new spare part costs ninety euro."
+  ],
+  [
+   "Adviser",
+   "Then I suggest this. First, repair the old machine one more time. Second, cut costs on fuel: use the tractor only when you really need it. And third, save some money every month for a new machine."
+  ],
+  [
+   "Farmer",
+   "That makes sense. Thank you."
+  ],
+  [
+   "Adviser",
+   "Come back in three months and we'll check the bills again."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What is the farmer's biggest problem?",
+   "options": [
+    "fuel",
+    "electricity",
+    "workers"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "How much is a litre of fuel now?",
+   "options": [
+    "one euro forty",
+    "one euro eighty",
+    "two euro"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "What is wrong with the old machine?",
+   "options": [
+    "It is too big.",
+    "It uses no electricity.",
+    "It needs a repair every month."
+   ],
+   "key": 2
+  },
+  {
+   "n": 4,
+   "q": "What does the adviser say about the tractor?",
+   "options": [
+    "Use it only when necessary.",
+    "Sell it.",
+    "Buy a new one."
+   ],
+   "key": 0
+  },
+  {
+   "n": 5,
+   "q": "When will the farmer come back?",
+   "options": [
+    "next week",
+    "in three months",
+    "next year"
+   ],
+   "key": 1
+  }
+ ]
+}

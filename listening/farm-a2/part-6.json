@@ -1,0 +1,102 @@
+{
+ "title": "Farm Listening A2 6",
+ "name": "An Order from Germany",
+ "intro": "You will hear a beekeeper talking to a buyer from Germany. For questions 1–5, choose the correct answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "farm-listening-a2-6-words",
+ "type": "mc",
+ "audio": "part-6.mp3",
+ "script": [
+  [
+   "Buyer",
+   "Hello, Mr Petras. We want to buy your honey for our shops in Germany."
+  ],
+  [
+   "Farmer",
+   "That's great news. How much do you need?"
+  ],
+  [
+   "Buyer",
+   "Five hundred jars every month. Can you do this?"
+  ],
+  [
+   "Farmer",
+   "Yes, I can. My bees make enough honey. But I need to know the price."
+  ],
+  [
+   "Buyer",
+   "We pay four euro for one jar. You pack the jars in boxes of twelve."
+  ],
+  [
+   "Farmer",
+   "OK. What about the paperwork? I have never exported anything before."
+  ],
+  [
+   "Buyer",
+   "Don't worry. We have a transport company. They will do the customs forms. You only sign the order and give them the shipment on Friday."
+  ],
+  [
+   "Farmer",
+   "When do you need the first delivery?"
+  ],
+  [
+   "Buyer",
+   "The deadline is the end of the month."
+  ],
+  [
+   "Farmer",
+   "That's fine. I'll start to pack tomorrow."
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "What does the buyer want to buy?",
+   "options": [
+    "honey",
+    "milk",
+    "cheese"
+   ],
+   "key": 0
+  },
+  {
+   "n": 2,
+   "q": "How many jars does he need every month?",
+   "options": [
+    "two hundred",
+    "five hundred",
+    "twelve"
+   ],
+   "key": 1
+  },
+  {
+   "n": 3,
+   "q": "How many jars are in one box?",
+   "options": [
+    "twelve",
+    "ten",
+    "twenty"
+   ],
+   "key": 0
+  },
+  {
+   "n": 4,
+   "q": "Who will do the customs forms?",
+   "options": [
+    "the farmer",
+    "the German shop",
+    "the transport company"
+   ],
+   "key": 2
+  },
+  {
+   "n": 5,
+   "q": "When is the deadline for the first delivery?",
+   "options": [
+    "tomorrow",
+    "next Friday",
+    "the end of the month"
+   ],
+   "key": 2
+  }
+ ]
+}
