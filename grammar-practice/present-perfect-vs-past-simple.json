@@ -18,6 +18,14 @@
      "Did you go to Rome?"
     ],
     "answer": 0
+   },
+   "gap": {
+    "before": "Your experience in life →",
+    "options": [
+     "Present Perfect",
+     "Past Simple"
+    ],
+    "answer": 0
    }
   },
   {
@@ -34,6 +42,14 @@
      "swam"
     ],
     "answer": 0
+   },
+   "gap": {
+    "before": "have + verb",
+    "options": [
+     "1",
+     "3"
+    ],
+    "answer": 1
    }
   },
   {
@@ -50,6 +66,14 @@
      "Has"
     ],
     "answer": 1
+   },
+   "gap": {
+    "before": "he, she, it →",
+    "options": [
+     "has",
+     "have"
+    ],
+    "answer": 0
    }
   },
   {
@@ -64,6 +88,14 @@
     "options": [
      "Who have you been there with?",
      "Who did you go there with?"
+    ],
+    "answer": 1
+   },
+   "gap": {
+    "before": "One particular moment →",
+    "options": [
+     "Present Perfect",
+     "Past Simple"
     ],
     "answer": 1
    }
@@ -82,6 +114,14 @@
      "like"
     ],
     "answer": 1
+   },
+   "gap": {
+    "before": "did + verb",
+    "options": [
+     "1",
+     "3"
+    ],
+    "answer": 0
    }
   },
   {
@@ -98,6 +138,14 @@
      "Present Perfect"
     ],
     "answer": 1
+   },
+   "gap": {
+    "before": "ever, recently, just, yet, already →",
+    "options": [
+     "Past Simple",
+     "Present Perfect"
+    ],
+    "answer": 1
    }
   },
   {
@@ -109,6 +157,14 @@
     "at": 229,
     "from": 196,
     "q": "And these: yesterday, last week, five years ago, a question with when?",
+    "options": [
+     "Past Simple",
+     "Present Perfect"
+    ],
+    "answer": 0
+   },
+   "gap": {
+    "before": "yesterday, last week, two days ago, when…? →",
     "options": [
      "Past Simple",
      "Present Perfect"
