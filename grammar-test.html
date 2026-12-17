@@ -78,8 +78,6 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
   .key p,.key li{font-size:10.5pt;margin:3px 0}
   .key ul{padding-left:18px;margin:0}
 }
-.back{display:inline-block;margin-bottom:14px;font-weight:600;text-decoration:none;color:inherit;opacity:.75}
-@media print{.back{display:none}}
 </style>
 </head>
 <body>
@@ -124,13 +122,6 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
     document.title = (T.topic || 'Grammar') + ' test';
     app.textContent = '';
     counter = 1;
-    var from = new URLSearchParams(location.search).get('from');
-    if (from) {
-      var back = el('a', 'back', '\u2190 Back to practice');
-      back.href = 'grammar-practice.html?p=' + encodeURIComponent(from);
-      back.addEventListener('click', function (e) { if (window.opener) { e.preventDefault(); window.close(); } });
-      app.appendChild(back);
-    }
     app.appendChild(el('div', 'brand', 'Anna | WeTalk'));
     app.appendChild(el('h1', null, (T.topic || 'Grammar') + ': Test'));
     if (T.intro) app.appendChild(el('p', 'lead', T.intro));
@@ -303,7 +294,6 @@ button{font:inherit;border-radius:12px;padding:12px 22px;cursor:pointer;border:1
   }
   function resultLink(code) {
     var q = new URLSearchParams(location.search);
-    q.delete('from');
     q.set('r', code);
     return location.origin + location.pathname + '?' + q.toString();
   }
