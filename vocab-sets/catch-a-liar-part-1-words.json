@@ -41,7 +41,9 @@
       "type": "word",
       "text": "conceal",
       "definition": "To hide something, especially a feeling or information.",
-      "example": "She tried to conceal her anger from the police."
+      "example": "She tried to conceal her anger from the police.",
+      "gapSentence": "She wore a long scarf to conceal the scar on her neck.",
+      "gapForm": "conceal"
     },
     {
       "phonetic": "",
@@ -72,7 +74,9 @@
       "type": "word",
       "text": "embezzle",
       "definition": "To secretly steal money that you were trusted to look after at work.",
-      "example": "He embezzled over a hundred million dollars from his clients."
+      "example": "He embezzled over a hundred million dollars from his clients.",
+      "gapSentence": "The accountant managed to embezzle half a million euros from the school.",
+      "gapForm": "embezzle"
     },
     {
       "phonetic": "",
@@ -103,7 +107,9 @@
       "type": "word",
       "text": "regrettably",
       "definition": "Used to say that you are sorry something is true.",
-      "example": "Regrettably, the husband is often the first suspect."
+      "example": "Regrettably, the husband is often the first suspect.",
+      "gapSentence": "Regrettably, we have to cancel tonight’s concert.",
+      "gapForm": "regrettably"
     },
     {
       "phonetic": "",
@@ -134,7 +140,9 @@
       "type": "word",
       "text": "slight",
       "definition": "Very small and not easy to notice.",
-      "example": "He said yes, but he gave a slight shake of the head."
+      "example": "He said yes, but he gave a slight shake of the head.",
+      "gapSentence": "There’s a slight smell of gas in the kitchen.",
+      "gapForm": "slight"
     },
     {
       "phonetic": "",
@@ -168,7 +176,9 @@
       "type": "phrase",
       "text": "disapprove of",
       "definition": "To think that something is wrong or unacceptable.",
-      "example": "Most people disapprove of lying to avoid punishment."
+      "example": "Most people disapprove of lying to avoid punishment.",
+      "gapSentence": "My parents disapprove of motorbikes, so I bought mine in secret.",
+      "gapForm": "disapprove of"
     },
     {
       "phonetic": "",
@@ -199,7 +209,9 @@
       "type": "word",
       "text": "perpetrator",
       "definition": "The person who has done something illegal or harmful.",
-      "example": "A nervous face doesn’t prove that he is the perpetrator."
+      "example": "A nervous face doesn’t prove that he is the perpetrator.",
+      "gapSentence": "They’ve spoken to the victim, but they still haven’t found the perpetrator.",
+      "gapForm": "perpetrator"
     }
   ],
   "stories": [
@@ -239,5 +251,6 @@
         }
       ]
     }
-  ]
+  ],
+  "mixModes": true
 }

@@ -41,7 +41,9 @@
       "type": "word",
       "text": "nasty",
       "definition": "Very unpleasant or unkind.",
-      "example": "He can be really nasty when he doesn’t get his way."
+      "example": "He can be really nasty when he doesn’t get his way.",
+      "gapSentence": "He sent me such a nasty email that I cried for an hour.",
+      "gapForm": "nasty"
     },
     {
       "phonetic": "",
@@ -72,7 +74,9 @@
       "type": "word",
       "text": "cooperative",
       "definition": "Willing to work together with others and help them.",
-      "example": "The wolf is in fact a very cooperative animal."
+      "example": "The wolf is in fact a very cooperative animal.",
+      "gapSentence": "The police said the witness was very cooperative and answered all their questions.",
+      "gapForm": "cooperative"
     },
     {
       "phonetic": "",
@@ -107,7 +111,9 @@
       "type": "phrase",
       "text": "give credit for",
       "definition": "To recognise that somebody has a good quality or has done something good.",
-      "example": "People are kinder than we give them credit for."
+      "example": "People are kinder than we give them credit for.",
+      "gapSentence": "Teachers should give credit for effort, and not only for correct answers.",
+      "gapForm": "give credit for"
     },
     {
       "phonetic": "",
@@ -138,7 +144,9 @@
       "type": "word",
       "text": "pillar",
       "definition": "One of the main ideas or parts that something is built on.",
-      "example": "Trust is one of the pillars of a good friendship."
+      "example": "Trust is one of the pillars of a good friendship.",
+      "gapSentence": "Free speech is a central pillar of any democracy.",
+      "gapForm": "pillar"
     },
     {
       "phonetic": "",
@@ -169,7 +177,9 @@
       "type": "word",
       "text": "essential",
       "definition": "So important that you can’t do without it.",
-      "example": "A good map is essential if you’re hiking alone."
+      "example": "A good map is essential if you’re hiking alone.",
+      "gapSentence": "It’s essential to take enough water if you’re walking in the desert.",
+      "gapForm": "essential"
     },
     {
       "phonetic": "",
@@ -200,7 +210,9 @@
       "type": "word",
       "text": "reciprocity",
       "definition": "A situation in which people help each other in return for help they have received.",
-      "example": "Their friendship is based on reciprocity: she helps him, and he helps her."
+      "example": "Their friendship is based on reciprocity: she helps him, and he helps her.",
+      "gapSentence": "There’s no reciprocity in their friendship: she always helps him, and he never helps her.",
+      "gapForm": "reciprocity"
     }
   ],
   "stories": [
@@ -240,5 +252,6 @@
         }
       ]
     }
-  ]
+  ],
+  "mixModes": true
 }
