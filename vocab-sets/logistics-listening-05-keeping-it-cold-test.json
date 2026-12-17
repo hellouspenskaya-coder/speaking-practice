@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics Listening 5 Keeping It Cold",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from the Logistics Listening 5 word set. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "A good ___ keeps vaccines safe during transport.",
+          "options": [
+            "cold chain",
+            "sensor",
+            "unload"
+          ],
+          "answer": 0,
+          "why": "a cold chain keeps products cold during transport."
+        },
+        {
+          "q": "The ___ must stay in the fridge.",
+          "options": [
+            "spoiled",
+            "vaccine",
+            "unload"
+          ],
+          "answer": 1,
+          "why": "a vaccine is a medicine that protects you from an illness."
+        },
+        {
+          "q": "We transport fish in a ___ truck.",
+          "options": [
+            "spoiled",
+            "fragile",
+            "refrigerated"
+          ],
+          "answer": 2,
+          "why": "refrigerated = kept cold by a machine."
+        },
+        {
+          "q": "A ___ measures the temperature in the box.",
+          "options": [
+            "sensor",
+            "vaccine",
+            "cold chain"
+          ],
+          "answer": 0,
+          "why": "a sensor is a device that measures something."
+        },
+        {
+          "q": "The milk was ___ after the long trip.",
+          "options": [
+            "due",
+            "spoiled",
+            "fragile"
+          ],
+          "answer": 1,
+          "why": "spoiled = bad and not good to use."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Check the",
+          "hint": "t…",
+          "post": "every hour.",
+          "answer": "temperature",
+          "why": "temperature = how hot or cold something is."
+        },
+        {
+          "pre": "The workers",
+          "hint": "u…",
+          "post": "the truck in the morning.",
+          "answer": "unload",
+          "why": "unload = to take goods off a vehicle."
+        },
+        {
+          "pre": "A",
+          "hint": "v…",
+          "post": "is a medicine that protects you from an illness.",
+          "answer": "vaccine",
+          "why": "vaccine = a medicine that protects you from an illness."
+        },
+        {
+          "pre": "The milk was",
+          "hint": "s…",
+          "post": "after the long trip.",
+          "answer": "spoiled",
+          "why": "spoiled = bad and not good to use."
+        },
+        {
+          "pre": "A",
+          "hint": "s…",
+          "post": "tells us if the box gets too warm.",
+          "answer": "sensor",
+          "why": "a sensor measures something."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The vaccines must to stay in the fridge.",
+          "corrected": "The vaccines must stay in the fridge.",
+          "why": "after must we use the base verb without to."
+        },
+        {
+          "sentence": "The workers unloads the truck every morning.",
+          "corrected": "The workers unload the truck every morning.",
+          "why": "the workers (plural): no -s."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about keeping food or medicine cold.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about keeping food or medicine cold. Use temperature, sensor or spoiled.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "A sensor measures the temperature in the truck. If it is too warm, the milk can be spoiled."
+        }
+      ]
+    }
+  ]
+}

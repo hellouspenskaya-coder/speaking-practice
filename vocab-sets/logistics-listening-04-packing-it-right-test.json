@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics Listening 4 Packing It Right",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from the Logistics Listening 4 word set. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "We wrapped the glasses in ___.",
+          "options": [
+            "bubble wrap",
+            "a label",
+            "a barcode"
+          ],
+          "answer": 0,
+          "why": "bubble wrap = soft plastic with small air bubbles."
+        },
+        {
+          "q": "Close the box with strong ___.",
+          "options": [
+            "label",
+            "tape",
+            "barcode"
+          ],
+          "answer": 1,
+          "why": "tape = a sticky band for closing boxes."
+        },
+        {
+          "q": "Write the address on the ___.",
+          "options": [
+            "bubble wrap",
+            "dangerous goods",
+            "label"
+          ],
+          "answer": 2,
+          "why": "a label is a piece of paper on a parcel with its address."
+        },
+        {
+          "q": "The scanner reads the ___.",
+          "options": [
+            "barcode",
+            "tape",
+            "bubble wrap"
+          ],
+          "answer": 0,
+          "why": "a barcode is a pattern of lines that a machine can read."
+        },
+        {
+          "q": "Please ___ the parcel before you send it.",
+          "options": [
+            "sticker",
+            "weigh",
+            "barcode"
+          ],
+          "answer": 1,
+          "why": "weigh = to measure how heavy something is."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Perfume counts as",
+          "hint": "d…",
+          "post": "goods on planes.",
+          "answer": "dangerous",
+          "why": "dangerous goods = products that can cause danger."
+        },
+        {
+          "pre": "Put an orange",
+          "hint": "s…",
+          "post": "on the box.",
+          "answer": "sticker",
+          "why": "a sticker is a small piece of paper with glue on the back."
+        },
+        {
+          "pre": "We must",
+          "hint": "w…",
+          "post": "the parcel to know the price.",
+          "answer": "weigh",
+          "why": "weigh = to measure how heavy something is."
+        },
+        {
+          "pre": "A",
+          "hint": "b…",
+          "post": "is a pattern of lines that a machine can read.",
+          "answer": "barcode",
+          "why": "barcode = a pattern of lines."
+        },
+        {
+          "pre": "Wrap the glass in",
+          "hint": "b…",
+          "post": "wrap to protect it.",
+          "answer": "bubble",
+          "why": "bubble wrap = soft plastic with air bubbles."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Perfume count as dangerous goods.",
+          "corrected": "Perfume counts as dangerous goods.",
+          "why": "perfume = it: the verb takes -s."
+        },
+        {
+          "sentence": "Please weigh the parcel before you sent it.",
+          "corrected": "Please weigh the parcel before you send it.",
+          "why": "before you + present form: send."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about sending a parcel.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about sending a parcel. Use label, tape or weigh.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "I weigh the parcel first. Then I put a label on the box."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics Listening 1 Where Is My Parcel",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from the Logistics Listening 1 word set. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "I typed the ___ on the website to see where my parcel was.",
+          "options": [
+            "tracking number",
+            "refund",
+            "depot"
+          ],
+          "answer": 0,
+          "why": "a tracking number lets you follow your parcel."
+        },
+        {
+          "q": "The trucks return to the ___ every evening.",
+          "options": [
+            "refund",
+            "depot",
+            "compensation"
+          ],
+          "answer": 1,
+          "why": "a depot is a place where vehicles and goods are kept."
+        },
+        {
+          "q": "You can ___ your parcel from the post office after two o'clock.",
+          "options": [
+            "refund",
+            "depot",
+            "collect"
+          ],
+          "answer": 2,
+          "why": "collect = to go and get something."
+        },
+        {
+          "q": "The gift was urgent, so I chose ___.",
+          "options": [
+            "express delivery",
+            "a refund",
+            "compensation"
+          ],
+          "answer": 0,
+          "why": "express delivery = a fast delivery service that costs more."
+        },
+        {
+          "q": "The shoes were too small, so I asked for a ___.",
+          "options": [
+            "depot",
+            "refund",
+            "collect"
+          ],
+          "answer": 1,
+          "why": "a refund = money that is paid back to you."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The company paid me",
+          "hint": "c…",
+          "post": "for the late delivery.",
+          "answer": "compensation",
+          "why": "compensation = money paid for a problem or a loss."
+        },
+        {
+          "pre": "The truck was",
+          "hint": "s…",
+          "post": "to leave at eight.",
+          "answer": "supposed",
+          "why": "be supposed to = to be expected or planned to do something."
+        },
+        {
+          "pre": "Please give me the",
+          "hint": "t…",
+          "post": "number so I can follow my parcel.",
+          "answer": "tracking",
+          "why": "tracking number = a number that lets you follow your parcel."
+        },
+        {
+          "pre": "He drove the truck back to the",
+          "hint": "d…",
+          "post": "at night.",
+          "answer": "depot",
+          "why": "a depot is where trucks are kept."
+        },
+        {
+          "pre": "I will",
+          "hint": "c…",
+          "post": "the parcel from the shop on Friday.",
+          "answer": "collect",
+          "why": "collect = to go and get something."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The truck was suppose to leave at eight.",
+          "corrected": "The truck was supposed to leave at eight.",
+          "why": "be supposed to: supposed (with -ed)."
+        },
+        {
+          "sentence": "The company paid me a compensation for the late delivery.",
+          "corrected": "The company paid me compensation for the late delivery.",
+          "why": "compensation is uncountable: no a."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about a late parcel.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about a late parcel. Use compensation, refund or express delivery.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "My parcel was late, so I asked for a refund. I will choose express delivery next time."
+        }
+      ]
+    }
+  ]
+}

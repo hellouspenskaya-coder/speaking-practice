@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics Listening 8 Safety First",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from the Logistics Listening 8 word set. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Pedestrians do not have ___ here.",
+          "options": [
+            "priority",
+            "alarm",
+            "exit"
+          ],
+          "answer": 0,
+          "why": "priority = the right to go first."
+        },
+        {
+          "q": "Everyone must wear a yellow ___.",
+          "options": [
+            "rack",
+            "vest",
+            "alarm"
+          ],
+          "answer": 1,
+          "why": "a vest is a bright jacket without sleeves."
+        },
+        {
+          "q": "Wear a ___ in the loading zone to protect your head.",
+          "options": [
+            "vest",
+            "exit",
+            "helmet"
+          ],
+          "answer": 2,
+          "why": "a helmet is a hard hat that protects your head."
+        },
+        {
+          "q": "When the ___ rings, leave the building.",
+          "options": [
+            "alarm",
+            "helmet",
+            "rack"
+          ],
+          "answer": 0,
+          "why": "an alarm is a loud sound that warns of danger."
+        },
+        {
+          "q": "In case of fire, use the nearest ___ to leave the building.",
+          "options": [
+            "rack",
+            "exit",
+            "helmet"
+          ],
+          "answer": 1,
+          "why": "an exit is a way out of a building."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The boxes are stored on high",
+          "hint": "r…",
+          "post": "in the warehouse.",
+          "answer": "racks",
+          "why": "a rack is a tall shelf for pallets."
+        },
+        {
+          "pre": "The",
+          "hint": "f…",
+          "post": "aid kit is near the office.",
+          "answer": "first",
+          "why": "a first aid kit is a box for treating small injuries."
+        },
+        {
+          "pre": "A loud",
+          "hint": "a…",
+          "post": "warns us of danger.",
+          "answer": "alarm",
+          "why": "an alarm warns of danger."
+        },
+        {
+          "pre": "Please wear a bright",
+          "hint": "v…",
+          "post": "in the yard.",
+          "answer": "vest",
+          "why": "a vest is a bright jacket without sleeves."
+        },
+        {
+          "pre": "Trucks have",
+          "hint": "p…",
+          "post": "at this crossing, so pedestrians must wait.",
+          "answer": "priority",
+          "why": "priority = the right to go first."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Everyone must wearing a helmet.",
+          "corrected": "Everyone must wear a helmet.",
+          "why": "after must we use the base verb."
+        },
+        {
+          "sentence": "The alarm ring, so we left the building.",
+          "corrected": "The alarm rang, so we left the building.",
+          "why": "Past Simple of ring: rang."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about safety at work.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about safety at work. Use helmet, vest, alarm or exit.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "Everyone must wear a helmet. When the alarm rings, we use the nearest exit."
+        }
+      ]
+    }
+  ]
+}

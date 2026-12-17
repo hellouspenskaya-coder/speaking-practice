@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics Listening 2 Loading the Truck",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from the Logistics Listening 2 word set. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Twenty boxes fit on one ___.",
+          "options": [
+            "pallet",
+            "strap",
+            "dock"
+          ],
+          "answer": 0,
+          "why": "a pallet is a flat wooden base for stacking goods."
+        },
+        {
+          "q": "The ___ lifted the heavy pallet onto the truck.",
+          "options": [
+            "strap",
+            "forklift",
+            "dock"
+          ],
+          "answer": 1,
+          "why": "a forklift has two metal arms for lifting heavy goods."
+        },
+        {
+          "q": "Our truck is waiting at ___ four.",
+          "options": [
+            "pallet",
+            "strap",
+            "dock"
+          ],
+          "answer": 2,
+          "why": "a dock is a place where trucks are loaded and unloaded."
+        },
+        {
+          "q": "Be careful with this box. It is ___.",
+          "options": [
+            "fragile",
+            "faulty",
+            "fresh"
+          ],
+          "answer": 0,
+          "why": "fragile = easy to break."
+        },
+        {
+          "q": "Please sign the ___ when you receive the goods.",
+          "options": [
+            "forklift",
+            "delivery note",
+            "strap"
+          ],
+          "answer": 1,
+          "why": "a delivery note lists the goods in a delivery."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "It took an hour to",
+          "hint": "l…",
+          "post": "the truck.",
+          "answer": "load",
+          "why": "load = to put goods onto a vehicle."
+        },
+        {
+          "pre": "He used a",
+          "hint": "s…",
+          "post": "to hold the boxes in place.",
+          "answer": "strap",
+          "why": "a strap is a band used to hold things in place."
+        },
+        {
+          "pre": "The driver put the boxes on a",
+          "hint": "p…",
+          "post": "before loading.",
+          "answer": "pallet",
+          "why": "a pallet = a flat wooden base for stacking goods."
+        },
+        {
+          "pre": "The",
+          "hint": "f…",
+          "post": "driver moved the pallets carefully.",
+          "answer": "forklift",
+          "why": "a forklift lifts heavy goods."
+        },
+        {
+          "pre": "The delivery",
+          "hint": "n…",
+          "post": "lists all the goods in the truck.",
+          "answer": "note",
+          "why": "a delivery note lists the goods."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The forklift lift the pallet onto the truck.",
+          "corrected": "The forklift lifts the pallet onto the truck.",
+          "why": "The forklift = it: the verb takes -s."
+        },
+        {
+          "sentence": "It took one hour for load the truck.",
+          "corrected": "It took one hour to load the truck.",
+          "why": "it took + time + to + verb."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about loading a truck.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about loading a truck. Use pallet, forklift or fragile.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "The forklift put the pallet on the truck. The box is fragile."
+        }
+      ]
+    }
+  ]
+}

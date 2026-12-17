@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics Listening 6 Weather Delays",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from the Logistics Listening 6 word set. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The snow caused a ___ of two hours.",
+          "options": [
+            "delay",
+            "forecast",
+            "fog"
+          ],
+          "answer": 0,
+          "why": "a delay is a time when something happens later than planned."
+        },
+        {
+          "q": "The ___ says it will rain tomorrow.",
+          "options": [
+            "storm",
+            "forecast",
+            "delay"
+          ],
+          "answer": 1,
+          "why": "a forecast is a statement about what the weather will be like."
+        },
+        {
+          "q": "I can't drive fast in thick ___.",
+          "options": [
+            "forecast",
+            "due",
+            "fog"
+          ],
+          "answer": 2,
+          "why": "fog = thick cloud near the ground."
+        },
+        {
+          "q": "The parcel is ___ on Friday.",
+          "options": [
+            "due",
+            "fog",
+            "arranged"
+          ],
+          "answer": 0,
+          "why": "due = expected to arrive or happen."
+        },
+        {
+          "q": "Can we ___ a new delivery day?",
+          "options": [
+            "delay",
+            "arrange",
+            "forecast"
+          ],
+          "answer": 1,
+          "why": "arrange = to plan or organise something."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The",
+          "hint": "s…",
+          "post": "closed the port for a day.",
+          "answer": "storm",
+          "why": "a storm is very bad weather with strong wind and rain."
+        },
+        {
+          "pre": "He moved the boxes with a",
+          "hint": "h…",
+          "post": "truck.",
+          "answer": "hand",
+          "why": "a hand truck is a small cart for moving boxes by hand."
+        },
+        {
+          "pre": "The weather",
+          "hint": "f…",
+          "post": "is bad for tomorrow.",
+          "answer": "forecast",
+          "why": "a forecast is a statement about the weather."
+        },
+        {
+          "pre": "There is thick",
+          "hint": "f…",
+          "post": "on the road, so I drive slowly.",
+          "answer": "fog",
+          "why": "fog = thick cloud near the ground."
+        },
+        {
+          "pre": "Sorry for the",
+          "hint": "d…",
+          "post": "with your order.",
+          "answer": "delay",
+          "why": "a delay = a time when something happens later than planned."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The parcel due on Friday.",
+          "corrected": "The parcel is due on Friday.",
+          "why": "due needs the verb be: is due."
+        },
+        {
+          "sentence": "The storm close the port yesterday.",
+          "corrected": "The storm closed the port yesterday.",
+          "why": "yesterday = Past Simple: closed."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about bad weather and a delivery.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about bad weather and a delivery. Use delay, storm or due.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "The storm caused a delay. The parcel is due on Monday now."
+        }
+      ]
+    }
+  ]
+}

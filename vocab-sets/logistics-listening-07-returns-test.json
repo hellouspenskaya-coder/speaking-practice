@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics Listening 7 Returns",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from the Logistics Listening 7 word set. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "I made a ___ because the jacket was too big.",
+          "options": [
+            "return",
+            "guarantee",
+            "tag"
+          ],
+          "answer": 0,
+          "why": "a return = goods that a customer sends back."
+        },
+        {
+          "q": "I'd like to ___ this shirt for a bigger size.",
+          "options": [
+            "recycle",
+            "exchange",
+            "outlet"
+          ],
+          "answer": 1,
+          "why": "exchange = to give something back and get another one."
+        },
+        {
+          "q": "The kettle was ___, so I took it back to the shop.",
+          "options": [
+            "fragile",
+            "strict",
+            "faulty"
+          ],
+          "answer": 2,
+          "why": "faulty = not working correctly."
+        },
+        {
+          "q": "We found cheap shoes at the ___.",
+          "options": [
+            "outlet",
+            "tag",
+            "guarantee"
+          ],
+          "answer": 0,
+          "why": "an outlet is a shop that sells goods at lower prices."
+        },
+        {
+          "q": "The phone has a two-year ___.",
+          "options": [
+            "tag",
+            "guarantee",
+            "outlet"
+          ],
+          "answer": 1,
+          "why": "a guarantee is a promise to repair or replace a product."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The price is on the",
+          "hint": "t…",
+          "post": "of the shirt.",
+          "answer": "tag",
+          "why": "a tag is a small label attached to clothes."
+        },
+        {
+          "pre": "We",
+          "hint": "r…",
+          "post": "paper and plastic.",
+          "answer": "recycle",
+          "why": "recycle = to use materials again."
+        },
+        {
+          "pre": "The kettle was",
+          "hint": "f…",
+          "post": "so I took it back.",
+          "answer": "faulty",
+          "why": "faulty = not working correctly."
+        },
+        {
+          "pre": "I'd like to",
+          "hint": "e…",
+          "post": "this shirt for a bigger size.",
+          "answer": "exchange",
+          "why": "exchange = to give something back and get another one."
+        },
+        {
+          "pre": "I made a",
+          "hint": "r…",
+          "post": "because the jacket was too big.",
+          "answer": "return",
+          "why": "a return = goods that a customer sends back."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "I take the shirt back yesterday because it was too small.",
+          "corrected": "I took the shirt back yesterday because it was too small.",
+          "why": "yesterday = Past Simple: took."
+        },
+        {
+          "sentence": "We recycles paper and plastic.",
+          "corrected": "We recycle paper and plastic.",
+          "why": "we: no -s."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about returning something to a shop.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about returning something to a shop. Use return, exchange or faulty.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "The phone was faulty, so I made a return. I wanted to exchange it for a new one."
+        }
+      ]
+    }
+  ]
+}

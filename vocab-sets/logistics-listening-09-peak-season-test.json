@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics Listening 9 Peak Season",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from the Logistics Listening 9 word set. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "December is our ___, the busiest time of the year.",
+          "options": [
+            "peak season",
+            "mechanic",
+            "application"
+          ],
+          "answer": 0,
+          "why": "peak season = the busiest time of the year."
+        },
+        {
+          "q": "We hire ___ workers in autumn.",
+          "options": [
+            "fragile",
+            "temporary",
+            "strict"
+          ],
+          "answer": 1,
+          "why": "temporary = lasting only for a short time."
+        },
+        {
+          "q": "I get extra money for ___.",
+          "options": [
+            "application",
+            "mechanic",
+            "overtime"
+          ],
+          "answer": 2,
+          "why": "overtime = extra hours of work."
+        },
+        {
+          "q": "The old trucks often ___ in winter.",
+          "options": [
+            "break down",
+            "shout",
+            "recycle"
+          ],
+          "answer": 0,
+          "why": "break down = to stop working."
+        },
+        {
+          "q": "The ___ fixed the engine in an hour.",
+          "options": [
+            "application",
+            "mechanic",
+            "vest"
+          ],
+          "answer": 1,
+          "why": "a mechanic is a person who repairs vehicles."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "We received forty",
+          "hint": "a…",
+          "post": "for the job.",
+          "answer": "applications",
+          "why": "an application is a request for a job."
+        },
+        {
+          "pre": "Please don't",
+          "hint": "s…",
+          "post": "at the customers.",
+          "answer": "shout",
+          "why": "shout = to speak very loudly."
+        },
+        {
+          "pre": "I worked two extra hours, so I get money for",
+          "hint": "o…",
+          "post": "at the end of the month.",
+          "answer": "overtime",
+          "why": "overtime = extra hours of work."
+        },
+        {
+          "pre": "The truck",
+          "hint": "b…",
+          "post": "down on the motorway yesterday.",
+          "answer": "broke",
+          "why": "break down: Past Simple broke down."
+        },
+        {
+          "pre": "We need",
+          "hint": "t…",
+          "post": "workers in December only.",
+          "answer": "temporary",
+          "why": "temporary = lasting only for a short time."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "We received forty application for the job.",
+          "corrected": "We received forty applications for the job.",
+          "why": "forty: plural noun, applications."
+        },
+        {
+          "sentence": "Our trucks often breaks down in winter.",
+          "corrected": "Our trucks often break down in winter.",
+          "why": "trucks (plural): no -s."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about a busy time at work.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about a busy time at work. Use peak season, overtime or temporary.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "December is our peak season. We hire temporary workers."
+        }
+      ]
+    }
+  ]
+}

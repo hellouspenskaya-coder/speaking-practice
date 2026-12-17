@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics Listening 3 A Driver's Week",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from the Logistics Listening 3 word set. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The ___ shows how long the driver has been driving.",
+          "options": [
+            "tachograph",
+            "pallet",
+            "freedom"
+          ],
+          "answer": 0,
+          "why": "a tachograph is a device in a truck that records driving time."
+        },
+        {
+          "q": "The rules for drivers are very ___.",
+          "options": [
+            "tiring",
+            "strict",
+            "fragile"
+          ],
+          "answer": 1,
+          "why": "strict = with rules that must be obeyed."
+        },
+        {
+          "q": "A ten-hour drive is ___.",
+          "options": [
+            "strict",
+            "fragile",
+            "tiring"
+          ],
+          "answer": 2,
+          "why": "tiring = making you feel that you need rest."
+        },
+        {
+          "q": "He tried to ___, but the machine recorded everything.",
+          "options": [
+            "cheat",
+            "book",
+            "load"
+          ],
+          "answer": 0,
+          "why": "cheat = to break the rules to get an advantage."
+        },
+        {
+          "q": "I ___ a parking place online for tonight.",
+          "options": [
+            "cheated",
+            "booked",
+            "loaded"
+          ],
+          "answer": 1,
+          "why": "book = to arrange a place or a ticket."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Please buy the tickets",
+          "hint": "i… a…",
+          "post": "for the trip.",
+          "answer": "in advance",
+          "why": "in advance = before something happens."
+        },
+        {
+          "pre": "She likes the",
+          "hint": "f…",
+          "post": "of working on the road.",
+          "answer": "freedom",
+          "why": "freedom = the ability to do what you want."
+        },
+        {
+          "pre": "The",
+          "hint": "t…",
+          "post": "records the driver's working time.",
+          "answer": "tachograph",
+          "why": "a tachograph records driving time."
+        },
+        {
+          "pre": "The rules for drivers are very",
+          "hint": "s…",
+          "post": "in Europe.",
+          "answer": "strict",
+          "why": "strict = with rules that must be obeyed."
+        },
+        {
+          "pre": "A long drive in the dark is",
+          "hint": "t…",
+          "post": "for everyone.",
+          "answer": "tiring",
+          "why": "tiring = making you need rest."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "She like the freedom of working on the road.",
+          "corrected": "She likes the freedom of working on the road.",
+          "why": "she: the verb takes -s."
+        },
+        {
+          "sentence": "A ten-hour drive are tiring.",
+          "corrected": "A ten-hour drive is tiring.",
+          "why": "a drive (singular): is."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about a driver's job.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about a driver's job. Use strict, tiring or freedom.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "A driver's job is tiring. But a driver has a lot of freedom."
+        }
+      ]
+    }
+  ]
+}

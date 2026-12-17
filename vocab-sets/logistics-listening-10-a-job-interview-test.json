@@ -1,0 +1,141 @@
+{
+  "kind": "grammarTest",
+  "topic": "Logistics Listening 10 A Job Interview",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from the Logistics Listening 10 word set. 14 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The firm has a good ___.",
+          "options": [
+            "reputation",
+            "shift",
+            "weakness"
+          ],
+          "answer": 0,
+          "why": "a reputation = the opinion that people have about someone."
+        },
+        {
+          "q": "My ___ include checking deliveries.",
+          "options": [
+            "salary",
+            "duties",
+            "schedule"
+          ],
+          "answer": 1,
+          "why": "duties = the tasks that are part of your job."
+        },
+        {
+          "q": "I make the ___ for the whole week, with times and dates.",
+          "options": [
+            "weakness",
+            "salary",
+            "schedule"
+          ],
+          "answer": 2,
+          "why": "a schedule is a plan with times and dates."
+        },
+        {
+          "q": "He works night ___.",
+          "options": [
+            "shifts",
+            "salary",
+            "schedule"
+          ],
+          "answer": 0,
+          "why": "a shift is a period of work, for example during the night."
+        },
+        {
+          "q": "I am ___ about working hours, so I can change easily.",
+          "options": [
+            "strict",
+            "flexible",
+            "fragile"
+          ],
+          "answer": 1,
+          "why": "flexible = able to change easily."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The",
+          "hint": "s…",
+          "post": "is paid on the first day of the month.",
+          "answer": "salary",
+          "why": "salary = money that you get every month for your work."
+        },
+        {
+          "pre": "My main",
+          "hint": "w…",
+          "post": "is talking too fast.",
+          "answer": "weakness",
+          "why": "a weakness is something that you are not good at."
+        },
+        {
+          "pre": "I work night",
+          "hint": "s…",
+          "post": "on Fridays.",
+          "answer": "shifts",
+          "why": "a shift is a period of work."
+        },
+        {
+          "pre": "My",
+          "hint": "d…",
+          "post": "include answering the phone.",
+          "answer": "duties",
+          "why": "duties = the tasks that are part of your job."
+        },
+        {
+          "pre": "I make the",
+          "hint": "s…",
+          "post": "for the whole week.",
+          "answer": "schedule",
+          "why": "a schedule is a plan with times and dates."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 2,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "My main weakness are talking too fast.",
+          "corrected": "My main weakness is talking too fast.",
+          "why": "weakness (singular): is."
+        },
+        {
+          "sentence": "He work night shifts.",
+          "corrected": "He works night shifts.",
+          "why": "he: the verb takes -s."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write two sentences about yourself at work.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write two sentences about yourself at work. Use duties, schedule, flexible or weakness.",
+          "criteria": "Use at least one new word. 2 points: 1 for correct grammar, 1 for meaning.",
+          "example": "My duties include making the schedule. I am flexible about working hours."
+        }
+      ]
+    }
+  ]
+}
