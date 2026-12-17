@@ -52,6 +52,7 @@ input{font:inherit;width:100%;padding:10px;border:1px solid #cbd5e1;border-radiu
 .big .opts{justify-content:center;margin-top:20px;font-size:1.25rem}
 .big .a{margin-top:22px;color:#0b5d4b}
 .big .w{margin-top:8px;font-size:1.05rem;color:#64748b}
+.big b.a{font:inherit;font-weight:600;color:#0b5c49;display:inline;margin:0;padding:0}
 </style>
 </head>
 <body>
@@ -68,7 +69,18 @@ const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.crea
 const btn = (text, fn, cls = '') => el('button', { type: 'button', textContent: text, onclick: fn, className: cls });
 const name = (new URLSearchParams(location.search).get('p') || 'present-perfect-vs-past-simple').replace(/[^\w-]/g, '');
 let D, pages = [], views = [], missed = [], again = null, cur = 0, ti = 0;
-const norm = s => s.toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.,!?]+/g, '').replace(/\s+/g, ' ').replace(/ '/g, "'").trim();
+const norm = s => s.toLowerCase().replace(/[’‘`´]/g, "'").replace(/n't\b/g, ' not').replace(/\b(did|has|have)nt\b/g, '$1 not').replace(/'ve\b/g, ' have').replace(/'s\b/g, ' has').replace(/[.,!?]+/g, '').replace(/\s+/g, ' ').trim();
+const filled = q => {
+  const t = x => x.replace(/'/g, '’'), b = x => el('b', { className: 'a', textContent: t(x) });
+  if (q.type === 'fix') return [b(q.answers[0])];
+  const parts = (q.type === 'choose' ? q.options[q.answer] : q.answers[0]).split(/\s*…\s*/);
+  const bits = q.text.replace(/___\s*\([^)]*\)/g, '___').split('___'), out = [];
+  bits.forEach((s, i) => {
+    if (i) { if (parts[i - 1].startsWith("'") && out.length) out[out.length - 1] = out[out.length - 1].trimEnd(); out.push(b(parts[i - 1])); }
+    out.push(s);
+  });
+  return out;
+};
 const rich = (tag, text, cls = '') => {
   const e = el(tag, { className: cls });
   text.split('**').forEach((p, i) => e.append(i % 2 ? el('strong', { textContent: p }) : p));
@@ -216,12 +228,13 @@ function together(root) {
   const draw = () => {
     const q = all[ti], big = el('div', { className: 'big' }, el('div', { textContent: q.type === 'fix' ? q.text : q.text.replace(/___/g, '______') }));
     if (q.type === 'choose') big.append(el('div', { className: 'opts' }, ...(ti % 2 ? [1, 0] : [0, 1]).map(i => el('span', { textContent: (i === (ti % 2 ? 1 : 0) ? 'a) ' : 'b) ') + q.options[i] }))));
-    const ans = el('div', { hidden: true }, el('div', { className: 'a', textContent: q.type === 'choose' ? q.options[q.answer] : q.answers[0].replace(/'/g, '’') }), el('div', { className: 'w', textContent: q.why }));
+    const sent = big.firstChild, blank = [...sent.childNodes];
+    const ans = el('div', { className: 'w', hidden: true, textContent: q.why });
     big.append(ans);
     const back = btn('←', () => { ti--; draw(); }, 'ghost'), next = btn('→', () => { ti++; draw(); }, 'ghost');
     back.disabled = !ti; next.disabled = ti === all.length - 1;
     root.replaceChildren(big, el('div', { className: 'row', style: 'margin-top:12px;justify-content:center' },
-      back, btn('Show the answer', () => ans.hidden = !ans.hidden), next, el('span', { className: 'muted', textContent: (ti + 1) + ' / ' + all.length })));
+      back, btn('Show the answer', e => { ans.hidden = !ans.hidden; sent.replaceChildren(...(ans.hidden ? blank : filled(q))); e.currentTarget.textContent = ans.hidden ? 'Show the answer' : 'Hide the answer'; }), next, el('span', { className: 'muted', textContent: (ti + 1) + ' / ' + all.length })));
   };
   draw();
 }
