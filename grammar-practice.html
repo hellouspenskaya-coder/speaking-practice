@@ -26,6 +26,10 @@ nav button.on{background:#0f9d80;color:#fff;border-color:#0f9d80}
 .line .e{margin-top:4px;white-space:pre-wrap}
 .line.hit{background:#fff7d6}
 .muted{color:#64748b}
+#card:not(:empty){background:#fff;border:2px solid #0f9d80;border-radius:14px;padding:14px 16px;margin-bottom:16px}
+#card p{margin:0 0 12px;font-weight:600}
+#card .opts+.fb .row{margin-top:10px}
+.link{background:none;border:0;color:#0b7a63;text-decoration:underline;padding:9px 6px}
 .q{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;margin:12px 0}
 .q .t{margin:0 0 10px}
 .opts,.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -113,6 +117,66 @@ function item(q, n, onMiss) {
   return box;
 }
 
+function watchPage(start) {
+  const v = D.video, cards = D.rule.filter(r => r.card), done = new Set();
+  let P = null, ready = false, open = null, readAll = false;
+  const card = el('div', { id: 'card' }), built = el('div');
+  const hint = el('p', { className: 'muted', textContent: 'Press play. The video will stop and ask you something, and you’ll build the rule as you go.' });
+  const read = btn('Just read the rule', () => { readAll = !readAll; if (readAll && ready) P.pauseVideo(); paint(); }, 'link');
+  const go = btn('Start practising →', () => show(1));
+  function paint() {
+    const lines = readAll ? D.rule : D.rule.filter(r => !r.card || done.has(r.id));
+    built.replaceChildren();
+    if (lines.length) { const c = ruleCard(); [...c.children].forEach((x, i) => { if (!lines.includes(D.rule[i])) x.hidden = true; }); built.append(c); }
+    read.textContent = readAll ? 'Hide the rule' : 'Just read the rule';
+    read.hidden = done.size === cards.length;
+    card.hidden = readAll;
+    go.className = readAll || done.size === cards.length ? '' : 'ghost';
+    hint.hidden = readAll || !!open || done.size > 0;
+  }
+  function ask(r) {
+    open = r;
+    const c = r.card, fb = el('div', { className: 'fb', hidden: true }), bs = [];
+    c.options.forEach((o, i) => bs.push(btn(o, e => {
+      fb.hidden = false;
+      if (i === c.answer) {
+        bs.forEach(b => b.disabled = true); e.currentTarget.classList.add('ok');
+        done.add(r.id); paint();
+        fb.replaceChildren(el('div', { className: 'row' }, btn(done.size === cards.length ? 'That’s the whole rule ✓' : 'Go on ▶', () => {
+          open = null; card.replaceChildren(); paint();
+          if (ready && done.size < cards.length) P.playVideo();
+        })));
+      } else {
+        e.currentTarget.classList.add('no'); e.currentTarget.disabled = true;
+        fb.replaceChildren(el('div', { className: 'row' }, btn('↺ Listen again', () => {
+          open = null; card.replaceChildren(); paint(); P.seekTo(c.from, true); P.playVideo();
+        }, 'ghost'), el('span', { className: 'muted', textContent: 'or try the other one' })));
+      }
+    }, 'opt')));
+    card.replaceChildren(el('p', { textContent: c.q }), el('div', { className: 'opts' }, ...bs), fb);
+    paint();
+    card.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+  const host = el('div');
+  start.append(el('div', { id: 'frame' }, host), hint, card, built, el('div', { className: 'row' }, go, read));
+  paint();
+  window.onYouTubeIframeAPIReady = () => {
+    P = new YT.Player(host, { videoId: v.id, playerVars: { rel: 0, playsinline: 1 }, events: { onReady: () => {
+      ready = true;
+      setInterval(() => {
+        if (open || readAll || cur !== 0) return;
+        const st = P.getPlayerState();
+        if (st !== 1 && st !== 0) return;
+        const t = P.getCurrentTime(), next = cards.find(r => !done.has(r.id));
+        if (next && (t >= next.card.at || st === 0)) { P.pauseVideo(); ask(next); }
+      }, 250);
+    }}});
+  };
+  document.head.append(el('script', { src: 'https://www.youtube.com/iframe_api', onerror: () => { readAll = true; paint(); } }));
+  pauseVideo = () => { if (ready) P.pauseVideo(); };
+}
+let pauseVideo = () => {};
+
 function together(root) {
   const all = D.steps.flatMap(s => s.items);
   const draw = () => {
@@ -133,22 +197,16 @@ function show(n) {
   [...$('nav').children].forEach((b, i) => b.classList.toggle('on', i === n));
   views.forEach((v, i) => v.hidden = i !== n);
   $('ruleBtn').hidden = n === 0;
-  if (n !== 0) { try { $('frame')?.querySelector('iframe')?.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*'); } catch (e) {} }
+  if (n !== 0) pauseVideo();
   if (pages[n].done) pages[n].done();
   window.scrollTo(0, 0);
 }
 function build() {
   $('title').textContent = document.title = D.title;
   const start = el('div');
-  if (D.video) {
-    const v = D.video, p = new URLSearchParams({ rel: 0, playsinline: 1, enablejsapi: 1 });
-    if (v.start) p.set('start', v.start);
-    if (v.end) p.set('end', v.end);
-    start.append(el('div', { id: 'frame' }, el('iframe', { src: 'https://www.youtube.com/embed/' + v.id + '?' + p, allow: 'encrypted-media; picture-in-picture; fullscreen', allowFullscreen: true, title: D.title })));
-  }
-  if (D.rule?.length) start.append(ruleCard());
-  start.append(btn('Start practising →', () => show(1)));
-  pages.push({ name: D.video ? 'Watch & read' : 'Rule', view: start });
+  if (D.video) watchPage(start);
+  else { if (D.rule?.length) start.append(ruleCard()); start.append(btn('Start practising →', () => show(1))); }
+  pages.push({ name: D.video ? 'Watch' : 'Rule', view: start });
   D.steps.forEach((s, k) => {
     const v = el('div', {}, el('p', { className: 'muted', textContent: s.how }));
     s.items.forEach((q, i) => v.append(item(q, i + 1, m => { if (!missed.includes(m)) missed.push(m); })));
