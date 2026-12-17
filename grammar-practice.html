@@ -204,9 +204,21 @@ function show(n) {
 function build() {
   $('title').textContent = document.title = D.title;
   const start = el('div');
-  if (D.video) watchPage(start);
-  else { if (D.rule?.length) start.append(ruleCard()); start.append(btn('Start practising →', () => show(1))); }
-  pages.push({ name: D.video ? 'Watch' : 'Rule', view: start });
+  // Stops with questions only for videos recorded for that format: "pauses": true in the video data.
+  if (D.video?.pauses) watchPage(start);
+  else {
+    if (D.video) {
+      const v = D.video, q = new URLSearchParams({ rel: 0, playsinline: 1, enablejsapi: 1 });
+      if (v.start) q.set('start', v.start);
+      if (v.end) q.set('end', v.end);
+      const f = el('iframe', { src: 'https://www.youtube.com/embed/' + v.id + '?' + q, allow: 'encrypted-media; picture-in-picture; fullscreen', allowFullscreen: true, title: D.title });
+      pauseVideo = () => f.contentWindow?.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
+      start.append(el('div', { id: 'frame' }, f));
+    }
+    if (D.rule?.length) start.append(ruleCard());
+    start.append(btn('Start practising →', () => show(1)));
+  }
+  pages.push({ name: D.video ? (D.video.pauses ? 'Watch' : 'Watch & read') : 'Rule', view: start });
   D.steps.forEach((s, k) => {
     const v = el('div', {}, el('p', { className: 'muted', textContent: s.how }));
     s.items.forEach((q, i) => v.append(item(q, i + 1, m => { if (!missed.includes(m)) missed.push(m); })));
