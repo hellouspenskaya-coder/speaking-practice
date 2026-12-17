@@ -103,6 +103,8 @@ const name = (new URLSearchParams(location.search).get('v') || 'catch-a-liar').r
 const KEY = 'videoGuess:' + name;
 let mode = 'pause', exam = null, held = false, cc = false, D, P, ready = false, step = 0, clipEnd = null, last = 0, active = null, done = new Set(), pending = null;
 const STEPS = ['1. Guess', '2. Watch', '3. Look closer', '4. Listen & write', '5. Done'];
+const t0 = () => D.start || 0;
+const disp = t => fmt(Math.max(0, t - t0()));
 const now = () => ready ? P.getCurrentTime() : 0;
 const stopFor = t => D.stops.find(s => t < s.at) || null;
 function captions() {
@@ -116,6 +118,7 @@ function captions() {
   $('cc').disabled = !!hide;
 }
 function go(t, end = null) {
+  t = Math.max(t0(), t);
   if (step === 2 && mode === 'pause') { held = false; setActive(stopFor(t)); }
   clipEnd = end; last = t;
   if (!ready) { pending = [t, end]; return; }
@@ -183,9 +186,9 @@ function nextQuestion(s) {
 const MODES = [['pause', 'Watch with pauses', 'The video stops after each part and waits for your answer.'],
   ['exam', 'Like in the exam', 'The video doesn’t stop. Notice when the speaker moves on to the next question.']];
 function setMode(k) {
-  pause(); mode = k; held = false; clipEnd = null; last = 0;
-  if (ready) { P.seekTo(0, true); pause(); setTimeout(pause, 400); }
-  active = k === 'pause' ? stopFor(0) : null;
+  pause(); mode = k; held = false; clipEnd = null; last = t0();
+  if (ready) { P.seekTo(t0(), true); pause(); setTimeout(pause, 400); }
+  active = k === 'pause' ? stopFor(t0()) : null;
   renderStop();
 }
 function examQuestion(s, i) {
@@ -271,7 +274,7 @@ function show(n) {
   } else if (n === 1) {
     m.append(el('p', { className: 'muted', textContent: 'Watch it once, all the way through. Don’t worry about every word. Then answer three questions.' }));
     D.gist.forEach(q => { const b = question(q); b.append(el('div', { className: 'row' }, btn('↺ Show me where', () => go(q.from, q.to), 'ghost'))); m.append(b); });
-    m.append(btn('Next: look closer →', () => { show(2); last = 0; if (ready) { P.seekTo(0, true); pause(); setTimeout(pause, 400); } held = false; setActive(stopFor(0)); }));
+    m.append(btn('Next: look closer →', () => { show(2); last = t0(); if (ready) { P.seekTo(t0(), true); pause(); setTimeout(pause, 400); } held = false; setActive(stopFor(t0())); }));
   } else if (n === 2) {
     m.append(el('div', { id: 'stopArea' })); held = false; active = stopFor(now()); renderStop();
   } else if (n === 3) {
@@ -298,7 +301,7 @@ function show(n) {
     m.append(el('div', { className: 'q' }, el('p', { textContent: D.bridge }),
       el('a', { className: 'btn', textContent: 'Practise the words →', href: 'vocab-trainer.html?set=' + D.words, target: '_blank', rel: 'noopener' })));
     const tr = el('div', { id: 'transcript', hidden: true });
-    D.transcript.forEach(([s, text]) => tr.append(el('p', { onclick: () => { $('stage').hidden = false; $('nav').hidden = false; $('cover').hidden = true; go(s); } }, el('b', { textContent: fmt(s) }), text)));
+    D.transcript.forEach(([s, text]) => tr.append(el('p', { onclick: () => { $('stage').hidden = false; $('nav').hidden = false; $('cover').hidden = true; go(s); } }, el('b', { textContent: disp(s) }), text)));
     const tb = btn('Show transcript', () => { tr.hidden = !tr.hidden; tb.textContent = tr.hidden ? 'Show transcript' : 'Hide transcript'; }, 'ghost');
     m.append(tb, tr);
   }
@@ -314,7 +317,7 @@ function buildNav() {
     seg.onclick = e => { const r = seg.getBoundingClientRect(); go(a + (b - a) * (e.clientX - r.left) / r.width); };
     D.stops.forEach(s => { if (s.at > a && s.at <= b) { const d = el('span', { className: 'dot' }); d.style.left = (s.at - a) / (b - a) * 100 + '%'; seg.append(d); } });
     $('bar').append(seg);
-    $('chips').append(btn(fmt(a) + '  ' + label, () => go(a)));
+    $('chips').append(btn(disp(a) + '  ' + label, () => go(a)));
   });
   $('play').onclick = () => { if (!ready) return; if (P.getPlayerState() === 1) pause(); else { clipEnd = null; P.playVideo(); } };
   $('cc').onclick = () => { cc = !cc; if (ready) captions(); };
@@ -323,10 +326,11 @@ function buildNav() {
 function tick() {
   if (!ready) return;
   const t = now();
+  if (P.getPlayerState() === 1 && t >= D.end) pause();
   document.querySelectorAll('.seg').forEach(s => s.firstChild.style.width = Math.min(1, Math.max(0, (t - s.dataset.a) / (s.dataset.b - s.dataset.a))) * 100 + '%');
   let c = 0; D.chapters.forEach(([a], i) => { if (t >= a) c = i; });
   [...$('chips').children].forEach((b, i) => b.classList.toggle('on', i === c));
-  $('time').textContent = fmt(t) + ' / ' + fmt(D.end);
+  $('time').textContent = disp(t) + ' / ' + disp(D.end);
   const playing = P.getPlayerState() === 1;
   if (playing && !tick.was) captions();
   tick.was = playing;
@@ -344,7 +348,7 @@ function tick() {
 function paper() {
   const L = 'abcd', S = $('sheet'), K = $('keys'), keys = [];
   let n = 0;
-  S.append(el('h1', { textContent: D.title }), el('p', { textContent: 'Name: ______________________    Video: youtu.be/' + D.id }));
+  S.append(el('h1', { textContent: D.title }), el('p', { textContent: 'Name: ______________________    Video: youtu.be/' + D.id + (D.start ? '?t=' + D.start : '') }));
   const add = q => {
     n++;
     const item = el('div', { className: 'item' }, el('p', { textContent: n + '. ' + q.q.replace('Tap what happened, in order.', 'Number the events in order.') }));
@@ -370,7 +374,7 @@ fetch('video/' + name + '.json').then(r => { if (!r.ok) throw 0; return r.json()
   STEPS.forEach((s, i) => $('steps').append(btn(s, () => show(i))));
   buildNav(); paper(); show(0);
   window.onYouTubeIframeAPIReady = () => {
-    P = new YT.Player('player', { videoId: d.id, playerVars: { rel: 0, cc_load_policy: 0, playsinline: 1, end: d.end }, events: { onReady: () => {
+    P = new YT.Player('player', { videoId: d.id, playerVars: { rel: 0, cc_load_policy: 0, playsinline: 1, start: d.start || 0, end: d.end }, events: { onReady: () => {
       ready = true; captions(); setInterval(tick, 200);
       if (pending) { go(...pending); pending = null; }
     }, onApiChange: () => { if (ready) captions(); } } });

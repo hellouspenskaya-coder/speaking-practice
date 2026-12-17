@@ -1,0 +1,367 @@
+{
+ "title": "A wolf to man",
+ "speaker": "Frans de Waal · TED · 3 min",
+ "id": "GcJxRqTs5nk",
+ "start": 154,
+ "end": 342,
+ "words": "morality-part-1-words",
+ "guess": "Before you watch. There is an old saying: man is a wolf to man. What do you think: are people selfish by nature, or cooperative by nature? Write a sentence or two.",
+ "bridge": "Now a question to bring to class. If a chimp helps you because he expects you to help him back one day, is he being kind?",
+ "chapters": [
+  [
+   154,
+   "A wolf to man"
+  ],
+  [
+   189,
+   "Two pillars"
+  ],
+  [
+   211,
+   "Two chimps and a box"
+  ],
+  [
+   249,
+   "One small change"
+  ],
+  [
+   312,
+   "Why would that be?"
+  ]
+ ],
+ "gist": [
+  {
+   "type": "mc",
+   "q": "What picture of human nature is de Waal arguing against?",
+   "options": [
+    "That we are naturally kind, and society spoils us",
+    "That deep down we are nasty",
+    "That we are no different from dogs"
+   ],
+   "answer": 1,
+   "why": "Man is a wolf to man. He thinks this is unfair to humans, and unfair to the wolf too.",
+   "from": 154,
+   "to": 188
+  },
+  {
+   "type": "mc",
+   "q": "Why does he show us chimpanzees?",
+   "options": [
+    "To show that the roots of morality can be found in other animals",
+    "To show that chimpanzees are more moral than people",
+    "To show that animals will do anything for food"
+   ],
+   "answer": 0,
+   "why": "He got interested in cooperation and empathy, and started looking for them in other animals.",
+   "from": 183,
+   "to": 216
+  },
+  {
+   "type": "mc",
+   "q": "What does the experiment with the box tell us?",
+   "options": [
+    "Chimpanzees compete for food even when they could share",
+    "Chimpanzees only work when they are hungry",
+    "A chimpanzee understands that he needs a partner, and a partner may help without wanting anything now"
+   ],
+   "answer": 2,
+   "why": "These are his two interesting parts: one understands the need for cooperation, the other is willing to work anyway.",
+   "from": 312,
+   "to": 330
+  }
+ ],
+ "stops": [
+  {
+   "at": 188.6,
+   "from": 154,
+   "to": 188.3,
+   "turn": 154,
+   "type": "tf",
+   "q": "He starts with a saying: man is a wolf to man. Read the four sentences, then listen. True or false?",
+   "items": [
+    [
+     "According to this image, deep down our nature is nasty.",
+     true
+    ],
+    [
+     "De Waal thinks the comparison is fair to the wolf.",
+     false
+    ],
+    [
+     "He says that dogs share the wolf’s cooperative character.",
+     true
+    ],
+    [
+     "He thinks humans get too much credit for being kind.",
+     false
+    ]
+   ],
+   "why": "Both sides are treated unfairly, he says. The wolf is very cooperative, and humans are more cooperative and empathic than they’re given credit for."
+  },
+  {
+   "at": 210.8,
+   "from": 189,
+   "to": 210.3,
+   "turn": 189,
+   "type": "pick",
+   "q": "Now he names what morality is built on. Listen, and tap the four words you hear.",
+   "options": [
+    "obedience",
+    "reciprocity",
+    "fairness",
+    "religion",
+    "empathy",
+    "compassion"
+   ],
+   "answers": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "why": "Two pillars: reciprocity, which goes with justice and fairness, and empathy, which goes with compassion."
+  },
+  {
+   "at": 234,
+   "from": 211,
+   "to": 233.8,
+   "turn": 211,
+   "type": "mc",
+   "q": "An old film with two young chimpanzees and a box. Listen: why do they need each other?",
+   "options": [
+    "Only one of them can see the food",
+    "The box is too heavy for one chimp",
+    "One pulls and the other opens the box"
+   ],
+   "answer": 1,
+   "why": "One chimp alone can’t pull it in. And there’s food on the box, otherwise they wouldn’t be pulling so hard."
+  },
+  {
+   "at": 249,
+   "from": 234,
+   "to": 248.8,
+   "turn": 234,
+   "type": "mc",
+   "q": "Watch them pull. What does he ask you to notice?",
+   "options": [
+    "They take turns",
+    "The stronger one does most of the work",
+    "They pull at the same moment"
+   ],
+   "answer": 2,
+   "why": "They’re synchronised. That is already something many other animals couldn’t do."
+  },
+  {
+   "at": 258.3,
+   "from": 249,
+   "to": 258,
+   "turn": 249,
+   "type": "mc",
+   "q": "Now he changes one thing in the experiment. Listen: what is it?",
+   "options": [
+    "One of the chimps has already been fed",
+    "One of the chimps is much older",
+    "The food has been taken off the box"
+   ],
+   "answer": 0,
+   "why": "So one of them has no real reason to do the job any more."
+  },
+  {
+   "at": 311.5,
+   "from": 258,
+   "to": 311,
+   "turn": 258,
+   "type": "mc",
+   "q": "Almost no talking now, just watch. One of them isn’t hungry. Does he help?",
+   "options": [
+    "No, he refuses from beginning to end",
+    "Yes, he works although he doesn’t really want the food",
+    "He doesn’t need to: the other one pulls the box alone"
+   ],
+   "answer": 1,
+   "why": "He needs some persuading, but he works for a box of food he isn’t very interested in."
+  },
+  {
+   "at": 341,
+   "from": 312,
+   "to": 340.5,
+   "turn": 312,
+   "type": "mc",
+   "q": "He asks: why would a chimp work if he doesn’t want the food? Read, then listen for his answer.",
+   "options": [
+    "He is afraid of the other chimp",
+    "He has been trained and can’t stop",
+    "It has to do with reciprocity: a favour now, a favour back later"
+   ],
+   "answer": 2,
+   "why": "Primates return favours. Help me today, and I’ll help you another day."
+  }
+ ],
+ "listen": [
+  {
+   "before": "And so deep down our nature is actually",
+   "after": ".",
+   "answers": [
+    "nasty"
+   ],
+   "from": 165,
+   "to": 171
+  },
+  {
+   "before": "The wolf is after all a very",
+   "after": "animal.",
+   "answers": [
+    "cooperative",
+    "co-operative"
+   ],
+   "from": 176,
+   "to": 183
+  },
+  {
+   "before": "Humanity is actually much more cooperative and empathic than they’re",
+   "after": "for.",
+   "answers": [
+    "given credit"
+   ],
+   "from": 183,
+   "to": 188.3
+  },
+  {
+   "before": "If you would remove these two",
+   "after": ", there would not be much remaining, I think.",
+   "answers": [
+    "pillars"
+   ],
+   "from": 204,
+   "to": 210.3
+  },
+  {
+   "before": "And so they’re absolutely",
+   "after": ".",
+   "answers": [
+    "essential"
+   ],
+   "from": 208.5,
+   "to": 211.5
+  },
+  {
+   "before": "Well, that probably has to do with",
+   "after": ".",
+   "answers": [
+    "reciprocity"
+   ],
+   "from": 329.5,
+   "to": 337
+  }
+ ],
+ "transcript": [
+  [
+   154,
+   "So we have this image in political science, economics, the humanities, philosophy for that matter, that man is a wolf to man."
+  ],
+  [
+   165,
+   "And so deep down our nature is actually nasty."
+  ],
+  [
+   171,
+   "I think it's a very unfair image for the wolf."
+  ],
+  [
+   176,
+   "The wolf is after all a very cooperative animal, and that's why many of you have a dog at home, which has all these characteristics also."
+  ],
+  [
+   183,
+   "And it's very unfair to humanity, because humanity is actually much more cooperative and empathetic than they're given credit for."
+  ],
+  [
+   188,
+   "And so I started getting interested in those issues and studying that in other animals."
+  ],
+  [
+   189,
+   "So these are the pillars of morality."
+  ],
+  [
+   190,
+   "If you ask anyone what is morality based on, these are the two factors that always come out, one is reciprocity, and associated with it is a sense of justice and a sense of fairness."
+  ],
+  [
+   204,
+   "And the other one is empathy and compassion and human morality is more than this, but if you would remove these two pillars, there would not be much remaining, I think."
+  ],
+  [
+   210,
+   "And so they're absolutely essential."
+  ],
+  [
+   211,
+   "So let me give you a few examples here, this a very old video from the Yerkes Primate center where they train chimpanzees to cooperate."
+  ],
+  [
+   216,
+   "So this already about a hundred years ago that we were doing experiments on cooperation."
+  ],
+  [
+   224,
+   "And what you have here is two young chimpanzees who have a box and the box is too heavy for one chimp to pull in."
+  ],
+  [
+   234,
+   "And of course there's food on the box, otherwise they wouldn't be pulling so hard."
+  ],
+  [
+   237,
+   "And so they're bringing in the box, and you can see that they're synchronized, you can see that they work together, they pull at the same moment."
+  ],
+  [
+   247,
+   "That's already a big advance over many other animals who wouldn't be able to do that."
+  ],
+  [
+   249,
+   "And now you're going to get a more interesting picture because now one of the two chimps has been fed."
+  ],
+  [
+   255,
+   "So one of the two is not really interested in the task anymore."
+  ],
+  [
+   277,
+   "[Old film] … and sometimes appears to convey its wishes and meanings by gestures."
+  ],
+  [
+   290,
+   "Now look at what happens at the very end of this."
+  ],
+  [
+   312,
+   "So the two interesting parts about this."
+  ],
+  [
+   316,
+   "One is that the chimp on the right has a full understanding he needs the partner."
+  ],
+  [
+   321,
+   "So full understanding of the need for cooperation."
+  ],
+  [
+   325,
+   "The second one is that the partner is willing to work even though he's not interested in the food."
+  ],
+  [
+   329,
+   "Why would that be?"
+  ],
+  [
+   330,
+   "Well, that probably has to do with reciprocity."
+  ],
+  [
+   336,
+   "And so that's how this all operates."
+  ]
+ ]
+}
