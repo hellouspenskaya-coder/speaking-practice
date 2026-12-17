@@ -1,0 +1,472 @@
+{
+ "title": "Present Perfect vs Past Simple",
+ "video": {
+  "id": "8L0V9fSqYY4"
+ },
+ "rule": [
+  {
+   "id": "when",
+   "h": "You say when → Past Simple",
+   "t": "yesterday, last week, in 2019, two days ago",
+   "ex": "I **saw** her yesterday."
+  },
+  {
+   "id": "now",
+   "h": "No when, the result matters now → Present Perfect",
+   "t": "We care about the situation now.",
+   "ex": "I**’ve lost** my keys. (I can’t get in.)"
+  },
+  {
+   "id": "words",
+   "h": "ever, never, already, yet, just → usually Present Perfect",
+   "t": "Also today, this week, this year, while they are not over.",
+   "ex": "**Have** you ever **been** to Japan?"
+  },
+  {
+   "id": "still",
+   "h": "for / since, and it’s still true → Present Perfect",
+   "t": "If it’s over, Past Simple.",
+   "ex": "I**’ve lived** here for ten years. (I live here.)  I **lived** there for ten years. (I don’t now.)"
+  },
+  {
+   "id": "details",
+   "h": "News first, then details",
+   "t": "Present Perfect to say it happened, Past Simple as soon as we talk about when, where, how.",
+   "ex": "I**’ve been** to Rome. I **went** with my sister."
+  },
+  {
+   "id": "form",
+   "h": "How to make them",
+   "t": "have / has + third form.   Past Simple: second form, but did / didn’t + first form.",
+   "ex": "She **has written**. She **wrote**. She **didn’t write**. **Did** she **write**?"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Choose",
+   "how": "Tap the one that fits.",
+   "items": [
+    {
+     "type": "choose",
+     "text": "We ___ to that restaurant last Friday.",
+     "options": [
+      "went",
+      "have been"
+     ],
+     "answer": 0,
+     "rule": "when",
+     "why": "Last Friday tells us when.",
+     "again": {
+      "type": "choose",
+      "text": "My parents ___ married in 1998.",
+      "options": [
+       "got",
+       "have got"
+      ],
+      "answer": 0,
+      "rule": "when",
+      "why": "In 1998 tells us when."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "I can’t call him. I ___ my phone.",
+     "options": [
+      "lost",
+      "’ve lost"
+     ],
+     "answer": 1,
+     "rule": "now",
+     "why": "Nobody says when. What matters is that I can’t call him now.",
+     "again": {
+      "type": "choose",
+      "text": "Don’t sit there! I ___ that chair.",
+      "options": [
+       "painted",
+       "’ve just painted"
+      ],
+      "answer": 1,
+      "rule": "words",
+      "why": "Just, and the paint is wet now."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "___ you ever ___ horse meat?",
+     "options": [
+      "Did … eat",
+      "Have … eaten"
+     ],
+     "answer": 1,
+     "rule": "words",
+     "why": "Ever: at any time in your life until now.",
+     "again": {
+      "type": "choose",
+      "text": "I ___ never ___ a whale in real life.",
+      "options": [
+       "did … see",
+       "have … seen"
+      ],
+      "answer": 1,
+      "rule": "words",
+      "why": "Never, in my whole life until now."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "She ___ in Berlin for six years, and then she moved to Kaunas.",
+     "options": [
+      "lived",
+      "has lived"
+     ],
+     "answer": 0,
+     "rule": "still",
+     "why": "She moved. Berlin is over.",
+     "again": {
+      "type": "choose",
+      "text": "He ___ for that bank for three years. Then they fired him.",
+      "options": [
+       "worked",
+       "has worked"
+      ],
+      "answer": 0,
+      "rule": "still",
+      "why": "They fired him, so it’s over."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "They ___ each other since school, and they’re still best friends.",
+     "options": [
+      "knew",
+      "have known"
+     ],
+     "answer": 1,
+     "rule": "still",
+     "why": "Since school, and it’s still true.",
+     "again": {
+      "type": "choose",
+      "text": "I ___ this car since 2015 and I still love it.",
+      "options": [
+       "had",
+       "’ve had"
+      ],
+      "answer": 1,
+      "rule": "still",
+      "why": "It started in 2015 and I still have it."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "– I’ve broken my arm. – Oh no! How ___ it?",
+     "options": [
+      "did you do",
+      "have you done"
+     ],
+     "answer": 0,
+     "rule": "details",
+     "why": "The news is out. Now we’re asking for details.",
+     "again": {
+      "type": "choose",
+      "text": "– We’ve bought a house! – Great! How much ___ ?",
+      "options": [
+       "did it cost",
+       "has it cost"
+      ],
+      "answer": 0,
+      "rule": "details",
+      "why": "After the news come the details."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "It’s only 11 o’clock and I ___ four coffees this morning.",
+     "options": [
+      "had",
+      "’ve had"
+     ],
+     "answer": 1,
+     "rule": "words",
+     "why": "It’s 11, so this morning isn’t over. There may be a fifth.",
+     "again": {
+      "type": "choose",
+      "text": "It’s only Tuesday and he ___ late twice this week.",
+      "options": [
+       "was",
+       "’s been"
+      ],
+      "answer": 1,
+      "rule": "words",
+      "why": "This week isn’t over yet."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "When ___ this book?",
+     "options": [
+      "did you read",
+      "have you read"
+     ],
+     "answer": 0,
+     "rule": "when",
+     "why": "A question with When asks for a time in the past.",
+     "again": {
+      "type": "choose",
+      "text": "What time ___ home last night?",
+      "options": [
+       "did you get",
+       "have you got"
+      ],
+      "answer": 0,
+      "rule": "when",
+      "why": "What time … last night."
+     }
+    }
+   ]
+  },
+  {
+   "name": "Write",
+   "how": "Write the verb in the right form. Full or short forms are both fine.",
+   "items": [
+    {
+     "type": "write",
+     "text": "I ___ (see) this film three times, and I’d happily see it again.",
+     "answers": [
+      "have seen",
+      "'ve seen"
+     ],
+     "rule": "now",
+     "why": "No time is given, and it connects to now.",
+     "again": {
+      "type": "write",
+      "text": "She ___ (read) all his books. Ask her which one to start with.",
+      "answers": [
+       "has read",
+       "'s read"
+      ],
+      "rule": "now",
+      "why": "No time is given, and it’s useful now."
+     }
+    },
+    {
+     "type": "write",
+     "text": "He ___ (buy) his first car when he was eighteen.",
+     "answers": [
+      "bought"
+     ],
+     "rule": "when",
+     "why": "When he was eighteen tells us when.",
+     "again": {
+      "type": "write",
+      "text": "I ___ (meet) my husband at university.",
+      "answers": [
+       "met"
+      ],
+      "rule": "when",
+      "why": "At university is a finished time in the past."
+     }
+    },
+    {
+     "type": "write",
+     "text": "She ___ (not / call) me yet.",
+     "answers": [
+      "hasn't called",
+      "has not called"
+     ],
+     "rule": "words",
+     "why": "Yet. And she → has.",
+     "again": {
+      "type": "write",
+      "text": "They ___ (not / answer) my email yet.",
+      "answers": [
+       "haven't answered",
+       "have not answered"
+      ],
+      "rule": "words",
+      "why": "Yet. And they → have."
+     }
+    },
+    {
+     "type": "write",
+     "text": "We ___ (not / go) anywhere last summer.",
+     "answers": [
+      "didn't go",
+      "did not go"
+     ],
+     "rule": "form",
+     "why": "Last summer → Past Simple, and after didn’t the verb goes back to its first form.",
+     "again": {
+      "type": "write",
+      "text": "I ___ (not / sleep) well last night.",
+      "answers": [
+       "didn't sleep",
+       "did not sleep"
+      ],
+      "rule": "form",
+      "why": "After didn’t: sleep."
+     }
+    },
+    {
+     "type": "write",
+     "text": "My brother ___ (be) a doctor since 2010.",
+     "answers": [
+      "has been",
+      "'s been"
+     ],
+     "rule": "still",
+     "why": "Since 2010, and he still is.",
+     "again": {
+      "type": "write",
+      "text": "We ___ (have) this dog for twelve years. He’s asleep on my feet.",
+      "answers": [
+       "have had",
+       "'ve had"
+      ],
+      "rule": "still",
+      "why": "He’s on my feet, so it’s still true."
+     }
+    },
+    {
+     "type": "write",
+     "text": "The taxi ___ (just / arrive). Get your coat.",
+     "answers": [
+      "has just arrived",
+      "'s just arrived"
+     ],
+     "rule": "words",
+     "why": "Just goes between has and the third form.",
+     "again": {
+      "type": "write",
+      "text": "I ___ (already / pay). Put your wallet away.",
+      "answers": [
+       "have already paid",
+       "'ve already paid"
+      ],
+      "rule": "words",
+      "why": "Already goes between have and the third form."
+     }
+    }
+   ]
+  },
+  {
+   "name": "Find the mistake",
+   "how": "There is one mistake in each sentence. Correct it right in the box.",
+   "items": [
+    {
+     "type": "fix",
+     "text": "I have seen him yesterday.",
+     "answers": [
+      "I saw him yesterday."
+     ],
+     "rule": "when",
+     "why": "Yesterday → Past Simple.",
+     "again": {
+      "type": "fix",
+      "text": "She has finished school in 2020.",
+      "answers": [
+       "She finished school in 2020."
+      ],
+      "rule": "when",
+      "why": "In 2020 → Past Simple."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "She has wrote three books.",
+     "answers": [
+      "She has written three books.",
+      "She's written three books."
+     ],
+     "rule": "form",
+     "why": "After has we need the third form: written.",
+     "again": {
+      "type": "fix",
+      "text": "I have never drove a truck.",
+      "answers": [
+       "I have never driven a truck.",
+       "I've never driven a truck."
+      ],
+      "rule": "form",
+      "why": "After have: driven."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "Did you finished your report?",
+     "answers": [
+      "Did you finish your report?"
+     ],
+     "rule": "form",
+     "why": "After did the verb goes back to its first form.",
+     "again": {
+      "type": "fix",
+      "text": "He didn’t told me anything.",
+      "answers": [
+       "He didn't tell me anything.",
+       "He did not tell me anything."
+      ],
+      "rule": "form",
+      "why": "After didn’t: tell."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "How long do you know her?",
+     "answers": [
+      "How long have you known her?"
+     ],
+     "rule": "still",
+     "why": "It started in the past and it’s still true. Present Simple can’t do that in English.",
+     "again": {
+      "type": "fix",
+      "text": "I live here since May.",
+      "answers": [
+       "I have lived here since May.",
+       "I've lived here since May."
+      ],
+      "rule": "still",
+      "why": "Since May, and still true."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "When have you moved to Lithuania?",
+     "answers": [
+      "When did you move to Lithuania?"
+     ],
+     "rule": "when",
+     "why": "When asks for a time in the past.",
+     "again": {
+      "type": "fix",
+      "text": "Where have you bought those boots last week?",
+      "answers": [
+       "Where did you buy those boots last week?"
+      ],
+      "rule": "when",
+      "why": "Last week → Past Simple."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "They has already left.",
+     "answers": [
+      "They have already left.",
+      "They've already left."
+     ],
+     "rule": "form",
+     "why": "They → have.",
+     "again": {
+      "type": "fix",
+      "text": "My sister have just called.",
+      "answers": [
+       "My sister has just called.",
+       "My sister's just called."
+      ],
+      "rule": "form",
+      "why": "My sister = she → has."
+     }
+    }
+   ]
+  }
+ ]
+}
