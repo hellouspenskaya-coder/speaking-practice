@@ -81,7 +81,7 @@ input.no{border-color:#dc2626;background:#fef2f2}
   <div id="nav">
     <div id="bar"></div>
     <div id="chips"></div>
-    <div id="ctl"><button class="ghost" id="back">↺ 5 sec</button><button class="ghost" id="play">Play</button><span id="time"></span></div>
+    <div id="ctl"><button class="ghost" id="back">↺ 5 sec</button><button class="ghost" id="play">Play</button><button class="ghost" id="cc">Subtitles: off</button><span id="time"></span></div>
   </div>
 </div>
 <main id="main"></main>
@@ -98,10 +98,21 @@ const btn = (text, fn, cls = '') => el('button', { type: 'button', textContent: 
 const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 const name = (new URLSearchParams(location.search).get('v') || 'catch-a-liar').replace(/[^\w-]/g, '');
 const KEY = 'videoGuess:' + name;
-let D, P, ready = false, step = 0, clipEnd = null, last = 0, active = null, done = new Set(), pending = null;
+let maxSeen = 0, cc = false, D, P, ready = false, step = 0, clipEnd = null, last = 0, active = null, done = new Set(), pending = null;
 const STEPS = ['1. Guess', '2. Watch', '3. Look closer', '4. Listen & write', '5. Done'];
 const now = () => ready ? P.getCurrentTime() : 0;
+const locked = () => step === 2 && done.size < D.stops.length;
+function captions() {
+  const on = cc && !(step === 2 && active && !done.has(active));
+  try {
+    if (on) { P.loadModule('captions'); P.setOption('captions', 'track', { languageCode: 'en' }); }
+    else { P.setOption('captions', 'track', {}); P.unloadModule('captions'); }
+  } catch (e) {}
+  $('cc').textContent = 'Subtitles: ' + (on ? 'on' : 'off');
+  $('cc').disabled = step === 2 && !!active && !done.has(active);
+}
 function go(t, end = null) {
+  if (locked()) t = Math.min(t, maxSeen);
   clipEnd = end; last = t;
   if (!ready) { pending = [t, end]; return; }
   P.seekTo(t, true); P.playVideo();
@@ -129,6 +140,16 @@ function question(q, onDone) {
       }, 'opt');
       box.append(b);
     });
+  } else if (q.type === 'pick') {
+    let left = q.answers.length;
+    q.options.forEach((o, i) => {
+      const b = btn(o, () => {
+        const ok = q.answers.includes(i);
+        b.classList.add(ok ? 'ok' : 'no'); b.disabled = true;
+        if (ok && !--left) { box.querySelectorAll('.opt').forEach(x => x.disabled = true); finish(); }
+      }, 'opt');
+      box.append(b);
+    });
   } else {
     let left = q.items.length;
     q.items.forEach(([text, val]) => {
@@ -149,16 +170,17 @@ function question(q, onDone) {
 function renderStop() {
   const m = $('stopArea'); if (!m) return;
   m.replaceChildren();
+  captions();
   if (!active) {
     const left = D.stops.length - done.size;
-    m.append(el('p', { className: 'muted', textContent: left ? 'Press play. The video will stop by itself when there is something to do. The orange dots show where.' : 'That was all of them.' }));
+    m.append(el('p', { className: 'muted', textContent: left ? 'Press play. The video will stop by itself when there is something to do. You can go back whenever you like.' : 'That was all of them.' }));
     if (!left) m.append(btn('Next: listen & write →', () => show(3)));
     return;
   }
   const s = active;
   const cont = btn('Continue watching →', () => { active = null; renderStop(); go(s.at + .3); });
   cont.hidden = !done.has(s);
-  const box = question(s, () => { done.add(s); cont.hidden = false; paintDots(); });
+  const box = question(s, () => { done.add(s); cont.hidden = false; paintDots(); captions(); });
   box.append(el('div', { className: 'row' }, btn('↺ Hear this part again', () => go(s.from, s.to), 'ghost'), cont));
   m.append(box);
 }
@@ -168,7 +190,7 @@ function show(n) {
   [...$('steps').children].forEach((b, i) => b.classList.toggle('on', i === n));
   $('stage').hidden = n === 0 || n === 4;
   $('nav').hidden = n === 3; $('cover').hidden = n !== 3;
-  document.querySelectorAll('.dot').forEach(d => d.hidden = n !== 2);
+  paintDots(); if (ready) captions();
   const m = $('main'); m.replaceChildren();
   if (n === 0) {
     const t = el('textarea');
@@ -212,7 +234,7 @@ function show(n) {
   window.scrollTo(0, 0);
 }
 
-function paintDots() { document.querySelectorAll('.dot').forEach((d, i) => d.classList.toggle('done', done.has(D.stops[i]))); }
+function paintDots() { document.querySelectorAll('.dot').forEach((d, i) => { d.classList.add('done'); d.hidden = step !== 2 || !done.has(D.stops[i]); }); }
 function buildNav() {
   D.chapters.forEach(([a, label], i) => {
     const b = D.chapters[i + 1] ? D.chapters[i + 1][0] : D.end;
@@ -224,6 +246,7 @@ function buildNav() {
     $('chips').append(btn(fmt(a) + '  ' + label, () => { active = null; renderStop(); go(a); }));
   });
   $('play').onclick = () => { if (!ready) return; if (P.getPlayerState() === 1) pause(); else { clipEnd = null; P.playVideo(); } };
+  $('cc').onclick = () => { cc = !cc; if (ready) captions(); };
   $('back').onclick = () => go(Math.max(0, now() - 5));
 }
 function tick() {
@@ -234,11 +257,17 @@ function tick() {
   [...$('chips').children].forEach((b, i) => b.classList.toggle('on', i === c));
   $('time').textContent = fmt(t) + ' / ' + fmt(D.end);
   const playing = P.getPlayerState() === 1;
+  if (playing && !tick.was) captions();
+  tick.was = playing;
+  if (step === 2) {
+    if (locked() && t > maxSeen + 3) { P.seekTo(maxSeen, true); last = maxSeen; return; }
+    if (playing && t > maxSeen) maxSeen = t;
+  }
   $('play').textContent = playing ? 'Pause' : 'Play';
   if (playing) {
     if (clipEnd != null && t >= clipEnd) { clipEnd = null; pause(); }
     else if (step === 2 && clipEnd == null && !active) {
-      const s = D.stops.find(s => !done.has(s) && last < s.at && t >= s.at && t - s.at < 2);
+      const s = D.stops.find(s => !done.has(s) && t >= s.at);
       if (s) { pause(); active = s; renderStop(); }
     } else if (step === 2 && active && clipEnd == null && t >= active.at && !done.has(active)) pause();
   }
@@ -253,6 +282,7 @@ function paper() {
     n++;
     const item = el('div', { className: 'item' }, el('p', { textContent: n + '. ' + q.q.replace('Tap what happened, in order.', 'Number the events in order.') }));
     if (q.type === 'mc') { q.options.forEach((o, i) => item.append(el('div', { className: 'opt2', textContent: L[i] + ') ' + o }))); keys.push(n + ') ' + L[q.answer]); }
+    else if (q.type === 'pick') { q.options.forEach(o => item.append(el('div', { className: 'opt2', textContent: '☐  ' + o }))); keys.push(n + ') ' + q.answers.map(i => q.options[i]).join('; ')); }
     else if (q.type === 'order') { const sh = [2, 0, 3, 1]; sh.forEach(i => item.append(el('div', { className: 'opt2', textContent: '___  ' + q.options[i] }))); keys.push(n + ') ' + sh.map(i => i + 1).join(', ')); }
     else { q.items.forEach(([t]) => item.append(el('div', { className: 'opt2', textContent: 'T / F   ' + t }))); keys.push(n + ') ' + q.items.map(x => x[1] ? 'T' : 'F').join(', ')); }
     S.append(item);
@@ -273,10 +303,10 @@ fetch('video/' + name + '.json').then(r => { if (!r.ok) throw 0; return r.json()
   STEPS.forEach((s, i) => $('steps').append(btn(s, () => show(i))));
   buildNav(); paper(); show(0);
   window.onYouTubeIframeAPIReady = () => {
-    P = new YT.Player('player', { videoId: d.id, playerVars: { rel: 0, playsinline: 1, end: d.end }, events: { onReady: () => {
-      ready = true; setInterval(tick, 200);
+    P = new YT.Player('player', { videoId: d.id, playerVars: { rel: 0, cc_load_policy: 0, playsinline: 1, end: d.end }, events: { onReady: () => {
+      ready = true; captions(); setInterval(tick, 200);
       if (pending) { go(...pending); pending = null; }
-    } } });
+    }, onApiChange: () => { if (ready) captions(); } } });
   };
   // the player needs a visible container to initialise
   $('stage').hidden = false; $('stage').style.display = '';
