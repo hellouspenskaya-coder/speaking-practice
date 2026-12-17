@@ -1,0 +1,29 @@
+# Timed transcript of a YouTube video with Gemini. Runs when video/job.json changes (or by hand).
+name: Video transcript
+on:
+  push:
+    branches: [main]
+    paths: ['video/job.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: video-transcript
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Transcribe
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node video/run.js
+      - name: Save
+        run: |
+          git config user.name "video-transcript"
+          git config user.email "actions@users.noreply.github.com"
+          git add video/*.transcript.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Video transcript from video/job.json"
+          git pull -q --rebase origin main
+          git push -q
