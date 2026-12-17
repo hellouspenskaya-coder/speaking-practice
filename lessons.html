@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lessons · Anna | WeTalk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F5F0;--card:#fff;--line:#E4E0D6;--ink:#1E2321;--muted:#5F6662;--accent:#1F6F5B;--accent-soft:#E3F0EB;--accent-ink:#165244;--warm:#FBEFE3;--warn:#B4500F;--test:#FFF3C4}
+@media (prefers-color-scheme:dark){:root{--bg:#161A18;--card:#1F2522;--line:#2E3631;--ink:#ECEFEC;--muted:#A3ACA6;--accent:#5FBFA3;--accent-soft:#21342E;--accent-ink:#9FE0CB;--warm:#2E2419;--warn:#FFA36B;--test:#3A3315}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;font-size:16px;line-height:1.5;padding:24px 16px 56px}
+main{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;margin:0}
+h1{font-size:34px;line-height:1.15}
+.test{background:var(--test);border-radius:10px;padding:10px 14px;font-size:14px;font-weight:500}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.days button{flex:none;min-height:56px;min-width:64px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;font:inherit;font-size:14px;cursor:pointer;padding:6px 10px;line-height:1.2}
+.days button b{display:block;font-family:'Fraunces',serif;font-size:20px}
+.days button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.card.office{background:var(--warm)}
+.card.off{opacity:.7}
+.head{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.head .t{font-family:'Fraunces',serif;font-size:26px;font-weight:600;margin-right:8px}
+.head .n{font-size:19px;font-weight:600}
+.pill{display:inline-block;background:var(--accent-soft);color:var(--accent-ink);font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.pill.w{background:transparent;border:1px solid var(--warn);color:var(--warn)}
+.meta{font-size:14px;color:var(--muted)}
+textarea{width:100%;min-height:150px;font:inherit;font-size:15px;line-height:1.5;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);resize:vertical}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button.b{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:15px;font-weight:500;cursor:pointer}
+button.p{background:var(--accent);border-color:var(--accent);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+label.sw{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px;cursor:pointer}
+label.sw input{width:22px;height:22px}
+select,input[type=password]{min-height:44px;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);max-width:100%}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.msg{font-size:14px;color:var(--accent-ink);min-height:20px}
+.msg.err{color:var(--warn)}
+.unk{display:flex;flex-direction:column;gap:10px}
+.unk .u{display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:10px}
+.unk .u .tt{flex:1 1 200px;font-weight:500}
+.empty{color:var(--muted);padding:12px 0}
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <div class="meta">Anna | WeTalk</div>
+    <h1>Lessons</h1>
+  </div>
+  <div class="test">Test mode: students get nothing. You can edit a reminder, switch it off for one lesson, and send yourself a test copy.</div>
+  <div id="keyBox" class="card" hidden>
+    <h2>Page key</h2>
+    <p class="meta" style="margin:0">Enter the key once; this browser remembers it.</p>
+    <div class="row"><input type="password" id="keyIn" autocomplete="off" aria-label="Page key"><button class="b p" id="keyGo">Open</button></div>
+    <div class="msg err" id="keyMsg"></div>
+  </div>
+  <nav class="days" id="days" aria-label="Days"></nav>
+  <div id="list"></div>
+  <div id="unknown"></div>
+</main>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+  var KEY='';
+  try{var h=new URLSearchParams(location.hash.slice(1)).get('k');if(h){localStorage.setItem('lessonsKey',h);history.replaceState(null,'',location.pathname)}KEY=localStorage.getItem('lessonsKey')||''}catch(e){}
+  var DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function vilniusToday(){return new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Vilnius'}).format(new Date())}
+  function addDays(ymd,n){var d=new Date(ymd+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
+  function dname(ymd,long){var d=new Date(ymd+'T12:00:00Z');return long?d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}):DOW[d.getUTCDay()]}
+  var today=vilniusToday(),current=addDays(today,1);
+
+  function api(action,opts){
+    opts=opts||{};
+    return fetch('/api/delivery?action='+action+(opts.q||''),{method:opts.body?'POST':'GET',headers:{'Authorization':'Bearer '+KEY,'Content-Type':'application/json'},body:opts.body?JSON.stringify(opts.body):undefined})
+      .then(function(r){return r.json().catch(function(){return {}}).then(function(j){if(r.status===401){askKey('Wrong key.');throw new Error('key')}if(!r.ok)throw new Error(j.error||('Error '+r.status));return j})});
+  }
+  function askKey(m){$('keyBox').hidden=false;$('keyMsg').textContent=m||'';$('list').textContent='';$('unknown').textContent=''}
+  $('keyGo').onclick=function(){KEY=$('keyIn').value.trim();try{localStorage.setItem('lessonsKey',KEY)}catch(e){}$('keyBox').hidden=true;load()};
+
+  function drawDays(){
+    var nav=$('days');nav.textContent='';
+    for(var i=-1;i<=7;i++){(function(ymd){
+      var b=el('button');b.setAttribute('aria-pressed',ymd===current);
+      b.appendChild(document.createTextNode(ymd===today?'Today':ymd===addDays(today,1)?'Tomorrow':dname(ymd)));
+      b.appendChild(el('b',null,String(+ymd.slice(8))));
+      b.onclick=function(){current=ymd;drawDays();load()};nav.appendChild(b);
+    })(addDays(today,i))}
+  }
+
+  function card(l,data){
+    var c=el('div','card'+(l.office?' office':'')+(l.status!=='ok'?' off':''));
+    var head=el('div','head'),left=el('div');
+    left.appendChild(el('span','t',l.time));left.appendChild(el('span','n',l.student));
+    head.appendChild(left);
+    var pills=el('div','row');pills.appendChild(el('span','pill',l.office?'office':'online'));if(l.level)pills.appendChild(el('span','pill',l.level));
+    head.appendChild(pills);c.appendChild(head);
+    var st=el('div','meta');
+    var when=dname(l.sendOn)+' '+(+l.sendOn.slice(8))+', about 9:00';
+    st.textContent=l.status==='holiday'?'On holiday in Notion: no reminder.':l.status==='noEmail'?'No email in Notion: no reminder.':l.status==='skip'?'Switched off for this lesson: no reminder.':'Reminder would go '+when+' to '+l.to+(data.live?'':' (test mode: not sent)');
+    c.appendChild(st);
+    var ta=el('textarea');ta.value=l.text;ta.id='t-'+l.id;ta.setAttribute('aria-label','Reminder text for '+l.student);c.appendChild(ta);
+    var msg=el('div','msg');
+    var row=el('div','row');
+    var save=el('button','b p','Save text');save.disabled=true;
+    ta.oninput=function(){save.disabled=ta.value===l.text};
+    save.onclick=function(){busy(save,true);var t=ta.value.trim()===l.usualText.trim()?'':ta.value;api('lessonsSave',{body:{type:'lesson',id:l.id,date:data.date,text:t,skip:l.skip}}).then(function(){l.text=ta.value;l.custom=!!t;save.disabled=true;say(msg,t?'Saved: this lesson uses your text.':'Saved: usual text.');reset.hidden=!l.custom}).catch(function(e){say(msg,e.message,1)}).then(function(){busy(save,false);save.disabled=ta.value===l.text})};
+    var reset=el('button','b','Back to usual text');reset.hidden=!l.custom;
+    reset.onclick=function(){busy(reset,true);api('lessonsSave',{body:{type:'lesson',id:l.id,date:data.date,text:'',skip:l.skip}}).then(function(){ta.value=l.usualText;l.text=l.usualText;l.custom=false;reset.hidden=true;save.disabled=true;say(msg,'Back to the usual text.')}).catch(function(e){say(msg,e.message,1)}).then(function(){busy(reset,false)})};
+    var test=el('button','b','Send me a test');
+    test.onclick=function(){if(ta.value!==l.text){say(msg,'Save the text first.',1);return}busy(test,true);api('lessonsTest',{body:{date:data.date,id:l.id}}).then(function(j){say(msg,'Test copy sent to '+j.to+'.')}).catch(function(e){say(msg,e.message,1)}).then(function(){busy(test,false)})};
+    row.appendChild(save);row.appendChild(reset);row.appendChild(test);c.appendChild(row);
+    if(l.status==='ok'||l.status==='skip'){
+      var sw=el('label','sw'),cb=el('input');cb.type='checkbox';cb.checked=!l.skip;cb.id='s-'+l.id;
+      sw.appendChild(cb);sw.appendChild(document.createTextNode('Send a reminder for this lesson'));
+      cb.onchange=function(){cb.disabled=true;var t=l.custom?l.text:'';api('lessonsSave',{body:{type:'lesson',id:l.id,date:data.date,text:t,skip:!cb.checked}}).then(function(){l.skip=!cb.checked;l.status=l.skip?'skip':'ok';say(msg,l.skip?'No reminder for this lesson.':'Reminder on.');c.classList.toggle('off',l.skip);st.textContent=l.skip?'Switched off for this lesson: no reminder.':'Reminder would go '+when+' to '+l.to+(data.live?'':' (test mode: not sent)')}).catch(function(e){cb.checked=!cb.checked;say(msg,e.message,1)}).then(function(){cb.disabled=false})};
+      c.appendChild(sw);
+    }
+    c.appendChild(msg);
+    return c;
+  }
+  function busy(b,on){b.disabled=on}
+  function say(m,t,err){m.textContent=t;m.className='msg'+(err?' err':'')}
+
+  function drawUnknown(data){
+    var box=$('unknown');box.textContent='';
+    if(!data.unknown.length)return;
+    var c=el('div','card');c.appendChild(el('h2',null,'Not recognised'));
+    c.appendChild(el('p','meta','Say once who this is, or that it is not a lesson. It is remembered for every event with that title.'));
+    var u=el('div','unk');
+    data.unknown.forEach(function(x,i){
+      var r=el('div','u');r.appendChild(el('span','tt',x.time+'  '+x.title));
+      var s=el('select');s.id='u-'+i;s.setAttribute('aria-label','Student for '+x.title);var o=el('option',null,'Choose student…');o.value='';s.appendChild(o);
+      data.students.forEach(function(st){var op=el('option',null,st.name);op.value=st.id;s.appendChild(op)});
+      var ok=el('button','b p','Save'),no=el('button','b','Not a lesson'),m=el('div','msg');
+      ok.onclick=function(){if(!s.value){say(m,'Choose a student.',1);return}busy(ok,true);api('lessonsSave',{body:{type:'title',titleKey:x.titleKey,studentId:s.value}}).then(load).catch(function(e){say(m,e.message,1);busy(ok,false)})};
+      no.onclick=function(){busy(no,true);api('lessonsSave',{body:{type:'title',titleKey:x.titleKey,notLesson:true}}).then(load).catch(function(e){say(m,e.message,1);busy(no,false)})};
+      r.appendChild(s);r.appendChild(ok);r.appendChild(no);r.appendChild(m);u.appendChild(r);
+    });
+    c.appendChild(u);box.appendChild(c);
+  }
+
+  var seq=0;
+  function load(){
+    if(!KEY){askKey('');return}
+    var my=++seq,list=$('list');list.textContent='';list.appendChild(el('div','empty','Reading your calendar…'));$('unknown').textContent='';
+    api('lessonsDay',{q:'&date='+current}).then(function(data){
+      if(my!==seq)return;
+      list.textContent='';
+      var h=el('h2',null,dname(current,true));h.style.marginBottom='12px';list.appendChild(h);
+      if(!data.lessons.length)list.appendChild(el('div','empty','No lessons found for this day.'));
+      var wrap=el('div');wrap.style.cssText='display:flex;flex-direction:column;gap:14px';
+      data.lessons.forEach(function(l){wrap.appendChild(card(l,data))});list.appendChild(wrap);
+      drawUnknown(data);
+    }).catch(function(e){if(my!==seq||e.message==='key')return;list.textContent='';var m=el('div','msg err',e.message);list.appendChild(m)});
+  }
+  drawDays();load();
+})();
+</script>
+</body>
+</html>
