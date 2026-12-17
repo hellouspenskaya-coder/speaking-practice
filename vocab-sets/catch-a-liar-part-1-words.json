@@ -5,6 +5,7 @@
     "multipleChoice",
     "multipleChoiceReverse",
     "matchingDef",
+    "contextGap",
     "fillLetters",
     "phraseBuilder",
     "phraseMatch"
@@ -199,6 +200,44 @@
       "text": "perpetrator",
       "definition": "The person who has done something illegal or harmful.",
       "example": "A nervous face doesn’t prove that he is the perpetrator."
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "claude",
+          "label": "Complete the story",
+          "strip": [],
+          "text": "When Laura was found dead, the police went straight to her husband, because, {1}, that is often where the answer is. The young detective was sure that Tom was the {2}. He was hiding something: you could see it in his face. He was trying to {3} a strong emotion, and he was doing it badly. The older detective watched the recording three times. “He’s furious with us,” she said. “He thinks we’re wasting time, and I {4} arresting a man for being angry.” Then she played the interview with Laura’s business partner. “Did she ever tell you that money was missing?” “No, never,” he said, with a {5} nod of the head. She stopped the video. “His head just said yes. Find out what she knew. I think somebody was about to discover that he had started to {6} from the company.”",
+          "gaps": [
+            {
+              "a": "regrettably",
+              "b": "regrettably"
+            },
+            {
+              "a": "perpetrator",
+              "b": "perpetrator"
+            },
+            {
+              "a": "conceal",
+              "b": "conceal"
+            },
+            {
+              "a": "disapprove of",
+              "b": "disapprove of"
+            },
+            {
+              "a": "slight",
+              "b": "slight"
+            },
+            {
+              "a": "embezzle",
+              "b": "embezzle"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
