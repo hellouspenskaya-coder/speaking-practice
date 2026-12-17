@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 2/16 · A Childhood Among Builders",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 2 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The ___ spent a whole summer looking for gold in the river.",
+          "options": [
+            "prospector",
+            "joinery",
+            "timber"
+          ],
+          "answer": 0,
+          "why": "prospector = a person who looks for gold or other valuable things in the ground"
+        },
+        {
+          "q": "They lived in a ___ village with no shops.",
+          "options": [
+            "inventive",
+            "remote",
+            "pioneering"
+          ],
+          "answer": 1,
+          "why": "remote = far away from towns and other people"
+        },
+        {
+          "q": "He was a ___ man who started with nothing and built a big company.",
+          "options": [
+            "inventive",
+            "remote",
+            "self-made"
+          ],
+          "answer": 2,
+          "why": "self-made = successful because of your own work, not because of money from your family"
+        },
+        {
+          "q": "The roof of the barn is made of strong ___.",
+          "options": [
+            "timber",
+            "joinery",
+            "principles"
+          ],
+          "answer": 0,
+          "why": "timber = wood that is used for building"
+        },
+        {
+          "q": "The coach trained the team ___ every day.",
+          "options": [
+            "remote",
+            "rigorously",
+            "inventive"
+          ],
+          "answer": 1,
+          "why": "rigorously = in a very strict and thorough way"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The",
+          "hint": "j…",
+          "post": "shop made new windows for the old house.",
+          "answer": "joinery",
+          "why": "joinery = the skill of making things from wood, such as doors, windows and stairs"
+        },
+        {
+          "pre": "An",
+          "hint": "i…",
+          "post": "child, he built a toy boat from old boxes.",
+          "answer": "inventive",
+          "why": "inventive = good at finding new ideas and clever solutions"
+        },
+        {
+          "pre": "She is a woman of",
+          "hint": "p…",
+          "post": "and never lies.",
+          "answer": "principles",
+          "why": "principles = strong beliefs about what is right and wrong"
+        },
+        {
+          "pre": "He wrote about",
+          "hint": "p…",
+          "post": "ideas in building.",
+          "answer": "pioneering",
+          "why": "pioneering = new and original, and later used by many others"
+        },
+        {
+          "pre": "The company has a clear ethical",
+          "hint": "s…",
+          "post": "on waste.",
+          "answer": "stance",
+          "why": ""
+        },
+        {
+          "pre": "The farmer sold the",
+          "hint": "t…",
+          "post": "to a building company.",
+          "answer": "timber",
+          "why": "timber = wood that is used for building"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "She is a woman of principle and never lies.",
+          "corrected": "She is a woman of principles and never lies.",
+          "why": ""
+        },
+        {
+          "sentence": "The prospector searched gold in the river all summer.",
+          "corrected": "The prospector searched for gold in the river all summer.",
+          "why": ""
+        },
+        {
+          "sentence": "The company has a clear ethical stance in waste.",
+          "corrected": "The company has a clear ethical stance on waste.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about a person you know who is self-made. Use self-made.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "My uncle is a self-made man who started with nothing."
+        },
+        {
+          "prompt": "Write one sentence about a remote place you know. Use remote.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "My grandmother lives in a remote village."
+        }
+      ]
+    }
+  ]
+}

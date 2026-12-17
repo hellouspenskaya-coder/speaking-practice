@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 14/16 · Discovery, Order and Lightness",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 14 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The scientist's ___ changed how we see the sky.",
+          "options": [
+            "discovery",
+            "appointment",
+            "resources"
+          ],
+          "answer": 0,
+          "why": "discovery = the act of finding something new or understanding it for the first time"
+        },
+        {
+          "q": "Engineers ___ why the wall cracked.",
+          "options": [
+            "exaggerate",
+            "investigate",
+            "assemble"
+          ],
+          "answer": 1,
+          "why": "investigate = to examine something carefully to find out the truth"
+        },
+        {
+          "q": "His desk is ___, but he always finds what he needs.",
+          "options": [
+            "precise",
+            "laconic",
+            "untidy"
+          ],
+          "answer": 2,
+          "why": "untidy = not neat; with things in the wrong places"
+        },
+        {
+          "q": "He ___ when he tells stories about fishing.",
+          "options": [
+            "exaggerates",
+            "investigates",
+            "improvises"
+          ],
+          "answer": 0,
+          "why": "exaggerate = to say that something is bigger, better or worse than it really is"
+        },
+        {
+          "q": "The plans must be ___ to the last millimetre.",
+          "options": [
+            "untidy",
+            "precise",
+            "sceptical"
+          ],
+          "answer": 1,
+          "why": "precise = exact and accurate in every detail"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "She has an",
+          "hint": "a…",
+          "post": "with the client at nine.",
+          "answer": "appointment",
+          "why": "appointment = an arranged time to meet someone"
+        },
+        {
+          "pre": "The country has few natural",
+          "hint": "r…",
+          "post": ".",
+          "answer": "resources",
+          "why": "resources = materials, money or energy that can be used"
+        },
+        {
+          "pre": "The new factory produces very little",
+          "hint": "w…",
+          "post": ".",
+          "answer": "waste",
+          "why": "waste = material that is thrown away because it is not needed"
+        },
+        {
+          "pre": "A clear frame of",
+          "hint": "r…",
+          "post": "helps the team to decide.",
+          "answer": "reference",
+          "why": ""
+        },
+        {
+          "pre": "The",
+          "hint": "f…",
+          "post": "of the roof makes it look light.",
+          "answer": "feathering",
+          "why": "feathering = making the edges thin and light, like the edge of a feather"
+        },
+        {
+          "pre": "The scientist's",
+          "hint": "d…",
+          "post": "changed how we see the sky.",
+          "answer": "discovery",
+          "why": "discovery = the act of finding something new or understanding it for the first time"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The country has few natural resource.",
+          "corrected": "The country has few natural resources.",
+          "why": ""
+        },
+        {
+          "sentence": "She has a appointment with the client.",
+          "corrected": "She has an appointment with the client.",
+          "why": ""
+        },
+        {
+          "sentence": "The factory produce very little waste.",
+          "corrected": "The factory produces very little waste.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about an appointment you have this week. Use appointment.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "I have an appointment with the dentist on Friday."
+        },
+        {
+          "prompt": "Write one sentence about waste or resources. Use waste or resources.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The new factory produces very little waste."
+        }
+      ]
+    }
+  ]
+}

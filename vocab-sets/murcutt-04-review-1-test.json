@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 4/16 · Review 1",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 4 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The old chair is a good example of fine ___.",
+          "options": [
+            "joinery",
+            "prolific",
+            "utopian"
+          ],
+          "answer": 0,
+          "why": "joinery = the skill of making things from wood, such as doors, windows and stairs"
+        },
+        {
+          "q": "A ___ writer, she published forty books in ten years.",
+          "options": [
+            "habitable",
+            "prolific",
+            "utopian"
+          ],
+          "answer": 1,
+          "why": "prolific = producing a large amount of work"
+        },
+        {
+          "q": "After the flood, the ground floor was no longer ___.",
+          "options": [
+            "modernist",
+            "rigorously",
+            "habitable"
+          ],
+          "answer": 2,
+          "why": "habitable = good enough to live in"
+        },
+        {
+          "q": "The students followed the safety rules ___.",
+          "options": [
+            "rigorously",
+            "modernist",
+            "utopian"
+          ],
+          "answer": 0,
+          "why": "rigorously = in a very strict and thorough way"
+        },
+        {
+          "q": "Making a violin is a ___ that needs many years of practice.",
+          "options": [
+            "principles",
+            "craft",
+            "prospector"
+          ],
+          "answer": 1,
+          "why": "craftsman = a person who makes things with great skill using the hands"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "A",
+          "hint": "m…",
+          "post": "house often has simple forms and large glass walls.",
+          "answer": "modernist",
+          "why": "modernist = connected with the style of architecture in the early 20th century that uses simple forms and new materials such as steel and glass"
+        },
+        {
+          "pre": "The",
+          "hint": "p…",
+          "post": "searched the river for gold.",
+          "answer": "prospector",
+          "why": "prospector = a person who looks for gold or other valuable things in the ground"
+        },
+        {
+          "pre": "He is a man of",
+          "hint": "p…",
+          "post": ".",
+          "answer": "principles",
+          "why": "principles = strong beliefs about what is right and wrong"
+        },
+        {
+          "pre": "The architects dreamed of a",
+          "hint": "u…",
+          "post": "city without cars.",
+          "answer": "utopian",
+          "why": "utopian = describing an ideal future in which everything is perfect"
+        },
+        {
+          "pre": "The windowless office needs mechanical",
+          "hint": "v…",
+          "post": ".",
+          "answer": "ventilation",
+          "why": ""
+        },
+        {
+          "pre": "The",
+          "hint": "j…",
+          "post": "shop made the doors and stairs.",
+          "answer": "joinery",
+          "why": "joinery = the skill of making things from wood, such as doors, windows and stairs"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "He trained rigorous every day.",
+          "corrected": "He trained rigorously every day.",
+          "why": ""
+        },
+        {
+          "sentence": "The prospector looked at gold in the river.",
+          "corrected": "The prospector looked for gold in the river.",
+          "why": ""
+        },
+        {
+          "sentence": "A modernist house have a flat roof.",
+          "corrected": "A modernist house has a flat roof.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about a person who is prolific or has strong principles. Use prolific or principles.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "She is a prolific writer with strong principles."
+        },
+        {
+          "prompt": "Write one sentence about a craft. Use craft or joinery.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "Joinery is a craft that takes many years to learn."
+        }
+      ]
+    }
+  ]
+}

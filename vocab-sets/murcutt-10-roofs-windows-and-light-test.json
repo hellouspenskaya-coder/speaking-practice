@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 10/16 · Roofs, Windows and Light",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 10 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The sun slowly sank below the ___.",
+          "options": [
+            "horizon",
+            "cyclone",
+            "louvre"
+          ],
+          "answer": 0,
+          "why": "horizon = the line far away where the sky seems to meet the land or sea"
+        },
+        {
+          "q": "The ___ let in air but keep out the sun.",
+          "options": [
+            "rooflights",
+            "louvres",
+            "cyclones"
+          ],
+          "answer": 1,
+          "why": "louvre = narrow strips of wood or glass that can be angled to control light and air"
+        },
+        {
+          "q": "Two ___ make the corridor bright.",
+          "options": [
+            "hardwoods",
+            "requirements",
+            "rooflights"
+          ],
+          "answer": 2,
+          "why": "rooflight = windows in a roof that let light in from above"
+        },
+        {
+          "q": "The ___ walls arrived on a truck.",
+          "options": [
+            "prefabricated",
+            "inclined",
+            "elongated"
+          ],
+          "answer": 0,
+          "why": "prefabricated = made in a factory in parts and put together on the building site"
+        },
+        {
+          "q": "Houses in the north must resist ___.",
+          "options": [
+            "louvres",
+            "cyclones",
+            "horizons"
+          ],
+          "answer": 1,
+          "why": "cyclone = very strong storms with fast, turning winds"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The",
+          "hint": "i…",
+          "post": "window faces the north sky.",
+          "answer": "inclined",
+          "why": "inclined = slanting; leaning in one direction"
+        },
+        {
+          "pre": "The floors are made of Australian",
+          "hint": "h…",
+          "post": ".",
+          "answer": "hardwoods",
+          "why": "hardwood = strong, heavy wood from trees such as oak or eucalyptus"
+        },
+        {
+          "pre": "The soft",
+          "hint": "i…",
+          "post": "in the gallery shows the pictures well.",
+          "answer": "illumination",
+          "why": "illumination = light, or the way a space is lit"
+        },
+        {
+          "pre": "The client gave a long list of",
+          "hint": "r…",
+          "post": ".",
+          "answer": "requirements",
+          "why": "requirement = something that is needed or demanded"
+        },
+        {
+          "pre": "The",
+          "hint": "e…",
+          "post": "building follows the line of the river.",
+          "answer": "elongated",
+          "why": "elongated = longer and narrower than usual"
+        },
+        {
+          "pre": "The",
+          "hint": "p…",
+          "post": "walls arrived on a truck.",
+          "answer": "prefabricated",
+          "why": "prefabricated = made in a factory in parts and put together on the building site"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The elongate building follows the line of the river.",
+          "corrected": "The elongated building follows the line of the river.",
+          "why": ""
+        },
+        {
+          "sentence": "Two rooflight makes the corridor bright.",
+          "corrected": "Two rooflights make the corridor bright.",
+          "why": ""
+        },
+        {
+          "sentence": "The louvres lets in air but keep out the sun.",
+          "corrected": "The louvres let in air but keep out the sun.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about the light in a room. Use illumination or rooflight.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "Two rooflights give the room soft illumination."
+        },
+        {
+          "prompt": "Write one sentence about a requirement for a house. Use requirement.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The client's main requirement is a lot of light."
+        }
+      ]
+    }
+  ]
+}

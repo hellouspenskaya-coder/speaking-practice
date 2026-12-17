@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 15/16 · Tools for Living",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 15 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The ___ ran along the white wall and carried the rainwater.",
+          "options": [
+            "downpipes",
+            "stilts",
+            "rodents"
+          ],
+          "answer": 0,
+          "why": "downpipe = vertical pipes that carry rainwater from a roof to the ground"
+        },
+        {
+          "q": "The little house stands on ___ above the river.",
+          "options": [
+            "downpipes",
+            "stilts",
+            "fossils"
+          ],
+          "answer": 1,
+          "why": "stilts = tall posts that hold a building above the ground"
+        },
+        {
+          "q": "Firefighters worked all night to ___ the fire.",
+          "options": [
+            "refine",
+            "subscribe",
+            "extinguish"
+          ],
+          "answer": 2,
+          "why": "extinguish = to stop a fire from burning"
+        },
+        {
+          "q": "The new heating system is very ___.",
+          "options": [
+            "efficient",
+            "random",
+            "rodent"
+          ],
+          "answer": 0,
+          "why": "efficient = working well without wasting time, money or energy"
+        },
+        {
+          "q": "The test questions were chosen at ___.",
+          "options": [
+            "significant",
+            "random",
+            "efficient"
+          ],
+          "answer": 1,
+          "why": "random = done without a plan or a reason"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Mice and rats are",
+          "hint": "r…",
+          "post": ".",
+          "answer": "rodents",
+          "why": "rodent = small animals such as mice and rats"
+        },
+        {
+          "pre": "She spent the winter",
+          "hint": "r…",
+          "post": "her design.",
+          "answer": "refining",
+          "why": "refine = improving something by making small changes"
+        },
+        {
+          "pre": "The student asked for a",
+          "hint": "c…",
+          "post": "of the rules.",
+          "answer": "clarification",
+          "why": "clarification = the act of making something clearer and easier to understand"
+        },
+        {
+          "pre": "He kept only the",
+          "hint": "s…",
+          "post": "details in the drawing.",
+          "answer": "significant",
+          "why": "significant = important; having a clear meaning"
+        },
+        {
+          "pre": "The little house stands on",
+          "hint": "s…",
+          "post": "above the river.",
+          "answer": "stilts",
+          "why": "stilts = tall posts that hold a building above the ground"
+        },
+        {
+          "pre": "Firefighters worked all night to",
+          "hint": "e…",
+          "post": "the fire.",
+          "answer": "extinguish",
+          "why": "extinguish = to stop a fire from burning"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The questions were chosen on random.",
+          "corrected": "The questions were chosen at random.",
+          "why": ""
+        },
+        {
+          "sentence": "She spent the winter refine her design.",
+          "corrected": "She spent the winter refining her design.",
+          "why": ""
+        },
+        {
+          "sentence": "Rodent had eaten holes in the sacks.",
+          "corrected": "Rodents had eaten holes in the sacks.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about something that is efficient. Use efficient.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The new heating system is very efficient."
+        },
+        {
+          "prompt": "Write one sentence about a house on stilts. Use stilts.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The little house stands on stilts above the river."
+        }
+      ]
+    }
+  ]
+}

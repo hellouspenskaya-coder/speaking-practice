@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 16/16 · Review 4",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 16 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "She did not believe the software would work. She was ___ about it.",
+          "options": [
+            "sceptical",
+            "precise",
+            "efficient"
+          ],
+          "answer": 0,
+          "why": "sceptical = doubting that something is true or useful"
+        },
+        {
+          "q": "The builders follow the ___ exactly.",
+          "options": [
+            "stilts",
+            "working drawings",
+            "resources"
+          ],
+          "answer": 1,
+          "why": "working drawings = detailed technical drawings used to build something"
+        },
+        {
+          "q": "The little house stands on ___ above the river.",
+          "options": [
+            "components",
+            "resources",
+            "stilts"
+          ],
+          "answer": 2,
+          "why": "stilts = tall posts that hold a building above the ground"
+        },
+        {
+          "q": "The scientist's ___ changed how we see the sky.",
+          "options": [
+            "discovery",
+            "component",
+            "resource"
+          ],
+          "answer": 0,
+          "why": "discovery = the act of finding something new or understanding it for the first time"
+        },
+        {
+          "q": "The new heating system is very ___.",
+          "options": [
+            "sceptical",
+            "efficient",
+            "precise"
+          ],
+          "answer": 1,
+          "why": "efficient = working well without wasting time, money or energy"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "He",
+          "hint": "r…",
+          "post": "on a good map when he travels.",
+          "answer": "relies",
+          "why": ""
+        },
+        {
+          "pre": "The factory makes",
+          "hint": "c…",
+          "post": "for bicycles.",
+          "answer": "components",
+          "why": "component = one of the parts that make up a machine, building or system"
+        },
+        {
+          "pre": "They",
+          "hint": "m…",
+          "post": "the plan after the client's comments.",
+          "answer": "modified",
+          "why": "modify = to change something slightly to improve it"
+        },
+        {
+          "pre": "The plans must be",
+          "hint": "p…",
+          "post": "to the last millimetre.",
+          "answer": "precise",
+          "why": "precise = exact and accurate in every detail"
+        },
+        {
+          "pre": "The country has few natural",
+          "hint": "r…",
+          "post": ".",
+          "answer": "resources",
+          "why": "resources = materials, money or energy that can be used"
+        },
+        {
+          "pre": "The new heating system is very",
+          "hint": "e…",
+          "post": ".",
+          "answer": "efficient",
+          "why": "efficient = working well without wasting time, money or energy"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The factory make components for bicycles.",
+          "corrected": "The factory makes components for bicycles.",
+          "why": ""
+        },
+        {
+          "sentence": "The plans must be precise in the last millimetre.",
+          "corrected": "The plans must be precise to the last millimetre.",
+          "why": ""
+        },
+        {
+          "sentence": "The house stand on stilts above the river.",
+          "corrected": "The house stands on stilts above the river.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about something you rely on. Use rely on.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "I rely on my phone to wake me up."
+        },
+        {
+          "prompt": "Write one sentence about a discovery. Use discovery.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The discovery of the old map changed the project."
+        }
+      ]
+    }
+  ]
+}

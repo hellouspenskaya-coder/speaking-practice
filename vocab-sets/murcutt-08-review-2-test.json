@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 8/16 · Review 2",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 8 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "She framed her ___ and put it on the wall.",
+          "options": [
+            "diploma",
+            "courtyard",
+            "foundation"
+          ],
+          "answer": 0,
+          "why": "diploma = an official paper that shows you have finished a course of study"
+        },
+        {
+          "q": "The village has ___ houses built from local stone.",
+          "options": [
+            "tactile",
+            "vernacular",
+            "organic"
+          ],
+          "answer": 1,
+          "why": "vernacular = typical of a local place and its traditions, not of a formal style"
+        },
+        {
+          "q": "We had coffee in the quiet ___.",
+          "options": [
+            "hierarchy",
+            "diploma",
+            "courtyard"
+          ],
+          "answer": 2,
+          "why": "courtyard = an open space surrounded by walls or buildings"
+        },
+        {
+          "q": "The soft wooden handles are pleasant and ___.",
+          "options": [
+            "tactile",
+            "coherent",
+            "vernacular"
+          ],
+          "answer": 0,
+          "why": "tactile = connected with touch; pleasant to touch"
+        },
+        {
+          "q": "Many people call this library a ___.",
+          "options": [
+            "foundation",
+            "masterpiece",
+            "hierarchy"
+          ],
+          "answer": 1,
+          "why": "masterpiece = a work of art or a building of the highest quality"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Workers dug deep to lay the",
+          "hint": "f…",
+          "post": "of the tower.",
+          "answer": "foundations",
+          "why": "foundation = the solid base under a building, usually below the ground"
+        },
+        {
+          "pre": "The garden has an",
+          "hint": "o…",
+          "post": "shape with no straight lines.",
+          "answer": "organic",
+          "why": "organic = connected with living things, or developing naturally like a plant"
+        },
+        {
+          "pre": "The drawing shows a clear",
+          "hint": "h…",
+          "post": "of rooms.",
+          "answer": "hierarchy",
+          "why": "hierarchy = a system in which things are arranged by importance, from high to low"
+        },
+        {
+          "pre": "The project looked",
+          "hint": "c…",
+          "post": "from the first sketch to the last.",
+          "answer": "coherent",
+          "why": "coherent = well organised, with all the parts fitting together logically"
+        },
+        {
+          "pre": "The farmer painted the walls with",
+          "hint": "s…",
+          "post": "lime every spring.",
+          "answer": "slaked",
+          "why": "slaked lime = a white material made from limestone and water, used on walls and trees"
+        },
+        {
+          "pre": "She framed her",
+          "hint": "d…",
+          "post": "and put it on the wall.",
+          "answer": "diploma",
+          "why": "diploma = an official paper that shows you have finished a course of study"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The drawing shows a clear hierarchy from main and small rooms.",
+          "corrected": "The drawing shows a clear hierarchy of main and small rooms.",
+          "why": ""
+        },
+        {
+          "sentence": "The village have vernacular houses.",
+          "corrected": "The village has vernacular houses.",
+          "why": ""
+        },
+        {
+          "sentence": "The wooden handles feel warm and smoothly.",
+          "corrected": "The wooden handles feel warm and smooth.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about a coherent project. Use coherent.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "Her project is coherent from the first sketch to the last."
+        },
+        {
+          "prompt": "Write one sentence about a tactile material. Use tactile.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "Wood is a tactile material."
+        }
+      ]
+    }
+  ]
+}

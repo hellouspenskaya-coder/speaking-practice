@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 12/16 · Review 3",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 12 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The ___ shows how the roof meets the wall.",
+          "options": [
+            "section",
+            "fossil",
+            "cyclone"
+          ],
+          "answer": 0,
+          "why": "section = a drawing of a building as if it were cut through from top to bottom"
+        },
+        {
+          "q": "The ___ walls arrived on a truck.",
+          "options": [
+            "cyclone",
+            "prefabricated",
+            "fossil"
+          ],
+          "answer": 1,
+          "why": "prefabricated = made in a factory in parts and put together on the building site"
+        },
+        {
+          "q": "Houses in the north must resist ___.",
+          "options": [
+            "louvres",
+            "protrusions",
+            "cyclones"
+          ],
+          "answer": 2,
+          "why": "cyclone = very strong storms with fast, turning winds"
+        },
+        {
+          "q": "The ___ let in air but keep out the sun.",
+          "options": [
+            "louvres",
+            "fossils",
+            "sections"
+          ],
+          "answer": 0,
+          "why": "louvre = narrow strips of wood or glass that can be angled to control light and air"
+        },
+        {
+          "q": "A tall ___ on the roof catches wind and sends air down into the house.",
+          "options": [
+            "protrusion",
+            "wind scoop",
+            "fossil"
+          ],
+          "answer": 1,
+          "why": "wind scoop = a tall structure on a roof that catches wind and sends air down into a building"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The long",
+          "hint": "p…",
+          "post": "at the side give shade to the porch.",
+          "answer": "protrusions",
+          "why": "protrusion = parts that stick out from the main shape"
+        },
+        {
+          "pre": "Open windows on both sides create cool air",
+          "hint": "f…",
+          "post": ".",
+          "answer": "flows",
+          "why": ""
+        },
+        {
+          "pre": "The shaped",
+          "hint": "r…",
+          "post": "guides the rain to one side.",
+          "answer": "roof",
+          "why": "rooflight = windows in a roof that let light in from above"
+        },
+        {
+          "pre": "The",
+          "hint": "i…",
+          "post": "window faces the north sky.",
+          "answer": "inclined",
+          "why": "inclined = slanting; leaning in one direction"
+        },
+        {
+          "pre": "Children found",
+          "hint": "f…",
+          "post": "of ancient shells on the beach.",
+          "answer": "fossils",
+          "why": "fossil = the remains of an animal or plant from millions of years ago, preserved in rock"
+        },
+        {
+          "pre": "Wind",
+          "hint": "s…",
+          "post": "bring fresh air into the hot rooms.",
+          "answer": "scoops",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The shaped roof guide the rain to one side.",
+          "corrected": "The shaped roof guides the rain to one side.",
+          "why": ""
+        },
+        {
+          "sentence": "The inclined window face the north sky.",
+          "corrected": "The inclined window faces the north sky.",
+          "why": ""
+        },
+        {
+          "sentence": "Houses in the north must resisting cyclones.",
+          "corrected": "Houses in the north must resist cyclones.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about air in a house. Use air flows or wind scoop.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "A wind scoop brings fresh air into the hot room."
+        },
+        {
+          "prompt": "Write one sentence about a roof. Use shaped roof, inclined or louvre.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The inclined roof keeps out the sun."
+        }
+      ]
+    }
+  ]
+}

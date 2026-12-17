@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 11/16 · New Directions",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 11 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Children found ___ of ancient shells on the beach.",
+          "options": [
+            "fossils",
+            "charcoal",
+            "lanterns"
+          ],
+          "answer": 0,
+          "why": "fossil = the remains of an animal or plant from millions of years ago, preserved in rock"
+        },
+        {
+          "q": "The storage rooms are ___, where it is cool.",
+          "options": [
+            "unbuilt",
+            "underground",
+            "inclined"
+          ],
+          "answer": 1,
+          "why": "underground = below the surface of the ground"
+        },
+        {
+          "q": "The call to prayer comes from the ___.",
+          "options": [
+            "dome",
+            "lantern",
+            "minaret"
+          ],
+          "answer": 2,
+          "why": "minaret = a tall, thin tower of a mosque"
+        },
+        {
+          "q": "The ___ rises high above the main hall.",
+          "options": [
+            "dome",
+            "minaret",
+            "charcoal"
+          ],
+          "answer": 0,
+          "why": "dome = a round roof shaped like half a ball"
+        },
+        {
+          "q": "His most famous project remained ___.",
+          "options": [
+            "underground",
+            "unbuilt",
+            "fossil"
+          ],
+          "answer": 1,
+          "why": "unbuilt = designed but never built"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Wind",
+          "hint": "s…",
+          "post": "bring fresh air into the hot rooms.",
+          "answer": "scoops",
+          "why": ""
+        },
+        {
+          "pre": "She won a",
+          "hint": "c…",
+          "post": "to design the new library.",
+          "answer": "commission",
+          "why": "commission = official requests for a person to make or design something, with payment"
+        },
+        {
+          "pre": "The",
+          "hint": "m…",
+          "post": "has a large courtyard for visitors.",
+          "answer": "mosque",
+          "why": "mosque = a building where Muslims go to pray"
+        },
+        {
+          "pre": "They filtered the water through",
+          "hint": "c…",
+          "post": ".",
+          "answer": "charcoal",
+          "why": "charcoal = a black material made from burnt wood, used for fuel or cleaning"
+        },
+        {
+          "pre": "Glass",
+          "hint": "l…",
+          "post": "on the roof fill the hall with coloured light.",
+          "answer": "lanterns",
+          "why": "lantern = a case with glass sides that lets out light; a small tower of glass on a roof"
+        },
+        {
+          "pre": "The",
+          "hint": "d…",
+          "post": "rises high above the main hall.",
+          "answer": "dome",
+          "why": "dome = a round roof shaped like half a ball"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Children found fossil of ancient shells on the beach.",
+          "corrected": "Children found fossils of ancient shells on the beach.",
+          "why": ""
+        },
+        {
+          "sentence": "Wind scoops brings fresh air into the hot rooms.",
+          "corrected": "Wind scoops bring fresh air into the hot rooms.",
+          "why": ""
+        },
+        {
+          "sentence": "She won a commission for design the new library.",
+          "corrected": "She won a commission to design the new library.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about a mosque or a dome you have seen. Use mosque, dome or minaret.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The mosque has a beautiful dome."
+        },
+        {
+          "prompt": "Write one sentence about an unbuilt project. Use unbuilt.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "His best design remained unbuilt."
+        }
+      ]
+    }
+  ]
+}

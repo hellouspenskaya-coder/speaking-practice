@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 9/16 · The Marie Short House",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 9 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The ___ stands at the end of a long dirt road.",
+          "options": [
+            "farmhouse",
+            "section",
+            "protrusion"
+          ],
+          "answer": 0,
+          "why": "farmhouse = the main house on a farm"
+        },
+        {
+          "q": "The builders ___ the old plan and started again.",
+          "options": [
+            "assembled",
+            "abandoned",
+            "exaggerated"
+          ],
+          "answer": 1,
+          "why": "abandon = to stop using or doing something completely"
+        },
+        {
+          "q": "The airport hotel had a strange ___.",
+          "options": [
+            "section",
+            "farmhouse",
+            "placelessness"
+          ],
+          "answer": 2,
+          "why": "placelessness = the feeling that a place has no special character of its own"
+        },
+        {
+          "q": "The ___ shows how the roof meets the wall.",
+          "options": [
+            "section",
+            "farmhouse",
+            "air pressure"
+          ],
+          "answer": 0,
+          "why": "section = a drawing of a building as if it were cut through from top to bottom"
+        },
+        {
+          "q": "Low ___ on one side pulls the air through the room.",
+          "options": [
+            "parallel bars",
+            "air pressure",
+            "a protrusion"
+          ],
+          "answer": 1,
+          "why": "air pressure = the force of air pushing on something; high or low pressure moves air"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The glass towers show the",
+          "hint": "u…",
+          "post": "of modern design.",
+          "answer": "universality",
+          "why": "universality = the quality of being the same and suitable everywhere"
+        },
+        {
+          "pre": "The long",
+          "hint": "p…",
+          "post": "at the side give shade to the porch.",
+          "answer": "protrusions",
+          "why": "protrusion = parts that stick out from the main shape"
+        },
+        {
+          "pre": "Open windows on both sides create cool air",
+          "hint": "f…",
+          "post": ".",
+          "answer": "flows",
+          "why": ""
+        },
+        {
+          "pre": "The house consists of two parallel",
+          "hint": "b…",
+          "post": "joined by a hall.",
+          "answer": "bars",
+          "why": ""
+        },
+        {
+          "pre": "The shaped",
+          "hint": "r…",
+          "post": "guides the rain to one side.",
+          "answer": "roof",
+          "why": "rooflight = windows in a roof that let light in from above"
+        },
+        {
+          "pre": "The airport hotel had a strange",
+          "hint": "p…",
+          "post": ".",
+          "answer": "placelessness",
+          "why": "placelessness = the feeling that a place has no special character of its own"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The house consist of two parallel bars.",
+          "corrected": "The house consists of two parallel bars.",
+          "why": ""
+        },
+        {
+          "sentence": "Open windows on both sides creates cool air flows.",
+          "corrected": "Open windows on both sides create cool air flows.",
+          "why": ""
+        },
+        {
+          "sentence": "The section show how the roof meets the wall.",
+          "corrected": "The section shows how the roof meets the wall.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about a farmhouse. Use farmhouse.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The farmhouse stands at the end of a long road."
+        },
+        {
+          "prompt": "Write one sentence about a place with a feeling of placelessness. Use placelessness.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The airport has a strange placelessness."
+        }
+      ]
+    }
+  ]
+}

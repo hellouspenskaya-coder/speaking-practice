@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 5/16 · Student Years and the First House",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 5 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "She framed her ___ and put it on the wall.",
+          "options": [
+            "diploma",
+            "medal",
+            "vault"
+          ],
+          "answer": 0,
+          "why": "diploma = an official paper that shows you have finished a course of study"
+        },
+        {
+          "q": "The garden has an ___ shape with no straight lines.",
+          "options": [
+            "rational",
+            "organic",
+            "coherent"
+          ],
+          "answer": 1,
+          "why": "organic = connected with living things, or developing naturally like a plant"
+        },
+        {
+          "q": "Workers dug deep to lay the ___ of the tower.",
+          "options": [
+            "vaults",
+            "medals",
+            "foundations"
+          ],
+          "answer": 2,
+          "why": "foundation = the solid base under a building, usually below the ground"
+        },
+        {
+          "q": "Her design was simple and ___, with nothing extra.",
+          "options": [
+            "rational",
+            "barely",
+            "medal"
+          ],
+          "answer": 0,
+          "why": "rational = based on clear thinking and reason, not on feelings"
+        },
+        {
+          "q": "He was ___ twenty when he built his first house.",
+          "options": [
+            "coherent",
+            "barely",
+            "organic"
+          ],
+          "answer": 1,
+          "why": "barely = only just; almost not"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The architect received a gold",
+          "hint": "m…",
+          "post": "for his life's work.",
+          "answer": "medal",
+          "why": "medal = a small metal prize given for a great success or achievement"
+        },
+        {
+          "pre": "The old church has beautiful",
+          "hint": "v…",
+          "post": "above the nave.",
+          "answer": "vaults",
+          "why": "vault = a curved roof or ceiling made of stone or brick"
+        },
+        {
+          "pre": "The drawing shows a clear",
+          "hint": "h…",
+          "post": "of main and small rooms.",
+          "answer": "hierarchy",
+          "why": "hierarchy = a system in which things are arranged by importance, from high to low"
+        },
+        {
+          "pre": "The project looked",
+          "hint": "c…",
+          "post": "from the first sketch to the last.",
+          "answer": "coherent",
+          "why": "coherent = well organised, with all the parts fitting together logically"
+        },
+        {
+          "pre": "The cathedral made a strong",
+          "hint": "i…",
+          "post": "on the students.",
+          "answer": "impression",
+          "why": "impression = the effect that something has on your mind or feelings"
+        },
+        {
+          "pre": "She received her",
+          "hint": "d…",
+          "post": "after four years of study.",
+          "answer": "diploma",
+          "why": "diploma = an official paper that shows you have finished a course of study"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The cathedral made a strong impression to the students.",
+          "corrected": "The cathedral made a strong impression on the students.",
+          "why": ""
+        },
+        {
+          "sentence": "The architect received a gold medal by his life's work.",
+          "corrected": "The architect received a gold medal for his life's work.",
+          "why": ""
+        },
+        {
+          "sentence": "He barely was twenty when he built his first house.",
+          "corrected": "He was barely twenty when he built his first house.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about a building with a clear hierarchy of rooms. Use hierarchy.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The house has a clear hierarchy of rooms."
+        },
+        {
+          "prompt": "Write one sentence about a building that made a strong impression on you. Use impression.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The old church made a strong impression on me."
+        }
+      ]
+    }
+  ]
+}

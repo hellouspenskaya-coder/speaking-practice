@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 6/16 · Greece, Lime and a Friend",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 6 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The village has ___ houses built from local stone.",
+          "options": [
+            "vernacular",
+            "influential",
+            "waterproofing"
+          ],
+          "answer": 0,
+          "why": "vernacular = typical of a local place and its traditions, not of a formal style"
+        },
+        {
+          "q": "The workers put ___ under the new roof.",
+          "options": [
+            "handrails",
+            "waterproofing",
+            "bark"
+          ],
+          "answer": 1,
+          "why": "waterproofing = a material or layer that stops water from getting through"
+        },
+        {
+          "q": "Strong soap ___ the kitchen table.",
+          "options": [
+            "supervises",
+            "subscribes",
+            "disinfects"
+          ],
+          "answer": 2,
+          "why": "disinfect = to clean something so that it kills germs"
+        },
+        {
+          "q": "The old stairs have no ___, so be careful.",
+          "options": [
+            "handrails",
+            "bark",
+            "slaked lime"
+          ],
+          "answer": 0,
+          "why": "handrails = bars along stairs that you hold to stop yourself from falling"
+        },
+        {
+          "q": "The ___ carved the door from a single piece of wood.",
+          "options": [
+            "assistant",
+            "craftsman",
+            "prospector"
+          ],
+          "answer": 1,
+          "why": "craftsman = a person who makes things with great skill using the hands"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The farmer painted the walls with slaked",
+          "hint": "l…",
+          "post": "every spring.",
+          "answer": "lime",
+          "why": ""
+        },
+        {
+          "pre": "Some animals eat the",
+          "hint": "b…",
+          "post": "of young trees.",
+          "answer": "bark",
+          "why": "bark = the hard outer layer of a tree"
+        },
+        {
+          "pre": "She is an",
+          "hint": "i…",
+          "post": "teacher of young architects.",
+          "answer": "influential",
+          "why": "influential = having a strong effect on other people or things"
+        },
+        {
+          "pre": "He prefers a one-man",
+          "hint": "p…",
+          "post": "to a big office.",
+          "answer": "practice",
+          "why": ""
+        },
+        {
+          "pre": "The machine shows great technical",
+          "hint": "s…",
+          "post": ".",
+          "answer": "sophistication",
+          "why": "sophistication = a high level of skill, detail and complexity"
+        },
+        {
+          "pre": "Workers added",
+          "hint": "w…",
+          "post": "under the roof.",
+          "answer": "waterproofing",
+          "why": "waterproofing = a material or layer that stops water from getting through"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Strong soap disinfect the kitchen table.",
+          "corrected": "Strong soap disinfects the kitchen table.",
+          "why": ""
+        },
+        {
+          "sentence": "He prefers a one-man practice at a big office.",
+          "corrected": "He prefers a one-man practice to a big office.",
+          "why": ""
+        },
+        {
+          "sentence": "She is a influential teacher of young architects.",
+          "corrected": "She is an influential teacher of young architects.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about vernacular houses in your country. Use vernacular.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "Many vernacular houses in my country are made of wood."
+        },
+        {
+          "prompt": "Write one sentence about a craftsman you know or admire. Use craftsman.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "My neighbour is a craftsman who makes violins."
+        }
+      ]
+    }
+  ]
+}

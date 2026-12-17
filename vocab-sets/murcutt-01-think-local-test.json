@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 1/16 · Think Local",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 1 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "The hotel was big and ___, and nobody knew our names.",
+          "options": [
+            "impersonal",
+            "diligent",
+            "prolific"
+          ],
+          "answer": 0,
+          "why": "impersonal = without any personal, human feeling; not special to a place or a person"
+        },
+        {
+          "q": "The architect visited the ___ before drawing the first plan.",
+          "options": [
+            "craft",
+            "site",
+            "longhand"
+          ],
+          "answer": 1,
+          "why": "site = the piece of land where a building is, or will be, built"
+        },
+        {
+          "q": "Engineers ___ the building work every day.",
+          "options": [
+            "impersonal",
+            "longhand",
+            "supervise"
+          ],
+          "answer": 2,
+          "why": "supervise = to watch a piece of work and make sure it is done correctly"
+        },
+        {
+          "q": "She wrote the whole letter in ___ with a pencil.",
+          "options": [
+            "longhand",
+            "uniformity",
+            "craft"
+          ],
+          "answer": 0,
+          "why": "longhand = normal handwriting, not typing"
+        },
+        {
+          "q": "Picasso was a ___ artist who made thousands of pictures.",
+          "options": [
+            "impersonal",
+            "prolific",
+            "longhand"
+          ],
+          "answer": 1,
+          "why": "prolific = producing a large amount of work"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "Making a wooden chair is a",
+          "hint": "c…",
+          "post": "that takes years to learn.",
+          "answer": "craft",
+          "why": "craftsman = a person who makes things with great skill using the hands"
+        },
+        {
+          "pre": "Tourists complained about the",
+          "hint": "u…",
+          "post": "of the new shopping streets.",
+          "answer": "uniformity",
+          "why": "uniformity = the quality of being the same everywhere, with no variety"
+        },
+        {
+          "pre": "The studio is small, so it accepts only a few",
+          "hint": "c…",
+          "post": "a year.",
+          "answer": "commissions",
+          "why": "commission = official requests for a person to make or design something, with payment"
+        },
+        {
+          "pre": "A",
+          "hint": "d…",
+          "post": "student, she checked every answer twice.",
+          "answer": "diligent",
+          "why": "diligent = working carefully and with a lot of effort"
+        },
+        {
+          "pre": "The architect has two",
+          "hint": "a…",
+          "post": "who prepare the drawings.",
+          "answer": "assistants",
+          "why": "assistant = a person who helps someone with a more senior job"
+        },
+        {
+          "pre": "The architect will",
+          "hint": "s…",
+          "post": "the building work on site.",
+          "answer": "supervise",
+          "why": "supervise = to watch a piece of work and make sure it is done correctly"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Engineers supervises the building work every day.",
+          "corrected": "Engineers supervise the building work every day.",
+          "why": ""
+        },
+        {
+          "sentence": "The studio accepts only few commissions a year.",
+          "corrected": "The studio accepts only a few commissions a year.",
+          "why": ""
+        },
+        {
+          "sentence": "He wrote the whole report on longhand with a pencil.",
+          "corrected": "He wrote the whole report in longhand with a pencil.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about a craft you would like to learn. Use the word craft.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "I would like to learn the craft of making furniture."
+        },
+        {
+          "prompt": "Write one sentence about a street or a hotel that feels impersonal. Use impersonal or uniformity.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The new hotel is big and impersonal."
+        }
+      ]
+    }
+  ]
+}

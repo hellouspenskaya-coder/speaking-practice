@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 7/16 · Paris and the Glass House",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 7 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "They built a small kitchen ___ at the back.",
+          "options": [
+            "extension",
+            "courtyard",
+            "masterpiece"
+          ],
+          "answer": 0,
+          "why": "extension = a new part added to a building to make it bigger"
+        },
+        {
+          "q": "We had coffee in the quiet ___.",
+          "options": [
+            "extension",
+            "courtyard",
+            "articulation"
+          ],
+          "answer": 1,
+          "why": "courtyard = an open space surrounded by walls or buildings"
+        },
+        {
+          "q": "They were not rich, so they lived in a ___ house near the station.",
+          "options": [
+            "decisive",
+            "tactile",
+            "modest"
+          ],
+          "answer": 2,
+          "why": "modernist = connected with the style of architecture in the early 20th century that uses simple forms and new materials such as steel and glass"
+        },
+        {
+          "q": "The school is a ___ building made of identical boxes.",
+          "options": [
+            "modular",
+            "tactile",
+            "humane"
+          ],
+          "answer": 0,
+          "why": "modular = made of standard parts or units that fit together"
+        },
+        {
+          "q": "Many people call this library a ___.",
+          "options": [
+            "extension",
+            "masterpiece",
+            "courtyard"
+          ],
+          "answer": 1,
+          "why": "masterpiece = a work of art or a building of the highest quality"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The",
+          "hint": "t…",
+          "post": "wooden handles feel warm and smooth.",
+          "answer": "tactile",
+          "why": "tactile = connected with touch; pleasant to touch"
+        },
+        {
+          "pre": "He found an",
+          "hint": "i…",
+          "post": "way to bring light into the cellar.",
+          "answer": "ingenious",
+          "why": "ingenious = very clever and original"
+        },
+        {
+          "pre": "The architect wanted a",
+          "hint": "h…",
+          "post": "school for small children.",
+          "answer": "humane",
+          "why": "humane = kind and suited to the needs of people"
+        },
+        {
+          "pre": "Her visit to the museum was",
+          "hint": "d…",
+          "post": "for her career.",
+          "answer": "decisive",
+          "why": "decisive = most important for the result; deciding what happens"
+        },
+        {
+          "pre": "The facade has a rich",
+          "hint": "a…",
+          "post": "of windows and columns.",
+          "answer": "articulation",
+          "why": "articulation = the clear way in which the parts of a design are shaped and joined"
+        },
+        {
+          "pre": "They built a small kitchen",
+          "hint": "e…",
+          "post": "at the back.",
+          "answer": "extension",
+          "why": "extension = a new part added to a building to make it bigger"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "They lived in modest house near the station.",
+          "corrected": "They lived in a modest house near the station.",
+          "why": ""
+        },
+        {
+          "sentence": "He found a ingenious way to bring light into the cellar.",
+          "corrected": "He found an ingenious way to bring light into the cellar.",
+          "why": ""
+        },
+        {
+          "sentence": "The school is a modular building make of identical boxes.",
+          "corrected": "The school is a modular building made of identical boxes.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about a place with a courtyard. Use courtyard.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "The old school has a quiet courtyard."
+        },
+        {
+          "prompt": "Write one sentence about a building you think is a masterpiece. Use masterpiece.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "I think this church is a masterpiece."
+        }
+      ]
+    }
+  ]
+}

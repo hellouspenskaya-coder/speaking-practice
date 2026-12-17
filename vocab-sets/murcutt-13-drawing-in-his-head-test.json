@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Murcutt · 13/16 · Drawing in His Head",
+  "level": "B1",
+  "intro": "Vocabulary and simple grammar from set 13 of the Murcutt series. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "She did not believe the software would work. She was ___ about it.",
+          "options": [
+            "sceptical",
+            "laconic",
+            "diligent"
+          ],
+          "answer": 0,
+          "why": "sceptical = doubting that something is true or useful"
+        },
+        {
+          "q": "The ___ note said only: Back at five.",
+          "options": [
+            "sceptical",
+            "laconic",
+            "precise"
+          ],
+          "answer": 1,
+          "why": "laconic = using very few words"
+        },
+        {
+          "q": "The builders follow the ___ exactly.",
+          "options": [
+            "components",
+            "manufacturers",
+            "working drawings"
+          ],
+          "answer": 2,
+          "why": "working drawings = detailed technical drawings used to build something"
+        },
+        {
+          "q": "They ___ the plan after the client's comments.",
+          "options": [
+            "modified",
+            "assembled",
+            "dominated"
+          ],
+          "answer": 0,
+          "why": "modify = to change something slightly to improve it"
+        },
+        {
+          "q": "The musicians ___ a new song on the stage.",
+          "options": [
+            "supervised",
+            "improvised",
+            "assembled"
+          ],
+          "answer": 1,
+          "why": "improvise = to do something without planning, using what you have"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word. The first letter helps you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "He",
+          "hint": "r…",
+          "post": "on a good map when he travels.",
+          "answer": "relies",
+          "why": ""
+        },
+        {
+          "pre": "The factory makes",
+          "hint": "c…",
+          "post": "for bicycles.",
+          "answer": "components",
+          "why": "component = one of the parts that make up a machine, building or system"
+        },
+        {
+          "pre": "Several",
+          "hint": "m…",
+          "post": "sent us their price lists.",
+          "answer": "manufacturers",
+          "why": "manufacturer = companies that make goods in large numbers"
+        },
+        {
+          "pre": "The shelves were",
+          "hint": "a…",
+          "post": "in an hour.",
+          "answer": "assembled",
+          "why": "assemble = put together from separate parts"
+        },
+        {
+          "pre": "The meeting was",
+          "hint": "d…",
+          "post": "by one loud speaker.",
+          "answer": "dominated",
+          "why": "dominate = to be the strongest or most important influence"
+        },
+        {
+          "pre": "The builders follow the working",
+          "hint": "d…",
+          "post": "exactly.",
+          "answer": "drawings",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "He relies in a good map when he travels.",
+          "corrected": "He relies on a good map when he travels.",
+          "why": ""
+        },
+        {
+          "sentence": "The shelves were assemble in an hour.",
+          "corrected": "The shelves were assembled in an hour.",
+          "why": ""
+        },
+        {
+          "sentence": "The factory makes component for bicycles.",
+          "corrected": "The factory makes components for bicycles.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences.",
+      "items": [
+        {
+          "prompt": "Write one sentence about someone who is sceptical. Use sceptical.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "I am sceptical about this new software."
+        },
+        {
+          "prompt": "Write one sentence about something you modified. Use modify or modified.",
+          "criteria": "Use the new word correctly. 2 points in total: 1 for correct grammar, 1 for meaning.",
+          "example": "We modified the plan after the meeting."
+        }
+      ]
+    }
+  ]
+}
