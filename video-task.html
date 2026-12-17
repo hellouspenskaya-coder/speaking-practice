@@ -239,7 +239,7 @@ function renderStop() {
   const m = $('stopArea'); if (!m) return;
   m.replaceChildren();
   captions();
-  m.append(el('div', { className: 'switch' }, ...MODES.map(([k, name]) => btn(name, () => { if (k !== mode) setMode(k); }, k === mode ? '' : 'ghost'))));
+  m.append(el('div', { className: 'switch' }, ...MODES.map(([k, name]) => btn(name, () => { if (k !== mode) setMode(k); else $('play').click(); }, k === mode ? '' : 'ghost'))));
   if (mode === 'exam') return renderExam(m);
   if (!active) {
     m.append(el('p', { className: 'muted', textContent: done.size === D.stops.length ? 'That was all of them.' : 'No more questions after this point. You can go back to any part.' }));
