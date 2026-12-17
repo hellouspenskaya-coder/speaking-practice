@@ -98,10 +98,10 @@ const btn = (text, fn, cls = '') => el('button', { type: 'button', textContent: 
 const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 const name = (new URLSearchParams(location.search).get('v') || 'catch-a-liar').replace(/[^\w-]/g, '');
 const KEY = 'videoGuess:' + name;
-let maxSeen = 0, cc = false, D, P, ready = false, step = 0, clipEnd = null, last = 0, active = null, done = new Set(), pending = null;
+let held = false, cc = false, D, P, ready = false, step = 0, clipEnd = null, last = 0, active = null, done = new Set(), pending = null;
 const STEPS = ['1. Guess', '2. Watch', '3. Look closer', '4. Listen & write', '5. Done'];
 const now = () => ready ? P.getCurrentTime() : 0;
-const locked = () => step === 2 && done.size < D.stops.length;
+const stopFor = t => D.stops.find(s => t < s.at) || null;
 function captions() {
   const on = cc && !(step === 2 && active && !done.has(active));
   try {
@@ -112,7 +112,7 @@ function captions() {
   $('cc').disabled = step === 2 && !!active && !done.has(active);
 }
 function go(t, end = null) {
-  if (locked()) t = Math.min(t, maxSeen);
+  if (step === 2 && D.stops) { held = false; setActive(stopFor(t)); }
   clipEnd = end; last = t;
   if (!ready) { pending = [t, end]; return; }
   P.seekTo(t, true); P.playVideo();
@@ -167,22 +167,32 @@ function question(q, onDone) {
   return box;
 }
 
+function setActive(s) {
+  if (s === active) return;
+  active = s; renderStop();
+}
+function nextQuestion(s) {
+  pause(); held = false; last = s.at + .3;
+  if (ready) P.seekTo(last, true);
+  setActive(stopFor(last));
+}
 function renderStop() {
   const m = $('stopArea'); if (!m) return;
   m.replaceChildren();
   captions();
   if (!active) {
-    const left = D.stops.length - done.size;
-    m.append(el('p', { className: 'muted', textContent: left ? 'Press play. The video will stop by itself when there is something to do. You can go back whenever you like.' : 'That was all of them.' }));
-    if (!left) m.append(btn('Next: listen & write →', () => show(3)));
+    m.append(el('p', { className: 'muted', textContent: done.size === D.stops.length ? 'That was all of them.' : 'No more questions after this point. You can go back to any part.' }));
+    m.append(btn('Next: listen & write →', () => show(3)));
     return;
   }
   const s = active;
-  const cont = btn('Continue watching →', () => { active = null; renderStop(); go(s.at + .3); });
-  cont.hidden = !done.has(s);
-  const box = question(s, () => { done.add(s); cont.hidden = false; paintDots(); captions(); });
-  box.append(el('div', { className: 'row' }, btn('↺ Hear this part again', () => go(s.from, s.to), 'ghost'), cont));
-  m.append(box);
+  const cont = btn(D.stops.indexOf(s) < D.stops.length - 1 ? 'Next question →' : 'Done →', () => nextQuestion(s));
+  cont.hidden = !(held && done.has(s));
+  const box = s.box || (s.box = question(s, () => { done.add(s); paintDots(); captions(); if (s.cont) s.cont.hidden = !held; }));
+  s.cont = cont;
+  box.querySelector(':scope > .row')?.remove();
+  box.append(el('div', { className: 'row' }, btn('↺ Play this part', () => { go(s.from, s.to); }, 'ghost'), cont));
+  m.append(el('p', { className: 'muted', textContent: held ? (done.has(s) ? '' : 'Answer to go on, or listen to this part again.') : 'Read the question first, then press play and listen for the answer. Question ' + (D.stops.indexOf(s) + 1) + ' of ' + D.stops.length + '.' }), box);
 }
 
 function show(n) {
@@ -200,9 +210,9 @@ function show(n) {
   } else if (n === 1) {
     m.append(el('p', { className: 'muted', textContent: 'Watch it once, all the way through. Don’t worry about every word. Then answer three questions.' }));
     D.gist.forEach(q => { const b = question(q); b.append(el('div', { className: 'row' }, btn('↺ Show me where', () => go(q.from, q.to), 'ghost'))); m.append(b); });
-    m.append(btn('Next: look closer →', () => { show(2); go(0); }));
+    m.append(btn('Next: look closer →', () => { show(2); last = 0; if (ready) { P.seekTo(0, true); pause(); setTimeout(pause, 400); } held = false; setActive(stopFor(0)); }));
   } else if (n === 2) {
-    m.append(el('div', { id: 'stopArea' })); renderStop();
+    m.append(el('div', { id: 'stopArea' })); held = false; active = stopFor(now()); renderStop();
   } else if (n === 3) {
     m.append(el('p', { className: 'muted', textContent: 'No picture and no text now. Play the sentence as many times as you like, and write what is missing.' }));
     D.listen.forEach((g, i) => {
@@ -240,10 +250,10 @@ function buildNav() {
     const b = D.chapters[i + 1] ? D.chapters[i + 1][0] : D.end;
     const seg = el('div', { className: 'seg' }, el('i'));
     seg.style.flex = b - a; seg.dataset.a = a; seg.dataset.b = b; seg.title = label;
-    seg.onclick = e => { const r = seg.getBoundingClientRect(); active = null; renderStop(); go(a + (b - a) * (e.clientX - r.left) / r.width); };
+    seg.onclick = e => { const r = seg.getBoundingClientRect(); go(a + (b - a) * (e.clientX - r.left) / r.width); };
     D.stops.forEach(s => { if (s.at > a && s.at <= b) { const d = el('span', { className: 'dot' }); d.style.left = (s.at - a) / (b - a) * 100 + '%'; seg.append(d); } });
     $('bar').append(seg);
-    $('chips').append(btn(fmt(a) + '  ' + label, () => { active = null; renderStop(); go(a); }));
+    $('chips').append(btn(fmt(a) + '  ' + label, () => go(a)));
   });
   $('play').onclick = () => { if (!ready) return; if (P.getPlayerState() === 1) pause(); else { clipEnd = null; P.playVideo(); } };
   $('cc').onclick = () => { cc = !cc; if (ready) captions(); };
@@ -259,17 +269,13 @@ function tick() {
   const playing = P.getPlayerState() === 1;
   if (playing && !tick.was) captions();
   tick.was = playing;
-  if (step === 2) {
-    if (locked() && t > maxSeen + 3) { P.seekTo(maxSeen, true); last = maxSeen; return; }
-    if (playing && t > maxSeen) maxSeen = t;
-  }
-  $('play').textContent = playing ? 'Pause' : 'Play';
-  if (playing) {
-    if (clipEnd != null && t >= clipEnd) { clipEnd = null; pause(); }
-    else if (step === 2 && clipEnd == null && !active) {
-      const s = D.stops.find(s => !done.has(s) && t >= s.at);
-      if (s) { pause(); active = s; renderStop(); }
-    } else if (step === 2 && active && clipEnd == null && t >= active.at && !done.has(active)) pause();
+  if (playing && clipEnd != null) { if (t >= clipEnd) { clipEnd = null; pause(); } }
+  else if (step === 2) {
+    const crossed = playing && active && t >= active.at && last < active.at && t - last < 2.5;
+    if (crossed && done.has(active)) nextQuestion(active);
+    else if (crossed) { pause(); if (!held) { held = true; renderStop(); } }
+    else if (held) { if (playing && t >= active.at && !done.has(active)) pause(); else if (t < active.at - .5) { held = false; renderStop(); } }
+    else setActive(stopFor(t));
   }
   last = t;
 }
