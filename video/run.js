@@ -3,7 +3,7 @@ const fs = require('fs');
 const { id, start, end } = JSON.parse(fs.readFileSync('video/job.json', 'utf8'));
 const clip = start != null && end != null;
 if (!/^[\w-]{11}$/.test(id)) throw new Error('bad video id');
-const models = ['gemini-flash-latest', 'gemini-2.5-flash'];
+const models = ['gemini-flash-latest', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest'];
 const body = {
   contents: [{ parts: [
     { file_data: { file_uri: 'https://www.youtube.com/watch?v=' + id }, ...(clip && { video_metadata: { start_offset: start + 's', end_offset: end + 's' } }) },
