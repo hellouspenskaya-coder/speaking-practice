@@ -38,9 +38,6 @@ button:disabled{opacity:.4;cursor:default}
 .opt.no{background:#fef2f2;border-color:#dc2626}
 .opt:disabled{opacity:1}
 .opt.sel{background:#e6f6f2;border-color:#0f9d80}
-button.mode{display:block;width:100%;text-align:left;margin:12px 0;padding:16px;background:#fff;color:#1e293b;border-color:#0f9d80;border-radius:14px}
-button.mode b{display:block;color:#0b7a63;margin-bottom:4px}
-button.mode span{font-size:.95rem;color:#64748b}
 .switch{display:flex;gap:6px;margin:8px 0}
 .switch button{flex:1;padding:7px 6px;font-size:.82rem}
 .why{margin:10px 0 0;padding:10px;background:#f1f5f9;border-radius:10px;font-size:.95rem}
@@ -104,7 +101,7 @@ const btn = (text, fn, cls = '') => el('button', { type: 'button', textContent: 
 const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 const name = (new URLSearchParams(location.search).get('v') || 'catch-a-liar').replace(/[^\w-]/g, '');
 const KEY = 'videoGuess:' + name;
-let mode = null, exam = null, held = false, cc = false, D, P, ready = false, step = 0, clipEnd = null, last = 0, active = null, done = new Set(), pending = null;
+let mode = 'pause', exam = null, held = false, cc = false, D, P, ready = false, step = 0, clipEnd = null, last = 0, active = null, done = new Set(), pending = null;
 const STEPS = ['1. Guess', '2. Watch', '3. Look closer', '4. Listen & write', '5. Done'];
 const now = () => ready ? P.getCurrentTime() : 0;
 const stopFor = t => D.stops.find(s => t < s.at) || null;
@@ -242,10 +239,6 @@ function renderStop() {
   const m = $('stopArea'); if (!m) return;
   m.replaceChildren();
   captions();
-  if (!mode) {
-    MODES.forEach(([k, name, how]) => m.append(el('button', { type: 'button', className: 'mode', onclick: () => setMode(k) }, el('b', { textContent: name }), el('span', { textContent: how }))));
-    return;
-  }
   m.append(el('div', { className: 'switch' }, ...MODES.map(([k, name]) => btn(name, () => { if (k !== mode) setMode(k); }, k === mode ? '' : 'ghost'))));
   if (mode === 'exam') return renderExam(m);
   if (!active) {
