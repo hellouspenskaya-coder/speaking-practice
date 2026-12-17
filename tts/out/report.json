@@ -1,122 +1,122 @@
 {
- "teens-b1/part-19": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 74.58,
-  "wpm": 191,
-  "match": 0.962,
-  "extra": 9,
-  "heard": "Good morning everybody, and thank you for coming to the beach cleanup. My name's Karen, and I'll explain how today works. We have two hours from 10 to 12, and we'll work in groups of five. Each group gets gloves, a bucket, and a bag. Please put plastic in the green bag and everything else in the gray one. Don't touch broken glass or anything sharp. If you find something like that, call one of us in the yellow jackets and we'll deal with it. Last year, volunteers collected 800 kilos of rubbish on this beach, and most of it was cigarette ends, bottle tops and fishing rope. This year we'd like to beat that record. The group with the most rubbish gets a prize, but there's a surprise. We also give a prize for the strangest object, so keep your eyes open. Last time someone found a doll's house and a kitchen chair. Water and snacks are in the white tent near the car park, and the toilets are behind it. If the weather turns bad, we'll stop early and move into the sports hall. At 12:00, we'll weigh everything together, and at 1:00, there's a free barbecue, with veggie burgers for those who want them. Finally, please put on sun cream, as there's no shade on the beach. Does anybody have any questions? No? Great. Then find your group leader and let's get started."
- },
- "teens-b1/part-20": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 76,
-  "wpm": 159,
-  "match": 0.965,
-  "extra": 7,
-  "heard": "Tom, thanks for staying. I wanted to talk about your last test. Your result was lower than usual. I know. I studied for hours, but my mind went blank. It happens to many students. How have you been preparing? I read my notes again and again, and I stay up until two in the morning. Then I'm too tired. Reading again and again isn't very effective. It's better to test yourself with questions, and to take short breaks. Breaks? I thought that wastes time. The opposite. After about 40 minutes, concentration drops. Try studying for 40 minutes, then walk or stretch for 10. Okay. And sleep? Very important. Teenagers need around 9 hours. Your brain stores information while you sleep. 9 hours? That's impossible with my football training. Then plan carefully. Study straight after school, before training, when you're fresher, not late at night. I never thought of that. I always study after dinner. Also, tell your friends you're studying and put your phone in another room. I've seen students lose an hour to messages. Guilty. I'll try all of that. What about the next test on Friday? Don't try to learn everything. Pick the three most important topics and practice those."
- },
- "teens-b1/part-21": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 64.01,
-  "wpm": 197,
-  "match": 0.967,
-  "extra": 9,
-  "heard": "Hey Dan, did you see the new skatepark by the river? Yes, I went on Saturday. It's huge, but it was full of little kids, so I couldn't do any tricks. Early morning is the best time. I was there at 7:00 on Sunday, and it was empty. 7:00 on a Sunday? You're crazy. I prefer to sleep. Anyway, I'm still learning to do an ollie. Really? It took me about three months. The trick is to put your back foot on the edge of the board and jump at the same time. I always forget that part, and I've fell twice. My knee still hurts. Do you wear a helmet and knee pads? Helmet, yes. Pads? No, they're too hot. Bad idea. My cousin broke his wrist last year, and he couldn't play the guitar for a month. Okay, okay, I'll buy pads. Do you know a good shop? Don't buy the cheap ones from the supermarket. There's a skate shop near the station, and they have a sale until Friday. Great. Do you want to come with me and then go to the park? I can't today. I'm helping my sister move house, but tomorrow after school is fine. Perfect. See you at the gate at 4:00."
- },
- "teens-b1/part-22": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 63.52,
-  "wpm": 209,
-  "match": 0.941,
-  "extra": 13,
-  "heard": "Tom, put the map away for a minute. We need to decide which path to take. The one on the left looks shorter, that. It's only six kilometers to the lake. Shorter, but steep. The right one is 9 km, but it goes through the forest and it's much easier on the knees. And mum's knees still sore. Mum would hate 9 km. Besides, we started late. It's already 11. True. Let's check the weather, though. The forecast said rain after three. Then take the short path and we'll be at the lake by 1:00. We can eat there and come back down before it rains. Fine, but I don't like going up steep slopes in the wet. If it gets cloudy earlier, we turn back. Agreed? Agreed. Did you bring the sandwiches? Yes, ham and cheese. Plus two bottles of water. I left the third one in the car, I'm afraid. Dad, that's not enough for three people. There's a stream near the lake. We can fill the bottles there, as long as we use the tablets. Tablets? Gross. I'd rather buy a bottle at the hut. The hut is closed on Mondays, Tom. Look, there's a sign. Okay, tablets it is. Come on, mom was waiting by the gate. Don't forget your jacket, it gets windy on top."
- },
- "teens-b1/part-23": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 71.69,
-  "wpm": 181,
-  "match": 0.903,
-  "extra": 19,
-  "heard": "Thanks for coming, Lena. As I said on the phone, I need someone on Saturday evening, from 6 to 11. No problem. How old are the children? Oliver is seven, and Emma is four. Emma goes to bed at 7:30 and Oliver at 8:00. What do they eat? I leave pasta in the fridge. Emma doesn't like tomatoes, so there's just butter on hers. And no sweets after dinner. Okay. Do they have any special routines? Emma needs a story before sleep. Always the same one about a rabbit. Oliver reads by himself, but he'll try to stay up until 9:00. Don't let him. And what if there's an emergency? My number is on the fridge, and the neighbor, Mr. Adams, lives at number 12. He's always at home. Please don't invite friends, and no phone while the children are awake. That makes sense. How much do you pay? €8 an hour, so 40 for the evening. And I'll add 10 if we come home after 11. That's fine. Is there Wi-Fi? Yes, the password is on the router, but please use it only after the children are asleep. Great. I'll be here at 6:45. Wonderful. Oh, and Oliver loves chess, so you might play a game before dinner."
- },
- "teens-b1/part-24": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 92.43,
-  "wpm": 158,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "teens-b1/part-25": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 75.7,
-  "wpm": 175,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "teens-b1/part-26": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 70.17,
-  "wpm": 174,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "teens-b1/part-27": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 60.97,
-  "wpm": 220,
-  "match": 0.96,
-  "extra": 8,
-  "heard": "Dan, have you heard? Mr. Jones is starting a football fan club at school. Really? What would we doing in it? Watch matches on the big screen in the sports hall once a month and travel to one real match each term. He says the first one is City against Rovers. City? I support Rovers. We'd be in the wrong section. Huh? Maybe not. He said we could sit in the neutral area. Anyway, the club costs €20 a year. 20? What do we get for that? A scarf, a t-shirt, and cheaper tickets, about €10 less. Not bad. But my dad says I can't go to away games without a parent. Mr. Jones said a teacher goes with each group plus a parent helper. My dad has already volunteered. Great. How do we join? There's a form on the notice board. You need a parent signature, and you must hand it in before the end of the month. That's in a week. Can we make a banner for the first meeting? Yes! The art teacher will give us the paint. We have to decide on a name for the club first, though. How about The Late Goals? Funny, but Mr. Jones wants something serious, like United Fans. Let's vote at the first meeting on Wednesday. Count me in. I'll bring biscuits."
- },
- "teens-b1/part-28": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 77.05,
-  "wpm": 181,
-  "match": 0.983,
-  "extra": 3,
-  "heard": "Today my guest is Kai, who runs the school radio show. Kai, how did it start? Two years ago, I was bored in the lunch break, and I asked the head teacher whether I could play music in the canteen. She said yes, but only if I also read the news. So it became a real show, slowly. Now we have six presenters, and we broadcast every Wednesday and Friday at 12:30. What's your favorite part? Interviews. Last month, I talked to a local footballer, and I was so nervous that I forgot my first question. What happened? I asked him about his breakfast instead. He laughed, and it turned into the best interview of the year. Do you plan the show? Of course. We make a list of topics on Monday, write short scripts on Tuesday, and record a test on Wednesday morning. The rules are simple. No swearing, and no gossip about teachers. Is it difficult to be popular? Not really. Many students complain about the music, but when I ask them to suggest songs, they never do. What do you want to do after school? Work in radio, maybe. A real station has offered me two weeks of work experience in July, and I'm so excited about it. What advice do you have for beginners? Don't speak too fast, and smile while you talk. People can hear it."
- },
- "teens-b1/part-29": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 74.51,
-  "wpm": 189,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "teens-b1/part-30": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 69.89,
-  "wpm": 192,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "teens-b1/part-31": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 75.61,
-  "wpm": 183,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "teens-b1/part-32": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 75.06,
-  "wpm": 181,
-  "match": 0.925,
-  "extra": 11,
-  "heard": "Mum, the school is organizing a ski trip in February, and I really like to go. How long is it? 6 days, from the 10th to the 16th. In the Alps, we'd travel overnight by coach. And how much is it? €480, which includes the hotel, the lessons, and the ski pass. But we have to rent the equipment, and that's another 120. That's a lot. Have you skied before? Once, when I was 10, with Dad, I fell a lot, but I loved it. There are beginner groups, so I'll be fine. What about school? You'd miss a few days. Only Monday to Wednesday of the second week, because the first four days are in the half-term holiday, and the teachers say they'll give us extra work, but not too much. Who's going as a supervisor? Mr. Jones and Miss Green, plus a medical assistant. There's also a meeting for parents on the 12th of January. I'll come. I have a few worries, to be honest, like the overnight coach. It's safe. The driver has to stop every two hours. Please, Mum, it's the last school trip before exams. Let me talk to your father. If we agree, we'll pay half now and half in January. Would you give up your birthday present? Absolutely. I'd rather have the trip."
- },
- "teens-a2/part-25": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 18.93,
-  "wpm": 206,
-  "match": 0.892,
-  "extra": 6,
-  "heard": "Welcome,  before you swim, please take a shower. Okay, can I wear my watch in the water? No, leave it in the locker. You need a coin for it. €1. Is the deep end open? Yes, but you can't go there if you are younger than 12. I'm 13. Fine. And please don't run or jump from the side. The pool closes at 8."
- },
- "teens-a2/part-26": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 22.14,
-  "wpm": 179,
-  "match": 0.939,
-  "extra": 3,
-  "heard": "Mom, what can I buy dad for his birthday? What does he like? Cycling and music. A new bell for his bike is cheap. He has a bell. What about a cap? He has three. How about a book about the Tour de France? Good idea. How much is it? About 15 €. I have 20. I'll buy it on Saturday and I'll make a card."
- },
  "teens-a2/part-27": {
   "model": "gemini-3.8-flash-lite-tts",
-  "error": "429 {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 23h12m41s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+  "seconds": 18.48,
+  "wpm": 166,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "teens-a2/part-28": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 25.7,
+  "wpm": 159,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "teens-a2/part-29": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 24.14,
+  "wpm": 164,
+  "match": 0.939,
+  "extra": 5,
+  "heard": "Good morning, everybody. Sports Day is on Friday, the 9th of June. We start at 9:30 on the school field. There are races, a long jump, and a football match. Every class has a different colour. Class 7B is yellow. Please bring a hat and a bottle of water. Parents can come at 11:00. After the games, we have a picnic lunch in the yard."
+ },
+ "teens-a2/part-30": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 22.17,
+  "wpm": 179,
+  "match": 0.924,
+  "extra": 5,
+  "heard": "Good afternoon, can I help you? Yes, we have a booking under the name Brown for four people. Yes, a family room for three nights. It's room 214 on the second floor. What time is breakfast? From 7:00 to 10:00 in the restaurant. Is there a pool? Yes, on the roof, and the wi-fi is free. The password is on your key card."
+ },
+ "teens-a2/part-31": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 16.71,
+  "wpm": 165,
+  "match": 0.804,
+  "extra": 5,
+  "heard": "Attention please, flight BA452 to London is now boarding at gate 12. Passengers must have their passports and boarding passes ready. The flight leaves at 10:45. Passengers for the flight to Rome, your flight is delayed by 1 hour. Thank you."
+ },
+ "teens-a2/part-32": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 19.83,
+  "wpm": 179,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "farm-a2/part-1": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 40.07,
+  "wpm": 208,
+  "match": 0.964,
+  "extra": 6,
+  "heard": "Mr. Lucas, you started your farm two years ago. How big is it? It's small. I have 40 hectares and a herd of 50 cows. That sounds like a lot of work. What does a normal day look like? I get up at 5:00. First, I feed the cows, then I milk them. We milk them twice a day, so I do it again in the evening. Do you work alone? No, my brother helps me. He drives the tractor and he looks after the calves. We also have a big barn for the animals in winter. And where does the milk go? A truck collects it every second day and takes it to a dairy in Kanas. Is it a happy job? Yes, but it's hard. I never have a holiday. Maybe next year I'll take one week."
+ },
+ "farm-a2/part-2": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 50.67,
+  "wpm": 162,
+  "match": 0.92,
+  "extra": 8,
+  "heard": "Good morning. I'm worried about my costs. Everything is more expensive this year. Let's look at your bills. What is the biggest problem? Fuel. I now pay €1.80 for a liter. Last year it was €1.40. And electricity? The bill for the milking machines is twice as high as before. Can you afford a new machine? A modern one uses less electricity. Not now. But my old machine needs a repair every month. A new spare part cost €90. Then I suggest this. First, repair the old machine one more time. Second, cut costs on fuel. Use the tractor only when you really need it. And third, save some money every month for a new machine. That makes sense. Thank you. Come back in 3 months and we'll check the bills again."
+ },
+ "farm-a2/part-3": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 38.18,
+  "wpm": 176,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "farm-a2/part-4": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 36.099958,
+  "wpm": 171,
+  "match": 1,
+  "extra": 0,
+  "heard": "Peter, did you see the forecast? There will be frost tonight. Yes, it's terrible. My apple trees have flowers now. How cold will it be? Minus four. If it's colder than minus two, the flowers die and we have no apples in autumn. Can you do something? I'll light small fires between the trees and my son will cover the youngest trees with plastic. Last year the storm broke our greenhouse, and then the flood in June spoiled all the strawberries. I remember. Spring is always a worry. Let's check the trees together tomorrow morning. I'll call you. Good. Call me at seven."
+ },
+ "farm-a2/part-5": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 36.78,
+  "wpm": 189,
+  "match": 0.922,
+  "extra": 10,
+  "heard": "Fresh Foods warehouse. Good morning. Hello. This is Martin from Green Valley Farm. I have an order for tomorrow. 200 crates of tomatoes. Yes, I see it. What time will your lorry arrive? At 6:00 in the morning. Sorry, 6:00 is too early. Our warehouse opens at 7:00. Can you come at 7:30? Okay. And do you need labels on the crates? Yes. Please put a label with the date and the name of your farm on every crate. The supermarket checks the quality of the tomatoes. If they are not fresh, they send them back. Don't worry, we pick them this afternoon. Perfect. Two workers will help you to unload the lorry."
+ },
+ "farm-a2/part-6": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 39.88,
+  "wpm": 179,
+  "match": 0.924,
+  "extra": 6,
+  "heard": "Hello, Mr. Petros. We want to buy your honey for our shops in Germany. That's great news. How much do you need? 500 jars every month. Can you do this? Yes, I can. My bees make enough honey. But I need to know the price. We pay €4 for one jar. You pack the jars in boxes of 12. Okay. What about the paperwork? I've never exported anything before. Don't worry, we have a transport company. They will do the customs forms. You only sign the order and give them the shipment on Friday. When do you need the first delivery? The deadline is the end of the month. That's fine. I'll start to pack tomorrow."
+ },
+ "farm-a2/part-7": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 41.79,
+  "wpm": 152,
+  "match": 0.896,
+  "extra": 9,
+  "heard": "Good evening , everybody. Welcome to our meeting. This is the agenda. First, the new storage building. Second, a shared tractor. Third, our Christmas party. Can I suggest something about the tractor? Many of us only need one for 2 months. Why don't we buy one and share it? Good idea. How much does a used tractor cost? About €20,000. 10 members can pay €2,000 each. I agree. But who will drive it and who will repair it? My neighbor, Alges, is a mechanic. He can look after it. Wonderful. Let's discuss the building after the break. We meet again in 15 minutes."
+ },
+ "farm-a2/part-8": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 41.28,
+  "wpm": 166,
+  "match": 0.842,
+  "extra": 10,
+  "heard": "Good morning. How can I help? I'd like to borrow money for a new greenhouse. It costs €30,000. How much savings do you have? I have €5,000 in my account. Then you need €25,000. Our loan is for 10 years. The monthly payment is about €250. That's okay. What about the rate? At the moment, it is 4% a year. Do I have to bring any documents? Yes. Please bring your business plan and your tax papers from last year. You can apply online, too. When we have everything, you will sign the contract here. How long will it take? About two weeks."
+ },
+ "farm-a2/part-9": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 46.74,
+  "wpm": 167,
+  "match": 0.938,
+  "extra": 8,
+  "heard": "Look at this house, Pous. It's in a village, 40 kilometers from the city. It's beautiful, and it has a big garden. But I'm worried about the commute. I drive to work every day. 40 minutes in the morning and 40 in the evening. It's not too bad, and we can listen to music. True, what else? Is there a shop? There's a small village shop, but the supermarket is 10 kilometers away. The school bus stops near the house. Nice, the children can go to school by bus. What about the neighbors? There are only two houses nearby. It's very quiet and the air is so fresh. And we'll have more space for the dog. So, shall we call the owner? Yes, let's go and see it on Saturday."
+ },
+ "farm-a2/part-10": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 33.33,
+  "wpm": 221,
+  "match": 0.959,
+  "extra": 6,
+  "heard": "Chamber of Agriculture helpline, how can I help? Hello. I want to ask about a grant. I'd like to buy solar panels for my farm. Yes, we have a grant for that. The state pays 40%. Great. How do I get it? First, you need to fill in a form and send three documents. Your land papers, an offer from the company, and your bank details. Can I send them by email? Yes, but you also need to come to our office for an appointment. We have time on Tuesday at 10:00 or on Thursday at 2:00. Thursday, please. Okay, I'm writing it down. I'll also send you a leaflet about a free training course for young farmers. Thank you very much."
  }
 }
