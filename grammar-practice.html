@@ -53,6 +53,7 @@ input{font:inherit;width:100%;padding:10px;border:1px solid #cbd5e1;border-radiu
 .big .a{margin-top:22px;color:#0b5d4b}
 .big .w{margin-top:8px;font-size:1.05rem;color:#64748b}
 .big b.a{font:inherit;font-weight:600;color:#0b5c49;display:inline;margin:0;padding:0}
+.testlink{display:inline-flex;align-items:center;padding:8px 16px;border-radius:999px;border:1.5px solid #0f9d80;color:#0f9d80;font-weight:600;text-decoration:none}
 </style>
 </head>
 <body>
@@ -283,8 +284,10 @@ function build() {
   }});
   const tog = el('div');
   pages.push({ name: 'In class', view: tog });
+  const testLink = D.test && el('a', { className: 'testlink', textContent: 'Test →', target: '_blank', rel: 'opener', href: 'grammar-test.html?set=' + encodeURIComponent(D.test) + '&from=' + encodeURIComponent(new URLSearchParams(location.search).get('p') || 'present-perfect-vs-past-simple') });
   together(tog);
   pages.forEach((p, i) => { $('nav').append(btn(p.name, () => show(i))); p.view.hidden = true; $('main').append(p.view); views.push(p.view); });
+  if (testLink) $('nav').append(testLink);
   show(0);
 }
 fetch('grammar-practice/' + name + '.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { D = d; build(); })
