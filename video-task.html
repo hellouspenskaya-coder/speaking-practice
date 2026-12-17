@@ -37,6 +37,12 @@ button:disabled{opacity:.4;cursor:default}
 .opt.ok{background:#f0fdf4;border-color:#16a34a}
 .opt.no{background:#fef2f2;border-color:#dc2626}
 .opt:disabled{opacity:1}
+.opt.sel{background:#e6f6f2;border-color:#0f9d80}
+button.mode{display:block;width:100%;text-align:left;margin:12px 0;padding:16px;background:#fff;color:#1e293b;border-color:#0f9d80;border-radius:14px}
+button.mode b{display:block;color:#0b7a63;margin-bottom:4px}
+button.mode span{font-size:.95rem;color:#64748b}
+.switch{display:flex;gap:6px;margin:8px 0}
+.switch button{flex:1;padding:7px 6px;font-size:.82rem}
 .why{margin:10px 0 0;padding:10px;background:#f1f5f9;border-radius:10px;font-size:.95rem}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 textarea,input[type=text]{font:inherit;border:1px solid #cbd5e1;border-radius:10px;padding:10px;background:#fff}
@@ -98,21 +104,22 @@ const btn = (text, fn, cls = '') => el('button', { type: 'button', textContent: 
 const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 const name = (new URLSearchParams(location.search).get('v') || 'catch-a-liar').replace(/[^\w-]/g, '');
 const KEY = 'videoGuess:' + name;
-let held = false, cc = false, D, P, ready = false, step = 0, clipEnd = null, last = 0, active = null, done = new Set(), pending = null;
+let mode = null, exam = null, held = false, cc = false, D, P, ready = false, step = 0, clipEnd = null, last = 0, active = null, done = new Set(), pending = null;
 const STEPS = ['1. Guess', '2. Watch', '3. Look closer', '4. Listen & write', '5. Done'];
 const now = () => ready ? P.getCurrentTime() : 0;
 const stopFor = t => D.stops.find(s => t < s.at) || null;
 function captions() {
-  const on = cc && !(step === 2 && active && !done.has(active));
+  const hide = step === 2 && (mode === 'exam' ? !(exam && exam.checked) : mode === 'pause' && active && !done.has(active));
+  const on = cc && !hide;
   try {
     if (on) { P.loadModule('captions'); P.setOption('captions', 'track', { languageCode: 'en' }); }
     else { P.setOption('captions', 'track', {}); P.unloadModule('captions'); }
   } catch (e) {}
   $('cc').textContent = 'Subtitles: ' + (on ? 'on' : 'off');
-  $('cc').disabled = step === 2 && !!active && !done.has(active);
+  $('cc').disabled = !!hide;
 }
 function go(t, end = null) {
-  if (step === 2 && D.stops) { held = false; setActive(stopFor(t)); }
+  if (step === 2 && mode === 'pause') { held = false; setActive(stopFor(t)); }
   clipEnd = end; last = t;
   if (!ready) { pending = [t, end]; return; }
   P.seekTo(t, true); P.playVideo();
@@ -176,10 +183,71 @@ function nextQuestion(s) {
   if (ready) P.seekTo(last, true);
   setActive(stopFor(last));
 }
+const MODES = [['pause', 'Watch with pauses', 'The video stops after each part and waits for your answer.'],
+  ['exam', 'Like in the exam', 'The video doesn’t stop. Notice when the speaker moves on to the next question.']];
+function setMode(k) {
+  pause(); mode = k; held = false; clipEnd = null; last = 0;
+  if (ready) { P.seekTo(0, true); pause(); setTimeout(pause, 400); }
+  active = k === 'pause' ? stopFor(0) : null;
+  renderStop();
+}
+function examQuestion(s, i) {
+  const a = exam.answers[i], c = exam.checked;
+  const box = el('div', { className: 'q' }, el('p', { className: 't', textContent: (i + 1) + '. ' + s.q.replace('tap', 'mark') }));
+  const same = (x, y) => JSON.stringify(x) === JSON.stringify(y);
+  let right;
+  const pickBtn = (label, sel, good, fn) => {
+    const b = btn(label, fn, 'opt' + (c ? (sel ? (good ? ' ok' : ' no') : '') : (sel ? ' sel' : '')));
+    b.disabled = c; return b;
+  };
+  const redraw = () => box.replaceWith(examQuestion(s, i));
+  if (s.type === 'mc') {
+    right = a[0] === s.answer;
+    s.options.forEach((o, j) => box.append(pickBtn(o, a[0] === j, j === s.answer, () => { exam.answers[i] = [j]; redraw(); })));
+  } else if (s.type === 'pick') {
+    right = same([...a].sort(), [...s.answers].sort());
+    s.options.forEach((o, j) => box.append(pickBtn(o, a.includes(j), s.answers.includes(j), () => { exam.answers[i] = a.includes(j) ? a.filter(x => x !== j) : [...a, j]; redraw(); })));
+  } else if (s.type === 'order') {
+    right = same(a, s.options.map((o, j) => j));
+    [2, 0, 3, 1].forEach(j => { const k = a.indexOf(j); box.append(pickBtn((k < 0 ? '' : (k + 1) + '. ') + s.options[j], k >= 0, k === j, () => { exam.answers[i] = k < 0 ? [...a, j] : a.filter(x => x !== j); redraw(); })); });
+  } else {
+    right = s.items.every((it, j) => a[j] === it[1]);
+    s.items.forEach(([text, val], j) => {
+      const row = el('div', { className: 'tf' }, el('span', { textContent: text }));
+      [true, false].forEach(v => {
+        const b = btn(v ? 'True' : 'False', () => { a[j] = v; redraw(); }, a[j] === v ? (c ? (v === val ? 'ok' : 'no') : 'sel') : '');
+        b.disabled = c; row.append(b);
+      });
+      box.append(row);
+    });
+  }
+  if (c) {
+    let key = '';
+    if (!right) key = 'Correct answer: ' + (s.type === 'mc' ? s.options[s.answer] : s.type === 'pick' ? s.answers.map(j => s.options[j]).join('; ') : s.type === 'order' ? s.options.join(' → ') : s.items.map(x => x[1] ? 'True' : 'False').join(', ')) + '. ';
+    box.append(el('div', { className: 'why', textContent: (right ? '✓ ' : '✗ ' + key) + (s.why || '') }));
+    if (!right) box.append(el('div', { className: 'row' }, btn('▶ Hear where this question started', () => go(s.turn, s.at), 'ghost')));
+  }
+  exam.right[i] = right;
+  return box;
+}
+function renderExam(m) {
+  if (!exam) exam = { checked: false, right: [], answers: D.stops.map(() => []) };
+  m.append(el('p', { className: 'muted', textContent: 'Read all the questions first. Then press play and answer as you listen. The video won’t stop.' }));
+  D.stops.forEach((s, i) => m.append(examQuestion(s, i)));
+  if (!exam.checked) m.append(btn('Check answers', () => { pause(); exam.checked = true; renderStop(); }));
+  else m.append(el('p', {}, el('b', { textContent: exam.right.filter(Boolean).length + ' / ' + D.stops.length })),
+    el('div', { className: 'row' }, btn('Try again', () => { exam = null; setMode('exam'); window.scrollTo(0, 0); }, 'ghost'), btn('Next: listen & write →', () => show(3))));
+}
 function renderStop() {
   const m = $('stopArea'); if (!m) return;
   m.replaceChildren();
   captions();
+  if (!mode) {
+    MODES.forEach(([k, name, how]) => m.append(el('button', { type: 'button', className: 'mode', onclick: () => setMode(k) }, el('b', { textContent: name }), el('span', { textContent: how }))));
+    return;
+  }
+  m.append(el('div', { className: 'switch' }, ...MODES.map(([k, name]) => btn(name, () => { if (k !== mode) setMode(k); }, k === mode ? '' : 'ghost'))));
+  if (mode === 'exam') return renderExam(m);
   if (!active) {
     m.append(el('p', { className: 'muted', textContent: done.size === D.stops.length ? 'That was all of them.' : 'No more questions after this point. You can go back to any part.' }));
     m.append(btn('Next: listen & write →', () => show(3)));
@@ -270,7 +338,7 @@ function tick() {
   if (playing && !tick.was) captions();
   tick.was = playing;
   if (playing && clipEnd != null) { if (t >= clipEnd) { clipEnd = null; pause(); } }
-  else if (step === 2) {
+  else if (step === 2 && mode === 'pause') {
     const crossed = playing && active && t >= active.at && last < active.at && t - last < 2.5;
     if (crossed && done.has(active)) nextQuestion(active);
     else if (crossed) { pause(); if (!held) { held = true; renderStop(); } }
