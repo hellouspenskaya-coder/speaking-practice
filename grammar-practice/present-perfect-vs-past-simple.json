@@ -6,171 +6,145 @@
  "rule": [
   {
    "id": "exp",
-   "h": "Your experience in life → Present Perfect",
-   "t": "It doesn’t matter when it happened.",
    "ex": "**Have** you ever **been** to Rome?",
-   "card": {
-    "at": 107,
-    "from": 75,
-    "q": "Richard wants to know if Julia has this experience in her life. It doesn’t matter when. What does he say?",
-    "options": [
-     "Have you ever been to Rome?",
-     "Did you go to Rome?"
-    ],
-    "answer": 0
-   },
-   "gap": {
-    "before": "Your experience in life →",
-    "options": [
-     "Present Perfect",
-     "Past Simple"
-    ],
-    "answer": 0
-   }
+   "fill": [
+    "We use the ",
+    {
+     "o": [
+      "Past Simple",
+      "Present Perfect"
+     ],
+     "a": 1
+    },
+    " to talk about our experience in life, when it ",
+    {
+     "o": [
+      "doesn’t matter",
+      "is important"
+     ],
+     "a": 0
+    },
+    " when it happened."
+   ]
   },
   {
    "id": "form",
-   "h": "have + verb 3",
-   "t": "be → been, see → seen, swim → swum",
-   "ex": "**Have** you ever **swum** in the North Sea?",
-   "card": {
-    "at": 118.3,
-    "from": 104,
-    "q": "Have you ever ______ in the North Sea?",
-    "options": [
-     "swum",
-     "swam"
-    ],
-    "answer": 0
-   },
-   "gap": {
-    "before": "have + verb",
-    "options": [
-     "1",
-     "3"
-    ],
-    "answer": 1
-   }
+   "ex": "**Have** you ever **seen** the Eiffel Tower? **Have** you ever **swum** in the North Sea?",
+   "fill": [
+    "To make it, we take ",
+    {
+     "o": [
+      "did",
+      "have",
+      "be"
+     ],
+     "a": 1
+    },
+    " and the ",
+    {
+     "o": [
+      "first form (go)",
+      "second form (went)",
+      "third form (gone)"
+     ],
+     "a": 2
+    },
+    " of the verb."
+   ]
   },
   {
    "id": "has",
-   "h": "he, she, it → has",
-   "t": "The rest stays the same.",
    "ex": "**Has** she ever **been**? **Has** he ever **seen** it?",
-   "card": {
-    "at": 132.5,
-    "from": 118,
-    "q": "And if we’re asking about Julia? ______ she ever been to Paris?",
-    "options": [
-     "Have",
-     "Has"
-    ],
-    "answer": 1
-   },
-   "gap": {
-    "before": "he, she, it →",
-    "options": [
-     "has",
-     "have"
-    ],
-    "answer": 0
-   }
+   "fill": [
+    "With he, she and it, we say ",
+    {
+     "o": [
+      "has",
+      "have",
+      "is"
+     ],
+     "a": 0
+    },
+    " instead of have."
+   ]
   },
   {
    "id": "details",
-   "h": "One particular moment → Past Simple",
-   "t": "That trip, that day. All the details about it.",
    "ex": "When **did** you **go** there? Who **did** you **go** with?",
-   "card": {
-    "at": 143.2,
-    "from": 133,
-    "q": "She has been to Paris. Now Richard wants to know about that one trip. What does he ask?",
-    "options": [
-     "Who have you been there with?",
-     "Who did you go there with?"
-    ],
-    "answer": 1
-   },
-   "gap": {
-    "before": "One particular moment →",
-    "options": [
-     "Present Perfect",
-     "Past Simple"
-    ],
-    "answer": 1
-   }
+   "fill": [
+    "When we ask about one particular moment and its details (when, where, who with), we switch to the ",
+    {
+     "o": [
+      "Past Simple",
+      "Present Perfect"
+     ],
+     "a": 0
+    },
+    "."
+   ]
   },
   {
    "id": "did",
-   "h": "did + verb 1",
-   "t": "After did the verb goes back to its first form.",
    "ex": "**Did** you **like** that trip?",
-   "card": {
-    "at": 156,
-    "from": 143,
-    "q": "Did you ______ that trip?",
-    "options": [
-     "liked",
-     "like"
-    ],
-    "answer": 1
-   },
-   "gap": {
-    "before": "did + verb",
-    "options": [
-     "1",
-     "3"
-    ],
-    "answer": 0
-   }
+   "fill": [
+    "In Past Simple questions we use ",
+    {
+     "o": [
+      "have",
+      "was",
+      "did"
+     ],
+     "a": 2
+    },
+    ", and the main verb goes back to its ",
+    {
+     "o": [
+      "first form (go)",
+      "second form (went)",
+      "third form (gone)"
+     ],
+     "a": 0
+    },
+    "."
+   ]
   },
   {
    "id": "ppwords",
-   "h": "ever, recently, just, yet, already → Present Perfect",
-   "t": "These words are your clue.",
    "ex": "I**’ve just come** back. I **haven’t booked** it **yet**.",
-   "card": {
-    "at": 186.2,
-    "from": 163,
-    "q": "ever, recently, just, yet, already. Which tense do these words ask for?",
-    "options": [
-     "Past Simple",
-     "Present Perfect"
-    ],
-    "answer": 1
-   },
-   "gap": {
-    "before": "ever, recently, just, yet, already →",
-    "options": [
-     "Past Simple",
-     "Present Perfect"
-    ],
-    "answer": 1
-   }
+   "fill": [
+    "Words like ever, recently, just, yet and already tell you to use the ",
+    {
+     "o": [
+      "Past Simple",
+      "Present Perfect"
+     ],
+     "a": 1
+    },
+    "."
+   ]
   },
   {
    "id": "pswords",
-   "h": "yesterday, last week, two days ago, when…? → Past Simple",
-   "t": "The time is finished, or it’s an exact time.",
    "ex": "We **went** to Paris **five years ago**.",
-   "card": {
-    "at": 229,
-    "from": 196,
-    "q": "And these: yesterday, last week, five years ago, a question with when?",
-    "options": [
-     "Past Simple",
-     "Present Perfect"
-    ],
-    "answer": 0
-   },
-   "gap": {
-    "before": "yesterday, last week, two days ago, when…? →",
-    "options": [
-     "Past Simple",
-     "Present Perfect"
-    ],
-    "answer": 0
-   }
+   "fill": [
+    "Words like yesterday, last week and two days ago tell you to use the ",
+    {
+     "o": [
+      "Past Simple",
+      "Present Perfect"
+     ],
+     "a": 0
+    },
+    ", because that time is ",
+    {
+     "o": [
+      "still going on",
+      "finished"
+     ],
+     "a": 1
+    },
+    "."
+   ]
   }
  ],
  "steps": [
@@ -446,7 +420,7 @@
       "'s just arrived"
      ],
      "rule": "ppwords",
-     "why": "Just goes between has and verb 3.",
+     "why": "Just goes between has and the third form.",
      "again": {
       "type": "write",
       "text": "I ___ (already / tell) him.",
@@ -455,7 +429,7 @@
        "'ve already told"
       ],
       "rule": "ppwords",
-      "why": "Already goes between have and verb 3."
+      "why": "Already goes between have and the third form."
      }
     },
     {
@@ -507,7 +481,7 @@
       "Have you ever swum in a lake?"
      ],
      "rule": "form",
-     "why": "After have we need verb 3: swum.",
+     "why": "After have we need the third form: swum.",
      "again": {
       "type": "fix",
       "text": "I have never drove a truck.",

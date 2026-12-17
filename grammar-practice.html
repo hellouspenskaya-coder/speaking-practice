@@ -26,8 +26,10 @@ nav button.on{background:#0f9d80;color:#fff;border-color:#0f9d80}
 .line .e{margin-top:4px;white-space:pre-wrap}
 .line.hit{background:#fff7d6}
 .muted{color:#64748b}
-.gap{display:inline-flex;gap:6px;flex-wrap:wrap;margin:6px 0 2px;vertical-align:middle}
-.gap .opt{padding:6px 12px;border-style:dashed}
+.gap{font:inherit;color:#0b7a63;background:#f0faf7;border:1px dashed #0f9d80;border-radius:8px;padding:3px 6px;margin:2px 0;max-width:100%}
+.gap.no{border-style:solid}
+.line p{margin:0;line-height:1.9}
+.line p strong{color:#0b7a63}
 .link{background:none;border:0;color:#0b7a63;text-decoration:underline;padding:9px 6px}
 #card:not(:empty){background:#fff;border:2px solid #0f9d80;border-radius:14px;padding:14px 16px;margin-bottom:16px}
 #card p{margin:0 0 12px;font-weight:600}
@@ -72,22 +74,31 @@ const rich = (tag, text, cls = '') => {
   text.split('**').forEach((p, i) => e.append(i % 2 ? el('strong', { textContent: p }) : p));
   return e;
 };
-const ruleCard = hit => el('div', { className: 'rule' }, ...D.rule.map(r => el('div', { className: 'line' + (r.id === hit ? ' hit' : '') },
-  el('b', { className: 'h', textContent: r.h }), el('div', { className: 'x', textContent: r.t }), rich('div', r.ex, 'e'))));
-// The rule with its decision points left open: the student fills it in while or after watching.
+const ruleLine = r => r.fill
+  ? [el('p', {}, ...r.fill.map(x => typeof x === 'string' ? x : el('strong', { textContent: x.o[x.a] }))), rich('div', r.ex, 'e')]
+  : [el('b', { className: 'h', textContent: r.h }), el('div', { className: 'x', textContent: r.t }), rich('div', r.ex, 'e')];
+const ruleCard = hit => el('div', { className: 'rule' }, ...D.rule.map(r => el('div', { className: 'line' + (r.id === hit ? ' hit' : '') }, ...ruleLine(r))));
+// The rule as a text with gaps: the student fills it in while or after watching; the example appears once a line is done.
 function gapRule(root) {
   const card = el('div', { className: 'rule' });
   const fills = D.rule.map(r => {
-    const full = el('div', {}, el('b', { className: 'h', textContent: r.h }), el('div', { className: 'x', textContent: r.t }), rich('div', r.ex, 'e'));
     const line = el('div', { className: 'line' });
-    if (!r.gap) { line.append(full); card.append(line); return () => {}; }
-    const fill = () => line.replaceChildren(full);
-    line.append(el('b', { className: 'h', textContent: r.gap.before + ' ' }), el('span', { className: 'gap' },
-      ...r.gap.options.map((o, i) => btn(o, e => {
-        if (i === r.gap.answer) { fill(); check(); }
-        else { e.currentTarget.classList.add('no'); e.currentTarget.disabled = true; }
-      }, 'opt'))));
-    card.append(line); return fill;
+    const fill = () => line.replaceChildren(...ruleLine(r));
+    if (!r.fill) { fill(); card.append(line); return fill; }
+    const p = el('p');
+    r.fill.forEach(x => {
+      if (typeof x === 'string') { p.append(x); return; }
+      const s = el('select', { className: 'gap' }, el('option', { value: '', textContent: '· · ·' }), ...x.o.map((o, i) => el('option', { value: i, textContent: o })));
+      s.setAttribute('aria-label', 'Choose the missing words');
+      s.onchange = () => {
+        if (s.value === '') return;
+        if (+s.value !== x.a) { s.classList.add('no'); return; }
+        s.replaceWith(el('strong', { textContent: x.o[x.a] }));
+        if (!p.querySelector('.gap')) { fill(); check(); }
+      };
+      p.append(s);
+    });
+    line.append(p); card.append(line); return fill;
   });
   const read = btn('Just read the rule', () => { fills.forEach(f => f()); check(); }, 'link');
   const go = btn('Start practising →', () => show(1), 'ghost');
@@ -238,7 +249,7 @@ function build() {
       pauseVideo = () => f.contentWindow?.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
       start.append(el('div', { id: 'frame' }, f));
     }
-    if (D.video && D.rule?.some(r => r.gap)) gapRule(start);
+    if (D.video && D.rule?.some(r => r.fill)) gapRule(start);
     else {
       if (D.rule?.length) start.append(ruleCard());
       start.append(btn('Start practising →', () => show(1)));
