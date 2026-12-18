@@ -1,7 +1,7 @@
 {
   "kind": "grammarTest",
   "topic": "Have to, must, should",
-  "level": "A2–B1",
+  "level": "A2",
   "intro": "have to / don’t have to, must / mustn’t, should / shouldn’t, questions, and the past (had to, did you have to). 16 points.",
   "parts": [
     {
@@ -18,7 +18,7 @@
             "shouldn’t"
           ],
           "answer": 0,
-          "why": "A law = necessary: have to."
+          "why": "A law: you have no choice, so have to."
         },
         {
           "q": "You ___ use your phone during the exam. It’s forbidden.",
@@ -38,7 +38,7 @@
             "have to"
           ],
           "answer": 1,
-          "why": "Not necessary = don’t have to."
+          "why": "No need = don’t have to."
         },
         {
           "q": "Does your sister ___ work on Saturdays?",
@@ -80,7 +80,7 @@
           "hint": "not / have to",
           "post": "wear a uniform at my school. We can wear what we like.",
           "answer": "don’t have to",
-          "why": "Not necessary = don’t have to.",
+          "why": "No need = don’t have to.",
           "alt": [
             "do not have to"
           ]

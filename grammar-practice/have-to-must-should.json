@@ -1,36 +1,35 @@
 {
  "title": "Have to, must, should",
- "rule": [
+ "rule": [],
+ "ruleDraft": [
   {
    "id": "hasto",
-   "ex": "I **have to** wear a uniform at work. She **has to** get up at six.",
+   "ex": "I **have to** wear a uniform. She **has to** get up at six.",
    "fill": [
-    "We use ",
+    "Rules and things we must do: I ",
     {
      "o": [
-      "have to / must",
-      "should",
-      "can"
+      "have to",
+      "has to"
      ],
      "a": 0
     },
-    " when something is necessary because of a rule or a situation. With have to, after he, she and it we say ",
+    " go. She ",
     {
      "o": [
       "has to",
-      "have to",
-      "having to"
+      "have to"
      ],
      "a": 0
     },
-    "."
+    " go."
    ]
   },
   {
    "id": "dont",
-   "ex": "You **don’t have to** come early. We can start at ten. He **doesn’t have to** pay.",
+   "ex": "You **don’t have to** come early. He **doesn’t have to** pay.",
    "fill": [
-    "We use ",
+    "You can, but you don’t need to: You ",
     {
      "o": [
       "don’t have to",
@@ -38,74 +37,73 @@
      ],
      "a": 0
     },
-    " when something is not necessary. You can do it, but you can also not do it."
+    " go. He ",
+    {
+     "o": [
+      "doesn’t have to",
+      "don’t have to"
+     ],
+     "a": 0
+    },
+    " go."
    ]
   },
   {
    "id": "ask",
    "ex": "**Do** you **have to** work on Saturdays? **Does** she **have to** wear a uniform?",
    "fill": [
-    "To ask about necessity, we use ",
+    "Questions: ",
     {
      "o": [
       "Do / Does",
-      "Have / Has",
-      "Must"
+      "Have / Has"
      ],
      "a": 0
     },
-    " + subject + ",
+    " + you / she + ",
     {
      "o": [
       "have to",
-      "has to",
-      "having to"
+      "has to"
      ],
      "a": 0
     },
-    ". After Does we still say have to."
+    "."
    ]
   },
   {
    "id": "must",
-   "ex": "You **must** stop at a red light. I **must** call my mum tonight.",
+   "ex": "You **must** stop at a red light. He **must** go now.",
    "fill": [
-    "We use must for strong rules and strong feelings. Must has only one form (",
+    "A strong rule: He ",
     {
      "o": [
-      "must",
-      "musts"
+      "must go",
+      "musts go",
+      "must to go"
      ],
      "a": 0
     },
-    "), and the next verb comes ",
-    {
-     "o": [
-      "without to",
-      "with to"
-     ],
-     "a": 0
-    },
-    ": You must go."
+    ". (No -s, no to.)"
    ]
   },
   {
    "id": "mustnt",
    "ex": "You **mustn’t** park here. You **don’t have to** pay.",
    "fill": [
-    "Mustn’t means ",
+    "Don’t do it! = ",
     {
      "o": [
-      "it is forbidden, don’t do it",
-      "it is not necessary"
+      "mustn’t",
+      "don’t have to"
      ],
      "a": 0
     },
-    ". It is very different from don’t have to, which means ",
+    ". You can, but you don’t need to = ",
     {
      "o": [
-      "it is not necessary",
-      "it is forbidden"
+      "don’t have to",
+      "mustn’t"
      ],
      "a": 0
     },
@@ -116,85 +114,76 @@
    "id": "should",
    "ex": "You **should** see a doctor. You **shouldn’t** eat so much sugar.",
    "fill": [
-    "We use ",
+    "A good idea: You ",
     {
      "o": [
       "should",
-      "must"
+      "shouldn’t"
      ],
      "a": 0
     },
-    " to give advice: it is a good idea. We use ",
+    " see a doctor. Not a good idea: You ",
     {
      "o": [
       "shouldn’t",
-      "mustn’t"
+      "should"
      ],
      "a": 0
     },
-    " when it is not a good idea. The next verb comes ",
-    {
-     "o": [
-      "without to",
-      "with to"
-     ],
-     "a": 0
-    },
-    "."
+    " smoke."
    ]
   },
   {
    "id": "shouldq",
    "ex": "**Should** I take an umbrella? What **should** we do?",
    "fill": [
-    "To ask for advice, we put ",
+    "Asking for help: ",
     {
      "o": [
-      "should",
-      "do"
+      "Should I",
+      "Do I should"
      ],
      "a": 0
     },
-    " before the subject: Should I call her? We do not use do / does with should."
+    " call her?"
    ]
   },
   {
    "id": "past",
-   "ex": "I **had to** get up at five yesterday. They **had to** wait for an hour.",
+   "ex": "I **had to** get up at five yesterday. They **had to** wait.",
    "fill": [
-    "Have to has a past form: ",
+    "Yesterday: ",
     {
      "o": [
       "had to",
-      "have had to",
-      "must had"
+      "have to"
      ],
      "a": 0
     },
-    ". It is the same for all people. Must has no past form, so we use it instead."
+    " for everybody. (Must has no past.)"
    ]
   },
   {
    "id": "pastq",
    "ex": "**Did** you **have to** wait? We **didn’t have to** pay.",
    "fill": [
-    "In the past, questions and negatives use ",
+    "Past questions: ",
     {
      "o": [
-      "did / didn’t",
-      "had / hadn’t"
+      "Did you have to",
+      "Had you to"
      ],
      "a": 0
     },
-    " + ",
+    " wait? Past no: We ",
     {
      "o": [
-      "have to",
-      "had to"
+      "didn’t have to",
+      "didn’t had to"
      ],
      "a": 0
     },
-    ": Did you have to wait? We didn’t have to pay."
+    " pay."
    ]
   }
  ],
@@ -212,7 +201,7 @@
      ],
      "answer": 0,
      "rule": "hasto",
-     "why": "It’s the law: it is necessary.",
+     "why": "It’s the law: you have no choice.",
      "again": {
       "type": "choose",
       "text": "Children ___ go to school until they are sixteen. It’s the rule.",
@@ -222,7 +211,7 @@
       ],
       "answer": 0,
       "rule": "hasto",
-      "why": "It’s a rule: it is necessary."
+      "why": "It’s a rule: you have no choice."
      }
     },
     {
@@ -234,7 +223,7 @@
      ],
      "answer": 0,
      "rule": "dont",
-     "why": "Sunday: it is not necessary, I can sleep.",
+     "why": "Sunday: no need, I can sleep.",
      "again": {
       "type": "choose",
       "text": "The shop is next door, so we ___ take the car.",
@@ -244,7 +233,7 @@
       ],
       "answer": 0,
       "rule": "dont",
-      "why": "It’s very near: not necessary."
+      "why": "It’s very near: no need."
      }
     },
     {
@@ -278,7 +267,7 @@
      ],
      "answer": 0,
      "rule": "mustnt",
-     "why": "It’s free: not necessary. It is not forbidden to pay!",
+     "why": "It’s free: no need to pay. Paying is not forbidden!",
      "again": {
       "type": "choose",
       "text": "You ___ bring a pen. We have extra ones.",
@@ -288,7 +277,7 @@
       ],
       "answer": 0,
       "rule": "mustnt",
-      "why": "We have extra ones: not necessary."
+      "why": "We have extra ones: no need."
      }
     },
     {
@@ -411,7 +400,7 @@
       "do not have to"
      ],
      "rule": "dont",
-     "why": "Not necessary: don’t have to.",
+     "why": "No need: don’t have to.",
      "again": {
       "type": "write",
       "text": "I ___ (not / have to) cook tonight. We are eating out.",
@@ -420,7 +409,7 @@
        "do not have to"
       ],
       "rule": "dont",
-      "why": "Not necessary: don’t have to."
+      "why": "No need: don’t have to."
      }
     },
     {

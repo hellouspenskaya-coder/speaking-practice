@@ -130,7 +130,7 @@ function item(q, n, onMiss) {
   const fb = el('div', { className: 'fb', hidden: true });
   const say = (text, link) => {
     fb.hidden = false; fb.replaceChildren(text + ' ');
-    if (link) fb.append(el('span', { className: 'l', textContent: 'See the rule', onclick: () => openRule(q.rule) }));
+    if (link && D.rule?.length) fb.append(el('span', { className: 'l', textContent: 'See the rule', onclick: () => openRule(q.rule) }));
   };
   if (q.type === 'choose') {
     const order = Math.random() < .5 ? [0, 1] : [1, 0], bs = [];
@@ -151,7 +151,7 @@ function item(q, n, onMiss) {
         inp.className = 'ok'; inp.disabled = check.disabled = true; say('✓ ' + q.why);
       } else {
         inp.className = 'no';
-        if (++tries === 1) { onMiss(q); say('Not yet. Have a look at the rule and try once more.', true); }
+        if (++tries === 1) { onMiss(q); say(D.rule?.length ? 'Not yet. Have a look at the rule and try once more.' : 'Not yet. Try once more.', true); }
         else { inp.disabled = check.disabled = true; say(q.answers[0].replace(/'/g, '’') + '  —  ' + q.why, true); }
       }
     });
@@ -243,7 +243,7 @@ function show(n) {
   cur = n;
   [...$('nav').children].forEach((b, i) => b.classList.toggle('on', i === n));
   views.forEach((v, i) => v.hidden = i !== n);
-  $('ruleBtn').hidden = n === 0;
+  $('ruleBtn').hidden = n === 0 || !D.rule?.length;
   if (n !== 0) pauseVideo();
   if (pages[n].done) pages[n].done();
   window.scrollTo(0, 0);
@@ -265,10 +265,11 @@ function build() {
     if (D.rule?.some(r => r.fill)) gapRule(start);
     else {
       if (D.rule?.length) start.append(ruleCard());
+      if (!D.rule?.length) start.append(el('p', { className: 'muted', textContent: 'Three short exercises: choose, write, and find the mistake. Take your time.' }));
       start.append(btn('Start practising →', () => show(1)));
     }
   }
-  pages.push({ name: D.video ? (D.video.pauses ? 'Watch' : 'Watch') : 'Rule', view: start });
+  pages.push({ name: D.video ? 'Watch' : D.rule?.length ? 'Rule' : 'Start', view: start });
   D.steps.forEach((s, k) => {
     const v = el('div', {}, el('p', { className: 'muted', textContent: s.how }));
     s.items.forEach((q, i) => v.append(item(q, i + 1, m => { if (!missed.includes(m)) missed.push(m); })));
