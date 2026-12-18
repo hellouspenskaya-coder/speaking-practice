@@ -40,6 +40,7 @@ nav button.on{background:#0f9d80;color:#fff;border-color:#0f9d80}
 .opts,.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .opt{background:#fff;color:#1e293b;border-color:#cbd5e1}
 input{font:inherit;width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;margin-bottom:8px}
+input.in{width:10em;max-width:62%;display:inline-block;margin:0 4px;padding:3px 8px;border-radius:8px}
 .ok{background:#e7f8f1!important;border-color:#0f9d80!important;color:#0b5d4b!important}
 .no{background:#fdecec!important;border-color:#e08080!important;color:#8c2f2f!important}
 .fb{margin-top:10px;font-size:.97rem}
@@ -126,7 +127,8 @@ $('close').onclick = () => $('sheet').hidden = true;
 $('sheet').onclick = e => { if (e.target === $('sheet')) $('sheet').hidden = true; };
 
 function item(q, n, onMiss) {
-  const box = el('div', { className: 'q' }, el('p', { className: 't', textContent: n + '. ' + (q.type === 'fix' ? q.text : q.text.replace(/___/g, '______')) }));
+  const inline = q.type === 'write' && q.text.includes('___'); // the box sits right in the sentence
+  const box = el('div', { className: 'q' }, el('p', { className: 't', textContent: inline ? '' : n + '. ' + (q.type === 'fix' ? q.text : q.text.replace(/___/g, '______')) }));
   const fb = el('div', { className: 'fb', hidden: true });
   const say = (text, link) => {
     fb.hidden = false; fb.replaceChildren(text + ' ');
@@ -148,16 +150,19 @@ function item(q, n, onMiss) {
     const check = btn('Check', () => {
       if (!norm(inp.value)) return;
       if (q.answers.some(a => norm(a) === norm(inp.value))) {
-        inp.className = 'ok'; inp.disabled = check.disabled = true; say('✓ ' + q.why);
+        inp.className = inline ? 'in ok' : 'ok'; inp.disabled = check.disabled = true; say('✓ ' + q.why);
       } else {
-        inp.className = 'no';
+        inp.className = inline ? 'in no' : 'no';
         if (++tries === 1) { onMiss(q); say(D.rule?.length ? 'Not yet. Have a look at the rule and try once more.' : 'Not yet. Try once more.', true); }
         else { inp.disabled = check.disabled = true; say(q.answers[0].replace(/'/g, '’') + '  —  ' + q.why, true); }
       }
     });
-    inp.oninput = () => inp.className = '';
+    inp.oninput = () => inp.className = inline ? 'in' : '';
     inp.onkeydown = e => { if (e.key === 'Enter' && !check.disabled) check.click(); };
-    box.append(inp, check);
+    if (inline) {
+      const [a, b] = q.text.split('___'); inp.className = 'in';
+      box.firstChild.append(n + '. ' + a, inp, b); box.append(check);
+    } else box.append(inp, check);
   }
   box.append(fb);
   return box;

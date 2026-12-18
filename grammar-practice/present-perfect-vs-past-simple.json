@@ -332,7 +332,7 @@
   },
   {
    "name": "Write",
-   "how": "Write the verb in the right form. Full or short forms are both fine.",
+   "how": "Fill the gap. Full or short forms are both fine.",
    "items": [
     {
      "type": "write",
