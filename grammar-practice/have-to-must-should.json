@@ -372,7 +372,7 @@
   },
   {
    "name": "Write",
-   "how": "Write the modal verb. Full or short forms are both fine.",
+   "how": "Write only the missing words, not the whole sentence. Full or short forms are both fine.",
    "items": [
     {
      "type": "write",
