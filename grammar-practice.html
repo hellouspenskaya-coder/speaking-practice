@@ -115,7 +115,7 @@ function gapRule(root) {
   const read = btn('Just read the rule', () => { fills.forEach(f => f()); check(); }, 'link');
   const go = btn('Start practising →', () => show(1), 'ghost');
   function check() { if (!card.querySelector('.gap')) { read.hidden = true; go.className = ''; } }
-  root.append(el('p', { className: 'muted', textContent: 'Fill in the rule while you watch, or right after.' }), card, el('div', { className: 'row' }, go, read));
+  root.append(el('p', { className: 'muted', textContent: D.video ? 'Fill in the rule while you watch, or right after.' : 'Fill in the rule. Tap the missing words.' }), card, el('div', { className: 'row' }, go, read));
 }
 function openRule(hit) {
   $('sheetRule').replaceChildren(ruleCard(hit)); $('sheet').hidden = false;
@@ -262,7 +262,7 @@ function build() {
       pauseVideo = () => f.contentWindow?.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
       start.append(el('div', { id: 'frame' }, f));
     }
-    if (D.video && D.rule?.some(r => r.fill)) gapRule(start);
+    if (D.rule?.some(r => r.fill)) gapRule(start);
     else {
       if (D.rule?.length) start.append(ruleCard());
       start.append(btn('Start practising →', () => show(1)));

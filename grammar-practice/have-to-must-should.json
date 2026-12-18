@@ -1,0 +1,619 @@
+{
+ "title": "Have to, must, should",
+ "rule": [
+  {
+   "id": "hasto",
+   "ex": "I **have to** wear a uniform at work. She **has to** get up at six.",
+   "fill": [
+    "We use ",
+    {
+     "o": [
+      "have to",
+      "should",
+      "can"
+     ],
+     "a": 0
+    },
+    " when something is necessary because of a rule or a situation. After he, she and it we say ",
+    {
+     "o": [
+      "has to",
+      "have to",
+      "having to"
+     ],
+     "a": 0
+    },
+    "."
+   ]
+  },
+  {
+   "id": "dont",
+   "ex": "You **don’t have to** come early. We can start at ten. He **doesn’t have to** pay.",
+   "fill": [
+    "We use ",
+    {
+     "o": [
+      "don’t have to",
+      "mustn’t"
+     ],
+     "a": 0
+    },
+    " when something is not necessary. You can do it, but you can also not do it."
+   ]
+  },
+  {
+   "id": "ask",
+   "ex": "**Do** you **have to** work on Saturdays? **Does** she **have to** wear a uniform?",
+   "fill": [
+    "To ask about necessity, we use ",
+    {
+     "o": [
+      "Do / Does",
+      "Have / Has",
+      "Must"
+     ],
+     "a": 0
+    },
+    " + subject + ",
+    {
+     "o": [
+      "have to",
+      "has to",
+      "having to"
+     ],
+     "a": 0
+    },
+    ". After Does we still say have to."
+   ]
+  },
+  {
+   "id": "must",
+   "ex": "You **must** stop at a red light. I **must** call my mum tonight.",
+   "fill": [
+    "We use must for strong rules and strong feelings. Must has only one form (",
+    {
+     "o": [
+      "must",
+      "musts"
+     ],
+     "a": 0
+    },
+    "), and the next verb comes ",
+    {
+     "o": [
+      "without to",
+      "with to"
+     ],
+     "a": 0
+    },
+    ": You must go."
+   ]
+  },
+  {
+   "id": "mustnt",
+   "ex": "You **mustn’t** park here. You **don’t have to** pay.",
+   "fill": [
+    "Mustn’t means ",
+    {
+     "o": [
+      "it is forbidden, don’t do it",
+      "it is not necessary"
+     ],
+     "a": 0
+    },
+    ". It is very different from don’t have to, which means ",
+    {
+     "o": [
+      "it is not necessary",
+      "it is forbidden"
+     ],
+     "a": 0
+    },
+    "."
+   ]
+  },
+  {
+   "id": "should",
+   "ex": "You **should** see a doctor. You **shouldn’t** eat so much sugar.",
+   "fill": [
+    "We use ",
+    {
+     "o": [
+      "should",
+      "must"
+     ],
+     "a": 0
+    },
+    " to give advice: it is a good idea. We use ",
+    {
+     "o": [
+      "shouldn’t",
+      "mustn’t"
+     ],
+     "a": 0
+    },
+    " when it is not a good idea. The next verb comes ",
+    {
+     "o": [
+      "without to",
+      "with to"
+     ],
+     "a": 0
+    },
+    "."
+   ]
+  },
+  {
+   "id": "shouldq",
+   "ex": "**Should** I take an umbrella? What **should** we do?",
+   "fill": [
+    "To ask for advice, we put ",
+    {
+     "o": [
+      "should",
+      "do"
+     ],
+     "a": 0
+    },
+    " before the subject: Should I call her? We do not use do / does with should."
+   ]
+  },
+  {
+   "id": "past",
+   "ex": "I **had to** get up at five yesterday. They **had to** wait for an hour.",
+   "fill": [
+    "Have to has a past form: ",
+    {
+     "o": [
+      "had to",
+      "have had to",
+      "must had"
+     ],
+     "a": 0
+    },
+    ". It is the same for all people. Must has no past form, so we use it instead."
+   ]
+  },
+  {
+   "id": "pastq",
+   "ex": "**Did** you **have to** wait? We **didn’t have to** pay.",
+   "fill": [
+    "In the past, questions and negatives use ",
+    {
+     "o": [
+      "did / didn’t",
+      "had / hadn’t"
+     ],
+     "a": 0
+    },
+    " + ",
+    {
+     "o": [
+      "have to",
+      "had to"
+     ],
+     "a": 0
+    },
+    ": Did you have to wait? We didn’t have to pay."
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "name": "Choose",
+   "how": "Tap the one that fits.",
+   "items": [
+    {
+     "type": "choose",
+     "text": "In my country you ___ wear a seat belt. It’s the law.",
+     "options": [
+      "have to",
+      "don’t have to"
+     ],
+     "answer": 0,
+     "rule": "hasto",
+     "why": "It’s the law: it is necessary.",
+     "again": {
+      "type": "choose",
+      "text": "Children ___ go to school until they are sixteen. It’s the rule.",
+      "options": [
+       "have to",
+       "don’t have to"
+      ],
+      "answer": 0,
+      "rule": "hasto",
+      "why": "It’s a rule: it is necessary."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "It’s Sunday, so I ___ get up early.",
+     "options": [
+      "don’t have to",
+      "have to"
+     ],
+     "answer": 0,
+     "rule": "dont",
+     "why": "Sunday: it is not necessary, I can sleep.",
+     "again": {
+      "type": "choose",
+      "text": "The shop is next door, so we ___ take the car.",
+      "options": [
+       "don’t have to",
+       "have to"
+      ],
+      "answer": 0,
+      "rule": "dont",
+      "why": "It’s very near: not necessary."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "You ___ use your phone in the exam. It is not allowed.",
+     "options": [
+      "mustn’t",
+      "don’t have to"
+     ],
+     "answer": 0,
+     "rule": "mustnt",
+     "why": "Not allowed = forbidden = mustn’t.",
+     "again": {
+      "type": "choose",
+      "text": "You ___ touch that wire! It’s dangerous.",
+      "options": [
+       "mustn’t",
+       "don’t have to"
+      ],
+      "answer": 0,
+      "rule": "mustnt",
+      "why": "Dangerous, forbidden: mustn’t."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "You ___ pay to enter the museum. It’s free.",
+     "options": [
+      "don’t have to",
+      "mustn’t"
+     ],
+     "answer": 0,
+     "rule": "mustnt",
+     "why": "It’s free: not necessary. It is not forbidden to pay!",
+     "again": {
+      "type": "choose",
+      "text": "You ___ bring a pen. We have extra ones.",
+      "options": [
+       "don’t have to",
+       "mustn’t"
+      ],
+      "answer": 0,
+      "rule": "mustnt",
+      "why": "We have extra ones: not necessary."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "You look tired. You ___ go to bed early tonight.",
+     "options": [
+      "should",
+      "shouldn’t"
+     ],
+     "answer": 0,
+     "rule": "should",
+     "why": "Advice: it is a good idea.",
+     "again": {
+      "type": "choose",
+      "text": "You have a headache. You ___ work on the computer all day.",
+      "options": [
+       "shouldn’t",
+       "should"
+      ],
+      "answer": 0,
+      "rule": "should",
+      "why": "Not a good idea: shouldn’t."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "___ she ___ work on Saturdays?",
+     "options": [
+      "Does … have to",
+      "Has … to"
+     ],
+     "answer": 0,
+     "rule": "ask",
+     "why": "Question: Does + subject + have to.",
+     "again": {
+      "type": "choose",
+      "text": "___ you ___ wear a uniform at school?",
+      "options": [
+       "Do … have to",
+       "Have … to"
+      ],
+      "answer": 0,
+      "rule": "ask",
+      "why": "Question: Do + subject + have to."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "When I was a child, I ___ walk to school every day. We had no car.",
+     "options": [
+      "had to",
+      "have to"
+     ],
+     "answer": 0,
+     "rule": "past",
+     "why": "Past: had to.",
+     "again": {
+      "type": "choose",
+      "text": "Last year my brother ___ get up at five for his job.",
+      "options": [
+       "had to",
+       "has to"
+      ],
+      "answer": 0,
+      "rule": "past",
+      "why": "Last year = past: had to."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "___ you ___ pay for the parking yesterday?",
+     "options": [
+      "Did … have to",
+      "Had … to"
+     ],
+     "answer": 0,
+     "rule": "pastq",
+     "why": "Past question: Did + subject + have to.",
+     "again": {
+      "type": "choose",
+      "text": "___ they ___ wait long at the airport?",
+      "options": [
+       "Did … have to",
+       "Had … to"
+      ],
+      "answer": 0,
+      "rule": "pastq",
+      "why": "Past question: Did + subject + have to."
+     }
+    }
+   ]
+  },
+  {
+   "name": "Write",
+   "how": "Write the modal verb. Full or short forms are both fine.",
+   "items": [
+    {
+     "type": "write",
+     "text": "She ___ (have to) get up at six every day.",
+     "answers": [
+      "has to"
+     ],
+     "rule": "hasto",
+     "why": "She → has to.",
+     "again": {
+      "type": "write",
+      "text": "My brother ___ (have to) wear a suit at work.",
+      "answers": [
+       "has to"
+      ],
+      "rule": "hasto",
+      "why": "My brother = he → has to."
+     }
+    },
+    {
+     "type": "write",
+     "text": "We ___ (not / have to) wear a tie at work.",
+     "answers": [
+      "don’t have to",
+      "do not have to"
+     ],
+     "rule": "dont",
+     "why": "Not necessary: don’t have to.",
+     "again": {
+      "type": "write",
+      "text": "I ___ (not / have to) cook tonight. We are eating out.",
+      "answers": [
+       "don’t have to",
+       "do not have to"
+      ],
+      "rule": "dont",
+      "why": "Not necessary: don’t have to."
+     }
+    },
+    {
+     "type": "write",
+     "text": "Does he ___ (have to) wear a uniform?",
+     "answers": [
+      "have to"
+     ],
+     "rule": "ask",
+     "why": "After Does we say have to.",
+     "again": {
+      "type": "write",
+      "text": "Does your sister ___ (have to) work on Sundays?",
+      "answers": [
+       "have to"
+      ],
+      "rule": "ask",
+      "why": "After Does we say have to."
+     }
+    },
+    {
+     "type": "write",
+     "text": "You ___ (not / must) eat in the lab. It’s dangerous.",
+     "answers": [
+      "mustn’t",
+      "must not"
+     ],
+     "rule": "mustnt",
+     "why": "Forbidden: mustn’t.",
+     "again": {
+      "type": "write",
+      "text": "You ___ (not / must) smoke in the hospital.",
+      "answers": [
+       "mustn’t",
+       "must not"
+      ],
+      "rule": "mustnt",
+      "why": "Forbidden: mustn’t."
+     }
+    },
+    {
+     "type": "write",
+     "text": "I ___ (have to) finish the report last night, so I went to bed late.",
+     "answers": [
+      "had to"
+     ],
+     "rule": "past",
+     "why": "Last night → had to.",
+     "again": {
+      "type": "write",
+      "text": "We ___ (have to) leave early yesterday.",
+      "answers": [
+       "had to"
+      ],
+      "rule": "past",
+      "why": "Yesterday → had to."
+     }
+    },
+    {
+     "type": "write",
+     "text": "We ___ (not / have to) pay yesterday. It was free.",
+     "answers": [
+      "didn’t have to",
+      "did not have to"
+     ],
+     "rule": "pastq",
+     "why": "Past negative: didn’t have to.",
+     "again": {
+      "type": "write",
+      "text": "I ___ (not / have to) wait. The doctor saw me at once.",
+      "answers": [
+       "didn’t have to",
+       "did not have to"
+      ],
+      "rule": "pastq",
+      "why": "Past negative: didn’t have to."
+     }
+    }
+   ]
+  },
+  {
+   "name": "Find the mistake",
+   "how": "There is one mistake in each sentence. Correct it right in the box.",
+   "items": [
+    {
+     "type": "fix",
+     "text": "She have to work on Saturdays.",
+     "answers": [
+      "She has to work on Saturdays."
+     ],
+     "rule": "hasto",
+     "why": "She → has to.",
+     "again": {
+      "type": "fix",
+      "text": "My dad have to leave at six.",
+      "answers": [
+       "My dad has to leave at six."
+      ],
+      "rule": "hasto",
+      "why": "He → has to."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "You don’t must run in the corridor.",
+     "answers": [
+      "You mustn’t run in the corridor."
+     ],
+     "rule": "mustnt",
+     "why": "Forbidden: mustn’t, not don’t must.",
+     "again": {
+      "type": "fix",
+      "text": "We don’t must talk in the library.",
+      "answers": [
+       "We mustn’t talk in the library."
+      ],
+      "rule": "mustnt",
+      "why": "Forbidden: mustn’t."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "Does he has to wear a uniform?",
+     "answers": [
+      "Does he have to wear a uniform?"
+     ],
+     "rule": "ask",
+     "why": "After Does: have to.",
+     "again": {
+      "type": "fix",
+      "text": "Does she has to work late?",
+      "answers": [
+       "Does she have to work late?"
+      ],
+      "rule": "ask",
+      "why": "After Does: have to."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "You should to see a doctor.",
+     "answers": [
+      "You should see a doctor."
+     ],
+     "rule": "should",
+     "why": "After should, no to.",
+     "again": {
+      "type": "fix",
+      "text": "You should to drink more water.",
+      "answers": [
+       "You should drink more water."
+      ],
+      "rule": "should",
+      "why": "After should, no to."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "Yesterday I must get up at five.",
+     "answers": [
+      "Yesterday I had to get up at five."
+     ],
+     "rule": "past",
+     "why": "Must has no past: had to.",
+     "again": {
+      "type": "fix",
+      "text": "Last week we must work on Sunday.",
+      "answers": [
+       "Last week we had to work on Sunday."
+      ],
+      "rule": "past",
+      "why": "Must has no past: had to."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "Did you had to wait long?",
+     "answers": [
+      "Did you have to wait long?"
+     ],
+     "rule": "pastq",
+     "why": "After Did: have to.",
+     "again": {
+      "type": "fix",
+      "text": "Did they had to pay?",
+      "answers": [
+       "Did they have to pay?"
+      ],
+      "rule": "pastq",
+      "why": "After Did: have to."
+     }
+    }
+   ]
+  }
+ ]
+}

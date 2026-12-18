@@ -1,0 +1,173 @@
+{
+  "kind": "grammarTest",
+  "topic": "Have to, must, should",
+  "level": "A2",
+  "intro": "have to / don’t have to, must / mustn’t, should / shouldn’t, questions, and the past (had to, did you have to). 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct option.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "In many countries, drivers ___ wear a seat belt. It’s the law.",
+          "options": [
+            "have to",
+            "don’t have to",
+            "shouldn’t"
+          ],
+          "answer": 0,
+          "why": "A law = necessary: have to."
+        },
+        {
+          "q": "You ___ use your phone during the exam. It’s forbidden.",
+          "options": [
+            "don’t have to",
+            "mustn’t",
+            "should"
+          ],
+          "answer": 1,
+          "why": "Forbidden = mustn’t."
+        },
+        {
+          "q": "You ___ bring food. There will be plenty at the party.",
+          "options": [
+            "mustn’t",
+            "don’t have to",
+            "have to"
+          ],
+          "answer": 1,
+          "why": "Not necessary = don’t have to."
+        },
+        {
+          "q": "Does your sister ___ work on Saturdays?",
+          "options": [
+            "has to",
+            "have to",
+            "having to"
+          ],
+          "answer": 1,
+          "why": "After Does we use have to."
+        },
+        {
+          "q": "You look pale. I think you ___ see a doctor.",
+          "options": [
+            "should",
+            "shouldn’t",
+            "mustn’t"
+          ],
+          "answer": 0,
+          "why": "Advice = should."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word or words. The words in brackets help you.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "My brother",
+          "hint": "have to",
+          "post": "get up at five every day for his job.",
+          "answer": "has to",
+          "why": "he → has to."
+        },
+        {
+          "pre": "We",
+          "hint": "not / have to",
+          "post": "wear a uniform at my school. We can wear what we like.",
+          "answer": "don’t have to",
+          "why": "Not necessary = don’t have to.",
+          "alt": [
+            "do not have to"
+          ]
+        },
+        {
+          "pre": "Children",
+          "hint": "not / must",
+          "post": "play with matches. It’s dangerous.",
+          "answer": "mustn’t",
+          "why": "Forbidden = mustn’t.",
+          "alt": [
+            "must not"
+          ]
+        },
+        {
+          "pre": "I’m not sure what to do.",
+          "hint": "asking for advice",
+          "post": "I call him now?",
+          "answer": "Should",
+          "why": "Asking for advice: Should + I.",
+          "alt": [
+            "should"
+          ]
+        },
+        {
+          "pre": "Yesterday I",
+          "hint": "have to",
+          "post": "stay at home and look after my little brother.",
+          "answer": "had to",
+          "why": "Past of have to = had to."
+        },
+        {
+          "pre": "",
+          "hint": "past question",
+          "post": "you have to pay for the parking last night?",
+          "answer": "Did",
+          "why": "Past question: Did + you + have to.",
+          "alt": [
+            "did"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "She have to leave at six tomorrow.",
+          "corrected": "She has to leave at six tomorrow.",
+          "why": "she → has to."
+        },
+        {
+          "sentence": "You should to drink more water.",
+          "corrected": "You should drink more water.",
+          "why": "After should we do not use to."
+        },
+        {
+          "sentence": "We didn’t had to wait long.",
+          "corrected": "We didn’t have to wait long.",
+          "why": "After didn’t we use have to.",
+          "alt": [
+            "We did not have to wait long."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct form, 1 for meaning and use",
+      "prompt": "Write two sentences:",
+      "items": [
+        {
+          "prompt": "Write one sentence about a rule at your work, school or home. Use have to or must.",
+          "criteria": "Accept any correct sentence with have to / has to / must (or mustn’t / don’t have to).",
+          "example": "I have to wear a helmet when I ride a bike."
+        },
+        {
+          "prompt": "Write one sentence with the past: something you had to do last week.",
+          "criteria": "Accept a correct sentence with had to / didn’t have to.",
+          "example": "Last week I had to work late on Tuesday."
+        }
+      ]
+    }
+  ]
+}
