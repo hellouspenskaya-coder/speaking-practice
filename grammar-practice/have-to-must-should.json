@@ -193,24 +193,24 @@
    "items": [
     {
      "type": "choose",
-     "text": "In my country you ___ wear a seat belt. It’s the law.",
+     "text": "My shop opens at seven, so I ___ get up early.",
      "options": [
       "have to",
       "don’t have to"
      ],
      "answer": 0,
      "rule": "hasto",
-     "why": "It’s the law: you have no choice.",
+     "why": "The situation says it is a must: have to.",
      "again": {
       "type": "choose",
-      "text": "Children ___ go to school until they are sixteen. It’s the rule.",
+      "text": "My bus leaves at six, so we ___ leave home early.",
       "options": [
        "have to",
        "don’t have to"
       ],
       "answer": 0,
       "rule": "hasto",
-      "why": "It’s a rule: you have no choice."
+      "why": "The situation says it is a must: have to."
      }
     },
     {

@@ -11,14 +11,14 @@
       "pointsLabel": "1 point each",
       "items": [
         {
-          "q": "In many countries, drivers ___ wear a seat belt. It’s the law.",
+          "q": "The bus leaves at six, so my brother ___ get up very early.",
           "options": [
+            "has to",
             "have to",
-            "don’t have to",
-            "shouldn’t"
+            "having to"
           ],
           "answer": 0,
-          "why": "A law: you have no choice, so have to."
+          "why": "he → has to."
         },
         {
           "q": "You ___ use your phone during the exam. It’s forbidden.",
