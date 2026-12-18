@@ -1,7 +1,6 @@
 {
  "title": "Have to, must, should",
- "rule": [],
- "ruleDraft": [
+ "rule": [
   {
    "id": "hasto",
    "ex": "I **have to** wear a uniform. She **has to** get up at six.",
