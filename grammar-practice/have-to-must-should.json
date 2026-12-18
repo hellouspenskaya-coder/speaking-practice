@@ -1,5 +1,6 @@
 {
  "title": "Have to, must, should",
+ "noRuleFirst": true,
  "rule": [
   {
    "id": "hasto",

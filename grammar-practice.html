@@ -262,14 +262,15 @@ function build() {
       pauseVideo = () => f.contentWindow?.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
       start.append(el('div', { id: 'frame' }, f));
     }
-    if (D.rule?.some(r => r.fill)) gapRule(start);
+    const hideRule = D.noRuleFirst || !D.rule?.length; // rules stay in the Rule button, shown after a mistake
+    if (!hideRule && D.rule.some(r => r.fill)) gapRule(start);
     else {
-      if (D.rule?.length) start.append(ruleCard());
-      if (!D.rule?.length) start.append(el('p', { className: 'muted', textContent: 'Three short exercises: choose, write, and find the mistake. Take your time.' }));
+      if (!hideRule) start.append(ruleCard());
+      if (hideRule) start.append(el('p', { className: 'muted', textContent: 'Three short exercises: choose, write, and find the mistake. Take your time.' }));
       start.append(btn('Start practising →', () => show(1)));
     }
   }
-  pages.push({ name: D.video ? 'Watch' : D.rule?.length ? 'Rule' : 'Start', view: start });
+  pages.push({ name: D.video ? 'Watch' : D.rule?.length && !D.noRuleFirst ? 'Rule' : 'Start', view: start });
   D.steps.forEach((s, k) => {
     const v = el('div', {}, el('p', { className: 'muted', textContent: s.how }));
     s.items.forEach((q, i) => v.append(item(q, i + 1, m => { if (!missed.includes(m)) missed.push(m); })));
