@@ -99,6 +99,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   <section id="paneDays">
     <nav class="days" id="days" aria-label="Days"></nav>
     <div class="row" style="margin-top:8px"><label for="pick" class="meta">Other date</label><input type="date" id="pick" style="min-height:44px;font:inherit;font-size:16px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)"><button class="b" id="goToday">Today</button></div>
+    <div id="missing" style="margin-top:14px"></div>
     <div id="list" style="margin-top:14px"></div>
     <div id="unknown" style="margin-top:14px"></div>
   </section>
@@ -208,7 +209,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         if(r.addedToLesson)t+=' '+r.addedToLesson+' assignment(s) added to the lesson.';
         if(r.sentToQueue)t+=' '+r.sentToQueue+' set(s) put in To send.';
         if(r.moneyRow)t+=' Payment added to Money Flow.';
-        l.desk=j.desk;var nc=card(l,data);c0.replaceWith(nc);nc.querySelector('.msg.saved').textContent=t;
+        l.desk=j.desk;loadMissing();var nc=card(l,data);c0.replaceWith(nc);nc.querySelector('.msg.saved').textContent=t;
       }).catch(function(e){say(m,e.message,1);busy(sv,false)});
     };
     var rr=el('div','row');rr.appendChild(sv);bt.appendChild(rr);bt.appendChild(m);
@@ -231,7 +232,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       if(mo.unpriced)t+=' '+mo.unpriced+' lesson'+(mo.unpriced>1?'s':'')+' without a price.';
     }
     b.appendChild(el('div','prog'+(mo.balance<0?' no':''),who+t));
-    b.appendChild(el('div','sub',mo.lessons+' lesson'+(mo.lessons===1?'':'s')+' and '+eur(mo.paid)+' paid since '+mo.since.split('-').reverse().join('.')+(mo.startSet?'':'; the balance before that is not entered yet, so it counts from zero.')));
+    b.appendChild(el('div','sub',mo.lessons+' lesson'+(mo.lessons===1?'':'s')+' and '+eur(mo.paid)+' paid since '+String(mo.since||'').split('-').reverse().join('.')+(mo.startSet?'':'; the balance before that is not entered yet, so it counts from zero.')));
     return b;
   }
 
@@ -242,6 +243,8 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     left.appendChild(el('span','t',l.time));left.appendChild(el('span','n',l.student));
     head.appendChild(left);
     var pills=el('div','row');pills.appendChild(el('span','pill',l.office?'office':'online'));if(l.level)pills.appendChild(el('span','pill',l.level));
+    var zl=dk.zoomLink||l.zoom;
+    if(zl&&!l.office){var zb=el('a','b p','Join Zoom');zb.href=zl;zb.target='_blank';zb.rel='noopener';zb.style.cssText='display:inline-flex;align-items:center;text-decoration:none;min-height:36px;padding:0 12px';pills.appendChild(zb)}
     if(dk.notionUrl){var a=el('a','nl','Open in Notion');a.href=dk.notionUrl;a.target='_blank';a.rel='noopener';pills.appendChild(a)}
     head.appendChild(pills);c.appendChild(head);
 
@@ -430,7 +433,19 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     });
   }
 
-  drawDays();load();
+  function loadMissing(){
+    var box=$('missing');if(!KEY)return;
+    api('lessonsMissing').then(function(j){box.textContent='';if(!j.missing.length)return;
+      var c=el('div','card');c.style.borderColor='var(--warn)';
+      c.appendChild(el('h2',null,'Not written yet'));
+      c.appendChild(el('p','meta','Lessons of the last two weeks that are over but have no row in Progress. Tap one to open its day.'));
+      var ul=el('div');ul.style.cssText='display:flex;flex-direction:column;gap:6px';
+      j.missing.forEach(function(x){var b=el('button','b');b.style.textAlign='left';b.textContent=dname(x.date)+' '+(+x.date.slice(8))+'.'+x.date.slice(5,7)+'  ·  '+x.time+'  ·  '+x.student;
+        b.onclick=function(){current=x.date;anchor=addDays(current,-3);drawDays();load();window.scrollTo(0,$('list').offsetTop-10)};ul.appendChild(b)});
+      c.appendChild(ul);box.appendChild(c);
+    }).catch(function(){});
+  }
+  drawDays();load();loadMissing();
 })();
 </script>
 </body>
