@@ -268,6 +268,16 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       var bs=block('Sets');
       if(dk.sent&&dk.sent.length)bs.appendChild(list(dk.sent,function(li,x){li.appendChild(el('span','d','sent '+dmy(x.sent)));li.appendChild(document.createTextNode(x.title))}));
       if(dk.toSend&&dk.toSend.length)bs.appendChild(list(dk.toSend,function(li,x){li.appendChild(el('span','d','waiting'));li.appendChild(document.createTextNode(x.title))}));
+      if(dk.toSend&&dk.toSend.length){
+        var sn=el('button','b p','Send now'),sm=el('div','msg');var srow=el('div','row');srow.appendChild(sn);srow.appendChild(sm);bs.appendChild(srow);
+        sn.onclick=function(){busy(sn,true);say(sm,'Sending…');api('lessonsSendNow',{body:{studentId:l.studentId,studentName:l.student,date:data.date}}).then(function(j){
+          var d=j.delivery||{};
+          if(d.mode&&d.mode.indexOf('dry')===0){say(sm,'Delivery is in dry-run mode: nothing was sent.',1);busy(sn,false);return}
+          if(j.desk){var keep=l.desk.money;l.desk=j.desk;if(!l.desk.money)l.desk.money=keep}
+          var nc=card(l,data);c.replaceWith(nc);
+          nc.querySelector('.msg.saved').textContent=(d.sent&&d.sent.length?'Sent: '+d.sent.length+' email'+(d.sent.length>1?'s':'')+' went out.':'Nothing went out.')+(d.failed&&d.failed.length?' Failed: '+d.failed.map(function(f){return f.to}).join(', '):'');
+        }).catch(function(e){say(sm,e.message,1);busy(sn,false)})};
+      }
       c.appendChild(bs);
     }
     if(dk.errors&&dk.errors.length)c.appendChild(el('div','msg err',dk.errors.join(' · ')));
