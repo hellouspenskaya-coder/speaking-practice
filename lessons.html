@@ -223,7 +223,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     if(mo.error){b.appendChild(el('div','msg err',mo.error));return b}
     var who=mo.firm?'Paid by '+mo.firm+(mo.members>1?' (shared by '+mo.members+')':'')+'. ':'';
     var t;
-    if(mo.lessons&&mo.unpriced===mo.lessons)t=mo.lessons+' lessons, '+eur(mo.paid)+' paid. No prices yet, so no balance.';
+    if(mo.lessons&&mo.unpriced===mo.lessons)t='No balance yet: lessons have no price.';
     else{
       var n=mo.price?Math.round(Math.abs(mo.balance)/mo.price*10)/10:null;
       if(Math.abs(mo.balance)<0.01)t='Settled.';
@@ -232,7 +232,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       if(mo.unpriced)t+=' '+mo.unpriced+' lesson'+(mo.unpriced>1?'s':'')+' without a price.';
     }
     b.appendChild(el('div','prog'+(mo.balance<0?' no':''),who+t));
-    b.appendChild(el('div','sub',mo.lessons+' lesson'+(mo.lessons===1?'':'s')+' and '+eur(mo.paid)+' paid since '+String(mo.since||'').split('-').reverse().join('.')+(mo.startSet?'':'; the balance before that is not entered yet, so it counts from zero.')));
+    if(mo.lastPay)b.appendChild(el('div','sub','Last payment: '+eur(mo.lastPay.amount)+', '+(+mo.lastPay.date.slice(8))+'.'+mo.lastPay.date.slice(5,7)+'.'+mo.lastPay.date.slice(0,4)));
     return b;
   }
 
