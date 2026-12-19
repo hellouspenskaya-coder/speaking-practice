@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Lessons · Anna | WeTalk</title>
+<title>Desk · Anna | WeTalk</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -45,6 +45,16 @@ select,input[type=password]{min-height:44px;font:inherit;font-size:16px;padding:
 .unk .u{display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:10px}
 .unk .u .tt{flex:1 1 200px;font-weight:500}
 .empty{color:var(--muted);padding:12px 0}
+.blk{display:flex;flex-direction:column;gap:4px}
+.blk .lb{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.blk ul{margin:0;padding-left:18px;font-size:15px}
+.blk li{margin:2px 0}
+.blk .d{color:var(--muted);font-size:13px;margin-right:6px}
+textarea.idea{min-height:64px}
+details.rem{border-top:1px solid var(--line);padding-top:10px}
+details.rem summary{cursor:pointer;font-size:14px;color:var(--muted);min-height:32px}
+details.rem[open] summary{margin-bottom:10px}
+a.nl{font-size:14px;color:var(--accent-ink);font-weight:600}
 .tabs{display:flex;gap:6px;border-bottom:1px solid var(--line)}
 .tabs button{min-height:44px;padding:0 16px;border:0;border-bottom:3px solid transparent;background:none;color:var(--muted);font:inherit;font-size:16px;font-weight:600;cursor:pointer}
 .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
@@ -64,9 +74,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 <main>
   <div>
     <div class="meta">Anna | WeTalk</div>
-    <h1>Lessons</h1>
+    <h1>Desk</h1>
   </div>
-  <div class="test">Test mode: students get nothing, and nothing is written to Progress or Money Flow yet. The page only reads.</div>
+  <div class="test">Test mode: students get nothing. Nothing is written to Progress or Money Flow yet; only “Next” is saved, into the student’s idea field.</div>
   <div id="keyBox" class="card" hidden>
     <h2>Page key</h2>
     <p class="meta" style="margin:0">Enter the key once; this browser remembers it.</p>
@@ -97,7 +107,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   function vilniusToday(){return new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Vilnius'}).format(new Date())}
   function addDays(ymd,n){var d=new Date(ymd+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
   function dname(ymd,long){var d=new Date(ymd+'T12:00:00Z');return long?d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}):DOW[d.getUTCDay()]}
-  var today=vilniusToday(),current=addDays(today,1);
+  var today=vilniusToday(),current=today;
 
   function api(action,opts){
     opts=opts||{};
@@ -122,21 +132,54 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   $('pick').onchange=function(){if(!$('pick').value)return;current=$('pick').value;anchor=addDays(current,-3);drawDays();load()};
   $('goToday').onclick=function(){current=today;anchor=null;drawDays();load()};
 
+  function dmy(ymd){return (+ymd.slice(8))+'.'+ymd.slice(5,7)}
+  function lessonLine(r){var t=r.title||'(no text)';if(r.ht)t+=' · HT: '+r.ht;if(r.assignments&&r.assignments.length)t+=' · '+r.assignments.join(', ');if(r.more)t+=' +'+r.more;if(r.payment)t+=' · '+r.payment;return t}
+  function block(label){var b=el('div','blk');b.appendChild(el('div','lb',label));return b}
+  function list(items,fn){var ul=el('ul');items.forEach(function(x){var li=el('li');fn(li,x);ul.appendChild(li)});return ul}
+
   function card(l,data){
-    var c=el('div','card'+(l.office?' office':'')+(l.status!=='ok'?' off':''));
+    var c=el('div','card'+(l.office?' office':''));
+    var dk=l.desk||{errors:[]};
     var head=el('div','head'),left=el('div');
     left.appendChild(el('span','t',l.time));left.appendChild(el('span','n',l.student));
     head.appendChild(left);
     var pills=el('div','row');pills.appendChild(el('span','pill',l.office?'office':'online'));if(l.level)pills.appendChild(el('span','pill',l.level));
+    if(dk.notionUrl){var a=el('a','nl','Open in Notion');a.href=dk.notionUrl;a.target='_blank';a.rel='noopener';pills.appendChild(a)}
     head.appendChild(pills);c.appendChild(head);
-    c.appendChild(progLine(l));
-    var st=el('div','meta');
+
+    // Today
+    var bt=block('This lesson');
+    if(dk.today&&dk.today.length)dk.today.forEach(function(r){bt.appendChild(el('div','prog',lessonLine(r)))});
+    else bt.appendChild(el('div','prog no','Not in Progress yet.'));
+    c.appendChild(bt);
+
+    // Next (idea)
+    var bn=block('Next');var ta2=el('textarea','idea');ta2.value=dk.idea||'';ta2.placeholder='What to do next time';ta2.setAttribute('aria-label','Next for '+l.student);
+    var m2=el('div','msg'),sv=el('button','b','Save next');sv.disabled=true;var saved=ta2.value;
+    ta2.oninput=function(){sv.disabled=ta2.value===saved};
+    sv.onclick=function(){busy(sv,true);api('lessonsSave',{body:{type:'idea',studentId:l.studentId,idea:ta2.value.trim()}}).then(function(){saved=ta2.value;say(m2,'Saved in Notion (idea).')}).catch(function(e){say(m2,e.message,1)}).then(function(){busy(sv,false);sv.disabled=ta2.value===saved})};
+    bn.appendChild(ta2);var rr=el('div','row');rr.appendChild(sv);rr.appendChild(m2);bn.appendChild(rr);c.appendChild(bn);
+
+    // Earlier lessons
+    if(dk.recent&&dk.recent.length){var be=block('Earlier');be.appendChild(list(dk.recent,function(li,r){li.appendChild(el('span','d',dmy(r.date)));li.appendChild(document.createTextNode(lessonLine(r)))}));c.appendChild(be)}
+
+    // Sent and waiting
+    if((dk.sent&&dk.sent.length)||(dk.toSend&&dk.toSend.length)){
+      var bs=block('Sets');
+      if(dk.sent&&dk.sent.length)bs.appendChild(list(dk.sent,function(li,x){li.appendChild(el('span','d','sent '+dmy(x.sent)));li.appendChild(document.createTextNode(x.title))}));
+      if(dk.toSend&&dk.toSend.length)bs.appendChild(list(dk.toSend,function(li,x){li.appendChild(el('span','d','waiting'));li.appendChild(document.createTextNode(x.title))}));
+      c.appendChild(bs);
+    }
+    if(dk.errors&&dk.errors.length)c.appendChild(el('div','msg err',dk.errors.join(' · ')));
+
+    // Reminder, folded
+    var det=el('details','rem'),sum=el('summary');
     var when=dname(l.sendOn)+' '+(+l.sendOn.slice(8))+', about 9:00';
-    st.textContent=l.status==='holiday'?'On holiday in Notion: no reminder.':l.status==='noEmail'?'No email in Notion: no reminder.':l.status==='skip'?'Switched off for this lesson: no reminder.':'Reminder would go '+when+' to '+l.to+(data.live?'':' (test mode: not sent)');
-    c.appendChild(st);
-    var ta=el('textarea');ta.value=l.text;ta.id='t-'+l.id;ta.setAttribute('aria-label','Reminder text for '+l.student);c.appendChild(ta);
+    function sumText(){return l.status==='holiday'?'Reminder: off (on holiday)':l.status==='noEmail'?'Reminder: no email in Notion':l.skip?'Reminder: off for this lesson':'Reminder: on · '+when+(data.live?'':' · test mode')}
+    sum.textContent=sumText();det.appendChild(sum);
+    var ta=el('textarea');ta.value=l.text;ta.id='t-'+l.id;ta.setAttribute('aria-label','Reminder text for '+l.student);det.appendChild(ta);
     var msg=el('div','msg');
-    var row=el('div','row');
+    var row=el('div','row');row.style.marginTop='8px';
     var save=el('button','b p','Save text');save.disabled=true;
     ta.oninput=function(){save.disabled=ta.value===l.text};
     save.onclick=function(){busy(save,true);var t=ta.value.trim()===l.usualText.trim()?'':ta.value;api('lessonsSave',{body:{type:'lesson',id:l.id,date:data.date,text:t,skip:l.skip}}).then(function(){l.text=ta.value;l.custom=!!t;save.disabled=true;say(msg,t?'Saved: this lesson uses your text.':'Saved: usual text.');reset.hidden=!l.custom}).catch(function(e){say(msg,e.message,1)}).then(function(){busy(save,false);save.disabled=ta.value===l.text})};
@@ -144,26 +187,15 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     reset.onclick=function(){busy(reset,true);api('lessonsSave',{body:{type:'lesson',id:l.id,date:data.date,text:'',skip:l.skip}}).then(function(){ta.value=l.usualText;l.text=l.usualText;l.custom=false;reset.hidden=true;save.disabled=true;say(msg,'Back to the usual text.')}).catch(function(e){say(msg,e.message,1)}).then(function(){busy(reset,false)})};
     var test=el('button','b','Send me a test');
     test.onclick=function(){if(ta.value!==l.text){say(msg,'Save the text first.',1);return}busy(test,true);api('lessonsTest',{body:{date:data.date,id:l.id}}).then(function(j){say(msg,'Test copy sent to '+j.to+'.')}).catch(function(e){say(msg,e.message,1)}).then(function(){busy(test,false)})};
-    row.appendChild(save);row.appendChild(reset);row.appendChild(test);c.appendChild(row);
+    row.appendChild(save);row.appendChild(reset);row.appendChild(test);det.appendChild(row);
     if(l.status==='ok'||l.status==='skip'){
       var sw=el('label','sw'),cb=el('input');cb.type='checkbox';cb.checked=!l.skip;cb.id='s-'+l.id;
       sw.appendChild(cb);sw.appendChild(document.createTextNode('Send a reminder for this lesson'));
-      cb.onchange=function(){cb.disabled=true;var t=l.custom?l.text:'';api('lessonsSave',{body:{type:'lesson',id:l.id,date:data.date,text:t,skip:!cb.checked}}).then(function(){l.skip=!cb.checked;l.status=l.skip?'skip':'ok';say(msg,l.skip?'No reminder for this lesson.':'Reminder on.');c.classList.toggle('off',l.skip);st.textContent=l.skip?'Switched off for this lesson: no reminder.':'Reminder would go '+when+' to '+l.to+(data.live?'':' (test mode: not sent)')}).catch(function(e){cb.checked=!cb.checked;say(msg,e.message,1)}).then(function(){cb.disabled=false})};
-      c.appendChild(sw);
+      cb.onchange=function(){cb.disabled=true;var t=l.custom?l.text:'';api('lessonsSave',{body:{type:'lesson',id:l.id,date:data.date,text:t,skip:!cb.checked}}).then(function(){l.skip=!cb.checked;l.status=l.skip?'skip':'ok';say(msg,l.skip?'No reminder for this lesson.':'Reminder on.');sum.textContent=sumText()}).catch(function(e){cb.checked=!cb.checked;say(msg,e.message,1)}).then(function(){cb.disabled=false})};
+      det.appendChild(sw);
     }
-    c.appendChild(msg);
+    det.appendChild(msg);c.appendChild(det);
     return c;
-  }
-  function progLine(l){
-    var p=l.progress||{};
-    if(p.error)return el('div','prog no','Progress: '+p.error);
-    if(!p.rows||!p.rows.length)return el('div','prog no','Not in Progress yet for this day.');
-    var r=p.rows[0],t='In Progress: '+(r.title||'(no text)');
-    if(r.payment)t+=' · '+r.payment;
-    if(r.ht)t+=' · HT: '+r.ht;
-    if(r.assignments)t+=' · '+r.assignments+' assignment'+(r.assignments>1?'s':'');
-    if(p.rows.length>1)t+=' · '+p.rows.length+' rows this day';
-    return el('div','prog',t);
   }
   function busy(b,on){b.disabled=on}
   function say(m,t,err){m.textContent=t;m.className='msg'+(err?' err':'')}
