@@ -9,7 +9,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#F7F5F0;--card:#fff;--line:#E4E0D6;--ink:#1E2321;--muted:#5F6662;--accent:#1F6F5B;--accent-soft:#E3F0EB;--accent-ink:#165244;--warm:#FBEFE3;--warn:#B4500F;--test:#FFF3C4}
-@media (prefers-color-scheme:dark){:root{--bg:#161A18;--card:#1F2522;--line:#2E3631;--ink:#ECEFEC;--muted:#A3ACA6;--accent:#5FBFA3;--accent-soft:#21342E;--accent-ink:#9FE0CB;--warm:#2E2419;--warn:#FFA36B;--test:#3A3315}}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;font-size:16px;line-height:1.5;padding:24px 16px 56px}
@@ -231,6 +230,25 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     return bt;
   }
 
+  function moneyLine(mo){
+    var b=block('Money');
+    if(!mo){b.appendChild(el('div','sub','—'));return b}
+    if(mo.error){b.appendChild(el('div','msg err',mo.error));return b}
+    var who=mo.firm?'Paid by '+mo.firm+(mo.members>1?' (shared by '+mo.members+')':'')+'. ':'';
+    var t;
+    if(mo.lessons&&mo.unpriced===mo.lessons)t=mo.lessons+' lessons, '+eur(mo.paid)+' paid. No prices yet, so no balance.';
+    else{
+      var n=mo.price?Math.round(Math.abs(mo.balance)/mo.price*10)/10:null;
+      if(Math.abs(mo.balance)<0.01)t='Settled.';
+      else if(mo.balance>0)t='Paid ahead: '+eur(mo.balance)+(n!=null?' ≈ '+n+' lesson'+(n===1?'':'s'):'')+'.';
+      else t='Not paid: '+eur(-mo.balance)+(n!=null?' ≈ '+n+' lesson'+(n===1?'':'s'):'')+'.';
+      if(mo.unpriced)t+=' '+mo.unpriced+' lesson'+(mo.unpriced>1?'s':'')+' without a price.';
+    }
+    b.appendChild(el('div','prog'+(mo.balance<0?' no':''),who+t));
+    b.appendChild(el('div','sub',mo.lessons+' lesson'+(mo.lessons===1?'':'s')+' and '+eur(mo.paid)+' paid since '+mo.since.split('-').reverse().join('.')+(mo.startSet?'':'; the balance before that is not entered yet, so it counts from zero.')));
+    return b;
+  }
+
   function card(l,data){
     var c=el('div','card'+(l.office?' office':''));
     var dk=l.desk||{errors:[]};
@@ -243,6 +261,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
     // This lesson: the form that writes the Progress row
     if(dk.money)c.appendChild(moneyLine(dk.money));
+    c.appendChild(moneyLine(dk.money));
     var lf=lessonForm(l,data,dk);lf._setCard(c);c.appendChild(lf);
     var savedMsg=el('div','msg saved');c.insertBefore(savedMsg,lf);
 
