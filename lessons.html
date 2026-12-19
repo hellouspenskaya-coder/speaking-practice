@@ -145,20 +145,6 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   function block(label){var b=el('div','blk');b.appendChild(el('div','lb',label));return b}
   function list(items,fn){var ul=el('ul');items.forEach(function(x){var li=el('li');fn(li,x);ul.appendChild(li)});return ul}
 
-  function moneyLine(m){
-    var b=block('Money'),t;
-    var since='since '+(+m.from.slice(8))+'.'+m.from.slice(5,7);
-    if(m.firm)b.appendChild(el('div',null,'Paid by '+m.firm.name+' ('+m.firm.how+')'));
-    t=m.lessons+' lesson'+(m.lessons===1?'':'s')+' '+since;
-    if(m.unmarked)t+=' · '+m.unmarked+' without payment mark';
-    if(m.invoiced)t+=' · '+m.invoiced+' invoiced, not paid';
-    b.appendChild(el('div',null,t));
-    var p=m.payments?('Received '+eur(m.paid)+' '+since+(m.shared?' (some payments cover several students)':'')):'No payments in Money Flow '+since;
-    b.appendChild(el('div',null,p));
-    if(m.allPriced&&!m.firm){var d=m.paid-m.cost;b.appendChild(el('div',null,Math.abs(d)<0.01?'Settled (without the starting point)':d>0?'Paid ahead: '+eur(d)+' (without the starting point)':'Not paid yet: '+eur(-d)+' (without the starting point)'))}
-    else b.appendChild(el('div','sub','Exact balance once every lesson has its price and the starting point is set.'));
-    return b;
-  }
   function lessonForm(l,data,dk){
     var bt=block('This lesson'),row=(dk.today&&dk.today[0])||null;
     if(dk.today&&dk.today.length>1)bt.appendChild(el('div','sub','There are '+dk.today.length+' rows for this day in Progress; the first one is shown.'));
@@ -260,7 +246,6 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     head.appendChild(pills);c.appendChild(head);
 
     // This lesson: the form that writes the Progress row
-    if(dk.money)c.appendChild(moneyLine(dk.money));
     c.appendChild(moneyLine(dk.money));
     var lf=lessonForm(l,data,dk);lf._setCard(c);c.appendChild(lf);
     var savedMsg=el('div','msg saved');c.insertBefore(savedMsg,lf);
