@@ -11,6 +11,7 @@
 :root{--bg:#F7F5F0;--card:#fff;--line:#E4E0D6;--ink:#1E2321;--muted:#5F6662;--accent:#1F6F5B;--accent-soft:#E3F0EB;--accent-ink:#165244;--warm:#FBEFE3;--warn:#B4500F;--test:#FFF3C4}
 @media (prefers-color-scheme:dark){:root{--bg:#161A18;--card:#1F2522;--line:#2E3631;--ink:#ECEFEC;--muted:#A3ACA6;--accent:#5FBFA3;--accent-soft:#21342E;--accent-ink:#9FE0CB;--warm:#2E2419;--warn:#FFA36B;--test:#3A3315}}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;font-size:16px;line-height:1.5;padding:24px 16px 56px}
 main{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
 h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;margin:0}
@@ -44,6 +45,19 @@ select,input[type=password]{min-height:44px;font:inherit;font-size:16px;padding:
 .unk .u{display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:10px}
 .unk .u .tt{flex:1 1 200px;font-weight:500}
 .empty{color:var(--muted);padding:12px 0}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line)}
+.tabs button{min-height:44px;padding:0 16px;border:0;border-bottom:3px solid transparent;background:none;color:var(--muted);font:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.prog{font-size:14px;border-radius:10px;padding:8px 12px;background:var(--accent-soft);color:var(--accent-ink)}
+.prog.no{background:transparent;border:1px dashed var(--line);color:var(--muted)}
+table.t{width:100%;border-collapse:collapse;font-size:14px}
+table.t th,table.t td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+table.t th{color:var(--muted);font-weight:600}
+table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}
+.sub{font-size:13px;color:var(--muted)}
+.ok{color:var(--accent-ink)}
+.bad{color:var(--warn)}
 </style>
 </head>
 <body>
@@ -52,16 +66,25 @@ select,input[type=password]{min-height:44px;font:inherit;font-size:16px;padding:
     <div class="meta">Anna | WeTalk</div>
     <h1>Lessons</h1>
   </div>
-  <div class="test">Test mode: students get nothing. You can edit a reminder, switch it off for one lesson, and send yourself a test copy.</div>
+  <div class="test">Test mode: students get nothing, and nothing is written to Progress or Money Flow yet. The page only reads.</div>
   <div id="keyBox" class="card" hidden>
     <h2>Page key</h2>
     <p class="meta" style="margin:0">Enter the key once; this browser remembers it.</p>
     <div class="row"><input type="password" id="keyIn" autocomplete="off" aria-label="Page key"><button class="b p" id="keyGo">Open</button></div>
     <div class="msg err" id="keyMsg"></div>
   </div>
-  <nav class="days" id="days" aria-label="Days"></nav>
-  <div id="list"></div>
-  <div id="unknown"></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tabDays" aria-selected="true">Days</button>
+    <button role="tab" id="tabMoney" aria-selected="false">Money</button>
+    <button role="tab" id="tabCheck" aria-selected="false">Check</button>
+  </div>
+  <section id="paneDays">
+    <nav class="days" id="days" aria-label="Days"></nav>
+    <div id="list" style="margin-top:14px"></div>
+    <div id="unknown" style="margin-top:14px"></div>
+  </section>
+  <section id="paneMoney" hidden></section>
+  <section id="paneCheck" hidden></section>
 </main>
 <script>
 (function(){
@@ -100,6 +123,7 @@ select,input[type=password]{min-height:44px;font:inherit;font-size:16px;padding:
     head.appendChild(left);
     var pills=el('div','row');pills.appendChild(el('span','pill',l.office?'office':'online'));if(l.level)pills.appendChild(el('span','pill',l.level));
     head.appendChild(pills);c.appendChild(head);
+    c.appendChild(progLine(l));
     var st=el('div','meta');
     var when=dname(l.sendOn)+' '+(+l.sendOn.slice(8))+', about 9:00';
     st.textContent=l.status==='holiday'?'On holiday in Notion: no reminder.':l.status==='noEmail'?'No email in Notion: no reminder.':l.status==='skip'?'Switched off for this lesson: no reminder.':'Reminder would go '+when+' to '+l.to+(data.live?'':' (test mode: not sent)');
@@ -123,6 +147,17 @@ select,input[type=password]{min-height:44px;font:inherit;font-size:16px;padding:
     }
     c.appendChild(msg);
     return c;
+  }
+  function progLine(l){
+    var p=l.progress||{};
+    if(p.error)return el('div','prog no','Progress: '+p.error);
+    if(!p.rows||!p.rows.length)return el('div','prog no','Not in Progress yet for this day.');
+    var r=p.rows[0],t='In Progress: '+(r.title||'(no text)');
+    if(r.payment)t+=' · '+r.payment;
+    if(r.ht)t+=' · HT: '+r.ht;
+    if(r.assignments)t+=' · '+r.assignments+' assignment'+(r.assignments>1?'s':'');
+    if(p.rows.length>1)t+=' · '+p.rows.length+' rows this day';
+    return el('div','prog',t);
   }
   function busy(b,on){b.disabled=on}
   function say(m,t,err){m.textContent=t;m.className='msg'+(err?' err':'')}
@@ -159,6 +194,107 @@ select,input[type=password]{min-height:44px;font:inherit;font-size:16px;padding:
       drawUnknown(data);
     }).catch(function(e){if(my!==seq||e.message==='key')return;list.textContent='';var m=el('div','msg err',e.message);list.appendChild(m)});
   }
+  // ---- tabs ----
+  var tabs={Days:'paneDays',Money:'paneMoney',Check:'paneCheck'},money=null,moneyLoading=false;
+  Object.keys(tabs).forEach(function(n){$('tab'+n).onclick=function(){
+    Object.keys(tabs).forEach(function(m){$('tab'+m).setAttribute('aria-selected',m===n);$(tabs[m]).hidden=m!==n});
+    if(n!=='Days')loadMoney();
+  }});
+
+  var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function mname(ym){return MONTHS[+ym.slice(5,7)-1]+' '+ym.slice(0,4)}
+  function eur(n){return (Math.round(n*100)/100).toLocaleString('en-GB',{minimumFractionDigits:0,maximumFractionDigits:2})+' €'}
+  function table(heads,rows,numCols){
+    var w=el('div','scroll'),t=el('table','t'),tr=el('tr');numCols=numCols||[];
+    heads.forEach(function(h,i){var th=el('th',numCols.indexOf(i)>=0?'n':null,h);tr.appendChild(th)});
+    var th=el('thead');th.appendChild(tr);t.appendChild(th);var tb=el('tbody');
+    rows.forEach(function(r){var tr=el('tr');r.forEach(function(v,i){var td=el('td',numCols.indexOf(i)>=0?'n':null);if(v&&v.nodeType)td.appendChild(v);else td.textContent=v==null?'':v;tr.appendChild(td)});tb.appendChild(tr)});
+    t.appendChild(tb);w.appendChild(t);return w;
+  }
+
+  function loadMoney(){
+    if(money){drawMoney();drawCheck();return}
+    if(moneyLoading)return;moneyLoading=true;
+    ['paneMoney','paneCheck'].forEach(function(id){$(id).textContent='';$(id).appendChild(el('div','empty','Reading every Progress database and Money Flow… this takes about half a minute.'))});
+    api('lessonsMoney',{q:'&since=2026-11-01'}).then(function(d){money=d;drawMoney();drawCheck()})
+      .catch(function(e){if(e.message==='key')return;['paneMoney','paneCheck'].forEach(function(id){$(id).textContent='';$(id).appendChild(el('div','msg err',e.message))})})
+      .then(function(){moneyLoading=false});
+  }
+
+  function drawMoney(){
+    var box=$('paneMoney'),d=money;box.textContent='';
+    var wrap=el('div');wrap.style.cssText='display:flex;flex-direction:column;gap:16px';box.appendChild(wrap);
+    var note=el('p','meta','Counted from '+d.since.split('-').reverse().join('.')+'. Balances come in the next step, once every lesson has its price.');note.style.margin='0';wrap.appendChild(note);
+    d.errors.forEach(function(e){wrap.appendChild(el('div','msg err',e))});
+    var nameOf={};d.students.forEach(function(s){nameOf[s.id]=s.name});
+
+    // Income by month and method
+    var months={},methods=['Paid cash','Paid VL','Paid IV'];
+    d.payments.forEach(function(p){var m=p.date.slice(0,7);months[m]=months[m]||{total:0};months[m].total+=p.amount;var k=methods.indexOf(p.method)>=0?p.method:'other';months[m][k]=(months[m][k]||0)+p.amount});
+    var c1=el('div','card');c1.appendChild(el('h2',null,'Income'));
+    var mk=Object.keys(months).sort().reverse(),all={total:0};
+    var rows=mk.map(function(m){var x=months[m];all.total+=x.total;methods.concat('other').forEach(function(k){all[k]=(all[k]||0)+(x[k]||0)});return [mname(m),eur(x.total),eur(x['Paid cash']||0),eur(x['Paid VL']||0),eur(x['Paid IV']||0)]});
+    if(mk.length>1)rows.push(['All',eur(all.total),eur(all['Paid cash']||0),eur(all['Paid VL']||0),eur(all['Paid IV']||0)]);
+    c1.appendChild(rows.length?table(['Month','Total','Cash','VL','IV'],rows,[1,2,3,4]):el('div','empty','No income rows found.'));
+    if(all.other)c1.appendChild(el('div','sub','Without a payment method: '+eur(all.other)));
+    wrap.appendChild(c1);
+
+    // Lessons and payments by student, firms first
+    var paidBy={},firmOf={};
+    d.payers.forEach(function(f){f.students.forEach(function(n){firmOf[n.toLowerCase()]=f.name})});
+    d.payments.forEach(function(p){p.students.forEach(function(id){paidBy[id]=(paidBy[id]||[]).concat(p)})});
+    var mList=[];for(var y=+d.since.slice(0,4),mo=+d.since.slice(5,7);;mo++){if(mo>12){mo=1;y++}var ym=y+'-'+String(mo).padStart(2,'0');if(ym>vilniusToday().slice(0,7))break;mList.push(ym)}
+    function stRow(pr){
+      var counts=mList.map(function(m){return pr.rows?pr.rows.filter(function(r){return r.date.slice(0,7)===m&&!/not applied/i.test(r.payment)}).length:0});
+      var marked=pr.rows?pr.rows.filter(function(r){return r.payment}).length:0,total=pr.rows?pr.rows.length:0;
+      var pays=(paidBy[pr.studentId]||[]),sum=pays.reduce(function(a,p){return a+p.amount},0);
+      var priced=pr.rows?pr.rows.filter(function(r){return r.price!=null}).length:0;
+      return [pr.student].concat(counts.map(String)).concat([pr.error?'—':(marked+' of '+total),pays.length?eur(sum)+' ('+pays.length+')':'—',pr.error?'—':(priced+' of '+total)]);
+    }
+    var heads=['Student'].concat(mList.map(function(m){return MONTHS[+m.slice(5,7)-1].slice(0,3)})).concat(['Marked paid','Money Flow','Priced']);
+    var numCols=mList.map(function(_,i){return i+1}).concat([mList.length+1,mList.length+2,mList.length+3]);
+    var c2=el('div','card');c2.appendChild(el('h2',null,'Lessons and payments'));
+    c2.appendChild(el('p','meta','Lessons: rows in Progress, without not applied. Marked paid: rows with something in Payment. Money Flow: Income linked to the student. Priced: rows with a Lesson price.'));
+    d.payers.forEach(function(f){
+      var prs=d.progress.filter(function(p){return firmOf[p.student.toLowerCase()]===f.name});
+      if(!prs.length)return;
+      var h=el('h3',null,f.name);h.style.fontSize='19px';c2.appendChild(h);c2.appendChild(el('div','sub',f.how));
+      c2.appendChild(table(heads,prs.map(stRow),numCols));
+    });
+    var own=d.progress.filter(function(p){return !firmOf[p.student.toLowerCase()]}).sort(function(a,b){return a.student.localeCompare(b.student)});
+    var h=el('h3',null,'Pay themselves');h.style.fontSize='19px';c2.appendChild(h);
+    c2.appendChild(table(heads,own.map(stRow),numCols));
+    var missingFirm=d.payers.reduce(function(a,f){return a.concat(f.students.filter(function(n){return !d.progress.some(function(p){return p.student.toLowerCase()===n.toLowerCase()})}))},[]);
+    if(missingFirm.length)c2.appendChild(el('div','msg err','Not found among active students: '+missingFirm.join(', ')));
+    wrap.appendChild(c2);
+
+    // Payments not linked to a student
+    var loose=d.payments.filter(function(p){return !p.students.length});
+    var c3=el('div','card');c3.appendChild(el('h2',null,'To sort out'));
+    c3.appendChild(el('p','meta','Income in Money Flow with no student linked. In the next step you choose whose it is, once.'));
+    c3.appendChild(loose.length?table(['Date','Description','Method','Sum'],loose.map(function(p){return [p.date.split('-').reverse().join('.'),p.description,p.method,eur(p.amount)]}),[3]):el('div','empty','Nothing to sort out.'));
+    var multi=d.payments.filter(function(p){return p.students.length>1});
+    if(multi.length){c3.appendChild(el('h3',null,'Linked to several students'));c3.appendChild(table(['Date','Description','Students','Sum'],multi.map(function(p){return [p.date.split('-').reverse().join('.'),p.description,p.students.map(function(id){return nameOf[id]||'?'}).join(', '),eur(p.amount)]}),[3]))}
+    wrap.appendChild(c3);
+  }
+
+  function drawCheck(){
+    var box=$('paneCheck'),d=money;box.textContent='';
+    var c=el('div','card');box.appendChild(c);
+    c.appendChild(el('h2',null,'Progress databases'));
+    c.appendChild(el('p','meta','What differs between the Progress databases. Nothing is changed here; this is the list to agree on before Lesson price is added.'));
+    d.progress.slice().sort(function(a,b){return a.student.localeCompare(b.student)}).forEach(function(p){
+      var r=el('div');r.style.cssText='border-top:1px solid var(--line);padding-top:10px';
+      var h=el('div');h.appendChild(el('b',null,p.student));
+      if(p.rows)h.appendChild(el('span','sub','  ·  '+p.dbTitle+' · '+p.rows.length+' rows since 1.11'));
+      r.appendChild(h);
+      if(p.error)r.appendChild(el('div','bad',p.error));
+      else if(!p.problems.length)r.appendChild(el('div','ok','All fields in place.'));
+      else{var ul=el('ul');ul.style.cssText='margin:4px 0 0;padding-left:20px;font-size:14px';p.problems.forEach(function(x){ul.appendChild(el('li',/Lesson price/.test(x)?'sub':'bad',x))});r.appendChild(ul)}
+      c.appendChild(r);
+    });
+  }
+
   drawDays();load();
 })();
 </script>
