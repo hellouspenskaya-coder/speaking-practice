@@ -80,6 +80,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   </div>
   <section id="paneDays">
     <nav class="days" id="days" aria-label="Days"></nav>
+    <div class="row" style="margin-top:8px"><label for="pick" class="meta">Other date</label><input type="date" id="pick" style="min-height:44px;font:inherit;font-size:16px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)"><button class="b" id="goToday">Today</button></div>
     <div id="list" style="margin-top:14px"></div>
     <div id="unknown" style="margin-top:14px"></div>
   </section>
@@ -106,15 +107,20 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   function askKey(m){$('keyBox').hidden=false;$('keyMsg').textContent=m||'';$('list').textContent='';$('unknown').textContent=''}
   $('keyGo').onclick=function(){KEY=$('keyIn').value.trim();try{localStorage.setItem('lessonsKey',KEY)}catch(e){}$('keyBox').hidden=true;load()};
 
+  var anchor=null;
   function drawDays(){
     var nav=$('days');nav.textContent='';
-    for(var i=-1;i<=7;i++){(function(ymd){
+    var start=anchor||addDays(today,-1);
+    for(var i=0;i<=8;i++){(function(ymd){
       var b=el('button');b.setAttribute('aria-pressed',ymd===current);
       b.appendChild(document.createTextNode(ymd===today?'Today':ymd===addDays(today,1)?'Tomorrow':dname(ymd)));
       b.appendChild(el('b',null,String(+ymd.slice(8))));
       b.onclick=function(){current=ymd;drawDays();load()};nav.appendChild(b);
-    })(addDays(today,i))}
+    })(addDays(start,i))}
+    $('pick').value=current;
   }
+  $('pick').onchange=function(){if(!$('pick').value)return;current=$('pick').value;anchor=addDays(current,-3);drawDays();load()};
+  $('goToday').onclick=function(){current=today;anchor=null;drawDays();load()};
 
   function card(l,data){
     var c=el('div','card'+(l.office?' office':'')+(l.status!=='ok'?' off':''));
