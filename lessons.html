@@ -171,7 +171,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     sIn.oninput=function(){clearTimeout(tmr);var q=sIn.value.trim();if(q.length<2){res.hidden=true;return}
       tmr=setTimeout(function(){var my=++sq;api('lessonsFind',{q:'&q='+encodeURIComponent(q)}).then(function(j){if(my!==sq)return;res.textContent='';res.hidden=false;
         if(!j.items.length)res.appendChild(el('div','empty','Nothing found.'));
-        j.items.forEach(function(it){var bb=el('button');bb.textContent=it.title+(it.platform?'  ·  '+it.platform:'');bb.onclick=function(){if(!chosen.some(function(x){return x.id===it.id}))chosen.push({id:it.id,title:it.title,route:it.route});drawChips();res.hidden=true;sIn.value=''};res.appendChild(bb)})}).catch(function(e){res.hidden=false;res.textContent=e.message})},300)};
+        j.items.forEach(function(it){var bb=el('button');var kind=(it.types&&it.types.length?it.types:(it.skills||[])).join(', ');bb.textContent=it.title+(kind?'  ·  '+kind:'')+(it.platform?'  ·  '+it.platform:'')+(it.route==='send'?'  → emailed':'  → lesson');bb.onclick=function(){if(!chosen.some(function(x){return x.id===it.id}))chosen.push({id:it.id,title:it.title,route:it.route});drawChips();res.hidden=true;sIn.value=''};res.appendChild(bb)})}).catch(function(e){res.hidden=false;res.textContent=e.message})},300)};
     aw.appendChild(sIn);aw.appendChild(res);bt.appendChild(aw);
 
     // price, status, payment
