@@ -45,6 +45,15 @@ select,input[type=password]{min-height:44px;font:inherit;font-size:16px;padding:
 .unk .u{display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:10px}
 .unk .u .tt{flex:1 1 200px;font-weight:500}
 .empty{color:var(--muted);padding:12px 0}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+.row label.f{flex:1 1 140px}
+label.f input,label.f select{min-height:44px;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+.res{border:1px solid var(--line);border-radius:10px;background:var(--card);max-height:260px;overflow:auto}
+.res button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:15px;padding:10px 12px;cursor:pointer}
+.chips{display:flex;flex-direction:column;gap:6px}
+.chip{display:flex;gap:8px;align-items:center;justify-content:space-between;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 6px 6px 12px;font-size:15px}
+.chip .rt{font-size:12px;color:var(--muted);white-space:nowrap}
+.chip button{border:0;background:none;color:var(--muted);font-size:20px;min-width:36px;min-height:36px;cursor:pointer}
 .blk{display:flex;flex-direction:column;gap:4px}
 .blk .lb{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .blk ul{margin:0;padding-left:18px;font-size:15px}
@@ -76,7 +85,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     <div class="meta">Anna | WeTalk</div>
     <h1>Desk</h1>
   </div>
-  <div class="test">Test mode: students get nothing. Nothing is written to Progress or Money Flow yet; only “Next” is saved, into the student’s idea field.</div>
+  <div class="test">Test mode for reminders: students get nothing. Save lesson writes to Progress (and to Money Flow when money is received); Save next writes the student’s idea.</div>
   <div id="keyBox" class="card" hidden>
     <h2>Page key</h2>
     <p class="meta" style="margin:0">Enter the key once; this browser remembers it.</p>
@@ -137,6 +146,77 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   function block(label){var b=el('div','blk');b.appendChild(el('div','lb',label));return b}
   function list(items,fn){var ul=el('ul');items.forEach(function(x){var li=el('li');fn(li,x);ul.appendChild(li)});return ul}
 
+  function lessonForm(l,data,dk){
+    var bt=block('This lesson'),row=(dk.today&&dk.today[0])||null;
+    if(dk.today&&dk.today.length>1)bt.appendChild(el('div','sub','There are '+dk.today.length+' rows for this day in Progress; the first one is shown.'));
+    var late=/^Late cancel/i.test(row&&row.title||'');
+    function field(label,input){var f=el('label','f');f.appendChild(document.createTextNode(label));f.appendChild(input);return f}
+    var tIn=el('input');tIn.value=row?(row.title||'').replace(/^Late cancel:?\s*/i,''):'';tIn.placeholder='What we did';
+    bt.appendChild(field('At the lesson',tIn));
+    var hIn=el('input');hIn.value=row?row.ht||'':'';hIn.placeholder='Paper homework, in your words';
+    bt.appendChild(field('HT',hIn));
+
+    // assignments
+    var chosen=(row&&row.items?row.items.map(function(x){return {id:x.id,title:x.title,route:'lesson',saved:true}}):[]);
+    var removed=[];
+    var aw=el('div','f');aw.style.cssText='display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted)';aw.appendChild(document.createTextNode('Assignments'));
+    var chips=el('div','chips');aw.appendChild(chips);
+    function drawChips(){chips.textContent='';chosen.forEach(function(x,i){var ch=el('div','chip');var t=el('span');t.textContent=x.title;ch.appendChild(t);
+      ch.appendChild(el('span','rt',x.saved?'in the lesson':x.route==='send'?'→ To send (emailed)':'→ this lesson + Assigned to'));
+      var del=el('button',null,'×');del.setAttribute('aria-label','Remove '+x.title);del.onclick=function(){if(x.saved)removed.push(x.id);chosen.splice(i,1);drawChips()};ch.appendChild(del);chips.appendChild(ch)})}
+    drawChips();
+    var sIn=el('input');sIn.placeholder='Search Assignments…';sIn.setAttribute('aria-label','Search Assignments for '+l.student);
+    sIn.style.cssText='min-height:44px;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)';
+    var res=el('div','res');res.hidden=true;var tmr=null,sq=0;
+    sIn.oninput=function(){clearTimeout(tmr);var q=sIn.value.trim();if(q.length<2){res.hidden=true;return}
+      tmr=setTimeout(function(){var my=++sq;api('lessonsFind',{q:'&q='+encodeURIComponent(q)}).then(function(j){if(my!==sq)return;res.textContent='';res.hidden=false;
+        if(!j.items.length)res.appendChild(el('div','empty','Nothing found.'));
+        j.items.forEach(function(it){var bb=el('button');bb.textContent=it.title+(it.platform?'  ·  '+it.platform:'');bb.onclick=function(){if(!chosen.some(function(x){return x.id===it.id}))chosen.push({id:it.id,title:it.title,route:it.route});drawChips();res.hidden=true;sIn.value=''};res.appendChild(bb)})}).catch(function(e){res.hidden=false;res.textContent=e.message})},300)};
+    aw.appendChild(sIn);aw.appendChild(res);bt.appendChild(aw);
+
+    // price, status, payment
+    var r1=el('div','row');r1.style.alignItems='flex-end';
+    var pIn=el('input');pIn.type='number';pIn.min='0';pIn.step='0.5';pIn.inputMode='decimal';
+    pIn.value=row&&row.price!=null?row.price:(dk.lastPrice!=null?dk.lastPrice:'');pIn.placeholder='€';
+    r1.appendChild(field('Lesson price, €'+(row&&row.price!=null?'':dk.lastPrice!=null?' (last price)':''),pIn));
+    var kind=el('select');[['held','Held'],['late','Late cancel (counts)']].forEach(function(o){var op=el('option',null,o[1]);op.value=o[0];kind.appendChild(op)});kind.value=late?'late':'held';
+    r1.appendChild(field('Lesson',kind));bt.appendChild(r1);
+
+    var r2=el('div','row');r2.style.alignItems='flex-end';
+    var pay=el('select');var op0=el('option',null,'—');op0.value='';pay.appendChild(op0);
+    (dk.paymentOptions||[]).forEach(function(o){var op=el('option',null,o.trim());op.value=o;pay.appendChild(op)});pay.value=row&&row.payment?(dk.paymentOptions||[]).find(function(o){return o.trim()===row.payment})||'':'';
+    r2.appendChild(field('Payment (in Progress)',pay));
+    var pd=el('input');pd.type='date';pd.value=row&&row.payDate||'';r2.appendChild(field('Payment date',pd));bt.appendChild(r2);
+
+    var r3=el('div','row');r3.style.alignItems='flex-end';
+    var amt=el('input');amt.type='number';amt.min='0';amt.step='0.5';amt.inputMode='decimal';amt.placeholder='€';
+    r3.appendChild(field('Money received now, €',amt));
+    var meth=el('select');['Paid cash','Paid VL','Paid IV'].forEach(function(m){var op=el('option',null,m.replace('Paid ',''));op.value=m;meth.appendChild(op)});
+    r3.appendChild(field('How',meth));
+    var md=el('input');md.type='date';md.value=data.date;r3.appendChild(field('Date received',md));
+    bt.appendChild(r3);
+    bt.appendChild(el('div','sub','Money received makes a new Income row in Money Flow. Leave it empty if nothing was paid.'));
+    amt.oninput=function(){if(+amt.value>0&&!pay.value){var o=(dk.paymentOptions||[]).find(function(x){return x.trim()===meth.value});if(o){pay.value=o;if(!pd.value)pd.value=md.value}}};
+
+    var m=el('div','msg'),sv=el('button','b p',row?'Save changes':'Save lesson');
+    sv.onclick=function(){
+      busy(sv,true);say(m,'Saving to Notion…');
+      var body={studentId:l.studentId,studentName:l.student,date:data.date,rowId:row?row.id:null,title:tIn.value.trim(),ht:hIn.value.trim(),
+        lateCancel:kind.value==='late',addAssignments:chosen.filter(function(x){return !x.saved}).map(function(x){return x.id}),removeAssignments:removed,
+        price:pIn.value===''?null:+pIn.value,payment:pay.value,payDate:pd.value||null,received:+amt.value>0?{amount:+amt.value,method:meth.value,date:md.value}:null};
+      api('lessonsWrite',{body:body}).then(function(j){
+        var r=j.result,t=r.created?'Saved: new row in Progress.':'Saved: Progress row updated.';
+        if(r.addedToLesson)t+=' '+r.addedToLesson+' assignment(s) added to the lesson.';
+        if(r.sentToQueue)t+=' '+r.sentToQueue+' set(s) put in To send.';
+        if(r.moneyRow)t+=' Payment added to Money Flow.';
+        l.desk=j.desk;var nc=card(l,data);c0.replaceWith(nc);nc.querySelector('.msg.saved').textContent=t;
+      }).catch(function(e){say(m,e.message,1);busy(sv,false)});
+    };
+    var rr=el('div','row');rr.appendChild(sv);bt.appendChild(rr);bt.appendChild(m);
+    var c0=null;bt._setCard=function(cc){c0=cc};
+    return bt;
+  }
+
   function card(l,data){
     var c=el('div','card'+(l.office?' office':''));
     var dk=l.desk||{errors:[]};
@@ -147,15 +227,13 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     if(dk.notionUrl){var a=el('a','nl','Open in Notion');a.href=dk.notionUrl;a.target='_blank';a.rel='noopener';pills.appendChild(a)}
     head.appendChild(pills);c.appendChild(head);
 
-    // Today
-    var bt=block('This lesson');
-    if(dk.today&&dk.today.length)dk.today.forEach(function(r){bt.appendChild(el('div','prog',lessonLine(r)))});
-    else bt.appendChild(el('div','prog no','Not in Progress yet.'));
-    c.appendChild(bt);
+    // This lesson: the form that writes the Progress row
+    var lf=lessonForm(l,data,dk);lf._setCard(c);c.appendChild(lf);
+    var savedMsg=el('div','msg saved');c.insertBefore(savedMsg,lf);
 
     // Next (idea)
     var bn=block('Next');var ta2=el('textarea','idea');ta2.value=dk.idea||'';ta2.placeholder='What to do next time';ta2.setAttribute('aria-label','Next for '+l.student);
-    var m2=el('div','msg'),sv=el('button','b','Save next');sv.disabled=true;var saved=ta2.value;
+    var m2=el('div','msg'),sv=el('button','b','Save note for next time');sv.disabled=true;var saved=ta2.value;
     ta2.oninput=function(){sv.disabled=ta2.value===saved};
     sv.onclick=function(){busy(sv,true);api('lessonsSave',{body:{type:'idea',studentId:l.studentId,idea:ta2.value.trim()}}).then(function(){saved=ta2.value;say(m2,'Saved in Notion (idea).')}).catch(function(e){say(m2,e.message,1)}).then(function(){busy(sv,false);sv.disabled=ta2.value===saved})};
     bn.appendChild(ta2);var rr=el('div','row');rr.appendChild(sv);rr.appendChild(m2);bn.appendChild(rr);c.appendChild(bn);
