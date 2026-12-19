@@ -283,6 +283,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     if(dk.errors&&dk.errors.length)c.appendChild(el('div','msg err',dk.errors.join(' · ')));
 
     // Reminder, folded
+    if(l.manual){c.appendChild(el('div','msg saved'));return c}
     var det=el('details','rem'),sum=el('summary');
     var when=dname(l.sendOn)+' '+(+l.sendOn.slice(8))+', about 9:00';
     function sumText(){return l.status==='holiday'?'Reminder: off (on holiday)':l.status==='noEmail'?'Reminder: no email in Notion':l.skip?'Reminder: off for this lesson':'Reminder: on · '+when+(data.live?'':' · test mode')}
@@ -339,6 +340,16 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       if(!data.lessons.length)list.appendChild(el('div','empty','No lessons found for this day.'));
       var wrap=el('div');wrap.style.cssText='display:flex;flex-direction:column;gap:14px';
       data.lessons.forEach(function(l){wrap.appendChild(card(l,data))});list.appendChild(wrap);
+      // A lesson that is not in the calendar
+      var add=el('div','row');add.style.marginTop='14px';
+      var ss=el('select');ss.setAttribute('aria-label','Student for an extra lesson');var o0=el('option',null,'+ Lesson not in the calendar…');o0.value='';ss.appendChild(o0);
+      (data.students||[]).forEach(function(st){var op=el('option',null,st.name);op.value=st.id;ss.appendChild(op)});
+      var am=el('div','msg');add.appendChild(ss);add.appendChild(am);list.appendChild(add);
+      ss.onchange=function(){var st=(data.students||[]).find(function(x){return x.id===ss.value});if(!st)return;ss.disabled=true;say(am,'Reading '+st.name+'…');
+        api('lessonsDesk',{q:'&studentId='+encodeURIComponent(st.id)+'&date='+current}).then(function(j){
+          var l={manual:true,id:'manual-'+st.id,studentId:st.id,student:st.name,level:st.level,office:st.office,time:'+',desk:j.desk};
+          wrap.appendChild(card(l,data));say(am,'');ss.value='';
+        }).catch(function(e){say(am,e.message,1)}).then(function(){ss.disabled=false})};
       drawUnknown(data);
     }).catch(function(e){if(my!==seq||e.message==='key')return;list.textContent='';var m=el('div','msg err',e.message);list.appendChild(m)});
   }
