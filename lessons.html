@@ -619,21 +619,20 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       return [mname(k)+(k===thisM?' (so far)':''),String(x.lessons)+(x.late?' ('+x.late+' late cancel)':''),x.priced?eur(x.earned/x.priced):'',eur(x.earned)+(ch!=null?'  '+(ch>=0?'+':'')+ch+'%':''),eur(x.received)]});
     c.appendChild(el('h3',null,'By month'));
     c.appendChild(table(['Month','Lessons','Avg price','Earned','Received'],rows,[2,3,4]));
-    c.appendChild(el('div','sub','Earned: lessons held × their price (late cancels included). Received: payments in Money Flow that month. % compares earned with the month before.'));
+    c.appendChild(el('div','sub','From Progress: lessons you wrote × their price (late cancels included). Received: what came in Money Flow that month, often for the month before. % compares earned with the month before.'));
     // 3. Forecast from the calendar
     var fk=Object.keys(d.forecast||{}).sort();
     if(fk.length){c.appendChild(el('h3',null,'Coming, from the calendar'));
-      c.appendChild(table(['Month','Lessons','≈ Earned'],fk.map(function(k){var f=d.forecast[k];return [mname(k)+(k===thisM?' (rest)':''),String(f.lessons),eur(f.sum)+(f.unpriced?' + '+f.unpriced+' without price':'')]}),[2]));
-      c.appendChild(el('div','sub','Lessons already in the calendar, at each student\'s last price. Holidays in Notion are left out.'))}
+      c.appendChild(table(['Month','Lessons','≈ Earned'],fk.map(function(k){var f=d.forecast[k];return [mname(k)+(k===thisM?' (rest)':''),String(f.lessons),eur(f.sum)+(f.unpriced?' + '+f.unpriced+' without price ('+f.noPrice.join(', ')+')':'')]}),[2]));
+      c.appendChild(el('div','sub','Lessons already in the calendar, at each student\'s last price. Without price: students with no priced lesson since 1 November yet.'))}
     // 4. By student, for a month
     var det=el('details','rem'),sm=el('summary');sm.textContent='By student';det.appendChild(sm);
     var pick=el('select');ks.slice().reverse().forEach(function(k){var o=el('option',null,mname(k));o.value=k;pick.appendChild(o)});det.appendChild(pick);
     var tb=el('div');det.appendChild(tb);
     function drawStudents(){var k=pick.value,S={};
       d.progress.forEach(function(p){(p.rows||[]).forEach(function(r){if(/not applied/i.test(r.payment)||!r.date||r.date.slice(0,7)!==k)return;var x=S[p.studentId]=S[p.studentId]||{name:p.student,lessons:0,earned:0,late:0,received:0};x.lessons++;if(r.price!=null)x.earned+=r.price;if(/^late cancel/i.test(r.title||''))x.late++})});
-      d.payments.forEach(function(p){if(p.date.slice(0,7)!==k)return;var sid=p.students[0];if(!sid)return;var x=S[sid]=S[sid]||{name:nameOfS[sid]||'Not an active student',lessons:0,earned:0,late:0,received:0};x.received+=p.amount});
       var list=Object.keys(S).map(function(id){return S[id]}).sort(function(a,b){return b.earned-a.earned});
-      tb.textContent='';tb.appendChild(table(['Student','Lessons','Late cancels','Earned','Received'],list.map(function(x){return [x.name,String(x.lessons),x.late?String(x.late):'',eur(x.earned),x.received?eur(x.received):'']}),[3,4]))}
+      tb.textContent='';tb.appendChild(table(['Student','Lessons','Late cancels','Earned'],list.map(function(x){return [x.name,String(x.lessons),x.late?String(x.late):'',eur(x.earned)]}),[3]))}
     var nameOfS={};d.students.forEach(function(s){nameOfS[s.id]=s.name});
     pick.onchange=drawStudents;if(ks.length){pick.value=ks[ks.length-1];drawStudents()}
     c.appendChild(det);
@@ -645,7 +644,6 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var note=el('p','meta','Counted from '+d.since.split('-').reverse().join('.')+'.');note.style.margin='0';wrap.appendChild(note);
     d.errors.forEach(function(e){wrap.appendChild(el('div','msg err',e))});
     var nameOf={};d.students.forEach(function(s){nameOf[s.id]=s.name});
-    wrap.appendChild(summaryCard(d));
 
     // Prices: every lesson since the start needs one, otherwise balances are guesses
     var need=d.progress.filter(function(p){return p.rows&&p.rows.some(function(r){return r.price==null&&!/not applied/i.test(r.payment)})});
@@ -720,6 +718,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       return [p.name+(p.firm&&p.members.length?' ('+p.members.join(', ')+')':''),t,p.unpriced?String(p.unpriced):''];
     }),[1,2]));
     wrap.appendChild(cb2);
+    wrap.appendChild(summaryCard(d));
 
     // Income by month and method
     var months={},methods=['Paid cash','Paid VL','Paid IV'];
