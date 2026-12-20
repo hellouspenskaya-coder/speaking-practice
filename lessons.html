@@ -63,6 +63,13 @@ label.f input,label.f select{min-height:44px;font:inherit;font-size:16px;padding
 .st.dr{background:#fff3cd;color:#7a5b00}
 .bd{display:flex;flex-direction:column;gap:14px}
 a.join{display:inline-flex;align-items:center;gap:6px;text-decoration:none;min-height:36px;padding:0 12px}
+.les{display:grid;grid-template-columns:52px 1fr;gap:2px 10px;padding:8px 0;border-top:1px solid var(--line)}
+.les:first-of-type{border-top:0}
+.les .dt{font-size:13px;color:var(--muted);padding-top:2px}
+.les .lb2{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-top:4px}
+.les ul,.nextv ul{margin:2px 0 0;padding-left:18px;font-size:15px}
+.les li,.nextv li{margin:1px 0}
+.nextv{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:text;min-height:44px}
 .blk{display:flex;flex-direction:column;gap:4px}
 .blk .lb{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .blk ul{margin:0;padding-left:18px;font-size:15px}
@@ -153,6 +160,8 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
   function dmy(ymd){return (+ymd.slice(8))+'.'+ymd.slice(5,7)}
   function lessonLine(r){var t=r.title||'(no text)';if(r.ht)t+=' · HT: '+r.ht;if(r.assignments&&r.assignments.length)t+=' · '+r.assignments.join(', ');if(r.more)t+=' +'+r.more;if(r.payment)t+=' · '+r.payment;return t}
+  function items(t){return String(t||'').split(/\s*(?:[,;\n]|\u00b7)\s*/).map(function(x){return x.trim()}).filter(Boolean)}
+  function ul(arr){var u=el('ul');arr.forEach(function(x){u.appendChild(el('li',null,x))});return u}
   function block(label){var b=el('div','blk');b.appendChild(el('div','lb',label));return b}
   function list(items,fn){var ul=el('ul');items.forEach(function(x){var li=el('li');fn(li,x);ul.appendChild(li)});return ul}
 
@@ -214,8 +223,14 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     bt.appendChild(el('div','sub','Money received makes a new Income row in Money Flow. Leave it empty if nothing was paid.'));
 
     // Next (the student's idea)
-    var ta2=el('textarea','idea');ta2.value=dk.idea||'';ta2.placeholder='What to do next time';
-    bt.appendChild(field('Next',ta2));
+    var ta2=el('textarea','idea');ta2.value=dk.idea||'';ta2.placeholder='What to do next time (one item per line or comma)';
+    var nw=el('div','f');nw.style.cssText='display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)';nw.appendChild(document.createTextNode('Next'));
+    var nv=el('div','nextv');nv.tabIndex=0;nv.setAttribute('role','button');nv.setAttribute('aria-label','Edit Next');
+    function drawNext(){nv.textContent='';var it=items(ta2.value);if(it.length)nv.appendChild(ul(it));else nv.appendChild(el('div','sub','Nothing yet. Tap to write.'))}
+    function editNext(){nv.hidden=true;ta2.hidden=false;ta2.focus()}
+    nv.onclick=editNext;nv.onkeydown=function(e){if(e.key==='Enter'){e.preventDefault();editNext()}};
+    ta2.addEventListener('blur',function(){drawNext();nv.hidden=false;ta2.hidden=true});
+    nw.appendChild(nv);nw.appendChild(ta2);bt.appendChild(nw);
     var ideaStart=ta2.value;
 
     // drafts: everything typed is kept in this browser until it is saved
@@ -228,7 +243,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       pIn.value=draft.p;kind.value=draft.k;if(draft.pay&&!Array.prototype.some.call(pay.options,function(o){return o.value===draft.pay})){var od=el('option',null,draft.pay);od.value=draft.pay;pay.appendChild(od)}pay.value=draft.pay;
       pd.value=draft.pd;amt.value=draft.a;meth.value=draft.m;md.value=draft.md;ta2.value=draft.idea;lessonDirty=!!draft.ld;ideaDirty=!!draft.id;
     }
-    drawChips();
+    drawChips();drawNext();ta2.hidden=true;
     [tIn,hIn,pIn,pd,amt,md].forEach(function(x){x.addEventListener('input',function(){dirty()})});
     [kind,pay,meth].forEach(function(x){x.addEventListener('change',function(){dirty()})});
     ta2.addEventListener('input',function(){dirty('idea')});
@@ -327,7 +342,14 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     show(!!OPEN[l.id]||lf._hasDraft);
 
     // Earlier lessons
-    if(dk.recent&&dk.recent.length){var be=block('Earlier');be.appendChild(list(dk.recent,function(li,r){li.appendChild(el('span','d',dmy(r.date)));li.appendChild(document.createTextNode(lessonLine(r)))}));bd.appendChild(be)}
+    if(dk.recent&&dk.recent.length){var be=block('Earlier');dk.recent.forEach(function(r){
+      var g=el('div','les');g.appendChild(el('div','dt',dmy(r.date)));var b=el('div');
+      var did=items(r.title);b.appendChild(did.length?ul(did):el('div','sub','(nothing written)'));
+      if(r.assignments&&r.assignments.length){b.appendChild(el('div','lb2','Assignments'));b.appendChild(ul(r.assignments.concat(r.more?['+'+r.more+' more']:[])))}
+      else if(r.more){b.appendChild(el('div','lb2','Assignments'));b.appendChild(el('div','sub',r.more+' assignment'+(r.more>1?'s':'')))}
+      if(r.ht){b.appendChild(el('div','lb2','HT'));b.appendChild(ul(items(r.ht)))}
+      if(r.payment)b.appendChild(el('div','sub',r.payment));
+      g.appendChild(b);be.appendChild(g)});bd.appendChild(be)}
 
     // Ideas: loaded when opened
     bd.appendChild(ideasBlock(l,data,lf));
