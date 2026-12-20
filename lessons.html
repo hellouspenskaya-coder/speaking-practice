@@ -440,7 +440,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     // The reminder goes the day before at about 9:00: after that the student knows the old time
     var now=new Date(),hr=+new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Vilnius',hour:'2-digit',hour12:false}).format(now);
     var told=today>l.sendOn||(today===l.sendOn&&hr>=9);
-    var nw=el('label','sw'),nb=el('input');nb.type='checkbox';nb.checked=told;nw.appendChild(nb);nw.appendChild(document.createTextNode('Tell the student (email with the new time'+(l.office?'':' and the Zoom link')+')'));box.appendChild(nw);
+    var nw=el('label','sw'),nb=el('input');nb.type='checkbox';nb.checked=told;nw.appendChild(nb);nw.appendChild(document.createTextNode('Desk emails the student the new time'+(l.office?'':' and the Zoom link')));box.appendChild(nw);
     box.appendChild(el('p','meta',told?'The reminder for this lesson has already gone, so the student knows the old time.':'The reminder has not gone yet: it will carry the new time, so no extra email is needed.'));
     var mv=el('button','b p','Move'),cn=el('button','b','Cancel this lesson'),m=el('div','msg'),rr=el('div','row');rr.appendChild(mv);rr.appendChild(cn);rr.appendChild(m);box.appendChild(rr);
     if(l.seriesId)box.appendChild(el('p','meta','A weekly lesson: Move and Cancel change only this one; the others stay.'));
