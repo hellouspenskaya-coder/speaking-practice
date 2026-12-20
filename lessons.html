@@ -324,7 +324,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     head.appendChild(pills);c.appendChild(head);
     var bd=el('div','bd');c.appendChild(bd);
     function status(draftOn){
-      var written=dk.today&&dk.today.length,over=l.endTime&&data.date<=today&&(data.date<today||l.endTime<=nowHM());
+      var written=l.desk?(dk.today&&dk.today.length):l.written,over=l.endTime&&data.date<=today&&(data.date<today||l.endTime<=nowHM());
       stc.className='st';stc.textContent='';
       if(draftOn){stc.className='st dr';stc.textContent='Not saved'}
       else if(written){stc.className='st ok';stc.textContent='✓ Written'}
@@ -334,6 +334,21 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     function show(on){c.classList.toggle('open',on);bd.hidden=!on;head.setAttribute('aria-expanded',on);setOpen(l.id,on)}
     head.onclick=function(e){if(e.target.closest('a'))return;show(bd.hidden)};
     head.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(bd.hidden)}};
+
+    // The details are read only when the card is opened (or was left open last time, or has a draft)
+    if(!l.desk){
+      var hasDraft=!!getDraft(draftKey(l,data.date));
+      status(hasDraft);
+      var loading=false;
+      function fetchDesk(){if(loading)return;loading=true;bd.textContent='';bd.appendChild(el('div','sub','Reading '+l.student+'…'));
+        api('lessonsDesk',{q:'&studentId='+encodeURIComponent(l.studentId)+'&date='+data.date}).then(function(j){l.desk=j.desk;var nc=card(l,data,true);c.replaceWith(nc)})
+          .catch(function(e){loading=false;bd.textContent='';bd.appendChild(el('div','msg err',e.message))})}
+      var show0=show;show=function(on){show0(on);if(on)fetchDesk()};
+      head.onclick=function(e){if(e.target.closest('a'))return;show(bd.hidden)};
+      head.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(bd.hidden)}};
+      show(!!OPEN[l.id]||hasDraft);
+      return c;
+    }
 
     bd.appendChild(moneyLine(dk.money));
     var savedMsg=el('div','msg saved');bd.appendChild(savedMsg);
