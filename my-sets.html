@@ -36,6 +36,7 @@ h1{font-size:34px;line-height:1.15}
 .join{gap:8px;align-self:flex-start}
 .note{font-size:14px;line-height:1.5;color:var(--muted)}
 .next{font-size:17px;font-weight:500}
+[hidden]{display:none!important}
 button.btn{border:none;cursor:pointer;font-family:inherit}
 .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--line);gap:8px}
 .tick{border:none;background:none;padding:6px;margin:-6px 4px -6px -6px;cursor:pointer;color:var(--muted);min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
@@ -44,11 +45,11 @@ button.btn{border:none;cursor:pointer;font-family:inherit}
 .calnav{border:none;background:none;font-size:22px;color:var(--muted);min-width:44px;min-height:40px;cursor:pointer}
 .calgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:14px}
 .calwd{color:var(--muted);font-size:12px}
-.calday{width:38px;height:38px;line-height:38px;margin:0 auto;border-radius:50%;border:none;background:none;font:inherit;color:var(--ink);padding:0}
+.calday{width:38px;height:38px;margin:0 auto;border-radius:50%;border:none;background:none;font:inherit;color:var(--ink);padding:0;display:flex;align-items:center;justify-content:center;line-height:1;box-sizing:border-box}
 .calday.les{background:var(--accent);color:#fff;cursor:pointer}.calday.les.past{background:var(--accent-soft);color:var(--accent-ink)}
 .calday.today{box-shadow:inset 0 0 0 2px var(--accent)}
 .calinfo{display:flex;flex-direction:column;gap:8px;margin-top:10px}
-.weeks{display:flex;gap:8px}.wdot{width:22px;height:22px;border-radius:50%;background:var(--line)}.wdot.on{background:var(--accent)}
+.weeks{display:flex;gap:6px;flex-wrap:wrap}.wtick{width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:14px;display:flex;align-items:center;justify-content:center}
 details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:pointer;min-height:32px}details.home p{margin:6px 0}
 </style>
 </head>
@@ -91,7 +92,7 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
     if(cal.length){var cb=el('button','btn ghost');cb.type='button';cb.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Calendar</span>';cb.setAttribute('aria-expanded','false');row.appendChild(cb);}
     if(row.childNodes.length)lc.appendChild(row);
     var calBox=el('div');calBox.hidden=true;lc.appendChild(calBox);
-    if(cal.length){var shown=todayY.slice(0,7);cb.onclick=function(){calBox.hidden=!calBox.hidden;cb.setAttribute('aria-expanded',String(!calBox.hidden));if(!calBox.hidden)drawCal()};
+    if(cal.length){var shown=todayY.slice(0,7);cb.onclick=function(){calBox.hidden=!calBox.hidden;cb.setAttribute('aria-expanded',String(!calBox.hidden));cb.querySelector('span').textContent=calBox.hidden?'Calendar':'Hide calendar';if(!calBox.hidden)drawCal()};
       function drawCal(){calBox.textContent='';
         var y=+shown.slice(0,4),m=+shown.slice(5,7);
         var hd=el('div','calhead'),pv=el('button','calnav','‹'),nv=el('button','calnav','›');pv.setAttribute('aria-label','Previous month');nv.setAttribute('aria-label','Next month');
@@ -125,9 +126,8 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
       monthDone=doneDates.filter(function(d){return d.slice(0,7)===todayY.slice(0,7)}).length;total=doneDates.length;
       mot.hidden=!monthDone;if(!monthDone)return;
       mot.appendChild(el('div','next','This month: '+monthDone+' task'+(monthDone===1?'':'s')+' done'+(monthDone>=8?'. Great rhythm!':monthDone>=4?'. Nice work!':'. Good start!')));
-      var wk=el('div','weeks'),y=+todayY.slice(0,4),m=+todayY.slice(5,7),days=new Date(Date.UTC(y,m,0)).getUTCDate();
-      for(var start=1;start<=days;start+=7){var a=todayY.slice(0,7)+'-'+(start<10?'0':'')+start,e=Math.min(start+6,days),b=todayY.slice(0,7)+'-'+(e<10?'0':'')+e;
-        var on=doneDates.some(function(d){return d>=a&&d<=b});var dot=el('span','wdot'+(on?' on':''));dot.title='Week '+(Math.floor(start/7)+1);wk.appendChild(dot)}
+      var wk=el('div','weeks');wk.setAttribute('aria-hidden','true');
+      for(var i=0;i<Math.min(monthDone,20);i++)wk.appendChild(el('span','wtick','✓'));
       mot.appendChild(wk);
       var marks=[100,50,25,10].filter(function(n){return total>=n});if(marks.length)mot.appendChild(el('div','sub',marks[0]+' tasks done since you started!'));
     }
@@ -169,7 +169,7 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
       hd.appendChild(el('p',null,ios?'In Safari, tap the Share button (the square with an arrow), then "Add to Home Screen".':'In Chrome, tap the menu (three dots), then "Add to Home screen" or "Install app".'));
       hd.appendChild(el('p',null,'An icon "English" appears next to your other apps. It opens this page with your tasks and the Join button.'));
       app.appendChild(hd);}
-    app.appendChild(el('div','note','This page is just for you.'));
+    app.appendChild(el('div','note','This page is just for you. Please don\'t share the link: anyone who has it can open your page.'));
     // Opened from the home screen there is no browser Back: open tasks in their own window, so this page stays
     function openOutside(){if(standalone)Array.prototype.forEach.call(app.querySelectorAll('a'),function(a){a.target='_blank';a.rel='noopener'})}
     openOutside();
