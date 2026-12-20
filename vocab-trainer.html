@@ -191,7 +191,8 @@
 
 <script>
 const params = new URLSearchParams(window.location.search);
-const setSlug = params.get('set');
+const mixSlugs = (params.get('mix') || '').split(',').map(x => x.trim()).filter(x => /^[\w-]+$/.test(x)).slice(0, 12);
+const setSlug = params.get('set') || (mixSlugs.length ? 'mix' : null);
 const isWorksheet = params.get('worksheet') === '1';
 function canWordTest() { try { const it = setData.items || []; return !!(buildWorksheetItems(it).length || buildVerbWorksheetItems(it).length); } catch (e) { return false; } }
 function openWordTest() { stopAllSpeech(); const u = new URL(location.href); u.searchParams.set('worksheet','1'); u.searchParams.delete('r'); location.href = u.href; }
@@ -249,15 +250,31 @@ let answeredCount = 0;
 // Intervals owned by the current step, cleared whenever the step changes.
 let activeTimers = [];
 
+// "Practise all my words" on the student's page: the words of several sets, mixed anew each time.
+// Nothing is stored: the sets are read, 15 words picked at random, and only the exercises every set has are used.
+async function loadMix(slugs) {
+  const sets = (await Promise.all(slugs.map(sl => fetch(`/vocab-sets/${sl}.json`, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null)))).filter(Boolean);
+  if (!sets.length) throw new Error('no sets');
+  const items = [];
+  sets.forEach((st, i) => (st.items || []).forEach(it => items.push({ ...it, id: 'm' + i + '_' + it.id })));
+  for (let i = items.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [items[i], items[j]] = [items[j], items[i]]; }
+  let modes = (sets[0].modes || []).filter(m => m !== 'antonyms' && sets.every(st => (st.modes || []).includes(m)));
+  if (!modes.length) modes = ['multipleChoice', 'multipleChoiceReverse', 'listening'];
+  return { topic: 'All my words', level: sets[0].level || '', modes, antonymPairs: [], items: items.slice(0, 15) };
+}
+
 async function init() {
   if (!setSlug) {
     app.innerHTML = `<div class="center-msg">No word set specified in the link.</div>`;
     return;
   }
   try {
-    const response = await fetch(`/vocab-sets/${setSlug}.json`, { cache: 'no-store' });
-    if (!response.ok) throw new Error('not found');
-    setData = await response.json();
+    if (setSlug === 'mix' && !params.get('set')) setData = await loadMix(mixSlugs);
+    else {
+      const response = await fetch(`/vocab-sets/${setSlug}.json`, { cache: 'no-store' });
+      if (!response.ok) throw new Error('not found');
+      setData = await response.json();
+    }
   } catch (err) {
     app.innerHTML = `<div class="center-msg">Could not load this word set.</div>`;
     return;

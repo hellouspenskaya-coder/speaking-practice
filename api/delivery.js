@@ -12,7 +12,7 @@ const lessons = require('../lib/lessons/page');
 module.exports = async (req, res) => {
   const action = (req.query && req.query.action) || '';
   if (action === 'send') return send(req, res);
-  if (action === 'page') return page(req, res);
+  if (action === 'page' || action === 'pageTick') return page(req, res);
   if (action === 'unsubscribe') return unsubscribe(req, res);
   if (action === 'backfill') return backfill(req, res);
   if (action.startsWith('lessons')) return lessons(req, res);

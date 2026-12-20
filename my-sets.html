@@ -36,6 +36,19 @@ h1{font-size:34px;line-height:1.15}
 .join{gap:8px;align-self:flex-start}
 .note{font-size:14px;line-height:1.5;color:var(--muted)}
 .next{font-size:17px;font-weight:500}
+button.btn{border:none;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--line);gap:8px}
+.tick{border:none;background:none;padding:6px;margin:-6px 4px -6px -6px;cursor:pointer;color:var(--muted);min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.tick.on{color:var(--accent)}
+.calhead{display:flex;justify-content:space-between;align-items:center;margin:6px 0}
+.calnav{border:none;background:none;font-size:22px;color:var(--muted);min-width:44px;min-height:40px;cursor:pointer}
+.calgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:14px}
+.calwd{color:var(--muted);font-size:12px}
+.calday{width:38px;height:38px;line-height:38px;margin:0 auto;border-radius:50%;border:none;background:none;font:inherit;color:var(--ink);padding:0}
+.calday.les{background:var(--accent);color:#fff;cursor:pointer}.calday.les.past{background:var(--accent-soft);color:var(--accent-ink)}
+.calday.today{box-shadow:inset 0 0 0 2px var(--accent)}
+.calinfo{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.weeks{display:flex;gap:8px}.wdot{width:22px;height:22px;border-radius:50%;background:var(--line)}.wdot.on{background:var(--accent)}
 details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:pointer;min-height:32px}details.home p{margin:6px 0}
 </style>
 </head>
@@ -52,64 +65,118 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
   try{if(q.get('s')&&q.get('c'))localStorage.setItem('mySets',JSON.stringify({s:q.get('s'),c:q.get('c')}));else{var kept=JSON.parse(localStorage.getItem('mySets')||'null');if(kept){q.set('s',kept.s);q.set('c',kept.c)}}}catch(e){}
   if(!q.get('s')||!q.get('c')){fail();return;}
   var mf=document.createElement('link');mf.rel='manifest';mf.href='/api/delivery?action=page&manifest=1&s='+encodeURIComponent(q.get('s'))+'&c='+encodeURIComponent(q.get('c'));document.head.appendChild(mf);
+
+  var S=encodeURIComponent(q.get('s')),C=encodeURIComponent(q.get('c'));
+  var JOIN_SVG='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="3" fill="currentColor"/><path d="M17 10l5-3v10l-5-3z" fill="currentColor"/></svg><span>Join</span>';
+  function joinBtn(href){var j=el('a','btn join');j.href=href;j.target='_blank';j.rel='noopener';j.setAttribute('aria-label','Join our lesson on Zoom');j.innerHTML=JOIN_SVG;return j;}
+  var todayY=new Date().toLocaleDateString('en-CA');
+  /* a story game or a course part has a words set: story-game.html?set=<slug>[&part=N] -> vocab-trainer.html?set=<slug>-words[-N] */
+  function wordsHref(u){try{var x=new URL(u,location.href);if(!/\/story-game\.html$/.test(x.pathname))return '';var sl=x.searchParams.get('set'),pt=x.searchParams.get('part');if(!sl)return '';return x.origin+'/vocab-trainer.html?set='+encodeURIComponent(sl+(pt?'-words-'+pt:'-words'));}catch(e){return '';}}
+  function wordSlug(u){try{var x=new URL(u,location.href);if(/\/vocab-trainer\.html$/.test(x.pathname)&&x.searchParams.get('set')&&!x.searchParams.get('worksheet'))return x.searchParams.get('set');var w=wordsHref(u);return w?new URL(w).searchParams.get('set'):'';}catch(e){return '';}}
+
+  function render(data){
+    app.textContent='';
+    var head=el('div');head.style.cssText='display:flex;flex-direction:column;gap:6px';
+    head.appendChild(el('div','brand','Anna | WeTalk'));
+    head.appendChild(el('h1',null,'Hi, '+(data.name||'there')));
+    head.appendChild(el('div','sub','Your lessons and practice, all in one place'));
+    app.appendChild(head);
+
+    // Next lesson, Join, and the calendar behind a button
+    var cal=data.calendar||[],nx=data.next;
+    var lc=el('div','card');lc.style.gap='10px';
+    if(nx)lc.appendChild(el('div','next','Next lesson: '+nx.day+', '+nx.time+(nx.office?' at the office':' on Zoom')));
+    var zl=nx?(nx.office?'':(nx.zoom||data.zoom)):data.zoom;
+    var row=el('div','row');if(zl)row.appendChild(joinBtn(zl));
+    if(cal.length){var cb=el('button','btn ghost');cb.type='button';cb.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Calendar</span>';cb.setAttribute('aria-expanded','false');row.appendChild(cb);}
+    if(row.childNodes.length)lc.appendChild(row);
+    var calBox=el('div');calBox.hidden=true;lc.appendChild(calBox);
+    if(cal.length){var shown=todayY.slice(0,7);cb.onclick=function(){calBox.hidden=!calBox.hidden;cb.setAttribute('aria-expanded',String(!calBox.hidden));if(!calBox.hidden)drawCal()};
+      function drawCal(){calBox.textContent='';
+        var y=+shown.slice(0,4),m=+shown.slice(5,7);
+        var hd=el('div','calhead'),pv=el('button','calnav','‹'),nv=el('button','calnav','›');pv.setAttribute('aria-label','Previous month');nv.setAttribute('aria-label','Next month');
+        hd.appendChild(pv);hd.appendChild(el('b',null,new Date(Date.UTC(y,m-1,15)).toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'})));hd.appendChild(nv);calBox.appendChild(hd);
+        pv.onclick=function(){var d=new Date(Date.UTC(y,m-2,1));shown=d.toISOString().slice(0,7);drawCal()};nv.onclick=function(){var d=new Date(Date.UTC(y,m,1));shown=d.toISOString().slice(0,7);drawCal()};
+        var g=el('div','calgrid');['Mo','Tu','We','Th','Fr','Sa','Su'].forEach(function(d){g.appendChild(el('div','calwd',d))});
+        var first=(new Date(Date.UTC(y,m-1,1)).getUTCDay()+6)%7,days=new Date(Date.UTC(y,m,0)).getUTCDate();
+        for(var i=0;i<first;i++)g.appendChild(el('div'));
+        var info=el('div','calinfo');
+        for(var d=1;d<=days;d++){var ymd=shown+'-'+(d<10?'0':'')+d,ls=cal.filter(function(x){return x.date===ymd});
+          var b=el(ls.length?'button':'div','calday',String(d));
+          if(ls.length){b.className+=' les'+(ymd<todayY?' past':'');b.setAttribute('aria-label','Lesson on '+ls[0].day);(function(ls){b.onclick=function(){info.textContent='';ls.forEach(function(x){info.appendChild(el('div','next',x.day+', '+x.time+(x.office?' at the office':' on Zoom')));if(!x.past&&!x.office&&(x.zoom||data.zoom))info.appendChild(joinBtn(x.zoom||data.zoom))})}})(ls)}
+          if(ymd===todayY)b.className+=' today';
+          g.appendChild(b)}
+        calBox.appendChild(g);calBox.appendChild(info);}
+    }
+    if(lc.childNodes.length>1||nx)app.appendChild(lc);
+
+    // Everything to do, one list, newest first
+    var ticks=data.ticks||{};
+    var tasks=(data.deliveries||[]).map(function(d){return {id:d.id,title:d.title,url:d.url,date:d.sent,meta:d.label,words:wordsHref(d.url)}})
+      .concat((data.notionLessons||[]).map(function(n){return {id:n.id,title:n.title,url:n.url,date:n.date,meta:'Lesson'}}))
+      .sort(function(a,b){return (b.date||'').localeCompare(a.date||'')});
+
+    // A good word for what is done: this month, week by week, and the whole way
+    var doneDates=Object.keys(ticks).map(function(k){return ticks[k]}).filter(Boolean);
+    var monthDone=doneDates.filter(function(d){return d.slice(0,7)===todayY.slice(0,7)}).length,total=doneDates.length;
+    var mot=el('div','card');mot.style.gap='8px';
+    function drawMot(){mot.textContent='';
+      doneDates=Object.keys(ticks).map(function(k){return ticks[k]}).filter(Boolean);
+      monthDone=doneDates.filter(function(d){return d.slice(0,7)===todayY.slice(0,7)}).length;total=doneDates.length;
+      mot.hidden=!monthDone;if(!monthDone)return;
+      mot.appendChild(el('div','next','This month: '+monthDone+' task'+(monthDone===1?'':'s')+' done'+(monthDone>=8?'. Great rhythm!':monthDone>=4?'. Nice work!':'. Good start!')));
+      var wk=el('div','weeks'),y=+todayY.slice(0,4),m=+todayY.slice(5,7),days=new Date(Date.UTC(y,m,0)).getUTCDate();
+      for(var start=1;start<=days;start+=7){var a=todayY.slice(0,7)+'-'+(start<10?'0':'')+start,e=Math.min(start+6,days),b=todayY.slice(0,7)+'-'+(e<10?'0':'')+e;
+        var on=doneDates.some(function(d){return d>=a&&d<=b});var dot=el('span','wdot'+(on?' on':''));dot.title='Week '+(Math.floor(start/7)+1);wk.appendChild(dot)}
+      mot.appendChild(wk);
+      var marks=[100,50,25,10].filter(function(n){return total>=n});if(marks.length)mot.appendChild(el('div','sub',marks[0]+' tasks done since you started!'));
+    }
+    drawMot();app.appendChild(mot);
+
+    // One practice with the words of all the sets, mixed anew each time
+    var slugs=[];tasks.forEach(function(t){var w=wordSlug(t.url);if(w&&slugs.indexOf(w)<0)slugs.push(w)});
+    if(slugs.length>1){var mx=el('a','btn');mx.href='/vocab-trainer.html?mix='+encodeURIComponent(slugs.slice(0,12).join(','));mx.textContent='Practise all my words';app.appendChild(mx);}
+
+    if(!tasks.length){app.appendChild(el('p','sub','Your first set will arrive by email soon.'));}
+    else{
+      var sec=el('div');sec.appendChild(el('h3',null,'Your tasks'));sec.firstChild.style.cssText='font-size:20px;margin-bottom:4px';
+      var listBox=el('div');sec.appendChild(listBox);
+      var showAll=false;
+      function drawList(){listBox.textContent='';
+        (showAll?tasks:tasks.slice(0,12)).forEach(function(t){
+          var it=el('div','item'),done=!!ticks[t.id];
+          var tb=el('button','tick'+(done?' on':''));tb.type='button';tb.setAttribute('aria-pressed',String(done));tb.setAttribute('aria-label','Done: '+t.title);
+          tb.innerHTML=done?'<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>':'<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+          tb.onclick=function(){var on=!ticks[t.id];if(on)ticks[t.id]=todayY;else delete ticks[t.id];drawList();drawMot();
+            fetch('/api/delivery?action=pageTick&s='+S+'&c='+C,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({item:t.id,title:t.title,on:on})}).then(function(r){if(!r.ok)throw 0}).catch(function(){if(on)delete ticks[t.id];else ticks[t.id]=todayY;drawList();drawMot()})};
+          var l=el('div');l.style.cssText='flex:1;min-width:0';l.appendChild(el('div','t',t.title));
+          var isNew=!done&&t.date&&(Date.parse(todayY)-Date.parse(t.date))<=3*86400000;
+          l.appendChild(el('div','meta',t.meta+(t.date?' · '+fmt(t.date):'')+(done?' · done':isNew?' · new':'')));
+          var links=el('div');links.style.cssText='display:flex;flex-direction:column;align-items:flex-end';
+          var a=el('a',null,'Open');a.href=t.url;links.appendChild(a);
+          if(t.words){var wl=el('a',null,'Words');wl.href=t.words;links.appendChild(wl);}
+          it.appendChild(tb);it.appendChild(l);it.appendChild(links);listBox.appendChild(it);
+        });
+        if(!showAll&&tasks.length>12){var more=el('button','btn ghost','Show all '+tasks.length);more.type='button';more.onclick=function(){showAll=true;drawList()};listBox.appendChild(more);}
+        openOutside();
+      }
+      drawList();app.appendChild(sec);
+    }
+
+    var standalone=window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+    if(!standalone){var hd=el('details','home'),hs=el('summary',null,'Put this page on your phone like an app');hd.appendChild(hs);
+      var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+      hd.appendChild(el('p',null,ios?'In Safari, tap the Share button (the square with an arrow), then "Add to Home Screen".':'In Chrome, tap the menu (three dots), then "Add to Home screen" or "Install app".'));
+      hd.appendChild(el('p',null,'An icon "English" appears next to your other apps. It opens this page with your tasks and the Join button.'));
+      app.appendChild(hd);}
+    app.appendChild(el('div','note','This page is just for you.'));
+    // Opened from the home screen there is no browser Back: open tasks in their own window, so this page stays
+    function openOutside(){if(standalone)Array.prototype.forEach.call(app.querySelectorAll('a'),function(a){a.target='_blank';a.rel='noopener'})}
+    openOutside();
+  }
   fetch('/api/delivery?action=page&s='+encodeURIComponent(q.get('s'))+'&c='+encodeURIComponent(q.get('c')))
     .then(function(r){if(!r.ok)throw 0;return r.json();})
-    .then(function(data){
-      app.textContent='';
-      var head=el('div');head.style.cssText='display:flex;flex-direction:column;gap:6px';
-      head.appendChild(el('div','brand','Anna | WeTalk'));
-      head.appendChild(el('h1',null,'Hi, '+(data.name||'there')));
-      head.appendChild(el('div','sub','Your lessons and practice, all in one place'));
-      app.appendChild(head);
-      var nx=data.next;
-      if(nx){app.appendChild(el('div','next','Next lesson: '+nx.day+', '+nx.time+(nx.office?' at the office':' on Zoom')));
-        if(data.upcoming&&data.upcoming.length>1){var ul=el('div','sub');ul.textContent='Then: '+data.upcoming.slice(1).map(function(x){return x.day+', '+x.time}).join(' · ');app.appendChild(ul)}}
-      var zl=(nx&&nx.zoom)||(nx&&nx.office?'':data.zoom);
-      if(zl){var j=el('a','btn join');j.href=zl;j.target='_blank';j.rel='noopener';j.setAttribute('aria-label','Join our lesson on Zoom');
-        j.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="3" fill="currentColor"/><path d="M17 10l5-3v10l-5-3z" fill="currentColor"/></svg><span>Join</span>';
-        app.appendChild(j);}
-      var standalone=window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-      if(!standalone){var hd=el('details','home'),hs=el('summary',null,'Put this page on your phone like an app');hd.appendChild(hs);
-        var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
-        hd.appendChild(el('p',null,ios?'In Safari, tap the Share button (the square with an arrow), then "Add to Home Screen".':'In Chrome, tap the menu (three dots), then "Add to Home screen" or "Install app".'));
-        hd.appendChild(el('p',null,'An icon "English" appears next to your other apps. It opens this page with your sets and the Join button.'));
-        app.appendChild(hd);}
-      var list=data.deliveries||[];
-      if(!list.length){app.appendChild(el('p','sub','Your first set will arrive by email soon.'));return;}
-      /* a story game or a course part has a words set: story-game.html?set=<slug>[&part=N] -> vocab-trainer.html?set=<slug>-words[-N] */
-      function wordsHref(u){try{var x=new URL(u,location.href);if(!/\/story-game\.html$/.test(x.pathname))return '';var sl=x.searchParams.get('set'),pt=x.searchParams.get('part');if(!sl)return '';return x.origin+'/vocab-trainer.html?set='+encodeURIComponent(sl+(pt?'-words-'+pt:'-words'));}catch(e){return '';}}
-      var newest=list[0].sent;
-      var fresh=list.filter(function(d){return d.sent===newest;});
-      var older=list.filter(function(d){return d.sent!==newest;});
-      var today=new Date().toLocaleDateString('en-CA');
-      fresh.forEach(function(d){
-        var c=el('div','card');
-        var r=el('div','row');
-        r.appendChild(el('span','pill',newest===today?'New today':'Latest'));
-        r.appendChild(el('span','meta',d.label));
-        c.appendChild(r);
-        c.appendChild(el('h2',null,d.title));
-        var a=el('a','btn','Open set');a.href=d.url;c.appendChild(a);
-        var wh=wordsHref(d.url);if(wh){var wl=el('a',null,'Only the words');wl.href=wh;wl.style.cssText='margin-left:14px;font-size:15px';c.appendChild(wl);}
-        app.appendChild(c);
-      });
-      if(older.length){
-        var sec=el('div');sec.appendChild(el('h3',null,'Earlier sets'));sec.firstChild.style.cssText='font-size:20px;margin-bottom:4px';
-        older.forEach(function(d){
-          var it=el('div','item');
-          var l=el('div');l.appendChild(el('div','t',d.title));l.appendChild(el('div','meta',d.label+' · sent '+fmt(d.sent)));
-          var a=el('a',null,'Open again');a.href=d.url;
-          it.appendChild(l);it.appendChild(a);
-          var wh2=wordsHref(d.url);if(wh2){var wl2=el('a',null,'Words');wl2.href=wh2;wl2.style.cssText='margin-left:12px';it.appendChild(wl2);}
-          sec.appendChild(it);
-        });
-        app.appendChild(sec);
-      }
-      app.appendChild(el('div','note','This page is just for you.'));
-      // Opened from the home screen there is no browser Back: open sets in their own window, so this page stays
-      var standalone2=window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-      if(standalone2)Array.prototype.forEach.call(app.querySelectorAll('a'),function(a){a.target='_blank';a.rel='noopener'});
-    })
+    .then(function(data){ render(data); })
     .catch(fail);
 })();
 </script>
