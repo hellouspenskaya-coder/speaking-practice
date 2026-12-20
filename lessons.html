@@ -444,15 +444,16 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var told=today>l.sendOn||(today===l.sendOn&&hr>=9);
     var nw=el('label','sw'),nb=el('input');nb.type='checkbox';nb.checked=told;nw.appendChild(nb);nw.appendChild(document.createTextNode('Desk emails the student the new time'+(l.office?'':' and the Zoom link')));box.appendChild(nw);
     box.appendChild(el('p','meta',told?'The reminder for this lesson has already gone, so the student knows the old time.':'The reminder has not gone yet: it will carry the new time, so no extra email is needed.'));
+    var scope='this',sc=el('div','row');
+    if(l.seriesId){[['this','Only this lesson'],['following','This and all following']].forEach(function(x,i){var lb=el('label','sw'),rb=el('input');rb.type='radio';rb.name='sc-'+l.id;rb.checked=!i;rb.onchange=function(){scope=x[0];cn.textContent=scope==='following'?'End the weekly lessons from here':'Cancel this lesson'};lb.appendChild(rb);lb.appendChild(document.createTextNode(x[1]));sc.appendChild(lb)});box.insertBefore(sc,r)}
     var mv=el('button','b p','Move'),cn=el('button','b','Cancel this lesson'),m=el('div','msg'),rr=el('div','row');rr.appendChild(mv);rr.appendChild(cn);rr.appendChild(m);box.appendChild(rr);
-    if(l.seriesId)box.appendChild(el('p','meta','A weekly lesson: Move and Cancel change only this one; the others stay.'));
     mv.onclick=function(){if(!dt.value||!tm.value){say(m,'Choose the date and the time.',1);return}
       busy(mv,true);say(m,'Moving…');
-      api('lessonsMove',{body:{eventId:l.eventId,studentId:l.studentId,date:dt.value,time:tm.value,minutes:+du.value,notify:nb.checked}}).then(function(j){
+      api('lessonsMove',{body:{eventId:l.eventId,seriesId:l.seriesId,scope:scope,origDate:data.date,studentId:l.studentId,date:dt.value,time:tm.value,minutes:+du.value,notify:nb.checked}}).then(function(j){
         say(m,'Moved.'+(j.mailed?' Email sent to '+j.mailed+'.':''));setTimeout(function(){current=dt.value;anchor=addDays(current,-3);drawDays();load()},1200)}).catch(function(e){say(m,e.message,1);busy(mv,false)})};
-    cn.onclick=function(){if(!confirm('Cancel the lesson with '+l.student+' on '+dname(data.date,true)+' at '+l.time+'? It is removed from the calendar.'))return;
+    cn.onclick=function(){if(!confirm(scope==='following'?'End the weekly lessons with '+l.student+' from '+dname(data.date,true)+'? This one and all later ones are removed from the calendar; earlier ones stay.':'Cancel the lesson with '+l.student+' on '+dname(data.date,true)+' at '+l.time+'? It is removed from the calendar.'))return;
       busy(cn,true);say(m,'Cancelling…');
-      api('lessonsCancel',{body:{eventId:l.eventId,studentId:l.studentId}}).then(function(){say(m,'Cancelled.');setTimeout(load,1000)}).catch(function(e){say(m,e.message,1);busy(cn,false)})};
+      api('lessonsCancel',{body:{eventId:l.eventId,seriesId:l.seriesId,scope:scope,origDate:data.date,studentId:l.studentId}}).then(function(){say(m,'Cancelled.');setTimeout(load,1000)}).catch(function(e){say(m,e.message,1);busy(cn,false)})};
     return d;
   }
   var IDEAS={};try{IDEAS=JSON.parse(localStorage.getItem('deskIdeas')||'{}')}catch(e){}
@@ -678,6 +679,12 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       var due=[],left=-p.balance;p.unbilled.slice().sort(function(a,b){return b.date.localeCompare(a.date)}).forEach(function(x){if(left>0.01){due.unshift(x);left-=(x.price||0)}});
       if(!p.firm){var ln=el('div','sub');ln.style.cssText='border-top:1px solid var(--line);padding:8px 0';ln.innerHTML='';ln.appendChild(el('b',null,p.name));ln.appendChild(document.createTextNode('  ·  owes '+eur(-p.balance)+(due.length?'  ·  '+due.map(function(x){return dmy(x.date)}).join(', '):'')));var tb=el('button','b','Told'),tm=el('span','msg');tb.style.marginLeft='10px';tb.title='I told the student the sum: the lessons get Invoiced, and the student moves to Waiting for payment';ln.appendChild(tb);ln.appendChild(tm);
         tb.onclick=function(){busy(tb,true);say(tm,'Writing…');api('lessonsInvoice',{body:{rows:due}}).then(function(){money=null;loadMoney()}).catch(function(e){say(tm,e.message,1);busy(tb,false)})};
+        var wb=el('button','b','Write');wb.style.marginLeft='6px';wb.title='Email the sum to the student, in your own words';ln.appendChild(wb);
+        wb.onclick=function(){if(ln.querySelector('textarea'))return;var first=p.name.split(/\s+/)[0],MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+          var mons=due.map(function(x){return MON[+x.date.slice(5,7)-1]}).filter(function(v,i,a){return a.indexOf(v)===i}).join(' and ');
+          var ta=el('textarea');ta.value='Hi '+first+'!\n\nFor our lessons in '+mons+' ('+due.map(function(x){return dmy(x.date)}).join(', ')+'), it comes to '+eur(-p.balance)+'.\n\nThank you!\nAnna';
+          var sb=el('button','b p','Send'),sm2=el('span','msg');var w2=el('div');w2.style.cssText='display:flex;flex-direction:column;gap:6px;margin-top:8px';w2.appendChild(ta);var r2=el('div','row');r2.appendChild(sb);r2.appendChild(sm2);w2.appendChild(r2);ln.appendChild(w2);
+          sb.onclick=function(){busy(sb,true);say(sm2,'Sending…');api('lessonsMailOwed',{body:{studentId:p.pot,text:ta.value,subject:'Our lessons in '+mons,rows:due}}).then(function(j){say(sm2,'Sent to '+j.mailed+'.');setTimeout(function(){money=null;loadMoney()},1500)}).catch(function(e){say(sm2,e.message,1);busy(sb,false)})}};
         selfBox.appendChild(ln);return}
       var dt0=el('details','rem'),sm0=el('summary');sm0.textContent=p.name+(p.members.length?' ('+p.members.join(', ')+')':'')+'  ·  owes '+eur(-p.balance)+'  ·  invoice';dt0.appendChild(sm0);
       var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px';dt0.appendChild(w);
@@ -692,7 +699,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     });
     ci.appendChild(firmBox);
     var selfN=toInv.filter(function(p){return !p.firm});
-    if(selfN.length){selfSum.textContent='Students who owe: '+selfN.length+', '+eur(selfN.reduce(function(a,p){return a-p.balance},0))+'  (Told = you told them the sum; they move to Waiting for payment)';ci.appendChild(selfBox)}
+    if(selfN.length){selfSum.textContent='Students who owe: '+selfN.length+', '+eur(selfN.reduce(function(a,p){return a-p.balance},0))+'  (Told = you told them the sum; Write = Desk emails it in your words. Both move them to Waiting for payment)';ci.appendChild(selfBox)}
     open.forEach(function(p){
       var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:10px';
       var sum=p.open.reduce(function(a,x){return a+(x.price||0)},0);

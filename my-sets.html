@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>My sets · Anna | WeTalk</title>
+<title>English with Anna</title>
+<meta name="theme-color" content="#1F6F5B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="English">
+<link rel="apple-touch-icon" href="/icons/apple-touch.png">
+<link rel="icon" href="/icons/app-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -29,6 +35,8 @@ h1{font-size:34px;line-height:1.15}
 .item a{font-size:15px;font-weight:500;color:var(--accent);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
 .join{gap:8px;align-self:flex-start}
 .note{font-size:14px;line-height:1.5;color:var(--muted)}
+.next{font-size:17px;font-weight:500}
+details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:pointer;min-height:32px}details.home p{margin:6px 0}
 </style>
 </head>
 <body>
@@ -40,7 +48,10 @@ h1{font-size:34px;line-height:1.15}
   function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
   function fmt(d){if(!d)return '';var x=new Date(d+'T00:00:00');return x.toLocaleDateString('en-GB',{day:'numeric',month:'short'});}
   function fail(){app.textContent='';app.appendChild(el('h1',null,'This link is not valid'));app.appendChild(el('p','sub','Please message Anna for a new one.'));}
+  // The icon on the home screen opens the page with its link; keep the link for a bare start too
+  try{if(q.get('s')&&q.get('c'))localStorage.setItem('mySets',JSON.stringify({s:q.get('s'),c:q.get('c')}));else{var kept=JSON.parse(localStorage.getItem('mySets')||'null');if(kept){q.set('s',kept.s);q.set('c',kept.c)}}}catch(e){}
   if(!q.get('s')||!q.get('c')){fail();return;}
+  var mf=document.createElement('link');mf.rel='manifest';mf.href='/api/delivery?action=page&manifest=1&s='+encodeURIComponent(q.get('s'))+'&c='+encodeURIComponent(q.get('c'));document.head.appendChild(mf);
   fetch('/api/delivery?action=page&s='+encodeURIComponent(q.get('s'))+'&c='+encodeURIComponent(q.get('c')))
     .then(function(r){if(!r.ok)throw 0;return r.json();})
     .then(function(data){
@@ -50,9 +61,18 @@ h1{font-size:34px;line-height:1.15}
       head.appendChild(el('h1',null,'Hi, '+(data.name||'there')));
       head.appendChild(el('div','sub','Your short practice sets, all in one place'));
       app.appendChild(head);
-      if(data.zoom){var j=el('a','btn join');j.href=data.zoom;j.target='_blank';j.rel='noopener';j.setAttribute('aria-label','Join our lesson on Zoom');
+      var nx=data.next;
+      if(nx){app.appendChild(el('div','next','Next lesson: '+nx.day+', '+nx.time+(nx.office?' at the office':' on Zoom')));}
+      var zl=(nx&&nx.zoom)||(nx&&nx.office?'':data.zoom);
+      if(zl){var j=el('a','btn join');j.href=zl;j.target='_blank';j.rel='noopener';j.setAttribute('aria-label','Join our lesson on Zoom');
         j.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="3" fill="currentColor"/><path d="M17 10l5-3v10l-5-3z" fill="currentColor"/></svg><span>Join</span>';
         app.appendChild(j);}
+      var standalone=window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+      if(!standalone){var hd=el('details','home'),hs=el('summary',null,'Put this page on your phone like an app');hd.appendChild(hs);
+        var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+        hd.appendChild(el('p',null,ios?'In Safari, tap the Share button (the square with an arrow), then "Add to Home Screen".':'In Chrome, tap the menu (three dots), then "Add to Home screen" or "Install app".'));
+        hd.appendChild(el('p',null,'An icon "English" appears next to your other apps. It opens this page with your sets and the Join button.'));
+        app.appendChild(hd);}
       var list=data.deliveries||[];
       if(!list.length){app.appendChild(el('p','sub','Your first set will arrive by email soon.'));return;}
       /* a story game or a course part has a words set: story-game.html?set=<slug>[&part=N] -> vocab-trainer.html?set=<slug>-words[-N] */
