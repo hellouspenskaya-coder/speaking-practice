@@ -386,7 +386,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     // Sent and waiting
     if((dk.sent&&dk.sent.length)||(dk.toSend&&dk.toSend.length)){
       var bs=block('Sets');
-      if(dk.sent&&dk.sent.length)bs.appendChild(list(dk.sent,function(li,x){li.appendChild(el('span','d','sent '+dmy(x.sent)));li.appendChild(document.createTextNode(x.title))}));
+      if(dk.sent&&dk.sent.length)bs.appendChild(list(dk.sent,function(li,x){li.appendChild(el('span','d','sent '+dmy(x.sent)));li.appendChild(document.createTextNode(x.title+(x.done?'  ✓ done':'')))}));
       if(dk.toSend&&dk.toSend.length)bs.appendChild(list(dk.toSend,function(li,x){li.appendChild(el('span','d','waiting'));li.appendChild(document.createTextNode(x.title))}));
       if(dk.toSend&&dk.toSend.length){
         var sn=el('button','b p','Send now'),sm=el('div','msg');var srow=el('div','row');srow.appendChild(sn);srow.appendChild(sm);bs.appendChild(srow);
