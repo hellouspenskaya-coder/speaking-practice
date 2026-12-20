@@ -264,6 +264,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var rr=el('div','row');rr.appendChild(sv);rr.appendChild(cancel);bt.appendChild(rr);bt.appendChild(m);
     var c0=null;bt._setCard=function(cc){c0=cc};
     bt._hasDraft=!!draft;
+    bt._add=function(it){if(!chosen.some(function(x){return x.id===it.id}))chosen.push({id:it.id,title:it.title,route:it.route||'lesson'});drawChips();dirty()};
     return bt;
   }
 
@@ -328,6 +329,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     // Earlier lessons
     if(dk.recent&&dk.recent.length){var be=block('Earlier');be.appendChild(list(dk.recent,function(li,r){li.appendChild(el('span','d',dmy(r.date)));li.appendChild(document.createTextNode(lessonLine(r)))}));bd.appendChild(be)}
 
+    // Ideas: loaded when opened
+    bd.appendChild(ideasBlock(l,data,lf));
+
     // Sent and waiting
     if((dk.sent&&dk.sent.length)||(dk.toSend&&dk.toSend.length)){
       var bs=block('Sets');
@@ -372,6 +376,39 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     }
     det.appendChild(msg);bd.appendChild(det);
     return c;
+  }
+  var IDEAS={};try{IDEAS=JSON.parse(localStorage.getItem('deskIdeas')||'{}')}catch(e){}
+  function ideasBlock(l,data,lf){
+    var d=el('details','rem'),sm=el('summary');sm.textContent='Ideas';d.appendChild(sm);
+    var box=el('div','bd');d.appendChild(box);var loaded=false;
+    function load(){if(loaded)return;loaded=true;box.appendChild(el('div','sub','Reading…'));
+      api('lessonsIdeas',{q:'&studentId='+encodeURIComponent(l.studentId)+'&date='+data.date}).then(function(j){box.textContent='';
+        var b1=block('Coursebook');b1.appendChild(el('div',null,j.coursebook?j.coursebook.text+'  ·  '+dmy(j.coursebook.date):'No coursebook mark in the last year.'));box.appendChild(b1);
+        var b2=block('Tracks');
+        if(!j.tracks.length)b2.appendChild(el('div','sub','No track sets sent yet.'));
+        j.tracks.forEach(function(t){var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:2px';
+          w.appendChild(el('b',null,t.name+'  ·  '+t.sent+' of '+t.total+' sent'));
+          w.appendChild(el('div','sub','Last sent: '+t.last));
+          if(t.next.length)t.next.forEach(function(n,i){var r=el('div','row');r.appendChild(el('span',null,(i?'Then: ':'Next: ')+n.title));
+            var ad=el('button','b','Add');ad.style.minHeight='32px';ad.onclick=function(){lf._add({id:n.id,title:n.title,route:'send'});ad.disabled=true;ad.textContent='Added'};r.appendChild(ad);w.appendChild(r)});
+          else w.appendChild(el('div','sub','All sets of this track are sent.'));
+          b2.appendChild(w)});
+        box.appendChild(b2);
+        var b3=block('Not given yet'+(j.level?' · '+j.level:'')+' · '+j.notGiven.length);
+        var q=el('input');q.placeholder='Filter…';q.setAttribute('aria-label','Filter ideas');q.style.cssText='min-height:40px;font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)';
+        var lst=el('div');lst.style.cssText='display:flex;flex-direction:column;gap:4px;max-height:320px;overflow:auto';
+        function draw(){lst.textContent='';var f=q.value.trim().toLowerCase();j.notGiven.filter(function(x){return !f||(x.title+' '+x.skills.join(' ')+' '+x.area.join(' ')).toLowerCase().indexOf(f)>=0}).forEach(function(x){
+          var r=el('div','row');r.style.cssText='justify-content:space-between;border-bottom:1px solid var(--line);padding:4px 0';
+          var a=el('a',null,x.title);a.href=x.url;a.target='_blank';a.rel='noopener';a.style.color='var(--ink)';var l1=el('div');l1.appendChild(a);
+          if(x.skills.length||x.area.length)l1.appendChild(el('div','sub',x.area.concat(x.skills).join(', ')));
+          var ad=el('button','b','Add');ad.style.minHeight='32px';ad.onclick=function(){lf._add({id:x.id,title:x.title,route:'lesson'});ad.disabled=true;ad.textContent='Added'};
+          r.appendChild(l1);r.appendChild(ad);lst.appendChild(r)})}
+        q.oninput=draw;draw();b3.appendChild(q);b3.appendChild(lst);box.appendChild(b3);
+        if(j.errors&&j.errors.length)box.appendChild(el('div','msg err',j.errors.join(' · ')));
+      }).catch(function(e){loaded=false;box.textContent='';box.appendChild(el('div','msg err',e.message))})}
+    d.addEventListener('toggle',function(){if(d.open){IDEAS[l.studentId]=1;load()}else delete IDEAS[l.studentId];try{localStorage.setItem('deskIdeas',JSON.stringify(IDEAS))}catch(e){}});
+    if(IDEAS[l.studentId]){d.open=true;load()}
+    return d;
   }
   function nowHM(){return new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Vilnius',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}
   function busy(b,on){b.disabled=on}
@@ -507,6 +544,8 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var box=$('paneCheck'),d=money;box.textContent='';
     var c=el('div','card');box.appendChild(c);
     c.appendChild(el('h2',null,'Progress databases'));
+    var ap=el('button','b p','Add Lesson price to every Progress'),apm=el('div','msg');var apr=el('div','row');apr.appendChild(ap);apr.appendChild(apm);c.appendChild(apr);
+    ap.onclick=function(){busy(ap,true);say(apm,'Adding…');api('lessonsAddPrice',{body:{}}).then(function(j){say(apm,j.added.length?'Added to '+j.added.length+': '+j.added.join(', ')+'.':'Every Progress already has it.');if(j.failed.length)say(apm,apm.textContent+' Failed: '+j.failed.join('; '),1)}).catch(function(e){say(apm,e.message,1)}).then(function(){busy(ap,false)})};
     c.appendChild(el('p','meta','What differs between the Progress databases. Nothing is changed here; this is the list to agree on before Lesson price is added.'));
     d.progress.slice().sort(function(a,b){return a.student.localeCompare(b.student)}).forEach(function(p){
       var r=el('div');r.style.cssText='border-top:1px solid var(--line);padding-top:10px';
