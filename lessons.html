@@ -22,6 +22,7 @@ h1{font-size:34px;line-height:1.15}
 .days button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px}
 .card.office{background:var(--warm)}
+.card.online{background:#EAF1F8;border-color:#D3E0EC}
 .card.off{opacity:.7}
 .head{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
 .head .t{font-family:'Fraunces',serif;font-size:26px;font-weight:600;margin-right:8px}
@@ -319,7 +320,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   var ZOOM_ICON='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="3" fill="currentColor"/><path d="M17 10l5-3v10l-5-3z" fill="currentColor"/></svg>';
 
   function card(l,data,forceOpen){
-    var c=el('div','card'+(l.office?' office':''));
+    var c=el('div','card'+(l.office?' office':' online'));
     var dk=l.desk||{errors:[]};
     if(forceOpen)setOpen(l.id,true);
     var head=el('div','lhead'),left=el('div');
@@ -514,11 +515,11 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     wk.onchange=function(){uf.hidden=dr.hidden=!wk.checked;if(wk.checked){if(!un.value)un.value=addDays(dt.value||current,28);markDay()}};
     r2.appendChild(wl);r2.appendChild(uf);box.appendChild(r2);box.appendChild(dr);
     var bt=el('button','b p','Add to calendar'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);box.appendChild(rr);
-    box.appendChild(el('p','meta','Every week: tick the days (for example Tue and Thu). The first lesson is on the date above. While Setmore still runs, this works only for the test student (Anna Torr).'));
+    box.appendChild(el('p','meta','A lesson less than a day ahead: the student gets the time at once (no morning reminder will come). Every week: tick the days (for example Tue and Thu). The first lesson is on the date above. While Setmore still runs, this works only for the test student (Anna Torr).'));
     bt.onclick=function(){if(!dt.value||!tm.value){say(m,'Choose the date and the time.',1);return}
       busy(bt,true);say(m,'Writing to the calendar…');
-      api('lessonsCreate',{body:{studentId:ss.value,date:dt.value,time:tm.value,minutes:+du.value,place:pl.value,weekly:wk.checked,until:un.value,days:dayBoxes.filter(function(x){return x.b.checked}).map(function(x){return x.c})}}).then(function(){
-        say(m,'Added.');current=dt.value;anchor=addDays(current,-3);drawDays();load()}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
+      api('lessonsCreate',{body:{studentId:ss.value,date:dt.value,time:tm.value,minutes:+du.value,place:pl.value,weekly:wk.checked,until:un.value,days:dayBoxes.filter(function(x){return x.b.checked}).map(function(x){return x.c})}}).then(function(j){
+        say(m,'Added.'+(j.mailed?' Less than a day ahead: the time'+(pl.value==='online'?' and Zoom link':'')+' went to '+j.mailed+'.':''));current=dt.value;anchor=addDays(current,-3);drawDays();load()}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
     return d;
   }
   function busy(b,on){b.disabled=on}
