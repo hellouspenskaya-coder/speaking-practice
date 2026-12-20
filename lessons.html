@@ -479,13 +479,18 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var r2=el('div','row');r2.style.alignItems='flex-end';
     var wk=el('input');wk.type='checkbox';var wl=el('label','sw');wl.appendChild(wk);wl.appendChild(document.createTextNode('Every week'));
     var un=el('input');un.type='date';var uf=fld('Until',un);uf.hidden=true;
-    wk.onchange=function(){uf.hidden=!wk.checked;if(wk.checked&&!un.value)un.value=addDays(dt.value||current,28)};
-    r2.appendChild(wl);r2.appendChild(uf);box.appendChild(r2);
+    var CODES=['SU','MO','TU','WE','TH','FR','SA'],dayBoxes=[],dr=el('div','row');dr.hidden=true;
+    ['MO','TU','WE','TH','FR','SA','SU'].forEach(function(c,i){var b=el('input');b.type='checkbox';var l=el('label','sw');l.appendChild(b);l.appendChild(document.createTextNode(['Mon','Tue','Wed','Thu','Fri','Sat','Sun'][i]));dr.appendChild(l);dayBoxes.push({c:c,b:b})});
+    function dayOf(v){return CODES[new Date((v||current)+'T12:00:00Z').getUTCDay()]}
+    function markDay(){var c=dayOf(dt.value);dayBoxes.forEach(function(x){if(x.c===c)x.b.checked=true})}
+    dt.onchange=function(){if(wk.checked)markDay()};
+    wk.onchange=function(){uf.hidden=dr.hidden=!wk.checked;if(wk.checked){if(!un.value)un.value=addDays(dt.value||current,28);markDay()}};
+    r2.appendChild(wl);r2.appendChild(uf);box.appendChild(r2);box.appendChild(dr);
     var bt=el('button','b p','Add to calendar'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);box.appendChild(rr);
-    box.appendChild(el('p','meta','While Setmore still runs, this works only for the test student (Anna Torr).'));
+    box.appendChild(el('p','meta','Every week: tick the days (for example Tue and Thu). The first lesson is on the date above. While Setmore still runs, this works only for the test student (Anna Torr).'));
     bt.onclick=function(){if(!dt.value||!tm.value){say(m,'Choose the date and the time.',1);return}
       busy(bt,true);say(m,'Writing to the calendar…');
-      api('lessonsCreate',{body:{studentId:ss.value,date:dt.value,time:tm.value,minutes:+du.value,place:pl.value,weekly:wk.checked,until:un.value}}).then(function(){
+      api('lessonsCreate',{body:{studentId:ss.value,date:dt.value,time:tm.value,minutes:+du.value,place:pl.value,weekly:wk.checked,until:un.value,days:dayBoxes.filter(function(x){return x.b.checked}).map(function(x){return x.c})}}).then(function(){
         say(m,'Added.');current=dt.value;anchor=addDays(current,-3);drawDays();load()}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
     return d;
   }
