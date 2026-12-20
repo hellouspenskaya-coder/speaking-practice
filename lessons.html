@@ -566,9 +566,10 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var box=$('paneCheck'),d=money;box.textContent='';
     var c=el('div','card');box.appendChild(c);
     c.appendChild(el('h2',null,'Progress databases'));
-    var ap=el('button','b p','Add Lesson price to every Progress'),apm=el('div','msg');var apr=el('div','row');apr.appendChild(ap);apr.appendChild(apm);c.appendChild(apr);
-    ap.onclick=function(){busy(ap,true);say(apm,'Adding…');api('lessonsAddPrice',{body:{}}).then(function(j){say(apm,j.added.length?'Added to '+j.added.length+': '+j.added.join(', ')+'.':'Every Progress already has it.');if(j.failed.length)say(apm,apm.textContent+' Failed: '+j.failed.join('; '),1)}).catch(function(e){say(apm,e.message,1)}).then(function(){busy(ap,false)})};
-    c.appendChild(el('p','meta','What differs between the Progress databases. Nothing is changed here; this is the list to agree on before Lesson price is added.'));
+    var needPrice=d.progress.filter(function(p){return p.problems&&p.problems.some(function(x){return /Lesson price/.test(x)})}).length;
+    var ap=el('button','b p','Add Lesson price to '+needPrice+' Progress'+(needPrice>1?' databases':' database')),apm=el('div','msg');var apr=el('div','row');apr.appendChild(ap);apr.appendChild(apm);if(needPrice)c.appendChild(apr);
+    ap.onclick=function(){busy(ap,true);say(apm,'Adding…');api('lessonsAddPrice',{body:{}}).then(function(j){say(apm,j.added.length?'Added to '+j.added.length+': '+j.added.join(', ')+'.':'Every Progress already has it.');money=null;setTimeout(loadMoney,1500);if(j.failed.length)say(apm,apm.textContent+' Failed: '+j.failed.join('; '),1)}).catch(function(e){say(apm,e.message,1)}).then(function(){busy(ap,false)})};
+    c.appendChild(el('p','meta','What differs between the Progress databases. Nothing here changes your rows.'));
     d.progress.slice().sort(function(a,b){return a.student.localeCompare(b.student)}).forEach(function(p){
       var r=el('div');r.style.cssText='border-top:1px solid var(--line);padding-top:10px';
       var h=el('div');h.appendChild(el('b',null,p.student));
