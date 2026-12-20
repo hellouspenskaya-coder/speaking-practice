@@ -424,7 +424,34 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       det.appendChild(sw);
     }
     det.appendChild(msg);bd.appendChild(det);
+    if(data.calWrite&&l.eventId)bd.appendChild(moveBlock(l,data));
     return c;
+  }
+  // ---- move or cancel one lesson in Google Calendar ----
+  function moveBlock(l,data){
+    var d=el('details','rem'),sm=el('summary');sm.textContent='Move or cancel';d.appendChild(sm);
+    var box=el('div');box.style.cssText='display:flex;flex-direction:column;gap:10px';d.appendChild(box);
+    function fld(lbl,inp){var f=el('label','f');f.appendChild(document.createTextNode(lbl));f.appendChild(inp);return f}
+    var r=el('div','row');r.style.alignItems='flex-end';
+    var dt=el('input');dt.type='date';dt.value=data.date;
+    var tm=el('input');tm.type='time';tm.step='300';tm.value=l.time;
+    var du=el('select');[45,60,90].concat([45,60,90].indexOf(l.minutes)<0&&l.minutes?[l.minutes]:[]).forEach(function(x){var o=el('option',null,x+' min');o.value=x;du.appendChild(o)});du.value=String(l.minutes||60);
+    r.appendChild(fld('New date',dt));r.appendChild(fld('New time',tm));r.appendChild(fld('Length',du));box.appendChild(r);
+    // The reminder goes the day before at about 9:00: after that the student knows the old time
+    var now=new Date(),hr=+new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Vilnius',hour:'2-digit',hour12:false}).format(now);
+    var told=today>l.sendOn||(today===l.sendOn&&hr>=9);
+    var nw=el('label','sw'),nb=el('input');nb.type='checkbox';nb.checked=told;nw.appendChild(nb);nw.appendChild(document.createTextNode('Tell the student (email with the new time'+(l.office?'':' and the Zoom link')+')'));box.appendChild(nw);
+    box.appendChild(el('p','meta',told?'The reminder for this lesson has already gone, so the student knows the old time.':'The reminder has not gone yet: it will carry the new time, so no extra email is needed.'));
+    var mv=el('button','b p','Move'),cn=el('button','b','Cancel this lesson'),m=el('div','msg'),rr=el('div','row');rr.appendChild(mv);rr.appendChild(cn);rr.appendChild(m);box.appendChild(rr);
+    if(l.seriesId)box.appendChild(el('p','meta','A weekly lesson: Move and Cancel change only this one; the others stay.'));
+    mv.onclick=function(){if(!dt.value||!tm.value){say(m,'Choose the date and the time.',1);return}
+      busy(mv,true);say(m,'Moving…');
+      api('lessonsMove',{body:{eventId:l.eventId,studentId:l.studentId,date:dt.value,time:tm.value,minutes:+du.value,notify:nb.checked}}).then(function(j){
+        say(m,'Moved.'+(j.mailed?' Email sent to '+j.mailed+'.':''));setTimeout(function(){current=dt.value;anchor=addDays(current,-3);drawDays();load()},1200)}).catch(function(e){say(m,e.message,1);busy(mv,false)})};
+    cn.onclick=function(){if(!confirm('Cancel the lesson with '+l.student+' on '+dname(data.date,true)+' at '+l.time+'? It is removed from the calendar.'))return;
+      busy(cn,true);say(m,'Cancelling…');
+      api('lessonsCancel',{body:{eventId:l.eventId,studentId:l.studentId}}).then(function(){say(m,'Cancelled.');setTimeout(load,1000)}).catch(function(e){say(m,e.message,1);busy(cn,false)})};
+    return d;
   }
   var IDEAS={};try{IDEAS=JSON.parse(localStorage.getItem('deskIdeas')||'{}')}catch(e){}
   function ideasBlock(l,data,lf){
