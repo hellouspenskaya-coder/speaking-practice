@@ -1,38 +1,5 @@
 {
-  "_note": "Calendar titles that are not lessons, and titles that name a student differently than Notion. Lower case. Claude edits this file when Anna asks. payers: firms that pay for students (from Anna, 2026-12-19); moves to the Money setup database in stage 2.",
+  "_note": "Calendar titles that are not lessons, and titles that name a student differently than Notion. Lower case. Claude edits this file when Anna asks. Who pays for whom lives in the Money setup database (Notion, Desk page).",
   "ignore": [],
-  "aliases": {},
-  "payers": [
-    {
-      "name": "Tevo logistika",
-      "how": "pays for the past month",
-      "students": [
-        "Egle M",
-        "Oksana Al"
-      ]
-    },
-    {
-      "name": "ZUR",
-      "how": "paid well ahead, in June 2026",
-      "students": [
-        "Ausra Ž",
-        "Sigitas D ZUR",
-        "Algimanta P"
-      ]
-    },
-    {
-      "name": "Neoreklama",
-      "how": "pays by invoice, when Anna issues it",
-      "students": [
-        "Rimantas"
-      ]
-    },
-    {
-      "name": "Giku",
-      "how": "pays after 4 lessons, sometimes ahead",
-      "students": [
-        "Gintaras K"
-      ]
-    }
-  ]
+  "aliases": {}
 }
