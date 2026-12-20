@@ -11,6 +11,10 @@
     {
       "path": "/api/delivery?action=send",
       "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/delivery?action=lessonsRemind",
+      "schedule": "0 7 * * *"
     }
   ]
 }
