@@ -162,13 +162,12 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
     }
 
     var standalone=window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-    if(!standalone){var ios=/iphone|ipad|ipod/i.test(navigator.userAgent),android=/android/i.test(navigator.userAgent),phone=ios||android;
-      var hd=el('details','home'),hs=el('summary',null,phone?'Put this page on your home screen':'Keep this page at hand');hd.appendChild(hs);
-      if(ios){hd.appendChild(el('p',null,'In Safari, tap the Share button (the square with an arrow), then "Add to Home Screen", then "Add".'));}
-      else if(android){hd.appendChild(el('p',null,'In Chrome, tap the menu (three dots), then "Add to Home screen", then "Add".'));}
-      else{hd.appendChild(el('p',null,'Press Ctrl+D (on a Mac: Cmd+D) to bookmark this page.'));
-        hd.appendChild(el('p',null,'Or drag the address from the address bar onto your desktop: you get an icon that opens this page.'));}
-      if(phone)hd.appendChild(el('p',null,'An icon "WeTalk" appears on your home screen. It opens this page with your tasks and the Join button.'));
+    if(!standalone){var hd=el('details','home'),hs=el('summary',null,'Keep this page at hand: on your phone or computer');hd.appendChild(hs);
+      function tip(head,txt){var p=el('p');p.appendChild(el('b',null,head+': '));p.appendChild(document.createTextNode(txt));hd.appendChild(p)}
+      tip('iPhone','in Safari, tap Share (the square with an arrow), then "Add to Home Screen", then "Add".');
+      tip('Android','in Chrome, tap the menu (three dots), then "Add to Home screen", then "Add".');
+      tip('Computer','in Chrome, open the menu (three dots), then "Cast, save and share", then "Create shortcut…", then "Create". Or simply press Ctrl+D (on a Mac: Cmd+D) to bookmark the page.');
+      hd.appendChild(el('p',null,'On a phone you get the WeTalk icon next to your apps. It opens this page with your tasks and the Join button.'));
       app.appendChild(hd);}
     app.appendChild(el('div','note','This page is just for you. Please don\'t share the link.'));
     // Opened from the home screen there is no browser Back: open tasks in their own window, so this page stays
