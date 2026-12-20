@@ -460,6 +460,35 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     return d;
   }
   function nowHM(){return new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Vilnius',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}
+  // ---- new lesson in Google Calendar ----
+  function newLessonForm(data){
+    var d=el('details','rem'),sm=el('summary');sm.textContent='+ New lesson in the calendar';d.appendChild(sm);d.style.marginTop='14px';
+    var box=el('div');box.style.cssText='display:flex;flex-direction:column;gap:10px';d.appendChild(box);
+    function fld(lbl,inp){var f=el('label','f');f.appendChild(document.createTextNode(lbl));f.appendChild(inp);return f}
+    var ss=el('select');(data.students||[]).forEach(function(st){var o=el('option',null,st.name);o.value=st.id;ss.appendChild(o)});
+    var t=(data.students||[]).find(function(x){return /^anna t/i.test(x.name)});if(t)ss.value=t.id;
+    var r1=el('div','row');r1.style.alignItems='flex-end';
+    var dt=el('input');dt.type='date';dt.value=current;
+    var tm=el('input');tm.type='time';tm.step='300';tm.value='18:00';
+    var du=el('select');[[45,'45 min'],[60,'60 min'],[90,'90 min']].forEach(function(x){var o=el('option',null,x[1]);o.value=x[0];du.appendChild(o)});du.value='60';
+    var pl=el('select');[['online','Zoom'],['office','Office']].forEach(function(x){var o=el('option',null,x[1]);o.value=x[0];pl.appendChild(o)});
+    function setPlace(){var st=(data.students||[]).find(function(x){return x.id===ss.value});if(st)pl.value=st.office?'office':'online'}
+    ss.onchange=setPlace;setPlace();
+    box.appendChild(fld('Student',ss));
+    r1.appendChild(fld('Date',dt));r1.appendChild(fld('Time',tm));r1.appendChild(fld('Length',du));r1.appendChild(fld('Where',pl));box.appendChild(r1);
+    var r2=el('div','row');r2.style.alignItems='flex-end';
+    var wk=el('input');wk.type='checkbox';var wl=el('label','sw');wl.appendChild(wk);wl.appendChild(document.createTextNode('Every week'));
+    var un=el('input');un.type='date';var uf=fld('Until',un);uf.hidden=true;
+    wk.onchange=function(){uf.hidden=!wk.checked;if(wk.checked&&!un.value)un.value=addDays(dt.value||current,28)};
+    r2.appendChild(wl);r2.appendChild(uf);box.appendChild(r2);
+    var bt=el('button','b p','Add to calendar'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);box.appendChild(rr);
+    box.appendChild(el('p','meta','While Setmore still runs, this works only for the test student (Anna Torr).'));
+    bt.onclick=function(){if(!dt.value||!tm.value){say(m,'Choose the date and the time.',1);return}
+      busy(bt,true);say(m,'Writing to the calendar…');
+      api('lessonsCreate',{body:{studentId:ss.value,date:dt.value,time:tm.value,minutes:+du.value,place:pl.value,weekly:wk.checked,until:un.value}}).then(function(){
+        say(m,'Added.');current=dt.value;anchor=addDays(current,-3);drawDays();load()}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
+    return d;
+  }
   function busy(b,on){b.disabled=on}
   function say(m,t,err){m.textContent=t;m.className='msg'+(err?' err':'')}
 
@@ -502,6 +531,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
           var l={manual:true,id:'manual-'+st.id,studentId:st.id,student:st.name,level:st.level,office:st.office,time:'+',desk:j.desk};
           wrap.appendChild(card(l,data,true));say(am,'');ss.value='';
         }).catch(function(e){say(am,e.message,1)}).then(function(){ss.disabled=false})};
+      if(data.calWrite)list.appendChild(newLessonForm(data));
       drawUnknown(data);
     }).catch(function(e){if(my!==seq||e.message==='key')return;list.textContent='';var m=el('div','msg err',e.message);list.appendChild(m)});
   }
