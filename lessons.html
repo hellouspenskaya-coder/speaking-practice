@@ -562,7 +562,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
     // Invoices and balances, by pot (a student paying for themselves, or a firm)
     var ci=el('div','card');ci.appendChild(el('h2',null,'To invoice or collect'));ci.appendChild(el('p','meta','Who owes now and for which lessons. Firms: Invoice sent marks the lessons Invoiced in Progress (with Number and Sum on the last one); Paid adds the payment to Money Flow. Students paying themselves: no invoice, the payment goes in Money received on the lesson card.'));
-    var pots=d.pots||[],toInv=pots.filter(function(p){return p.unbilled.length&&!p.unpriced&&p.balance<-0.01}),open=pots.filter(function(p){return p.open.length});
+    var pots=d.pots||[],toInv=pots.filter(function(p){return p.unbilled.length&&!p.unpriced&&p.balance<-0.01}),open=pots.filter(function(p){return p.open.length&&p.balance<-0.01});
     if(!toInv.length&&!open.length)ci.appendChild(el('div','empty','Nothing to invoice and no invoices waiting.'));
     function rowLabel(x){return dmy(x.date)+'  ·  '+(x.student)+'  ·  '+(x.price!=null?eur(x.price):'no price')}
     var firmBox=el('div'),selfBox=el('details','rem'),selfSum=el('summary');selfBox.appendChild(selfSum);
@@ -570,7 +570,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     toInv.forEach(function(p){
       // only the most recent lessons that the debt actually covers (older ones were paid)
       var due=[],left=-p.balance;p.unbilled.slice().sort(function(a,b){return b.date.localeCompare(a.date)}).forEach(function(x){if(left>0.01){due.unshift(x);left-=(x.price||0)}});
-      if(!p.firm){var ln=el('div','sub');ln.style.cssText='border-top:1px solid var(--line);padding:8px 0';ln.innerHTML='';ln.appendChild(el('b',null,p.name));ln.appendChild(document.createTextNode('  ·  owes '+eur(-p.balance)+(due.length?'  ·  '+due.map(function(x){return dmy(x.date)}).join(', '):'')));selfBox.appendChild(ln);return}
+      if(!p.firm){var ln=el('div','sub');ln.style.cssText='border-top:1px solid var(--line);padding:8px 0';ln.innerHTML='';ln.appendChild(el('b',null,p.name));ln.appendChild(document.createTextNode('  ·  owes '+eur(-p.balance)+(due.length?'  ·  '+due.map(function(x){return dmy(x.date)}).join(', '):'')));var tb=el('button','b','Told'),tm=el('span','msg');tb.style.marginLeft='10px';tb.title='I told the student the sum: the lessons get Invoiced, and the student moves to Waiting for payment';ln.appendChild(tb);ln.appendChild(tm);
+        tb.onclick=function(){busy(tb,true);say(tm,'Writing…');api('lessonsInvoice',{body:{rows:due}}).then(function(){money=null;loadMoney()}).catch(function(e){say(tm,e.message,1);busy(tb,false)})};
+        selfBox.appendChild(ln);return}
       var dt0=el('details','rem'),sm0=el('summary');sm0.textContent=p.name+(p.members.length?' ('+p.members.join(', ')+')':'')+'  ·  owes '+eur(-p.balance)+'  ·  invoice';dt0.appendChild(sm0);
       var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px';dt0.appendChild(w);
       w.appendChild(el('div','sub','Lessons to invoice:'));
@@ -584,11 +586,11 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     });
     ci.appendChild(firmBox);
     var selfN=toInv.filter(function(p){return !p.firm});
-    if(selfN.length){selfSum.textContent='Students who owe: '+selfN.length+', '+eur(selfN.reduce(function(a,p){return a-p.balance},0))+'  (they pay without invoice: write the money in Money received on the lesson card)';ci.appendChild(selfBox)}
+    if(selfN.length){selfSum.textContent='Students who owe: '+selfN.length+', '+eur(selfN.reduce(function(a,p){return a-p.balance},0))+'  (Told = you told them the sum; they move to Waiting for payment)';ci.appendChild(selfBox)}
     open.forEach(function(p){
       var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:10px';
       var sum=p.open.reduce(function(a,x){return a+(x.price||0)},0);
-      w.appendChild(el('b',null,p.name+': invoice waiting for payment, '+eur(sum)));
+      w.appendChild(el('b',null,p.name+(p.firm?': invoice waiting for payment, ':': told, waiting for payment, ')+eur(sum)));
       w.appendChild(el('div','sub',p.open.map(rowLabel).join('  |  ')));
       var r=el('div','row');r.style.alignItems='flex-end';
       function fld(lbl,inp){var f=el('label','f');f.appendChild(document.createTextNode(lbl));f.appendChild(inp);return f}
