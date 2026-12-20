@@ -509,6 +509,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   var tabs={Days:'paneDays',Money:'paneMoney',Check:'paneCheck'},money=null,moneyLoading=false;
   Object.keys(tabs).forEach(function(n){$('tab'+n).onclick=function(){
     Object.keys(tabs).forEach(function(m){$('tab'+m).setAttribute('aria-selected',m===n);$(tabs[m]).hidden=m!==n});
+    try{localStorage.setItem('deskTab',n)}catch(e){}
     if(n!=='Days')loadMoney();
   }});
 
@@ -700,6 +701,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     }).catch(function(){});
   }
   drawDays();load();loadMissing();
+  try{var lastTab=localStorage.getItem('deskTab');if(lastTab&&lastTab!=='Days'&&tabs[lastTab])$('tab'+lastTab).click()}catch(e){}
 })();
 </script>
 </body>
