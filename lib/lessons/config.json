@@ -3,9 +3,36 @@
   "ignore": [],
   "aliases": {},
   "payers": [
-    { "name": "Tevo logistika", "how": "pays for the past month", "students": ["Egle M", "Oksana Al"] },
-    { "name": "ZUR", "how": "paid well ahead, in June 2026", "students": ["Ausra ZUR", "Sigitas D ZUR", "Algimanta P"] },
-    { "name": "Neoreklama", "how": "pays by invoice, when Anna issues it", "students": ["Rimantas"] },
-    { "name": "Giku", "how": "pays after 4 lessons, sometimes ahead", "students": ["Gintaras"] }
+    {
+      "name": "Tevo logistika",
+      "how": "pays for the past month",
+      "students": [
+        "Egle M",
+        "Oksana Al"
+      ]
+    },
+    {
+      "name": "ZUR",
+      "how": "paid well ahead, in June 2026",
+      "students": [
+        "Ausra Ž",
+        "Sigitas D ZUR",
+        "Algimanta P"
+      ]
+    },
+    {
+      "name": "Neoreklama",
+      "how": "pays by invoice, when Anna issues it",
+      "students": [
+        "Rimantas"
+      ]
+    },
+    {
+      "name": "Giku",
+      "how": "pays after 4 lessons, sometimes ahead",
+      "students": [
+        "Gintaras K"
+      ]
+    }
   ]
 }
