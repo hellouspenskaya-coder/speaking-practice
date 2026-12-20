@@ -289,7 +289,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     if(mo.error){b.appendChild(el('div','msg err',mo.error));return b}
     var who=mo.firm?'Paid by '+mo.firm+(mo.members>1?' (shared by '+mo.members+')':'')+'. ':'';
     var t;
-    if(mo.lessons&&mo.unpriced===mo.lessons)t='No balance yet: lessons have no price.';
+    if(mo.unpriced)t='No balance yet: '+mo.unpriced+' lesson'+(mo.unpriced>1?'s':'')+' since '+dmy(mo.since)+' without a price. Set prices in the Money tab.';
     else{
       var n=mo.price?Math.round(Math.abs(mo.balance)/mo.price*10)/10:null;
       if(Math.abs(mo.balance)<0.01)t='Settled.';
@@ -539,9 +539,30 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     d.errors.forEach(function(e){wrap.appendChild(el('div','msg err',e))});
     var nameOf={};d.students.forEach(function(s){nameOf[s.id]=s.name});
 
+    // Prices: every lesson since the start needs one, otherwise balances are guesses
+    var need=d.progress.filter(function(p){return p.rows&&p.rows.some(function(r){return r.price==null&&!/not applied/i.test(r.payment)})});
+    if(need.length){
+      var cp=el('div','card');cp.appendChild(el('h2',null,'Prices since 1 November'));
+      cp.appendChild(el('p','meta','These lessons have no price yet, so balances and invoices wait for them. Write the usual price and press Set: it goes into Lesson price of every lesson without one. Lessons with a different price you correct one by one in the lesson card or in Notion.'));
+      need.sort(function(a,b){return a.student.localeCompare(b.student)}).forEach(function(p){
+        var miss=p.rows.filter(function(r){return r.price==null&&!/not applied/i.test(r.payment)});
+        var known=p.rows.filter(function(r){return r.price!=null});var last=known.length?known[known.length-1].price:'';
+        var r=el('div','row');r.style.cssText='border-top:1px solid var(--line);padding-top:8px;align-items:center';
+        var lb=el('div');lb.style.flex='1 1 180px';lb.appendChild(el('b',null,p.student));lb.appendChild(el('div','sub',miss.length+' lesson'+(miss.length>1?'s':'')+': '+miss.map(function(x){return dmy(x.date)}).join(', ')));
+        var inp=el('input');inp.type='number';inp.min='0';inp.step='0.5';inp.inputMode='decimal';inp.value=last;inp.placeholder='€';inp.setAttribute('aria-label','Price for '+p.student);
+        inp.style.cssText='width:90px;min-height:44px;font:inherit;font-size:16px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)';
+        var bt=el('button','b p','Set'),m=el('div','msg');
+        bt.onclick=function(){if(!(+inp.value>0)){say(m,'Write a price.',1);return}busy(bt,true);say(m,'Writing…');
+          api('lessonsFillPrice',{body:{studentId:p.studentId,price:+inp.value,since:d.since}}).then(function(j){say(m,'Set for '+j.filled+'.');miss.forEach(function(x){x.price=+inp.value})}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
+        r.appendChild(lb);r.appendChild(inp);r.appendChild(bt);r.appendChild(m);cp.appendChild(r);
+      });
+      var rf=el('button','b','Recount balances');rf.onclick=function(){money=null;loadMoney()};cp.appendChild(rf);
+      wrap.appendChild(cp);
+    }
+
     // Invoices and balances, by pot (a student paying for themselves, or a firm)
     var ci=el('div','card');ci.appendChild(el('h2',null,'To invoice or collect'));ci.appendChild(el('p','meta','Who owes for lessons that are not invoiced or paid yet. Invoice sent marks them Invoiced in Progress (with Number and Sum on the last one); Paid marks them paid and adds the payment to Money Flow.'));
-    var pots=d.pots||[],toInv=pots.filter(function(p){return p.unbilled.length&&p.balance<-0.01}),open=pots.filter(function(p){return p.open.length});
+    var pots=d.pots||[],toInv=pots.filter(function(p){return p.unbilled.length&&!p.unpriced&&p.balance<-0.01}),open=pots.filter(function(p){return p.open.length});
     if(!toInv.length&&!open.length)ci.appendChild(el('div','empty','Nothing to invoice and no invoices waiting.'));
     function rowLabel(x){return dmy(x.date)+'  ·  '+(x.student)+'  ·  '+(x.price!=null?eur(x.price):'no price')}
     toInv.forEach(function(p){
@@ -575,9 +596,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     wrap.appendChild(ci);
 
     var cb2=el('card');cb2=el('div','card');cb2.appendChild(el('h2',null,'Balances'));
-    cb2.appendChild(el('p','meta','From each starting point (1 November 2026 unless set in Money setup). Lessons without a price count at the last price.'));
+    cb2.appendChild(el('p','meta','From each starting point (1 November 2026 unless set in Money setup). Until every lesson has its price, the balance is not shown.'));
     cb2.appendChild(table(['Who','Balance','No price'],pots.map(function(p){
-      var t=Math.abs(p.balance)<0.01?'Settled':p.balance>0?'Ahead '+eur(p.balance):'Owes '+eur(-p.balance);
+      var t=p.unpriced?'— (prices missing)':Math.abs(p.balance)<0.01?'Settled':p.balance>0?'Ahead '+eur(p.balance):'Owes '+eur(-p.balance);
       return [p.name+(p.firm&&p.members.length?' ('+p.members.join(', ')+')':''),t,p.unpriced?String(p.unpriced):''];
     }),[1,2]));
     wrap.appendChild(cb2);
