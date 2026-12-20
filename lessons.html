@@ -665,6 +665,10 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
   function drawCheck(){
     var box=$('paneCheck'),d=money;box.textContent='';
+    var gc=el('div','card');box.appendChild(gc);gc.appendChild(el('h2',null,'Google Calendar'));
+    gc.appendChild(el('p','meta','Checks that Desk can write to the lessons calendar: creates a test event in January 2030 and deletes it at once.'));
+    var gb=el('button','b p','Test calendar access'),gm=el('div','msg'),gr=el('div','row');gr.appendChild(gb);gr.appendChild(gm);gc.appendChild(gr);
+    gb.onclick=function(){busy(gb,true);say(gm,'Checking…');api('lessonsCalTest',{body:{}}).then(function(j){if(j.ok)say(gm,'Works: Desk can write to the calendar.');else say(gm,j.error,1)}).catch(function(e){say(gm,e.message,1)}).then(function(){busy(gb,false)})};
     var c=el('div','card');box.appendChild(c);
     c.appendChild(el('h2',null,'Progress databases'));
     var needPrice=d.progress.filter(function(p){return p.problems&&p.problems.some(function(x){return /Lesson price/.test(x)})}).length;
