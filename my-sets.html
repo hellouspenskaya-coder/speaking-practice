@@ -59,10 +59,11 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
       var head=el('div');head.style.cssText='display:flex;flex-direction:column;gap:6px';
       head.appendChild(el('div','brand','Anna | WeTalk'));
       head.appendChild(el('h1',null,'Hi, '+(data.name||'there')));
-      head.appendChild(el('div','sub','Your short practice sets, all in one place'));
+      head.appendChild(el('div','sub','Your lessons and practice, all in one place'));
       app.appendChild(head);
       var nx=data.next;
-      if(nx){app.appendChild(el('div','next','Next lesson: '+nx.day+', '+nx.time+(nx.office?' at the office':' on Zoom')));}
+      if(nx){app.appendChild(el('div','next','Next lesson: '+nx.day+', '+nx.time+(nx.office?' at the office':' on Zoom')));
+        if(data.upcoming&&data.upcoming.length>1){var ul=el('div','sub');ul.textContent='Then: '+data.upcoming.slice(1).map(function(x){return x.day+', '+x.time}).join(' · ');app.appendChild(ul)}}
       var zl=(nx&&nx.zoom)||(nx&&nx.office?'':data.zoom);
       if(zl){var j=el('a','btn join');j.href=zl;j.target='_blank';j.rel='noopener';j.setAttribute('aria-label','Join our lesson on Zoom');
         j.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="3" fill="currentColor"/><path d="M17 10l5-3v10l-5-3z" fill="currentColor"/></svg><span>Join</span>';
@@ -104,7 +105,10 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
         });
         app.appendChild(sec);
       }
-      app.appendChild(el('div','note','This page is just for you. Bookmark it to find all your sets in one place.'));
+      app.appendChild(el('div','note','This page is just for you.'));
+      // Opened from the home screen there is no browser Back: open sets in their own window, so this page stays
+      var standalone2=window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+      if(standalone2)Array.prototype.forEach.call(app.querySelectorAll('a'),function(a){a.target='_blank';a.rel='noopener'});
     })
     .catch(fail);
 })();
