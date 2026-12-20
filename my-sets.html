@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1F6F5B">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="English">
+<meta name="apple-mobile-web-app-title" content="WeTalk">
 <link rel="apple-touch-icon" href="/icons/apple-touch.png">
 <link rel="icon" href="/icons/app-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -135,7 +135,7 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
 
     // One practice with the words of all the sets, mixed anew each time
     var slugs=[];tasks.forEach(function(t){var w=wordSlug(t.url);if(w&&slugs.indexOf(w)<0)slugs.push(w)});
-    if(slugs.length>1){var mx=el('a','btn');mx.href='/vocab-trainer.html?mix='+encodeURIComponent(slugs.slice(0,12).join(','));mx.textContent='Practise all my words';app.appendChild(mx);}
+    if(slugs.length>1){var mx=el('a','btn');mx.href='/vocab-trainer.html?mix='+encodeURIComponent(slugs.slice(0,12).join(','));mx.textContent='Practise a mix of my words';app.appendChild(mx);}
 
     if(!tasks.length){app.appendChild(el('p','sub','Your first set will arrive by email soon.'));}
     else{
@@ -167,7 +167,7 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
     if(!standalone){var hd=el('details','home'),hs=el('summary',null,'Put this page on your phone like an app');hd.appendChild(hs);
       var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
       hd.appendChild(el('p',null,ios?'In Safari, tap the Share button (the square with an arrow), then "Add to Home Screen".':'In Chrome, tap the menu (three dots), then "Add to Home screen" or "Install app".'));
-      hd.appendChild(el('p',null,'An icon "English" appears next to your other apps. It opens this page with your tasks and the Join button.'));
+      hd.appendChild(el('p',null,'An icon "WeTalk" appears next to your other apps. It opens this page with your tasks and the Join button.'));
       app.appendChild(hd);}
     app.appendChild(el('div','note','This page is just for you. Please don\'t share the link: anyone who has it can open your page.'));
     // Opened from the home screen there is no browser Back: open tasks in their own window, so this page stays
