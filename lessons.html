@@ -283,7 +283,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     return bt;
   }
 
-  function moneyLine(mo){
+  function moneyLine(mo,l,data,dk,c){
     var b=block('Money');
     if(!mo){b.appendChild(el('div','sub','—'));return b}
     if(mo.error){b.appendChild(el('div','msg err',mo.error));return b}
@@ -299,6 +299,18 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     }
     b.appendChild(el('div','prog'+(mo.balance<0?' no':''),who+t));
     if(mo.lastPay)b.appendChild(el('div','sub','Last payment: '+eur(mo.lastPay.amount)+', '+(+mo.lastPay.date.slice(8))+'.'+mo.lastPay.date.slice(5,7)+'.'+mo.lastPay.date.slice(0,4)));
+    if(l&&mo.payer){
+      var r=el('div','row'),sel=el('select'),m=el('div','msg');sel.setAttribute('aria-label','Who pays for '+l.student);
+      var opts=['self'].concat((dk.firms||[]).filter(function(f){return f!=='self'}));if(mo.payer!=='self'&&opts.indexOf(mo.payer)<0)opts.push(mo.payer);
+      opts.forEach(function(o){var op=el('option',null,o==='self'?'Pays for themselves':'Paid by '+o);op.value=o;sel.appendChild(op)});
+      var on=el('option',null,'+ New firm…');on.value='__new';sel.appendChild(on);sel.value=mo.payer;
+      sel.onchange=function(){var v=sel.value;if(v==='__new'){v=(prompt('Firm name')||'').trim();if(!v){sel.value=mo.payer;return}}
+        if(v===mo.payer)return;
+        if(!confirm('From '+dmy(data.date)+'.'+data.date.slice(0,4)+': '+(v==='self'?l.student+' pays for themselves':v+' pays for '+l.student)+'?')){sel.value=mo.payer;return}
+        sel.disabled=true;say(m,'Saving…');
+        api('lessonsPayer',{body:{studentId:l.studentId,studentName:l.student,payer:v,from:data.date,date:data.date}}).then(function(j){l.desk=j.desk;var nc=card(l,data,true);c.replaceWith(nc)}).catch(function(e){say(m,e.message,1);sel.disabled=false;sel.value=mo.payer})};
+      r.appendChild(sel);r.appendChild(m);b.appendChild(r);
+    }
     return b;
   }
 
@@ -350,7 +362,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       return c;
     }
 
-    bd.appendChild(moneyLine(dk.money));
+    bd.appendChild(moneyLine(dk.money,l,data,dk,c));
     var savedMsg=el('div','msg saved');bd.appendChild(savedMsg);
     var lf=lessonForm(l,data,dk,function(on){status(on);lf._setDirtyUI(on)});lf._setCard(c);bd.appendChild(lf);
     status(lf._hasDraft);
@@ -526,6 +538,49 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var note=el('p','meta','Counted from '+d.since.split('-').reverse().join('.')+'. Balances come in the next step, once every lesson has its price.');note.style.margin='0';wrap.appendChild(note);
     d.errors.forEach(function(e){wrap.appendChild(el('div','msg err',e))});
     var nameOf={};d.students.forEach(function(s){nameOf[s.id]=s.name});
+
+    // Invoices and balances, by pot (a student paying for themselves, or a firm)
+    var ci=el('div','card');ci.appendChild(el('h2',null,'To invoice or collect'));ci.appendChild(el('p','meta','Who owes for lessons that are not invoiced or paid yet. Invoice sent marks them Invoiced in Progress (with Number and Sum on the last one); Paid marks them paid and adds the payment to Money Flow.'));
+    var pots=d.pots||[],toInv=pots.filter(function(p){return p.unbilled.length&&p.balance<-0.01}),open=pots.filter(function(p){return p.open.length});
+    if(!toInv.length&&!open.length)ci.appendChild(el('div','empty','Nothing to invoice and no invoices waiting.'));
+    function rowLabel(x){return dmy(x.date)+'  ·  '+(x.student)+'  ·  '+(x.price!=null?eur(x.price):'no price')}
+    toInv.forEach(function(p){
+      var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:10px';
+      w.appendChild(el('b',null,p.name+(p.firm&&p.members.length?' ('+p.members.join(', ')+')':'')));
+      w.appendChild(el('div','sub','Owes '+eur(-p.balance)+'. Lessons not invoiced yet:'));
+      var boxes=[];p.unbilled.forEach(function(x){var lb=el('label','sw'),cb=el('input');cb.type='checkbox';cb.checked=true;lb.appendChild(cb);lb.appendChild(document.createTextNode(rowLabel(x)));boxes.push({cb:cb,x:x});w.appendChild(lb)});
+      var tot=el('div','sub');function upd(){var s=0,n=0;boxes.forEach(function(b){if(b.cb.checked){n++;s+=(b.x.price||0)}});tot.textContent=n+' lesson'+(n===1?'':'s')+', '+eur(s);return s}
+      boxes.forEach(function(b){b.cb.onchange=upd});upd();w.appendChild(tot);
+      var bt=el('button','b p','Invoice sent'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);w.appendChild(rr);
+      bt.onclick=function(){var rows=boxes.filter(function(b){return b.cb.checked}).map(function(b){return b.x});if(!rows.length){say(m,'Choose lessons.',1);return}
+        busy(bt,true);say(m,'Writing to Progress…');api('lessonsInvoice',{body:{rows:rows}}).then(function(){money=null;loadMoney()}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
+      ci.appendChild(w);
+    });
+    open.forEach(function(p){
+      var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:10px';
+      var sum=p.open.reduce(function(a,x){return a+(x.price||0)},0);
+      w.appendChild(el('b',null,p.name+': invoice waiting for payment, '+eur(sum)));
+      w.appendChild(el('div','sub',p.open.map(rowLabel).join('  |  ')));
+      var r=el('div','row');r.style.alignItems='flex-end';
+      function fld(lbl,inp){var f=el('label','f');f.appendChild(document.createTextNode(lbl));f.appendChild(inp);return f}
+      var a=el('input');a.type='number';a.step='0.5';a.value=sum;r.appendChild(fld('Amount, €',a));
+      var dt=el('input');dt.type='date';dt.value=today;r.appendChild(fld('Paid on',dt));
+      var mt=el('select');['Paid IV','Paid VL','Paid cash'].forEach(function(x){var o=el('option',null,x.replace('Paid ',''));o.value=x;mt.appendChild(o)});r.appendChild(fld('How',mt));
+      w.appendChild(r);
+      var bt=el('button','b p','Paid'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);w.appendChild(rr);
+      bt.onclick=function(){if(!dt.value){say(m,'Choose the date.',1);return}busy(bt,true);say(m,'Writing…');
+        api('lessonsInvoicePaid',{body:{name:p.name,rows:p.open,amount:+a.value,date:dt.value,method:mt.value}}).then(function(){money=null;loadMoney()}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
+      ci.appendChild(w);
+    });
+    wrap.appendChild(ci);
+
+    var cb2=el('card');cb2=el('div','card');cb2.appendChild(el('h2',null,'Balances'));
+    cb2.appendChild(el('p','meta','From each starting point (1 November 2026 unless set in Money setup). Lessons without a price count at the last price.'));
+    cb2.appendChild(table(['Who','Balance','No price'],pots.map(function(p){
+      var t=Math.abs(p.balance)<0.01?'Settled':p.balance>0?'Ahead '+eur(p.balance):'Owes '+eur(-p.balance);
+      return [p.name+(p.firm&&p.members.length?' ('+p.members.join(', ')+')':''),t,p.unpriced?String(p.unpriced):''];
+    }),[1,2]));
+    wrap.appendChild(cb2);
 
     // Income by month and method
     var months={},methods=['Paid cash','Paid VL','Paid IV'];
