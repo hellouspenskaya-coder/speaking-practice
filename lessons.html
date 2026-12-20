@@ -565,21 +565,26 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var pots=d.pots||[],toInv=pots.filter(function(p){return p.unbilled.length&&!p.unpriced&&p.balance<-0.01}),open=pots.filter(function(p){return p.open.length});
     if(!toInv.length&&!open.length)ci.appendChild(el('div','empty','Nothing to invoice and no invoices waiting.'));
     function rowLabel(x){return dmy(x.date)+'  ·  '+(x.student)+'  ·  '+(x.price!=null?eur(x.price):'no price')}
+    var firmBox=el('div'),selfBox=el('details','rem'),selfSum=el('summary');selfBox.appendChild(selfSum);
+    toInv.sort(function(a,b){return (b.firm?1:0)-(a.firm?1:0)||a.name.localeCompare(b.name)});
     toInv.forEach(function(p){
-      var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:10px';
-      w.appendChild(el('b',null,p.name+(p.firm&&p.members.length?' ('+p.members.join(', ')+')':'')));
       // only the most recent lessons that the debt actually covers (older ones were paid)
       var due=[],left=-p.balance;p.unbilled.slice().sort(function(a,b){return b.date.localeCompare(a.date)}).forEach(function(x){if(left>0.01){due.unshift(x);left-=(x.price||0)}});
-      if(!p.firm){w.appendChild(el('div','sub','Owes '+eur(-p.balance)+(due.length?' for '+due.map(function(x){return dmy(x.date)}).join(', '):'')+'. When the money comes, write it in Money received on the lesson card.'));ci.appendChild(w);return}
-      w.appendChild(el('div','sub','Owes '+eur(-p.balance)+'. Lessons to invoice:'));
+      if(!p.firm){var ln=el('div','sub');ln.style.cssText='border-top:1px solid var(--line);padding:8px 0';ln.innerHTML='';ln.appendChild(el('b',null,p.name));ln.appendChild(document.createTextNode('  ·  owes '+eur(-p.balance)+(due.length?'  ·  '+due.map(function(x){return dmy(x.date)}).join(', '):'')));selfBox.appendChild(ln);return}
+      var dt0=el('details','rem'),sm0=el('summary');sm0.textContent=p.name+(p.members.length?' ('+p.members.join(', ')+')':'')+'  ·  owes '+eur(-p.balance)+'  ·  invoice';dt0.appendChild(sm0);
+      var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px';dt0.appendChild(w);
+      w.appendChild(el('div','sub','Lessons to invoice:'));
       var boxes=[];due.forEach(function(x){var lb=el('label','sw'),cb=el('input');cb.type='checkbox';cb.checked=true;lb.appendChild(cb);lb.appendChild(document.createTextNode(rowLabel(x)));boxes.push({cb:cb,x:x});w.appendChild(lb)});
       var tot=el('div','sub');function upd(){var s=0,n=0;boxes.forEach(function(b){if(b.cb.checked){n++;s+=(b.x.price||0)}});tot.textContent=n+' lesson'+(n===1?'':'s')+', '+eur(s);return s}
       boxes.forEach(function(b){b.cb.onchange=upd});upd();w.appendChild(tot);
       var bt=el('button','b p','Invoice sent'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);w.appendChild(rr);
       bt.onclick=function(){var rows=boxes.filter(function(b){return b.cb.checked}).map(function(b){return b.x});if(!rows.length){say(m,'Choose lessons.',1);return}
         busy(bt,true);say(m,'Writing to Progress…');api('lessonsInvoice',{body:{rows:rows}}).then(function(){money=null;loadMoney()}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
-      ci.appendChild(w);
+      firmBox.appendChild(dt0);
     });
+    ci.appendChild(firmBox);
+    var selfN=toInv.filter(function(p){return !p.firm});
+    if(selfN.length){selfSum.textContent='Students who owe: '+selfN.length+', '+eur(selfN.reduce(function(a,p){return a-p.balance},0))+'  (they pay without invoice: write the money in Money received on the lesson card)';ci.appendChild(selfBox)}
     open.forEach(function(p){
       var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:10px';
       var sum=p.open.reduce(function(a,x){return a+(x.price||0)},0);
