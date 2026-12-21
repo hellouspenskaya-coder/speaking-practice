@@ -777,6 +777,27 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
   function drawCheck(){
     var box=$('paneCheck'),d=money;box.textContent='';
+    var cv=el('div','card');box.appendChild(cv);cv.appendChild(el('h2',null,'Setmore lessons → Desk'));
+    cv.appendChild(el('p','meta','Lessons Setmore put in the calendar, from tomorrow on, made again by Desk with one naming. Weekly ones become one weekly series; the rest single lessons at the same time. The Setmore events are removed with no email to anyone.'));
+    var cvb=el('button','b','Show what would change'),cvm=el('div','msg'),cvr=el('div','row');cvr.appendChild(cvb);cvr.appendChild(cvm);cv.appendChild(cvr);
+    var cvl=el('div');cv.appendChild(cvl);
+    cvb.onclick=function(){busy(cvb,true);say(cvm,'Reading the calendar…');api('lessonsConvertPlan').then(function(j){say(cvm,'');cvl.textContent='';
+      if(!j.students.length){cvl.appendChild(el('div','sub','No Setmore lessons from '+dmy(j.from)+' on.'));return}
+      var boxes=[];
+      j.students.forEach(function(s){var r=el('label','sw');r.style.cssText='display:flex;gap:10px;align-items:flex-start;border-top:1px solid var(--line);padding:8px 0';
+        var cb=el('input');cb.type='checkbox';cb.checked=true;r.appendChild(cb);var t=el('div');t.appendChild(el('b',null,s.name+' · '+s.total+' lessons'));
+        s.series.forEach(function(x){t.appendChild(el('div','sub','Every '+x.wd+' '+x.hm+', '+x.minutes+' min, '+(x.office?'office':'Zoom')+', '+dmy(x.from)+' – '+dmy(x.until)+(x.exdates.length?' ('+x.exdates.length+' weeks off)':'')))});
+        if(s.singles.length)t.appendChild(el('div','sub',s.singles.length+' single: '+s.singles.slice(0,6).map(function(x){return dmy(x.ymd)+' '+x.hm}).join(', ')+(s.singles.length>6?'…':'')));
+        if(!s.hasZoom&&s.series.concat(s.singles).some(function(x){return !x.office}))t.appendChild(el('div','bad','No Zoom link in Students: the online lessons will be made as office lessons.'));
+        r.appendChild(t);cvl.appendChild(r);boxes.push({cb:cb,s:s})});
+      if(j.skipped.length)cvl.appendChild(el('div','sub','Not touched (no student found): '+j.skipped.slice(0,10).join(', ')+(j.skipped.length>10?'…':'')));
+      var go=el('button','b p','Make them in Desk and remove the Setmore ones'),gm=el('div','msg'),gr=el('div','row');gr.appendChild(go);gr.appendChild(gm);cvl.appendChild(gr);
+      go.onclick=function(){var pick=boxes.filter(function(x){return x.cb.checked});if(!pick.length)return;
+        if(!confirm('Make the lessons of '+pick.length+' students again in Desk and remove their Setmore events? Nobody gets an email.'))return;
+        busy(go,true);var i=0,log=[];
+        (function next(){if(i>=pick.length){say(gm,'Done. '+log.join(' · '));return}var p=pick[i++];say(gm,'Working on '+p.s.name+' ('+i+' of '+pick.length+')…');
+          api('lessonsConvert',{body:{only:[p.s.studentId]}}).then(function(r){log=log.concat(r.done,r.failed.map(function(f){return 'FAILED '+f}))}).catch(function(e){log.push('FAILED '+p.s.name+': '+e.message)}).then(next)})()};
+    }).catch(function(e){say(cvm,e.message,1)}).then(function(){busy(cvb,false)})};
     var rc=el('div','card');box.appendChild(rc);rc.appendChild(el('h2',null,'Reminders'));
     rc.appendChild(el('p','meta','Runs the morning reminders for tomorrow\'s lessons now, as the 9:00 run does: the same emails, and the report to you. A student who already got one tomorrow morning gets it twice, so use it for testing.'));
     var rb=el('button','b p','Send tomorrow\'s reminders now'),rm=el('div','msg'),rr=el('div','row');rr.appendChild(rb);rr.appendChild(rm);rc.appendChild(rr);
