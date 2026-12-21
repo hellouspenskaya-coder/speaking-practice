@@ -297,5 +297,6 @@ function build() {
 fetch('grammar-practice/' + name + '.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { D = d; build(); })
   .catch(() => { $('main').textContent = 'This practice could not be loaded. Check the link.'; });
 </script>
+<script src="/back.js"></script>
 </body>
 </html>

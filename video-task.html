@@ -385,5 +385,6 @@ fetch('video/' + name + '.json').then(r => { if (!r.ok) throw 0; return r.json()
   show(0);
 }).catch(() => { $('main').textContent = 'This task could not be loaded. Check the link.'; });
 </script>
+<script src="/back.js"></script>
 </body>
 </html>

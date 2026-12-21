@@ -524,7 +524,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     wk.onchange=function(){uf.hidden=dr.hidden=!wk.checked;if(wk.checked){if(!un.value)un.value=addDays(dt.value||current,28);markDay()}};
     r2.appendChild(wl);r2.appendChild(uf);box.appendChild(r2);box.appendChild(dr);
     var bt=el('button','b p','Add to calendar'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);box.appendChild(rr);
-    box.appendChild(el('p','meta','A lesson that already happened goes into the calendar too, without any email; its card opens for writing. A lesson less than a day ahead: the student gets the time at once (no morning reminder will come). Every week: tick the days (for example Tue and Thu). The first lesson is on the date above. While Setmore still runs, this works only for the test student (Anna Torr).'));
+    box.appendChild(el('p','meta','A lesson that already happened goes into the calendar too, without any email; its card is there for writing. A lesson less than a day ahead: the student gets the time at once (no morning reminder will come). Every week: tick the days (for example Tue and Thu). The first lesson is on the date above. While Setmore still runs, this works only for the test student (Anna Torr).'));
     bt.onclick=function(){if(!dt.value||!tm.value){say(m,'Choose the date and the time.',1);return}
       busy(bt,true);say(m,'Writing to the calendar…');
       api('lessonsCreate',{body:{studentId:ss.value,date:dt.value,time:tm.value,minutes:+du.value,place:pl.value,weekly:wk.checked,until:un.value,days:dayBoxes.filter(function(x){return x.b.checked}).map(function(x){return x.c})}}).then(function(j){
@@ -563,18 +563,6 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       if(!data.lessons.length)list.appendChild(el('div','empty','No lessons found for this day.'));
       var wrap=el('div');wrap.style.cssText='display:flex;flex-direction:column;gap:14px';
       data.lessons.forEach(function(l){wrap.appendChild(card(l,data))});list.appendChild(wrap);
-      // A lesson that is not in the calendar (only until Desk puts every lesson in the calendar itself)
-      if(!(data.calWrite&&data.live)){
-      var add=el('div','row');add.style.marginTop='14px';
-      var ss=el('select');ss.setAttribute('aria-label','Student for an extra lesson');var o0=el('option',null,'+ Lesson not in the calendar…');o0.value='';ss.appendChild(o0);
-      (data.students||[]).forEach(function(st){var op=el('option',null,st.name);op.value=st.id;ss.appendChild(op)});
-      var am=el('div','msg');add.appendChild(ss);add.appendChild(am);list.appendChild(add);
-      ss.onchange=function(){var st=(data.students||[]).find(function(x){return x.id===ss.value});if(!st)return;ss.disabled=true;say(am,'Reading '+st.name+'…');
-        api('lessonsDesk',{q:'&studentId='+encodeURIComponent(st.id)+'&date='+current}).then(function(j){
-          var l={manual:true,id:'manual-'+st.id,studentId:st.id,student:st.name,level:st.level,office:st.office,time:'+',desk:j.desk};
-          wrap.appendChild(card(l,data,true));say(am,'');ss.value='';
-        }).catch(function(e){say(am,e.message,1)}).then(function(){ss.disabled=false})};
-      }
       if(data.calWrite)list.appendChild(newLessonForm(data));
       drawUnknown(data);
     }).catch(function(e){if(my!==seq||e.message==='key')return;list.textContent='';var m=el('div','msg err',e.message);list.appendChild(m)});
@@ -788,10 +776,6 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
   function drawCheck(){
     var box=$('paneCheck'),d=money;box.textContent='';
-    var gc=el('div','card');box.appendChild(gc);gc.appendChild(el('h2',null,'Google Calendar'));
-    gc.appendChild(el('p','meta','Checks that Desk can write to the lessons calendar: creates a test event in January 2030 and deletes it at once.'));
-    var gb=el('button','b p','Test calendar access'),gm=el('div','msg'),gr=el('div','row');gr.appendChild(gb);gr.appendChild(gm);gc.appendChild(gr);
-    gb.onclick=function(){busy(gb,true);say(gm,'Checking…');api('lessonsCalTest',{body:{}}).then(function(j){if(j.ok)say(gm,'Works: Desk can write to the calendar.');else say(gm,j.error,1)}).catch(function(e){say(gm,e.message,1)}).then(function(){busy(gb,false)})};
     var rc=el('div','card');box.appendChild(rc);rc.appendChild(el('h2',null,'Reminders'));
     rc.appendChild(el('p','meta','Runs the morning reminders for tomorrow\'s lessons now, as the 9:00 run does: the same emails, and the report to you. A student who already got one tomorrow morning gets it twice, so use it for testing.'));
     var rb=el('button','b p','Send tomorrow\'s reminders now'),rm=el('div','msg'),rr=el('div','row');rr.appendChild(rb);rr.appendChild(rm);rc.appendChild(rr);
@@ -801,8 +785,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var needPrice=d.progress.filter(function(p){return p.problems&&p.problems.some(function(x){return /Lesson price/.test(x)})}).length;
     var ap=el('button','b p','Add Lesson price to '+needPrice+' Progress'+(needPrice>1?' databases':' database')),apm=el('div','msg');var apr=el('div','row');apr.appendChild(ap);apr.appendChild(apm);if(needPrice)c.appendChild(apr);
     ap.onclick=function(){busy(ap,true);say(apm,'Adding…');api('lessonsAddPrice',{body:{}}).then(function(j){say(apm,j.added.length?'Added to '+j.added.length+': '+j.added.join(', ')+'.':'Every Progress already has it.');money=null;setTimeout(loadMoney,1500);if(j.failed.length)say(apm,apm.textContent+' Failed: '+j.failed.join('; '),1)}).catch(function(e){say(apm,e.message,1)}).then(function(){busy(ap,false)})};
-    c.appendChild(el('p','meta','What differs between the Progress databases. Nothing here changes your rows.'));
-    d.progress.slice().sort(function(a,b){return a.student.localeCompare(b.student)}).forEach(function(p){
+    var bad=d.progress.filter(function(p){return p.error||(p.problems&&p.problems.length)});
+    c.appendChild(el('p','meta',bad.length?'Only the students whose Progress needs a look. Nothing here changes your rows.':'All Progress databases are fine.'));
+    bad.slice().sort(function(a,b){return a.student.localeCompare(b.student)}).forEach(function(p){
       var r=el('div');r.style.cssText='border-top:1px solid var(--line);padding-top:10px';
       var h=el('div');h.appendChild(el('b',null,p.student));
       if(p.rows)h.appendChild(el('span','sub','  ·  '+p.dbTitle+' · '+p.rows.length+' rows since 1.11'));
