@@ -2,12 +2,12 @@
   "kind": "grammarTest",
   "topic": "Beg 6A SB",
   "level": "A1",
-  "intro": "Present Simple questions with does / do (Where does he work? Do you like her shoes?), and words for jobs and people. 26 points.",
+  "intro": "Present Simple questions with does / do (Where does he work? Do you like it?), and words for jobs and people. 21 points.",
   "parts": [
     {
       "type": "choice",
       "title": "Choose the correct option.",
-      "max": 8,
+      "max": 6,
       "pointsLabel": "1 point each",
       "items": [
         {
@@ -18,7 +18,7 @@
             "is"
           ],
           "answer": 0,
-          "why": "he / she + does + the verb without -s: Where does he work?"
+          "why": "he / she + does: Where does he work?"
         },
         {
           "q": "What ___ you do?",
@@ -51,7 +51,7 @@
           "why": "he / she + verb with -s: he teaches."
         },
         {
-          "q": "I ___ read The Times.",
+          "q": "I ___ like this film.",
           "options": [
             "don't",
             "doesn't",
@@ -61,47 +61,27 @@
           "why": "I + don't + verb."
         },
         {
-          "q": "She ___ for a newspaper.",
-          "options": [
-            "work",
-            "works",
-            "working"
-          ],
-          "answer": 1,
-          "why": "she + verb with -s: she works."
-        },
-        {
-          "q": "___ you like her shoes?",
+          "q": "___ you like it?",
           "options": [
             "Do",
             "Does",
             "Are"
           ],
           "answer": 0,
-          "why": "you + do: Do you like her shoes?"
-        },
-        {
-          "q": "Matt is married ___ Laura.",
-          "options": [
-            "to",
-            "with",
-            "for"
-          ],
-          "answer": 0,
-          "why": "married to + a person."
+          "why": "you + do: Do you like it?"
         }
       ]
     },
     {
       "type": "gap",
-      "title": "Write the correct form.",
-      "max": 6,
+      "title": "Write the correct word.",
+      "max": 4,
       "pointsLabel": "1 point each",
       "items": [
         {
           "pre": "He",
           "hint": "teach",
-          "post": "French at a school.",
+          "post": "French.",
           "answer": "teaches",
           "why": "he / she + verb with -s."
         },
@@ -113,31 +93,11 @@
           "why": "your sister = she, so does."
         },
         {
-          "pre": "I",
-          "hint": "not + read",
-          "post": "The Times.",
-          "answer": "don't read",
-          "alt": [
-            "do not read"
-          ],
-          "why": "I + don't + verb."
-        },
-        {
           "pre": "She",
-          "hint": "not + wear",
-          "post": "glasses.",
-          "answer": "doesn't wear",
-          "alt": [
-            "does not wear"
-          ],
-          "why": "she + doesn't + verb without -s."
-        },
-        {
-          "pre": "What does your brother",
-          "hint": "do",
-          "post": "?",
-          "answer": "do",
-          "why": "does + the verb without -s: What does he do?"
+          "hint": "work",
+          "post": "at a school.",
+          "answer": "works",
+          "why": "she + verb with -s."
         },
         {
           "pre": "",
@@ -151,7 +111,7 @@
     {
       "type": "fix",
       "title": "Find and correct the mistake in each sentence.",
-      "max": 4,
+      "max": 3,
       "pointsLabel": "1 point each",
       "items": [
         {
@@ -168,14 +128,9 @@
           "why": "she + doesn't."
         },
         {
-          "sentence": "Do she like the shoes?",
-          "corrected": "Does she like the shoes?",
+          "sentence": "Do she like it?",
+          "corrected": "Does she like it?",
           "why": "she + does."
-        },
-        {
-          "sentence": "He work at a school.",
-          "corrected": "He works at a school.",
-          "why": "he + verb with -s."
         }
       ]
     },
@@ -190,7 +145,7 @@
           "options": [
             "beautiful",
             "ugly",
-            "horrible"
+            "married"
           ],
           "answer": 0,
           "why": "love + shoes = beautiful."
@@ -199,7 +154,7 @@
           "q": "Matt is old. He has ___ hair.",
           "options": [
             "grey",
-            "great",
+            "blonde",
             "ugly"
           ],
           "answer": 0,
@@ -213,7 +168,7 @@
             "school"
           ],
           "answer": 1,
-          "why": "journalist = a person who writes news."
+          "why": "journalist = a person who writes the news."
         },
         {
           "q": "She doesn't wear ___. She can see well.",
@@ -223,7 +178,7 @@
             "hair"
           ],
           "answer": 0,
-          "why": "you wear glasses to see better."
+          "why": "you wear glasses to see."
         }
       ]
     },
@@ -235,14 +190,14 @@
       "prompt": "Write:",
       "items": [
         {
-          "prompt": "One question about a person's job. Use Where does ...?",
+          "prompt": "One question about a job. Use Where does ...?",
           "criteria": "Accept any correct question with does + the verb without -s.",
           "example": "Where does your mother work?"
         },
         {
-          "prompt": "One sentence with don't or doesn't.",
-          "criteria": "Accept any correct sentence with don't / doesn't + the verb without -s.",
-          "example": "I don't wear glasses."
+          "prompt": "One sentence about a person: hair or glasses.",
+          "criteria": "Accept any correct simple sentence.",
+          "example": "She has blonde hair."
         }
       ]
     }
