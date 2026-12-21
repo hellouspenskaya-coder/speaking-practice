@@ -1324,6 +1324,7 @@ function buildSetDataCore() {
       ...(i.prepositionAccept && i.prepositionAccept.length ? { prepositionAccept: i.prepositionAccept } : {}),
       ...(i.gapExtras && i.gapExtras.length ? { gapExtras: i.gapExtras } : {}),
       ...(i.gapDistractors && i.gapDistractors.length ? { gapDistractors: i.gapDistractors } : {}),
+      ...(i.onlyModes && i.onlyModes.length ? { onlyModes: i.onlyModes } : {}),
       ...(i.gapSentence && i.gapForm ? { gapSentence: i.gapSentence, gapForm: i.gapForm, gapRivals: i.gapRivals || [] } : {})
     }))
   };

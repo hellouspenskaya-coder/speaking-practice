@@ -1564,6 +1564,12 @@ function buildSession(data) {
     if (item.isVerb && pool.includes('contextGap')) {
       finalPool = finalPool.filter(m => m !== 'contextGap').concat(item.type === 'phrase' ? ['contextGap', 'contextGap'] : ['contextGap']);
     }
+    // item.onlyModes: this word only gets these exercise types (e.g. a whole question gets the gap and the word order,
+    // not letter scrambling); ignored if none of them is available for the word.
+    if (Array.isArray(item.onlyModes) && item.onlyModes.length) {
+      const only = finalPool.filter(m => item.onlyModes.includes(m));
+      if (only.length) finalPool = only;
+    }
     singleSteps.push({ kind: 'single', item, pool: finalPool, phase: 'practice' });
     poolById[item.id] = finalPool.slice();
   });

@@ -1,0 +1,1104 @@
+{
+  "topic": "Beg 6A SB",
+  "level": "A1",
+  "mixModes": true,
+  "rounds": 2,
+  "modes": [
+    "multipleChoice",
+    "multipleChoiceReverse",
+    "matchingDef",
+    "listening",
+    "contextGap",
+    "fillLetters",
+    "letterScramble",
+    "phraseBuilder",
+    "prepositions",
+    "dictationNoImage"
+  ],
+  "antonymPairs": [
+    [
+      "ugly",
+      "beautiful"
+    ],
+    [
+      "horrible",
+      "great"
+    ]
+  ],
+  "items": [
+    {
+      "id": "item_1",
+      "type": "word",
+      "text": "journalist",
+      "definition": "a person who writes news for a newspaper",
+      "example": "Anna is a journalist.",
+      "phonetic": "ˈdʒɜːnəlɪst",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Anna writes for a newspaper. She is a journalist.",
+      "gapForm": "journalist",
+      "gapRivals": [],
+      "gapDistractors": [
+        "teacher",
+        "doctor",
+        "driver"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_2",
+      "type": "word",
+      "text": "teacher",
+      "definition": "a person who works in a school",
+      "example": "Matt is a teacher. He teaches French.",
+      "phonetic": "ˈtiːtʃə",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Matt works in a school. He is a teacher.",
+      "gapForm": "teacher",
+      "gapRivals": [],
+      "gapDistractors": [
+        "journalist",
+        "doctor",
+        "driver"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_3",
+      "type": "word",
+      "text": "newspaper",
+      "definition": "you read the news in it every day",
+      "example": "She works for a newspaper.",
+      "phonetic": "ˈnjuːzpeɪpə",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I read the news in a newspaper every day.",
+      "gapForm": "newspaper",
+      "gapRivals": [],
+      "gapDistractors": [
+        "school",
+        "glasses",
+        "shoes"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_4",
+      "type": "word",
+      "text": "school",
+      "definition": "a place where children learn",
+      "example": "Matt works at our old school.",
+      "phonetic": "skuːl",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Matt teaches French at our old school.",
+      "gapForm": "school",
+      "gapRivals": [],
+      "gapDistractors": [
+        "newspaper",
+        "glasses",
+        "shoes"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_5",
+      "type": "phrase",
+      "text": "blonde hair",
+      "definition": "yellow hair",
+      "example": "Anna has blonde hair.",
+      "phonetic": "blɒnd heə",
+      "chunks": [
+        "blonde",
+        "hair"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Anna has yellow hair. It is blonde.",
+      "gapForm": "blonde",
+      "gapRivals": [],
+      "gapDistractors": [
+        "grey",
+        "married",
+        "journalist"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_6",
+      "type": "phrase",
+      "text": "grey hair",
+      "definition": "white and black hair, like old people often have",
+      "example": "Matt has grey hair.",
+      "phonetic": "ɡreɪ heə",
+      "chunks": [
+        "grey",
+        "hair"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Old people often have grey hair.",
+      "gapForm": "grey",
+      "gapRivals": [],
+      "gapDistractors": [
+        "school",
+        "married",
+        "journalist"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_7",
+      "type": "word",
+      "text": "glasses",
+      "definition": "you wear them to see better",
+      "example": "She doesn't wear glasses.",
+      "phonetic": "ˈɡlɑːsɪz",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I can't see well, so I wear glasses.",
+      "gapForm": "glasses",
+      "gapRivals": [],
+      "gapDistractors": [
+        "shoes",
+        "hair",
+        "school"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_8",
+      "type": "word",
+      "text": "ugly",
+      "definition": "not beautiful",
+      "example": "Matt's shoes are ugly.",
+      "phonetic": "ˈʌɡli",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Sarah doesn't like Matt's shoes. They are ugly.",
+      "gapForm": "ugly",
+      "gapRivals": [],
+      "gapDistractors": [
+        "beautiful",
+        "great",
+        "married"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_9",
+      "type": "word",
+      "text": "beautiful",
+      "definition": "very nice to look at",
+      "example": "Laura's shoes are beautiful.",
+      "phonetic": "ˈbjuːtɪfl",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Julia loves Laura's shoes. They are beautiful.",
+      "gapForm": "beautiful",
+      "gapRivals": [],
+      "gapDistractors": [
+        "ugly",
+        "horrible",
+        "awful"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_10",
+      "type": "word",
+      "text": "horrible",
+      "definition": "very bad",
+      "example": "The weather is horrible today.",
+      "phonetic": "ˈhɒrəbl",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "It is cold, dark and wet. The weather is horrible.",
+      "gapForm": "horrible",
+      "gapRivals": [],
+      "gapDistractors": [
+        "great",
+        "beautiful",
+        "married"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_11",
+      "type": "word",
+      "text": "great",
+      "definition": "very good",
+      "example": "I love this film. It's great!",
+      "phonetic": "ɡreɪt",
+      "chunks": [],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I love this film. It's great!",
+      "gapForm": "great",
+      "gapRivals": [],
+      "gapDistractors": [
+        "horrible",
+        "ugly",
+        "married"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_12",
+      "type": "phrase",
+      "text": "married to",
+      "definition": "with a husband or a wife",
+      "example": "Matt is married to Laura.",
+      "phonetic": "ˈmærid tuː",
+      "chunks": [
+        "married",
+        "to"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Matt is married to Laura.",
+      "gapForm": "married",
+      "gapRivals": [],
+      "gapDistractors": [
+        "tired",
+        "afraid",
+        "interested"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": true,
+      "correctPreposition": "to",
+      "prepositionSentence": "Matt is married ___ Laura.",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "onlyModes": [
+        "prepositions",
+        "contextGap"
+      ]
+    },
+    {
+      "id": "item_13",
+      "type": "phrase",
+      "text": "work for",
+      "definition": "to have a job in a company",
+      "example": "She works for a newspaper.",
+      "phonetic": "wɜːk fɔː",
+      "chunks": [
+        "work",
+        "for"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "She works for a newspaper.",
+      "gapForm": "works",
+      "gapRivals": [],
+      "gapDistractors": [
+        "work",
+        "working",
+        "is work"
+      ],
+      "gapExtras": [
+        {
+          "s": "They work for a bank.",
+          "f": "work",
+          "d": [
+            "works",
+            "working",
+            "is work"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "for",
+      "prepositionSentence": "She works ___ a newspaper.",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "onlyModes": [
+        "prepositions",
+        "contextGap"
+      ]
+    },
+    {
+      "id": "item_14",
+      "type": "phrase",
+      "text": "work at",
+      "definition": "to have a job in a place, for example a school",
+      "example": "He works at our old school.",
+      "phonetic": "wɜːk æt",
+      "chunks": [
+        "work",
+        "at"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "He works at our old school.",
+      "gapForm": "works",
+      "gapRivals": [],
+      "gapDistractors": [
+        "work",
+        "working",
+        "is work"
+      ],
+      "gapExtras": [
+        {
+          "s": "My sister works at a hospital.",
+          "f": "works",
+          "d": [
+            "work",
+            "working",
+            "is work"
+          ]
+        }
+      ],
+      "requiresPreposition": true,
+      "correctPreposition": "at",
+      "prepositionSentence": "He works ___ our old school.",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "prepositionAccept": [
+        "in"
+      ],
+      "onlyModes": [
+        "prepositions",
+        "contextGap"
+      ]
+    },
+    {
+      "id": "item_15",
+      "type": "phrase",
+      "text": "Where does he work?",
+      "definition": "At our old school.",
+      "example": "Where does he work?",
+      "phonetic": "",
+      "chunks": [
+        "Where",
+        "does",
+        "he",
+        "work?"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Where does he work?",
+      "gapForm": "does",
+      "gapRivals": [],
+      "gapDistractors": [
+        "do",
+        "is",
+        "are"
+      ],
+      "gapExtras": [
+        {
+          "s": "Where does he work?",
+          "f": "work",
+          "d": [
+            "works",
+            "working",
+            "to work"
+          ]
+        },
+        {
+          "s": "Where do you work?",
+          "f": "do",
+          "d": [
+            "does",
+            "is",
+            "are"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "onlyModes": [
+        "contextGap",
+        "phraseBuilder"
+      ]
+    },
+    {
+      "id": "item_16",
+      "type": "phrase",
+      "text": "What does she do?",
+      "definition": "She's a journalist.",
+      "example": "What does she do?",
+      "phonetic": "",
+      "chunks": [
+        "What",
+        "does",
+        "she",
+        "do?"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "What does she do?",
+      "gapForm": "does",
+      "gapRivals": [],
+      "gapDistractors": [
+        "do",
+        "is",
+        "are"
+      ],
+      "gapExtras": [
+        {
+          "s": "What do you do?",
+          "f": "do",
+          "d": [
+            "does",
+            "is",
+            "are"
+          ]
+        },
+        {
+          "s": "What does your brother do?",
+          "f": "does",
+          "d": [
+            "do",
+            "is",
+            "are"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "onlyModes": [
+        "contextGap",
+        "phraseBuilder"
+      ]
+    },
+    {
+      "id": "item_17",
+      "type": "phrase",
+      "text": "Does she wear glasses?",
+      "definition": "No, she doesn't.",
+      "example": "Does she wear glasses?",
+      "phonetic": "",
+      "chunks": [
+        "Does",
+        "she",
+        "wear",
+        "glasses?"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Does she wear glasses?",
+      "gapForm": "Does",
+      "gapRivals": [],
+      "gapDistractors": [
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "gapExtras": [
+        {
+          "s": "Does she wear glasses?",
+          "f": "wear",
+          "d": [
+            "wears",
+            "wearing",
+            "to wear"
+          ]
+        },
+        {
+          "s": "No, she doesn't wear glasses.",
+          "f": "doesn't",
+          "d": [
+            "don't",
+            "isn't",
+            "aren't"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "onlyModes": [
+        "contextGap",
+        "phraseBuilder"
+      ]
+    },
+    {
+      "id": "item_18",
+      "type": "phrase",
+      "text": "Do you like her shoes?",
+      "definition": "Yes, I love them!",
+      "example": "Do you like her shoes?",
+      "phonetic": "",
+      "chunks": [
+        "Do",
+        "you",
+        "like",
+        "her",
+        "shoes?"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Do you like her shoes?",
+      "gapForm": "Do",
+      "gapRivals": [],
+      "gapDistractors": [
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "gapExtras": [
+        {
+          "s": "Do you like her shoes?",
+          "f": "like",
+          "d": [
+            "likes",
+            "liking",
+            "to like"
+          ]
+        },
+        {
+          "s": "I don't like his shoes.",
+          "f": "don't",
+          "d": [
+            "doesn't",
+            "isn't",
+            "aren't"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "onlyModes": [
+        "contextGap",
+        "phraseBuilder"
+      ]
+    },
+    {
+      "id": "item_19",
+      "type": "phrase",
+      "text": "Where does she work?",
+      "definition": "She works for a newspaper.",
+      "example": "Where does she work?",
+      "phonetic": "",
+      "chunks": [
+        "Where",
+        "does",
+        "she",
+        "work?"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Where does she work?",
+      "gapForm": "work",
+      "gapRivals": [],
+      "gapDistractors": [
+        "works",
+        "working",
+        "to work"
+      ],
+      "gapExtras": [
+        {
+          "s": "Where does she work?",
+          "f": "does",
+          "d": [
+            "do",
+            "is",
+            "are"
+          ]
+        },
+        {
+          "s": "She works for a newspaper.",
+          "f": "works",
+          "d": [
+            "work",
+            "working",
+            "is work"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "onlyModes": [
+        "contextGap",
+        "phraseBuilder"
+      ]
+    },
+    {
+      "id": "item_20",
+      "type": "phrase",
+      "text": "Do you read The Times?",
+      "definition": "No, I don't.",
+      "example": "Do you read The Times?",
+      "phonetic": "",
+      "chunks": [
+        "Do",
+        "you",
+        "read",
+        "The",
+        "Times?"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "Do you read The Times?",
+      "gapForm": "Do",
+      "gapRivals": [],
+      "gapDistractors": [
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "gapExtras": [
+        {
+          "s": "I don't read The Times.",
+          "f": "don't",
+          "d": [
+            "doesn't",
+            "isn't",
+            "aren't"
+          ]
+        },
+        {
+          "s": "He doesn't read The Times.",
+          "f": "doesn't",
+          "d": [
+            "don't",
+            "isn't",
+            "aren't"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": "",
+      "onlyModes": [
+        "contextGap",
+        "phraseBuilder"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "claude",
+          "label": "Anna and Matt",
+          "strip": [],
+          "text": "Anna is a {1}. She works for a {2}. She has {3} and she doesn't wear {4}. Matt is a {5}. He works at our old {6}, and he has {7}. Matt is {8} Laura. Julia loves Laura's shoes. They are {9}. Sarah doesn't like Matt's shoes. They are {10}.",
+          "gaps": [
+            {
+              "a": "journalist",
+              "b": "journalist"
+            },
+            {
+              "a": "newspaper",
+              "b": "newspaper"
+            },
+            {
+              "a": "blonde hair",
+              "b": "blonde hair"
+            },
+            {
+              "a": "glasses",
+              "b": "glasses"
+            },
+            {
+              "a": "teacher",
+              "b": "teacher"
+            },
+            {
+              "a": "school",
+              "b": "school"
+            },
+            {
+              "a": "grey hair",
+              "b": "grey hair"
+            },
+            {
+              "a": "married to",
+              "b": "married to"
+            },
+            {
+              "a": "beautiful",
+              "b": "beautiful"
+            },
+            {
+              "a": "ugly",
+              "b": "ugly"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
