@@ -792,6 +792,10 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     gc.appendChild(el('p','meta','Checks that Desk can write to the lessons calendar: creates a test event in January 2030 and deletes it at once.'));
     var gb=el('button','b p','Test calendar access'),gm=el('div','msg'),gr=el('div','row');gr.appendChild(gb);gr.appendChild(gm);gc.appendChild(gr);
     gb.onclick=function(){busy(gb,true);say(gm,'Checking…');api('lessonsCalTest',{body:{}}).then(function(j){if(j.ok)say(gm,'Works: Desk can write to the calendar.');else say(gm,j.error,1)}).catch(function(e){say(gm,e.message,1)}).then(function(){busy(gb,false)})};
+    var rc=el('div','card');box.appendChild(rc);rc.appendChild(el('h2',null,'Reminders'));
+    rc.appendChild(el('p','meta','Runs the morning reminders for tomorrow\'s lessons now, as the 9:00 run does: the same emails, and the report to you. A student who already got one tomorrow morning gets it twice, so use it for testing.'));
+    var rb=el('button','b p','Send tomorrow\'s reminders now'),rm=el('div','msg'),rr=el('div','row');rr.appendChild(rb);rr.appendChild(rm);rc.appendChild(rr);
+    rb.onclick=function(){if(!confirm('Send the reminders for tomorrow now?'))return;busy(rb,true);say(rm,'Sending…');api('lessonsRemindNow',{body:{}}).then(function(j){say(rm,'Sent: '+(j.sent.length?j.sent.join(', '):'none')+'. Not sent: '+(j.skipped.join(', ')||'none'))}).catch(function(e){say(rm,e.message,1)}).then(function(){busy(rb,false)})};
     var c=el('div','card');box.appendChild(c);
     c.appendChild(el('h2',null,'Progress databases'));
     var needPrice=d.progress.filter(function(p){return p.problems&&p.problems.some(function(x){return /Lesson price/.test(x)})}).length;
