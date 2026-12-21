@@ -784,11 +784,6 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
   function drawCheck(){
     var box=$('paneCheck'),d=money;box.textContent='';
-    var cr=el('div','card');box.appendChild(cr);cr.appendChild(el('h2',null,'Notion Classrooms → student pages'));
-    cr.appendChild(el('p','meta','Each student\'s page shows the lessons under their page in Notion Classrooms. Desk finds that page by name; check it found the right one.'));
-    var crb=el('button','b','Show'),crm=el('div','msg'),crr=el('div','row');crr.appendChild(crb);crr.appendChild(crm);cr.appendChild(crr);var crl=el('div');cr.appendChild(crl);
-    crb.onclick=function(){busy(crb,true);say(crm,'Reading Notion…');api('lessonsClassrooms',{}).then(function(j){say(crm,'');crl.textContent='';
-      j.students.forEach(function(x){if(/^(anna torr|edmundas n)$/i.test(x.name))return;crl.appendChild(el('div',null,x.name+' → '+(x.room?x.room+(x.shared?' ⚠ fits more than one student, not shown':''):'no classroom page')))})}).catch(function(e){say(crm,e.message,1)}).then(function(){busy(crb,false)})};
     var c=el('div','card');box.appendChild(c);
     c.appendChild(el('h2',null,'Progress databases'));
     var needPrice=d.progress.filter(function(p){return p.problems&&p.problems.some(function(x){return /Lesson price/.test(x)})}).length;
