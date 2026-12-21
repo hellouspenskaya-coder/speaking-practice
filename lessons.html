@@ -218,7 +218,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var opts=PAY.slice();var cur=row&&row.payment?row.payment.trim():'';if(cur&&opts.indexOf(cur)<0)opts.push(cur);
     opts.forEach(function(o){var op=el('option',null,o);op.value=o;pay.appendChild(op)});pay.value=cur;
     r2.appendChild(field('Payment (in Progress)',pay));
-    var pd=el('input');pd.type='date';pd.value=row&&row.payDate||'';r2.appendChild(field('Payment date',pd));bt.appendChild(r2);
+    var pd=el('input');pd.type='date';pd.value=row&&row.payDate||'';r2.appendChild(field('Payment date',pd));r2.hidden=true;bt.appendChild(r2);
+    // Progress Payment is filled from Money received; what is there already is only shown
+    if(cur)bt.appendChild(el('div','sub','In Progress: '+cur+(row&&row.payDate?', '+row.payDate.split('-').reverse().join('.'):'')));
 
     var r3=el('div','row');r3.style.alignItems='flex-end';
     var amt=el('input');amt.type='number';amt.min='0';amt.step='0.5';amt.inputMode='decimal';amt.placeholder='€';
@@ -227,7 +229,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     r3.appendChild(field('How',meth));
     var md=el('input');md.type='date';md.value=data.date;r3.appendChild(field('Date received',md));
     bt.appendChild(r3);
-    bt.appendChild(el('div','sub','Money received makes a new Income row in Money Flow. Leave it empty if nothing was paid.'));
+    bt.appendChild(el('div','sub','Money received makes a new Income row in Money Flow and marks the payment in Progress. Leave it empty if nothing was paid.'));
 
     // Next (the student's idea)
     var ta2=el('textarea','idea');ta2.value=dk.idea||'';ta2.placeholder='What to do next time (one item per line or comma)';
@@ -272,7 +274,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       busy(sv,true);say(m,'Saving to Notion…');
       var body={studentId:l.studentId,studentName:l.student,date:data.date,rowId:row?row.id:null,manual:!!l.manual,title:tIn.value.trim(),ht:hIn.value.trim(),
         lateCancel:kind.value==='late',addAssignments:chosen.filter(function(x){return !x.saved}).map(function(x){return x.id}),removeAssignments:removed,
-        price:pIn.value===''?null:+pIn.value,payment:pay.value,payDate:pd.value||null,received:+amt.value>0?{amount:+amt.value,method:meth.value,date:md.value}:null,
+        price:pIn.value===''?null:+pIn.value,payment:+amt.value>0?meth.value:undefined,payDate:+amt.value>0?md.value:undefined,received:+amt.value>0?{amount:+amt.value,method:meth.value,date:md.value}:null,
         idea:ideaDirty?ta2.value.trim():null};
       api('lessonsWrite',{body:body}).then(function(j){
         setDraft(dkey,null);
