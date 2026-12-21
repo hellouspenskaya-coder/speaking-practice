@@ -785,7 +785,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       if(!j.students.length){cvl.appendChild(el('div','sub','No Setmore lessons from '+dmy(j.from)+' on.'));return}
       var boxes=[];
       j.students.forEach(function(s){var r=el('label','sw');r.style.cssText='display:flex;gap:10px;align-items:flex-start;border-top:1px solid var(--line);padding:8px 0';
-        var cb=el('input');cb.type='checkbox';cb.checked=true;r.appendChild(cb);var t=el('div');t.appendChild(el('b',null,s.name+' · '+s.total+' lessons'));
+        var cb=el('input');cb.type='checkbox';cb.checked=true;r.appendChild(cb);var t=el('div');t.appendChild(el('b',null,s.name+' · '+s.total+' lessons'+(s.restored?' ('+s.restored+' that Setmore deleted, made again)':'')));
         s.series.forEach(function(x){t.appendChild(el('div','sub','Every '+x.wd+' '+x.hm+', '+x.minutes+' min, '+(x.office?'office':'Zoom')+', '+dmy(x.from)+' – '+dmy(x.until)+(x.exdates.length?' ('+x.exdates.length+' weeks off)':'')))});
         if(s.singles.length)t.appendChild(el('div','sub',s.singles.length+' single: '+s.singles.slice(0,6).map(function(x){return dmy(x.ymd)+' '+x.hm}).join(', ')+(s.singles.length>6?'…':'')));
         if(!s.hasZoom&&s.series.concat(s.singles).some(function(x){return !x.office}))t.appendChild(el('div','bad','No Zoom link in Students: the online lessons will be made as office lessons.'));
