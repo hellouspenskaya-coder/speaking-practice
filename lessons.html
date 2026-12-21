@@ -79,7 +79,9 @@ a.join svg{color:#2D5BFF}
 .blk .d{color:var(--muted);font-size:13px;margin-right:6px}
 textarea.idea{min-height:64px}
 details.rem{border-top:1px solid var(--line);padding-top:10px}
-details.rem summary{cursor:pointer;font-size:14px;color:var(--muted);min-height:32px}
+details.b.mini{min-height:32px;padding:0 10px;font-size:13px}
+.row.sug{justify-content:space-between;gap:8px;flex-wrap:nowrap}
+.rem summary{cursor:pointer;font-size:14px;color:var(--muted);min-height:32px}
 details.rem[open] summary{margin-bottom:10px}
 a.nl{font-size:14px;color:var(--accent-ink);font-weight:600}
 .tabs{display:flex;gap:6px;border-bottom:1px solid var(--line)}
@@ -234,6 +236,8 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     ta2.addEventListener('blur',function(){drawNext();nv.hidden=false;ta2.hidden=true});
     nw.appendChild(nv);nw.appendChild(ta2);bt.appendChild(nw);
     var ideaStart=ta2.value;
+    function addNext(t){ta2.value=(ta2.value.trim()?ta2.value.replace(/\s+$/,'')+'\n':'')+t;dirty('idea');drawNext()}
+    nw.appendChild(suggestBox(l,data,dk,ta2,addNext,function(it){bt._add(it)}));
 
     // drafts: everything typed is kept in this browser until it is saved
     var lessonDirty=false,ideaDirty=false;
@@ -364,29 +368,29 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       return c;
     }
 
-    bd.appendChild(moneyLine(dk.money,l,data,dk,c));
     var savedMsg=el('div','msg saved');bd.appendChild(savedMsg);
     var lf=lessonForm(l,data,dk,function(on){status(on);lf._setDirtyUI(on)});lf._setCard(c);bd.appendChild(lf);
     status(lf._hasDraft);
     show(!!OPEN[l.id]||lf._hasDraft);
 
-    // Earlier lessons
+    // Earlier lessons; an assignment that went by email says so (and ✓ done when the student ticked it)
+    var usedSent={};
+    function sentOf(t){var k=String(t).trim().toLowerCase(),x=(dk.sent||[]).find(function(s0){return String(s0.title).trim().toLowerCase()===k});if(x)usedSent[x.id||x.title]=1;return x}
     if(dk.recent&&dk.recent.length){var be=block('Earlier');dk.recent.forEach(function(r){
       var g=el('div','les');g.appendChild(el('div','dt',dmy(r.date)));var b=el('div');
       var did=items(r.title);b.appendChild(did.length?ul(did):el('div','sub','(nothing written)'));
-      if(r.assignments&&r.assignments.length){b.appendChild(el('div','lb2','Assignments'));b.appendChild(ul(r.assignments.concat(r.more?['+'+r.more+' more']:[])))}
+      if(r.assignments&&r.assignments.length){b.appendChild(el('div','lb2','Assignments'));b.appendChild(ul(r.assignments.map(function(t){var s0=sentOf(t);return t+(s0?(s0.done?'  ·  emailed ✓ done':'  ·  emailed '+dmy(s0.sent)):'')}).concat(r.more?['+'+r.more+' more']:[])))}
       else if(r.more){b.appendChild(el('div','lb2','Assignments'));b.appendChild(el('div','sub',r.more+' assignment'+(r.more>1?'s':'')))}
       if(r.ht){b.appendChild(el('div','lb2','HT'));b.appendChild(ul(items(r.ht)))}
       if(r.payment)b.appendChild(el('div','sub',r.payment));
       g.appendChild(b);be.appendChild(g)});bd.appendChild(be)}
 
-    // Ideas: loaded when opened
-    bd.appendChild(ideasBlock(l,data,lf));
 
-    // Sent and waiting
-    if((dk.sent&&dk.sent.length)||(dk.toSend&&dk.toSend.length)){
+    // Sets: what waits to be emailed; and what went by email outside these lessons (track sets), the last few
+    var other=(dk.sent||[]).filter(function(x){return !usedSent[x.id||x.title]}).slice(0,4);
+    if(other.length||(dk.toSend&&dk.toSend.length)){
       var bs=block('Sets');
-      if(dk.sent&&dk.sent.length)bs.appendChild(list(dk.sent,function(li,x){li.appendChild(el('span','d','sent '+dmy(x.sent)));li.appendChild(document.createTextNode(x.title+(x.done?'  ✓ done':'')))}));
+      if(other.length)bs.appendChild(list(other,function(li,x){li.appendChild(el('span','d','emailed '+dmy(x.sent)));li.appendChild(document.createTextNode(x.title+(x.done?'  ✓ done':'')))}));
       if(dk.toSend&&dk.toSend.length)bs.appendChild(list(dk.toSend,function(li,x){li.appendChild(el('span','d','waiting'));li.appendChild(document.createTextNode(x.title))}));
       if(dk.toSend&&dk.toSend.length){
         var sn=el('button','b p','Send now'),sm=el('div','msg');var srow=el('div','row');srow.appendChild(sn);srow.appendChild(sm);bs.appendChild(srow);
@@ -427,6 +431,10 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     }
     det.appendChild(msg);bd.appendChild(det);
     if(data.calWrite&&l.eventId)bd.appendChild(moveBlock(l,data));
+    // Money, folded, at the bottom
+    var mo=dk.money,md0=el('details','rem'),ms0=el('summary');
+    ms0.textContent='Money: '+(!mo?'—':mo.error?'could not read':mo.unpriced?'prices missing':Math.abs(mo.balance)<0.01?'settled':mo.balance>0?'ahead '+eur(mo.balance):'owes '+eur(-mo.balance))+(mo&&mo.firm?' · '+mo.firm:'');
+    md0.appendChild(ms0);var mb0=moneyLine(mo,l,data,dk,c);var lb0=mb0.querySelector('.lb');if(lb0)lb0.remove();md0.appendChild(mb0);bd.appendChild(md0);
     return c;
   }
   // ---- move or cancel one lesson in Google Calendar ----
@@ -456,43 +464,41 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       api('lessonsCancel',{body:{eventId:l.eventId,seriesId:l.seriesId,scope:scope,origDate:data.date,studentId:l.studentId}}).then(function(){say(m,'Cancelled.');setTimeout(load,1000)}).catch(function(e){say(m,e.message,1);busy(cn,false)})};
     return d;
   }
-  var IDEAS={};try{IDEAS=JSON.parse(localStorage.getItem('deskIdeas')||'{}')}catch(e){}
-  function ideasBlock(l,data,lf){
-    var d=el('details','rem'),sm=el('summary');sm.textContent='Ideas';d.appendChild(sm);
-    var box=el('div','bd');d.appendChild(box);var loaded=false;
-    function load(){if(loaded)return;loaded=true;box.appendChild(el('div','sub','Reading…'));
-      api('lessonsIdeas',{q:'&studentId='+encodeURIComponent(l.studentId)+'&date='+data.date}).then(function(j){box.textContent='';
-        var b1=block('Coursebook');b1.appendChild(el('div',null,j.coursebook?j.coursebook.text+'  ·  '+dmy(j.coursebook.date):'No coursebook mark in the last year.'));box.appendChild(b1);
-        var b2=block('Tracks');
-        if(!j.tracks.length)b2.appendChild(el('div','sub','No track sets sent yet.'));
-        j.tracks.forEach(function(t){var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:2px';
-          w.appendChild(el('b',null,t.name+'  ·  '+t.sent+' of '+t.total+' sent'));
-          w.appendChild(el('div','sub','Last sent: '+t.last));
-          if(t.next.length)t.next.forEach(function(n,i){var r=el('div','row');r.appendChild(el('span',null,(i?'Then: ':'Next: ')+n.title));
-            var ad=el('button','b','Add');ad.style.minHeight='32px';ad.onclick=function(){lf._add({id:n.id,title:n.title,route:'send'});ad.disabled=true;ad.textContent='Added'};r.appendChild(ad);w.appendChild(r)});
-          else w.appendChild(el('div','sub','All sets of this track are sent.'));
-          b2.appendChild(w)});
-        box.appendChild(b2);
-        var b3=block('Not given yet'+(j.level?' · '+j.level:'')+' · '+j.notGiven.length);
-        var q=el('input');q.placeholder='Filter…';q.setAttribute('aria-label','Filter ideas');q.style.cssText='min-height:40px;font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)';
+  // Desk's suggestions under Next: the next coursebook unit, the next sets of the student's tracks,
+  // and Notion lessons of their level they have not had. Nothing that is already in Next or Earlier.
+  var LEVEL_RE=/\b(beg|beginner|el|elem|elementary|preint|pre-int|pre-intermediate|int|inter|intermediate|upint|up-int|upper|upper-int|adv|advanced)\b/i,UNIT_RE=/\b(\d{1,2}) ?([A-F])\b/;
+  function nextUnit(t){var best=null,re=/\b(\d{1,2}) ?([A-F])\b/g,m;while((m=re.exec(String(t||''))))if(!best||+m[1]>best[0]||(+m[1]===best[0]&&m[2]>best[1]))best=[+m[1],m[2].toUpperCase()];if(!best)return '';return best[1]<'D'?best[0]+String.fromCharCode(best[1].charCodeAt(0)+1):(best[0]+1)+'A'}
+  function suggestBox(l,data,dk,ta2,addNext,addAssignment){
+    var box=el('div');box.style.cssText='display:flex;flex-direction:column;gap:6px;margin-top:6px';
+    box.appendChild(el('div','sub','Suggestions: reading…'));
+    var known=function(){return (ta2.value+' '+(dk.recent||[]).map(function(r){return r.title+' '+(r.assignments||[]).join(' ')}).join(' ')).toLowerCase().replace(/(\d) ([a-f])\b/g,'$1$2')};
+    api('lessonsIdeas',{q:'&studentId='+encodeURIComponent(l.studentId)+'&date='+data.date}).then(function(j){box.textContent='';
+      var rows=[];
+      function sug(label,btn,fn){var r=el('div','row sug');r.appendChild(el('span','sub',label));var b=el('button','b mini',btn);b.type='button';b.onclick=function(){fn();b.disabled=true;b.textContent='Added'};r.appendChild(b);box.appendChild(r);rows.push(r)}
+      if(j.coursebook){var nu=nextUnit(j.coursebook.text),lv=(String(j.coursebook.text).match(LEVEL_RE)||[''])[0];
+        if(nu&&known().indexOf(nu.toLowerCase())<0)sug('Coursebook: '+j.coursebook.text+' ('+dmy(j.coursebook.date)+') → next '+nu,'+ Next',function(){addNext((lv?lv+' ':'')+nu)})}
+      (j.tracks||[]).forEach(function(t){var n=t.next[0];if(!n)return;if(known().indexOf(n.title.toLowerCase())>=0)return;
+        sug(t.name+' ('+t.sent+' of '+t.total+'): next '+n.title,'+ Send',function(){addAssignment({id:n.id,title:n.title,route:'send'})})});
+      var ng=(j.notGiven||[]).filter(function(x){return known().indexOf(x.title.toLowerCase())<0});
+      if(ng.length){var d=el('details','rem'),sm=el('summary');sm.textContent='Notion lessons not given yet'+(j.level?' · '+j.level:'')+' · '+ng.length;d.appendChild(sm);
+        var q=el('input');q.placeholder='Filter…';q.setAttribute('aria-label','Filter lessons');q.style.cssText='min-height:40px;font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin:6px 0';
         var lst=el('div');lst.style.cssText='display:flex;flex-direction:column;gap:4px;max-height:320px;overflow:auto';
-        function draw(){lst.textContent='';var f=q.value.trim().toLowerCase();j.notGiven.filter(function(x){return !f||(x.title+' '+x.skills.join(' ')+' '+x.area.join(' ')).toLowerCase().indexOf(f)>=0}).forEach(function(x){
+        function draw(){lst.textContent='';var f=q.value.trim().toLowerCase();ng.filter(function(x){return !f||(x.title+' '+x.skills.join(' ')+' '+x.area.join(' ')).toLowerCase().indexOf(f)>=0}).forEach(function(x){
           var r=el('div','row');r.style.cssText='justify-content:space-between;border-bottom:1px solid var(--line);padding:4px 0';
           var a=el('a',null,x.title);a.href=x.url;a.target='_blank';a.rel='noopener';a.style.color='var(--ink)';var l1=el('div');l1.appendChild(a);
           if(x.skills.length||x.area.length)l1.appendChild(el('div','sub',x.area.concat(x.skills).join(', ')));
-          var ad=el('button','b','Add');ad.style.minHeight='32px';ad.onclick=function(){lf._add({id:x.id,title:x.title,route:'lesson'});ad.disabled=true;ad.textContent='Added'};
+          var ad=el('button','b mini','+ Lesson');ad.type='button';ad.onclick=function(){addAssignment({id:x.id,title:x.title,route:'lesson'});ad.disabled=true;ad.textContent='Added'};
           r.appendChild(l1);r.appendChild(ad);lst.appendChild(r)})}
-        q.oninput=draw;draw();b3.appendChild(q);b3.appendChild(lst);box.appendChild(b3);
-        if(j.errors&&j.errors.length)box.appendChild(el('div','msg err',j.errors.join(' · ')));
-      }).catch(function(e){loaded=false;box.textContent='';box.appendChild(el('div','msg err',e.message))})}
-    d.addEventListener('toggle',function(){if(d.open){IDEAS[l.studentId]=1;load()}else delete IDEAS[l.studentId];try{localStorage.setItem('deskIdeas',JSON.stringify(IDEAS))}catch(e){}});
-    if(IDEAS[l.studentId]){d.open=true;load()}
-    return d;
+        q.oninput=draw;draw();d.appendChild(q);d.appendChild(lst);box.appendChild(d)}
+      if(!box.childNodes.length)box.appendChild(el('div','sub','No suggestions.'));
+      if(j.errors&&j.errors.length)box.appendChild(el('div','msg err',j.errors.join(' · ')));
+    }).catch(function(e){box.textContent='';box.appendChild(el('div','sub','Suggestions could not be read: '+e.message))});
+    return box;
   }
   function nowHM(){return new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Vilnius',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}
   // ---- new lesson in Google Calendar ----
   function newLessonForm(data){
-    var d=el('details','rem'),sm=el('summary');sm.textContent='+ New lesson in the calendar';d.appendChild(sm);d.style.marginTop='14px';
+    var d=el('details','rem'),sm=el('summary');sm.textContent='+ Lesson';d.appendChild(sm);d.style.marginTop='14px';
     var box=el('div');box.style.cssText='display:flex;flex-direction:column;gap:10px';d.appendChild(box);
     function fld(lbl,inp){var f=el('label','f');f.appendChild(document.createTextNode(lbl));f.appendChild(inp);return f}
     var ss=el('select');(data.students||[]).forEach(function(st){var o=el('option',null,st.name);o.value=st.id;ss.appendChild(o)});
@@ -517,7 +523,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     wk.onchange=function(){uf.hidden=dr.hidden=!wk.checked;if(wk.checked){if(!un.value)un.value=addDays(dt.value||current,28);markDay()}};
     r2.appendChild(wl);r2.appendChild(uf);box.appendChild(r2);box.appendChild(dr);
     var bt=el('button','b p','Add to calendar'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);box.appendChild(rr);
-    box.appendChild(el('p','meta','A lesson less than a day ahead: the student gets the time at once (no morning reminder will come). Every week: tick the days (for example Tue and Thu). The first lesson is on the date above. While Setmore still runs, this works only for the test student (Anna Torr).'));
+    box.appendChild(el('p','meta','A lesson that already happened goes into the calendar too, without any email; its card opens for writing. A lesson less than a day ahead: the student gets the time at once (no morning reminder will come). Every week: tick the days (for example Tue and Thu). The first lesson is on the date above. While Setmore still runs, this works only for the test student (Anna Torr).'));
     bt.onclick=function(){if(!dt.value||!tm.value){say(m,'Choose the date and the time.',1);return}
       busy(bt,true);say(m,'Writing to the calendar…');
       api('lessonsCreate',{body:{studentId:ss.value,date:dt.value,time:tm.value,minutes:+du.value,place:pl.value,weekly:wk.checked,until:un.value,days:dayBoxes.filter(function(x){return x.b.checked}).map(function(x){return x.c})}}).then(function(j){
@@ -556,7 +562,8 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       if(!data.lessons.length)list.appendChild(el('div','empty','No lessons found for this day.'));
       var wrap=el('div');wrap.style.cssText='display:flex;flex-direction:column;gap:14px';
       data.lessons.forEach(function(l){wrap.appendChild(card(l,data))});list.appendChild(wrap);
-      // A lesson that is not in the calendar
+      // A lesson that is not in the calendar (only until Desk puts every lesson in the calendar itself)
+      if(!(data.calWrite&&data.live)){
       var add=el('div','row');add.style.marginTop='14px';
       var ss=el('select');ss.setAttribute('aria-label','Student for an extra lesson');var o0=el('option',null,'+ Lesson not in the calendar…');o0.value='';ss.appendChild(o0);
       (data.students||[]).forEach(function(st){var op=el('option',null,st.name);op.value=st.id;ss.appendChild(op)});
@@ -566,6 +573,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
           var l={manual:true,id:'manual-'+st.id,studentId:st.id,student:st.name,level:st.level,office:st.office,time:'+',desk:j.desk};
           wrap.appendChild(card(l,data,true));say(am,'');ss.value='';
         }).catch(function(e){say(am,e.message,1)}).then(function(){ss.disabled=false})};
+      }
       if(data.calWrite)list.appendChild(newLessonForm(data));
       drawUnknown(data);
     }).catch(function(e){if(my!==seq||e.message==='key')return;list.textContent='';var m=el('div','msg err',e.message);list.appendChild(m)});
