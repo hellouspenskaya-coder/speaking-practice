@@ -782,46 +782,6 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var crb=el('button','b','Show'),crm=el('div','msg'),crr=el('div','row');crr.appendChild(crb);crr.appendChild(crm);cr.appendChild(crr);var crl=el('div');cr.appendChild(crl);
     crb.onclick=function(){busy(crb,true);say(crm,'Reading Notion…');api('lessonsClassrooms',{}).then(function(j){say(crm,'');crl.textContent='';
       j.students.forEach(function(x){if(/^(anna torr|edmundas n)$/i.test(x.name))return;crl.appendChild(el('div',null,x.name+' → '+(x.room?x.room+(x.shared?' ⚠ fits more than one student, not shown':''):'no classroom page')))})}).catch(function(e){say(crm,e.message,1)}).then(function(){busy(crb,false)})};
-    // Letter to students: one text for A1–A2, one for B1 and up; Desk fills in each name, page and place
-    var lt=el('div','card');box.appendChild(lt);lt.appendChild(el('h2',null,'Letter to students'));
-    lt.appendChild(el('p','meta','{name} becomes the first name, {page} the student\'s page (a button when you paste it with Copy letter), {zoom} the Zoom link (the place line adds it by itself when the student has one), {place} a line that fits where the lessons are (Zoom, office, or both, from Type of interaction). Edit the texts, look at a student\'s letter, untick who should not get it, send.'));
-    var T_EASY="Hi {name}!\n\nSomething new:\n- Reminder: the day before our lesson you get an email from me with the time. {place}\n  The reminders will come from sets@mail.wetalktodevelop.com. No email? Check your spam folder.\n- Your page: {page}\n  Here are your lessons and your tasks. Open it on your phone or computer!\n- Want to change the time? Write to me.\n\nSee you!\nAnna";
-    var T_MID="Hi {name}!\n\nA small change in how we organise our lessons:\n- The day before each lesson, around 9–10 am, you'll get a reminder from Anna | WeTalk with the day, time and place. {place}\n  From now on, the reminders will come from sets@mail.wetalktodevelop.com. If you don't see one, please check your spam folder and mark it as \"not spam\".\n- You have your own page with your next lessons, a calendar and all your tasks: {page}\n  You can tick tasks when you've done them. Tip: add the page to your phone's home screen.\n- To move or cancel a lesson, just write to me as before.\n\nSee you soon!\nAnna";
-    var PLACE={easy:{online:'It has your Zoom link.',office:'We meet at the office.',both:'For a Zoom lesson, it has your Zoom link.'},
-               mid:{online:'It also has your Zoom link, which is now always the same.',office:'See you at the office as usual.',both:'If the lesson is on Zoom, the reminder has your Zoom link, and it is now always the same.'}};
-    var PLACEZ={easy:{online:'It has your Zoom link. The link is always the same: {zoom}',both:'For a Zoom lesson, it has your Zoom link. The link is always the same: {zoom}'},
-               mid:{online:'It also has your Zoom link. The link is now always the same, so you can save it: {zoom}',both:'If the lesson is on Zoom, the reminder has your Zoom link. The link is now always the same, so you can save it: {zoom}'}};
-    function fld2(lbl,inp){var f=el('label','f');f.appendChild(document.createTextNode(lbl));f.appendChild(inp);return f}
-    var subj=el('input');subj.value='How our lessons work now';subj.style.cssText='min-height:40px;font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:10px';
-    var te=el('textarea'),tm2=el('textarea');te.value=T_EASY;tm2.value=T_MID;[te,tm2].forEach(function(t){t.rows=11;t.style.cssText='font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;width:100%;box-sizing:border-box'});
-    lt.appendChild(fld2('Subject',subj));lt.appendChild(fld2('A1–A2',te));lt.appendChild(fld2('B1 and up',tm2));
-    var lb=el('button','b','Show the students'),lm=el('div','msg'),lr=el('div','row');lr.appendChild(lb);lr.appendChild(lm);lt.appendChild(lr);var ll=el('div');lt.appendChild(ll);
-    function placeOf(st){var t=(st.type||'').toLowerCase();return /online/.test(t)&&!/office/.test(t)?'online':/office/.test(t)&&!/online/.test(t)?'office':'both'}
-    function letterFor(st){var easy=/^A/i.test(st.level),tpl=easy?te.value:tm2.value,k=easy?'easy':'mid',pl=placeOf(st);
-      var place=(st.zoomUrl&&PLACEZ[k][pl])||PLACE[k][pl];
-      return tpl.split('{place}').join(place).split('{name}').join(st.name.split(/\s+/)[0]).split('{page}').join(st.page||'').split('{zoom}').join(st.zoomUrl||'')}
-    function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
-    // the same letter with the links as buttons-like words, for pasting into Gmail
-    function letterHtml(st){var t=esc(letterFor(st));
-      if(st.page)t=t.split(esc(st.page)).join('<a href="'+esc(st.page)+'" style="display:inline-block;background:#1F6F5B;color:#fff;padding:6px 14px;border-radius:8px;text-decoration:none;font-weight:600">Open my page</a>');
-      if(st.zoomUrl)t=t.split(esc(st.zoomUrl)).join('<a href="'+esc(st.zoomUrl)+'" style="display:inline-block;background:#2D8CFF;color:#fff;padding:6px 14px;border-radius:8px;text-decoration:none;font-weight:600">Join Zoom</a>');
-      return '<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5">'+t.replace(/\n/g,'<br>')+'</div>'}
-    function copyRich(st,btn){var h=letterHtml(st),p=letterFor(st);
-      function ok(){btn.textContent='Copied ✓';setTimeout(function(){btn.textContent='Copy letter'},2000)}
-      try{navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([h],{type:'text/html'}),'text/plain':new Blob([p],{type:'text/plain'})})]).then(ok,function(){fallback()})}catch(e){fallback()}
-      function fallback(){var d=el('div');d.innerHTML=h;d.style.cssText='position:fixed;left:-9999px';document.body.appendChild(d);var r=document.createRange();r.selectNodeContents(d);var sl=getSelection();sl.removeAllRanges();sl.addRange(r);document.execCommand('copy');sl.removeAllRanges();d.remove();ok()}}
-    lb.onclick=function(){busy(lb,true);say(lm,'Reading the students…');api('lessonsDay',{q:'&date='+today}).then(function(j){say(lm,'');ll.textContent='';var rows=[];
-      j.students.filter(function(st){return !/^(anna torr|edmundas n)$/i.test(st.name)}).forEach(function(st){var r=el('div');r.style.cssText='border-top:1px solid var(--line);padding:6px 0';
-        var lab=el('label','sw'),cb=el('input');cb.type='checkbox';cb.checked=st.email&&!!st.page;cb.disabled=!st.email;lab.appendChild(cb);
-        lab.appendChild(document.createTextNode(st.name+' · '+(st.level||'?')+' · '+placeOf(st)+(st.email?'':' · no email')+(st.page?'':' · no page link')));r.appendChild(lab);
-        var pv=el('button','b mini','Preview');pv.type='button';var pre=el('pre');pre.hidden=true;pre.style.cssText='white-space:pre-wrap;font:inherit;font-size:14px;background:var(--bg);padding:8px;border-radius:8px';
-        var cp=el('button','b mini','Copy letter');cp.type='button';cp.onclick=function(){copyRich(st,cp)};
-        pv.onclick=function(){pre.hidden=!pre.hidden;pre.innerHTML=letterHtml(st)};r.appendChild(pv);r.appendChild(cp);r.appendChild(pre);ll.appendChild(r);rows.push({cb:cb,st:st})});
-      var sb=el('button','b p','Send to the ticked students'),sm=el('div','msg'),sr=el('div','row');sr.appendChild(sb);sr.appendChild(sm);ll.appendChild(sr);
-      sb.onclick=function(){var pick=rows.filter(function(x){return x.cb.checked});if(!pick.length)return;if(!confirm('Send the letter to '+pick.length+' students now?'))return;
-        busy(sb,true);say(sm,'Sending… (about a second per student)');
-        api('lessonsBroadcast',{body:{items:pick.map(function(x){return {studentId:x.st.id,subject:subj.value,text:letterFor(x.st)}})}}).then(function(r){say(sm,'Sent to '+r.sent.length+': '+r.sent.join(', ')+(r.failed.length?'. Not sent: '+r.failed.join('; '):''),r.failed.length?1:0)}).catch(function(e){say(sm,e.message,1);busy(sb,false)})};
-    }).catch(function(e){say(lm,e.message,1)}).then(function(){busy(lb,false)})};
     var cv=el('div','card');box.appendChild(cv);cv.appendChild(el('h2',null,'Setmore lessons → Desk'));
     cv.appendChild(el('p','meta','Lessons Setmore put in the calendar, from tomorrow on, made again by Desk with one naming. Weekly ones become one weekly series; the rest single lessons at the same time. The Setmore events are removed with no email to anyone.'));
     var cvb=el('button','b','Show what would change'),cvm=el('div','msg'),cvr=el('div','row');cvr.appendChild(cvb);cvr.appendChild(cvm);cv.appendChild(cvr);
