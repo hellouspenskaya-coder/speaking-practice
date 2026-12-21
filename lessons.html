@@ -655,8 +655,8 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     // Prices: every lesson since the start needs one, otherwise balances are guesses
     var need=d.progress.filter(function(p){return p.rows&&p.rows.some(function(r){return r.price==null&&!/not applied/i.test(r.payment)})});
     if(need.length){
-      var cp=el('div','card');cp.appendChild(el('h2',null,'Prices since 1 November'));
-      cp.appendChild(el('p','meta','These lessons have no price yet, so balances and invoices wait for them. Write the usual price and press Set: it goes into Lesson price of every lesson without one. Lessons with a different price you correct one by one in the lesson card or in Notion.'));
+      var cp=el('div','card');cp.appendChild(el('h2',null,'Lessons without a price'));
+      cp.appendChild(el('p','meta','Shows up only when a saved lesson has no price. Until it has one, this student\'s balance and invoice can\'t be counted. Write the price and press Set: it goes into every lesson of this student without a price. Lessons with a different price you correct one by one in the lesson card or in Notion.'));
       need.sort(function(a,b){return a.student.localeCompare(b.student)}).forEach(function(p){
         var miss=p.rows.filter(function(r){return r.price==null&&!/not applied/i.test(r.payment)});
         var known=p.rows.filter(function(r){return r.price!=null});var last=known.length?known[known.length-1].price:'';
