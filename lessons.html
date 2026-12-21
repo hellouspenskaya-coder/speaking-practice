@@ -186,12 +186,12 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     bt.appendChild(field('At the lesson',tIn));
 
     // assignments
-    var chosen=(row&&row.items?row.items.map(function(x){return {id:x.id,title:x.title,route:'lesson',saved:true}}):[]);
+    var chosen=(row&&row.items?row.items.map(function(x){return {id:x.id,title:x.title,route:x.route||'lesson',saved:true}}):[]);
     var removed=[];
     var aw=el('div','f');aw.style.cssText='display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted)';aw.appendChild(document.createTextNode('Assignments'));
     var chips=el('div','chips');aw.appendChild(chips);
     function drawChips(){chips.textContent='';chosen.forEach(function(x,i){var ch=el('div','chip');var t=el('span');t.textContent=x.title;ch.appendChild(t);
-      ch.appendChild(el('span','rt',x.saved?'in the lesson':x.route==='send'?'→ To send (emailed)':'→ this lesson + Assigned to'));
+      ch.appendChild(el('span','rt',x.saved?(x.route==='send'?'emailed with the sets':'in the lesson'):x.route==='send'?'→ To send (emailed)':'→ this lesson + Assigned to'));
       var del=el('button',null,'×');del.setAttribute('aria-label','Remove '+x.title);del.onclick=function(){if(x.saved)removed.push(x.id);chosen.splice(i,1);drawChips();dirty()};ch.appendChild(del);chips.appendChild(ch)})}
     var sIn=el('input');sIn.placeholder='Search Assignments…';sIn.setAttribute('aria-label','Search Assignments for '+l.student);
     sIn.style.cssText='min-height:44px;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)';
