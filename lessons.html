@@ -391,10 +391,17 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
     // Sets: what waits to be emailed; and what went by email outside these lessons (track sets), the last few
     var other=(dk.sent||[]).filter(function(x){return !usedSent[x.id||x.title]}).slice(0,4);
-    if(other.length||(dk.toSend&&dk.toSend.length)){
+    if(other.length||(dk.toSend&&dk.toSend.length)||(dk.sent||[]).some(function(x){return x.setId})){
       var bs=block('Sets');
       if(other.length)bs.appendChild(list(other,function(li,x){li.appendChild(el('span','d','emailed '+dmy(x.sent)));li.appendChild(document.createTextNode(x.title+(x.done?'  ✓ done':'')))}));
       if(dk.toSend&&dk.toSend.length)bs.appendChild(list(dk.toSend,function(li,x){li.appendChild(el('span','d','waiting'));li.appendChild(document.createTextNode(x.title))}));
+      // Send again: any set emailed in the last 90 days goes back to "To send"
+      var again=(dk.sent||[]).filter(function(x){return x.setId}),seen={};again=again.filter(function(x){if(seen[x.setId])return false;seen[x.setId]=1;return true});
+      if(again.length){var ag=el('details');var su=el('summary',null,'Send a set again…');su.style.cssText='cursor:pointer;color:var(--muted);margin:6px 0';ag.appendChild(su);
+        again.forEach(function(x){var r=el('div');r.style.cssText='display:flex;gap:8px;align-items:center;padding:3px 0';var bt=el('button','b mini','Send again');bt.type='button';
+          r.appendChild(bt);r.appendChild(document.createTextNode(x.title+'  ·  emailed '+dmy(x.sent)));
+          bt.onclick=function(){busy(bt,true);api('lessonsSendAgain',{body:{studentId:l.studentId,setId:x.setId}}).then(function(){bt.textContent='In To send ✓';r.appendChild(el('span','meta','  goes tomorrow morning; to send it now, open the card again and press Send now'))}).catch(function(e){busy(bt,false);alert(e.message)})};
+          ag.appendChild(r)});bs.appendChild(ag)}
       if(dk.toSend&&dk.toSend.length){
         var sn=el('button','b p','Send now'),sm=el('div','msg');var srow=el('div','row');srow.appendChild(sn);srow.appendChild(sm);bs.appendChild(srow);
         sn.onclick=function(){busy(sn,true);say(sm,'Sending…');api('lessonsSendNow',{body:{studentId:l.studentId,studentName:l.student,date:data.date}}).then(function(j){
