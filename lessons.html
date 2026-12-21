@@ -674,14 +674,15 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     toInv.forEach(function(p){
       // only the most recent lessons that the debt actually covers (older ones were paid)
       var due=[],left=-p.balance;p.unbilled.slice().sort(function(a,b){return b.date.localeCompare(a.date)}).forEach(function(x){if(left>0.01){due.unshift(x);left-=(x.price||0)}});
-      if(!p.firm){var ln=el('div','sub');ln.style.cssText='border-top:1px solid var(--line);padding:8px 0';ln.innerHTML='';ln.appendChild(el('b',null,p.name));ln.appendChild(document.createTextNode('  ·  owes '+eur(-p.balance)+(due.length?'  ·  '+due.map(function(x){return dmy(x.date)}).join(', '):'')));var tb=el('button','b','Told'),tm=el('span','msg');tb.style.marginLeft='10px';tb.title='I told the student the sum: the lessons get Invoiced, and the student moves to Waiting for payment';ln.appendChild(tb);ln.appendChild(tm);
+      // a family pays like a student (no invoice): Told and Write
+      if(!p.firm||/family/i.test(p.name)){var ln=el('div','sub');ln.style.cssText='border-top:1px solid var(--line);padding:8px 0';ln.innerHTML='';ln.appendChild(el('b',null,p.name));ln.appendChild(document.createTextNode('  ·  owes '+eur(-p.balance)+(due.length?'  ·  '+due.map(function(x){return dmy(x.date)}).join(', '):'')));var tb=el('button','b','Told'),tm=el('span','msg');tb.style.marginLeft='10px';tb.title='I told the student the sum: the lessons get Invoiced, and the student moves to Waiting for payment';ln.appendChild(tb);ln.appendChild(tm);
         tb.onclick=function(){busy(tb,true);say(tm,'Writing…');api('lessonsInvoice',{body:{rows:due}}).then(function(){money=null;loadMoney()}).catch(function(e){say(tm,e.message,1);busy(tb,false)})};
         var wb=el('button','b','Write');wb.style.marginLeft='6px';wb.title='Email the sum to the student, in your own words';ln.appendChild(wb);
         wb.onclick=function(){if(ln.querySelector('textarea'))return;var first=p.name.split(/\s+/)[0],MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
           var mons=due.map(function(x){return MON[+x.date.slice(5,7)-1]}).filter(function(v,i,a){return a.indexOf(v)===i}).join(' and ');
           var ta=el('textarea');ta.value='Hi '+first+'!\n\nFor our lessons in '+mons+' ('+due.map(function(x){return dmy(x.date)}).join(', ')+'), it comes to '+eur(-p.balance)+'.\n\nThank you!\nAnna';
           var sb=el('button','b p','Send'),sm2=el('span','msg');var w2=el('div');w2.style.cssText='display:flex;flex-direction:column;gap:6px;margin-top:8px';w2.appendChild(ta);var r2=el('div','row');r2.appendChild(sb);r2.appendChild(sm2);w2.appendChild(r2);ln.appendChild(w2);
-          sb.onclick=function(){busy(sb,true);say(sm2,'Sending…');api('lessonsMailOwed',{body:{studentId:p.pot,text:ta.value,subject:'Our lessons in '+mons,rows:due}}).then(function(j){say(sm2,'Sent to '+j.mailed+'.');setTimeout(function(){money=null;loadMoney()},1500)}).catch(function(e){say(sm2,e.message,1);busy(sb,false)})}};
+          sb.onclick=function(){busy(sb,true);say(sm2,'Sending…');api('lessonsMailOwed',{body:{studentId:p.firm?((due[due.length-1]||{}).studentId||''):p.pot,text:ta.value,subject:'Our lessons in '+mons,rows:due}}).then(function(j){say(sm2,'Sent to '+j.mailed+'.');setTimeout(function(){money=null;loadMoney()},1500)}).catch(function(e){say(sm2,e.message,1);busy(sb,false)})}};
         selfBox.appendChild(ln);return}
       var dt0=el('details','rem'),sm0=el('summary');sm0.textContent=p.name+(p.members.length?' ('+p.members.join(', ')+')':'')+'  ·  owes '+eur(-p.balance)+'  ·  invoice';dt0.appendChild(sm0);
       var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px';dt0.appendChild(w);
@@ -695,7 +696,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       firmBox.appendChild(dt0);
     });
     ci.appendChild(firmBox);
-    var selfN=toInv.filter(function(p){return !p.firm});
+    var selfN=toInv.filter(function(p){return !p.firm||/family/i.test(p.name)});
     if(selfN.length){selfSum.textContent='Students who owe: '+selfN.length+', '+eur(selfN.reduce(function(a,p){return a-p.balance},0))+'  (Told = you told them the sum; Write = Desk emails it in your words. Both move them to Waiting for payment)';ci.appendChild(selfBox)}
     open.forEach(function(p){
       var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:10px';
