@@ -805,7 +805,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     api('lessonsMissing').then(function(j){box.textContent='';if(!j.missing.length)return;
       var c=el('div','card');c.style.borderColor='var(--warn)';
       c.appendChild(el('h2',null,'Not written yet'));
-      c.appendChild(el('p','meta','Lessons of the last two weeks that are over but have no row in Progress. Tap one to open its day.'));
+      c.appendChild(el('p','meta','Lessons of the last month that are over but have no row in Progress. Tap one to open its day.'));
       var ul=el('div');ul.style.cssText='display:flex;flex-direction:column;gap:6px';
       j.missing.forEach(function(x){var b=el('button','b');b.style.textAlign='left';b.textContent=dname(x.date)+' '+(+x.date.slice(8))+'.'+x.date.slice(5,7)+'  ·  '+x.time+'  ·  '+x.student;
         b.onclick=function(){current=x.date;anchor=addDays(current,-3);drawDays();load();window.scrollTo(0,$('list').offsetTop-10)};ul.appendChild(b)});
