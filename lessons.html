@@ -78,6 +78,11 @@ label.f input,label.f select{min-height:44px;font:inherit;font-size:16px;padding
 .plan .ev{position:absolute;left:6px;right:6px;border-radius:8px;padding:2px 8px;font-size:13px;overflow:hidden;cursor:pointer;border:1px solid var(--line);text-align:left;font-family:inherit}
 .plan .ev.office{background:var(--warm)}.plan .ev.online{background:#EAF1F8;border-color:#D3E0EC}
 .plan .ev.hwno{box-shadow:inset 4px 0 0 #E07A2E}
+.wk{display:grid;grid-template-columns:40px repeat(7,minmax(70px,1fr));margin-top:10px;overflow-x:auto}
+.wk .dh{font-size:12px;font-weight:600;text-align:center;padding:2px 0;color:var(--muted)}.wk .dh.cur{color:var(--accent-ink)}
+.wk .col{position:relative;border-left:1px solid var(--line)}.wk .col.cur{background:rgba(31,111,91,.05)}
+.wk .ev{position:absolute;left:2px;right:2px;border-radius:6px;padding:1px 4px;font-size:11px;line-height:1.25;overflow:hidden;cursor:pointer;border:1px solid var(--line);text-align:left;font-family:inherit}
+.wk .ev.office{background:var(--warm)}.wk .ev.online{background:#EAF1F8;border-color:#D3E0EC}
 #unsavedBar{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;background:#fff3cd;color:#5c4400;border:1px solid #E0A800;border-radius:12px;padding:10px 14px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:92vw}
 #unsavedBar button{background:none;border:0;color:#5c4400;text-decoration:underline;font:inherit;cursor:pointer;padding:0 4px}
 .bd{display:flex;flex-direction:column;gap:14px}
@@ -224,6 +229,24 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     ls.forEach(function(l,i){var t=el('button',null,l.student);t.type='button';t.onclick=function(){goCard(l)};b.appendChild(t);if(i<ls.length-1)b.appendChild(document.createTextNode(','))})}
   // the day as a calendar column: who is in the morning, who late
   function toMin(t){var m=String(t||'').match(/^(\d{1,2}):(\d{2})/);return m?+m[1]*60+ +m[2]:null}
+  // the week around the chosen day, Monday to Sunday, like the calendar's week view
+  function weekPlan(ymd){var d=el('details');d.className='card';d.style.padding='10px 14px';d.style.marginTop='10px';var su=el('summary',null,'Week plan');su.style.cssText='cursor:pointer;font-weight:600';d.appendChild(su);
+    var open=false;try{open=localStorage.getItem('deskWeek')==='1'}catch(e){}d.open=open;var box=el('div');d.appendChild(box);var loaded=false;
+    function fill(){if(loaded)return;loaded=true;box.appendChild(el('div','sub','Reading the week…'));
+      api('lessonsWeek',{q:'&date='+ymd}).then(function(j){box.textContent='';var ls=j.lessons.filter(function(l){return toMin(l.time)!=null});
+        var st=8*60,en=18*60;ls.forEach(function(l){st=Math.min(st,toMin(l.time));en=Math.max(en,toMin(l.endTime)||toMin(l.time)+60)});st=Math.floor(st/60)*60;en=Math.ceil(en/60)*60;
+        var px=0.6,H=(en-st)*px,g=el('div','wk');g.appendChild(el('div'));
+        var days=[];for(var i=0;i<7;i++)days.push(addDays(j.monday,i));
+        days.forEach(function(x){g.appendChild(el('div','dh'+(x===ymd?' cur':''),dname(x)+' '+(+x.slice(8))))});
+        var hc=el('div');hc.style.cssText='position:relative;height:'+H+'px';for(var h=st;h<=en;h+=60){var t=el('div','sub',(h/60)+':00');t.style.cssText='position:absolute;right:4px;font-size:11px;transform:translateY(-50%);top:'+((h-st)*px)+'px';hc.appendChild(t)}g.appendChild(hc);
+        days.forEach(function(x){var c=el('div','col'+(x===ymd?' cur':''));c.style.height=H+'px';
+          for(var h=st;h<=en;h+=60){var ln=el('div');ln.style.cssText='position:absolute;left:0;right:0;border-top:1px dashed var(--line);top:'+((h-st)*px)+'px';c.appendChild(ln)}
+          ls.filter(function(l){return l.date===x}).forEach(function(l){var a=toMin(l.time),z=toMin(l.endTime)||a+60;var b=el('button','ev '+(l.office?'office':'online'));b.type='button';
+            b.style.top=((a-st)*px)+'px';b.style.height=Math.max(16,(z-a)*px-2)+'px';b.textContent=l.time+' '+l.student;b.title=l.time+'–'+(l.endTime||'')+' '+l.student;
+            b.onclick=function(){JUMP=l.studentId;current=x;anchor=addDays(current,-3);drawDays();load()};c.appendChild(b)});
+          g.appendChild(c)});
+        box.appendChild(g)}).catch(function(e){box.textContent='';box.appendChild(el('div','msg err',e.message));loaded=false})}
+    d.addEventListener('toggle',function(){try{localStorage.setItem('deskWeek',d.open?'1':'0')}catch(e){}if(d.open)fill()});if(open)fill();return d}
   function dayPlan(data){var d=el('details');d.className='card';d.style.padding='10px 14px';var su=el('summary',null,'Day plan');su.style.cssText='cursor:pointer;font-weight:600';d.appendChild(su);
     var open=true;try{open=localStorage.getItem('deskPlan')!=='0'}catch(e){}d.open=open;d.addEventListener('toggle',function(){try{localStorage.setItem('deskPlan',d.open?'1':'0')}catch(e){}});
     var ls=data.lessons.filter(function(l){return toMin(l.time)!=null});if(!ls.length){d.appendChild(el('div','sub','No lessons with a time.'));return d}
@@ -669,7 +692,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       var target=null;CUR=data;if(window._fillStudents)window._fillStudents(data.students||[]);
       var tb0=el('div');tb0.id='todoBar';tb0.hidden=true;list.insertBefore(tb0,list.firstChild);loadTodos();
       var hb=el('div');hb.id='hwBar';hb.hidden=true;list.appendChild(hb);
-      list.appendChild(dayPlan(data));
+      list.appendChild(dayPlan(data));list.appendChild(weekPlan(current));
       data.lessons.forEach(function(l){if(JUMP&&l.studentId===JUMP)setOpen(l.id,true);var cc=card(l,data);if(JUMP&&l.studentId===JUMP)target=cc;wrap.appendChild(cc)});list.appendChild(wrap);drawHwBar();
       if(target)setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'start'})},50);JUMP=null;
       if(data.calWrite)list.appendChild(newLessonForm(data));
