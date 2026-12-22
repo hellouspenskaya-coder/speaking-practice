@@ -673,6 +673,22 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     d.errors.forEach(function(e){wrap.appendChild(el('div','msg err',e))});
     var nameOf={};d.students.forEach(function(s){nameOf[s.id]=s.name});
 
+    // Money received (Income rows in Money Flow): today, this week from Monday, this month
+    (function(){
+      var td=today,dt=new Date(td+'T12:00:00Z'),wd=(dt.getUTCDay()+6)%7,mon=new Date(dt.getTime()-wd*86400000).toISOString().slice(0,10),m1=td.slice(0,8)+'01';
+      var pays=(d.payments||[]).filter(function(p){return p.date>=m1&&p.date<=td});
+      function sum(from){return pays.filter(function(p){return p.date>=from}).reduce(function(a,p){return a+p.amount},0)}
+      var rc=el('div','card');rc.appendChild(el('h2',null,'Received'));
+      rc.appendChild(table(['Today','This week','This month'],[[eur(sum(td)),eur(sum(mon)),eur(sum(m1))]],[0,1,2]));
+      var per=el('div','row');var bs=[['Today',td],['This week',mon],['This month',m1]],lst=el('div');
+      function showList(from,btn){per.querySelectorAll('button').forEach(function(b){b.classList.toggle('p',b===btn)});lst.textContent='';
+        var rows=pays.filter(function(p){return p.date>=from}).slice().reverse().map(function(p){var who=p.students.map(function(id){return nameOf[id]}).filter(Boolean).join(', ')||p.description;
+          return [+p.date.slice(8)+'.'+p.date.slice(5,7),who,p.method.replace(/^Paid /,''),eur(p.amount)]});
+        lst.appendChild(rows.length?table(['Date','Who','How','€'],rows,[3]):el('div','sub','Nothing received yet.'))}
+      bs.forEach(function(x,i){var b=el('button','b mini',x[0]);b.type='button';b.onclick=function(){showList(x[1],b)};per.appendChild(b);if(i===1)setTimeout(function(){showList(x[1],b)})});
+      rc.appendChild(per);rc.appendChild(lst);wrap.appendChild(rc);
+    })();
+
     // Prices: every lesson since the start needs one, otherwise balances are guesses
     var need=d.progress.filter(function(p){return p.rows&&p.rows.some(function(r){return r.price==null&&!/not applied/i.test(r.payment)})});
     if(need.length){
