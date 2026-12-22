@@ -65,6 +65,9 @@ label.f input,label.f select{min-height:44px;font:inherit;font-size:16px;padding
 .st.ok{background:var(--accent-soft);color:var(--accent-ink)}
 .st.no{background:#fbe9e4;color:var(--warn)}
 .st.dr{background:#fff3cd;color:#7a5b00}
+.card.unsaved{border:2px solid #E0A800}
+#unsavedBar{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;background:#fff3cd;color:#5c4400;border:1px solid #E0A800;border-radius:12px;padding:10px 14px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:92vw}
+#unsavedBar button{background:none;border:0;color:#5c4400;text-decoration:underline;font:inherit;cursor:pointer;padding:0 4px}
 .bd{display:flex;flex-direction:column;gap:14px}
 a.join,a.join:visited{display:inline-flex;align-items:center;gap:6px;text-decoration:none;min-height:36px;padding:0 12px;color:#2D5BFF}
 a.join svg{color:#2D5BFF}
@@ -177,6 +180,13 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   function getDraft(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
   function setDraft(k,v){try{if(v)localStorage.setItem(k,JSON.stringify(v));else localStorage.removeItem(k)}catch(e){}}
 
+  // cards with changes not yet saved: a bar at the bottom names them
+  var SAVED={},UNSAVED={};
+  setInterval(function(){unsavedBar()},1500); // cards can disappear when the day or tab changes
+  function unsavedBar(){var b=document.getElementById('unsavedBar');var list=Object.keys(UNSAVED).map(function(k){return UNSAVED[k]}).filter(function(x){return x&&document.body.contains(x.el)});
+    if(!list.length){if(b)b.remove();return}
+    if(!b){b=document.createElement('div');b.id='unsavedBar';b.setAttribute('role','status');document.body.appendChild(b)}
+    b.textContent='Not saved yet: ';list.forEach(function(x,i){var t=document.createElement('button');t.type='button';t.textContent=x.name;t.onclick=function(){x.el.scrollIntoView({behavior:'smooth',block:'start'})};b.appendChild(t);if(i<list.length-1)b.appendChild(document.createTextNode(','))})}
   function lessonForm(l,data,dk,onDirty){
     var bt=block('This lesson'),row=(dk.today&&dk.today[0])||null,dkey=draftKey(l,data.date),draft=getDraft(dkey);
     if(dk.today&&dk.today.length>1)bt.appendChild(el('div','sub','There are '+dk.today.length+' rows for this day in Progress; the first one is shown.'));
@@ -263,7 +273,10 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var m=el('div','msg'),sv=el('button','b p',row?'Save changes':'Save');
     var cancel=el('button','b','Discard changes');cancel.hidden=!draft;
     cancel.onclick=function(){setDraft(dkey,null);var nc=card(l,data,true);c0.replaceWith(nc)};
-    bt._setDirtyUI=function(on){cancel.hidden=!on};
+    // the Save button says where things stand: grey "Saved ✓" when nothing is waiting
+    function svState(on){if(on){sv.disabled=false;sv.textContent=row?'Save changes':'Save'}else if(row){sv.disabled=true;sv.textContent='Saved ✓'}else{sv.disabled=false;sv.textContent='Save'}}
+    svState(!!draft);
+    bt._setDirtyUI=function(on){cancel.hidden=!on;svState(on)};
     sv.onclick=function(){
       if(!lessonDirty&&!row&&ideaDirty){ // only the Next note changed
         busy(sv,true);say(m,'Saving…');
@@ -284,7 +297,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         if(r.moneyRow)t+=' Payment added to Money Flow.';
         if(ideaDirty)t+=' Next note saved.';
         var keep=l.desk&&l.desk.money;l.desk=j.desk;if(!l.desk.money&&keep)l.desk.money=keep;
-        loadMissing();var nc=card(l,data,true);c0.replaceWith(nc);nc.querySelector('.msg.saved').textContent=t;
+        SAVED[l.id]=nowHM();loadMissing();var nc=card(l,data,true);c0.replaceWith(nc);nc.querySelector('.msg.saved').textContent=t;
       }).catch(function(e){say(m,e.message,1);busy(sv,false)});
     };
     var rr=el('div','row');rr.appendChild(sv);rr.appendChild(cancel);bt.appendChild(rr);bt.appendChild(m);
@@ -350,8 +363,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     function status(draftOn){
       var written=l.desk?(dk.today&&dk.today.length):l.written,over=l.endTime&&data.date<=today&&(data.date<today||l.endTime<=nowHM());
       stc.className='st';stc.textContent='';
-      if(draftOn){stc.className='st dr';stc.textContent='Not saved'}
-      else if(written){stc.className='st ok';stc.textContent='✓ Written'}
+      c.classList.toggle('unsaved',!!draftOn);UNSAVED[l.id]=draftOn?{name:l.student,el:c}:null;unsavedBar();
+      if(draftOn){stc.className='st dr';stc.textContent='Unsaved changes'}
+      else if(written){stc.className='st ok';stc.textContent=SAVED[l.id]?'✓ Saved '+SAVED[l.id]:'✓ Written'}
       else if(over||l.manual){stc.className='st no';stc.textContent='Not written'}
       stc.hidden=!stc.textContent;
     }
