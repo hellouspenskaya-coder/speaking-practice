@@ -357,7 +357,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     pills.appendChild(el('span','pill',l.office?'office':'online'));if(l.level)pills.appendChild(el('span','pill',l.level));
     var zl=l.zoom||dk.zoomLink; // the link already sent with this calendar event wins; the student's own link otherwise
     if(zl&&!l.office){var zb=el('a','b p join');zb.innerHTML=ZOOM_ICON+'<span>Join</span>';zb.href=zl;zb.target='_blank';zb.rel='noopener';zb.setAttribute('aria-label','Join Zoom with '+l.student);pills.appendChild(zb)}
-    if(dk.notionUrl){var a=el('a','nl','Open in Notion');a.href=dk.notionUrl;a.target='_blank';a.rel='noopener';pills.appendChild(a)}
+    // the student's page link is known without opening the card
+    var nu=dk.notionUrl||(l.studentId?'https://www.notion.so/'+String(l.studentId).replace(/-/g,''):'');
+    if(nu){var a=el('a','nl','Open in Notion');a.href=nu;a.target='_blank';a.rel='noopener';pills.appendChild(a)}
     head.appendChild(pills);c.appendChild(head);
     var bd=el('div','bd');c.appendChild(bd);
     function status(draftOn){
