@@ -66,6 +66,15 @@ label.f input,label.f select{min-height:44px;font:inherit;font-size:16px;padding
 .st.no{background:#fbe9e4;color:var(--warn)}
 .st.dr{background:#fff3cd;color:#7a5b00}
 .card.unsaved{border:2px solid #E0A800}
+.st.hw{background:#FDE3CF;color:#8A3B00}
+#hwBar{background:#FDF0E6;border:1px solid #F2C9A8;border-radius:12px;padding:8px 12px;font-size:14px;color:#6B3200;margin-bottom:12px}
+#hwBar button,.lk{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:0 4px}
+.plan{position:relative;margin:4px 0 0 44px;border-left:1px solid var(--line)}
+.plan .hr{position:absolute;left:-44px;width:40px;text-align:right;font-size:12px;color:var(--muted);transform:translateY(-50%)}
+.plan .ln{position:absolute;left:0;right:0;border-top:1px dashed var(--line)}
+.plan .ev{position:absolute;left:6px;right:6px;border-radius:8px;padding:2px 8px;font-size:13px;overflow:hidden;cursor:pointer;border:1px solid var(--line);text-align:left;font-family:inherit}
+.plan .ev.office{background:var(--warm)}.plan .ev.online{background:#EAF1F8;border-color:#D3E0EC}
+.plan .ev.hwno{box-shadow:inset 4px 0 0 #E07A2E}
 #unsavedBar{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;background:#fff3cd;color:#5c4400;border:1px solid #E0A800;border-radius:12px;padding:10px 14px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:92vw}
 #unsavedBar button{background:none;border:0;color:#5c4400;text-decoration:underline;font:inherit;cursor:pointer;padding:0 4px}
 .bd{display:flex;flex-direction:column;gap:14px}
@@ -167,6 +176,23 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   }
   $('pick').onchange=function(){if(!$('pick').value)return;current=$('pick').value;anchor=addDays(current,-3);drawDays();load()};
   $('goToday').onclick=function(){current=today;anchor=null;drawDays();load()};
+  // one student's lessons: pick a name, see their lessons, jump to one
+  (function(){var row=el('div','row');row.style.marginTop='8px';var lab=el('label','meta','Student');lab.htmlFor='stuPick';
+    var inp=el('input');inp.id='stuPick';inp.setAttribute('list','stuList');inp.placeholder='Name…';inp.autocomplete='off';inp.style.cssText='min-height:44px;font:inherit;font-size:16px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-width:200px';
+    var dl=el('datalist');dl.id='stuList';var pan=el('div');pan.id='stuPanel';pan.style.marginTop='8px';
+    row.appendChild(lab);row.appendChild(inp);row.appendChild(dl);
+    var anchorRow=$('pick').parentNode;anchorRow.parentNode.insertBefore(row,anchorRow.nextSibling);row.parentNode.insertBefore(pan,row.nextSibling);
+    window._fillStudents=function(list){if(dl.childNodes.length)return;list.forEach(function(st){var o=el('option');o.value=st.name;dl.appendChild(o)});window._stu=list};
+    function show(st){pan.textContent='';pan.appendChild(el('div','sub','Reading '+st.name+'’s lessons…'));
+      api('lessonsStudent',{q:'&studentId='+encodeURIComponent(st.id)}).then(function(j){pan.textContent='';var c=el('div','card');c.style.padding='12px 14px';
+        var hd=el('div','row');hd.style.justifyContent='space-between';hd.appendChild(el('b',null,st.name));var x=el('button','b mini','Close');x.type='button';x.onclick=function(){pan.textContent='';inp.value=''};hd.appendChild(x);c.appendChild(hd);
+        if(!j.lessons.length)c.appendChild(el('div','sub','No lessons in the calendar from three months ago to two months ahead.'));
+        var wr=el('div');wr.style.cssText='display:flex;flex-wrap:wrap;gap:6px;margin-top:8px';
+        j.lessons.forEach(function(x){var b=el('button','b mini'+(x.date===today?' p':''),dname(x.date)+' '+(+x.date.slice(8))+'.'+x.date.slice(5,7)+' '+x.time+(x.office?'':' · Zoom'));b.type='button';if(x.past)b.style.opacity='.75';
+          b.onclick=function(){JUMP=st.id;current=x.date;anchor=addDays(current,-3);drawDays();load()};wr.appendChild(b)});
+        c.appendChild(wr);pan.appendChild(c)}).catch(function(e){pan.textContent='';pan.appendChild(el('div','msg err',e.message))})}
+    inp.addEventListener('change',function(){var v=inp.value.trim().toLowerCase();var st=(window._stu||[]).find(function(s0){return s0.name.toLowerCase()===v})||(window._stu||[]).filter(function(s0){return s0.name.toLowerCase().indexOf(v)>=0})[0];if(st){inp.value=st.name;show(st)}});
+  })();
 
   function dmy(ymd){return (+ymd.slice(8))+'.'+ymd.slice(5,7)}
   function lessonLine(r){var t=r.title||'(no text)';if(r.ht)t+=' · HT: '+r.ht;if(r.assignments&&r.assignments.length)t+=' · '+r.assignments.join(', ');if(r.more)t+=' +'+r.more;if(r.payment)t+=' · '+r.payment;return t}
@@ -182,6 +208,23 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
   // cards with changes not yet saved: a bar at the bottom names them
   var SAVED={},UNSAVED={};
+  var CUR=null;
+  function goCard(l){var e=l._el&&document.body.contains(l._el)?l._el:null;if(!e)return;e.scrollIntoView({behavior:'smooth',block:'start'})}
+  // lessons written in Progress with no homework yet
+  function drawHwBar(){var b=document.getElementById('hwBar');if(!b||!CUR)return;var ls=CUR.lessons.filter(function(l){return l.written&&l.hw===false});
+    b.textContent='';b.hidden=!ls.length;if(!ls.length)return;b.appendChild(document.createTextNode('Homework still to give: '));
+    ls.forEach(function(l,i){var t=el('button',null,l.student);t.type='button';t.onclick=function(){goCard(l)};b.appendChild(t);if(i<ls.length-1)b.appendChild(document.createTextNode(','))})}
+  // the day as a calendar column: who is in the morning, who late
+  function toMin(t){var m=String(t||'').match(/^(\d{1,2}):(\d{2})/);return m?+m[1]*60+ +m[2]:null}
+  function dayPlan(data){var d=el('details');d.className='card';d.style.padding='10px 14px';var su=el('summary',null,'Day plan');su.style.cssText='cursor:pointer;font-weight:600';d.appendChild(su);
+    var open=true;try{open=localStorage.getItem('deskPlan')!=='0'}catch(e){}d.open=open;d.addEventListener('toggle',function(){try{localStorage.setItem('deskPlan',d.open?'1':'0')}catch(e){}});
+    var ls=data.lessons.filter(function(l){return toMin(l.time)!=null});if(!ls.length){d.appendChild(el('div','sub','No lessons with a time.'));return d}
+    var st=Math.min(8*60,Math.min.apply(null,ls.map(function(l){return toMin(l.time)}))),en=Math.max(18*60,Math.max.apply(null,ls.map(function(l){return toMin(l.endTime)||toMin(l.time)+60})));
+    st=Math.floor(st/60)*60;en=Math.ceil(en/60)*60;var px=0.7,p=el('div','plan');p.style.height=((en-st)*px)+'px';p.style.marginTop='12px';p.style.marginBottom='8px';
+    for(var h=st;h<=en;h+=60){var y=((h-st)*px)+'px';var hr=el('div','hr',(h/60)+':00');hr.style.top=y;p.appendChild(hr);var ln=el('div','ln');ln.style.top=y;p.appendChild(ln)}
+    ls.forEach(function(l){var a=toMin(l.time),z=toMin(l.endTime)||a+60;var b=el('button','ev '+(l.office?'office':'online')+(l.written&&l.hw===false?' hwno':''));b.type='button';
+      b.style.top=((a-st)*px)+'px';b.style.height=Math.max(18,(z-a)*px-2)+'px';b.textContent=l.time+'  '+l.student+(l.written?'  ✓':'');b.onclick=function(){goCard(l)};p.appendChild(b)});
+    d.appendChild(p);return d}
   setInterval(function(){unsavedBar()},1500); // cards can disappear when the day or tab changes
   function unsavedBar(){var b=document.getElementById('unsavedBar');var list=Object.keys(UNSAVED).map(function(k){return UNSAVED[k]}).filter(function(x){return x&&document.body.contains(x.el)});
     if(!list.length){if(b)b.remove();return}
@@ -216,7 +259,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     aw.appendChild(sIn);aw.appendChild(res);bt.appendChild(aw);
 
     var hIn=el('input');hIn.value=row?row.ht||'':'';hIn.placeholder='Paper homework, in your words';
-    bt.appendChild(field('HT',hIn));
+    var hf=field('HT',hIn);bt.appendChild(hf);
+    var noHw=el('button','b mini','No homework this time');noHw.type='button';noHw.style.alignSelf='flex-start';
+    noHw.onclick=function(){hIn.value='none';dirty();sv.click()};bt.appendChild(noHw);
 
     // price, status, payment
     var r1=el('div','row');r1.style.alignItems='flex-end';
@@ -293,7 +338,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         price:pIn.value===''?null:+pIn.value,payment:+amt.value>0?meth.value:undefined,payDate:+amt.value>0?md.value:undefined,received:+amt.value>0?{amount:+amt.value,method:meth.value,date:md.value}:null,
         idea:ideaDirty?ta2.value.trim():null};
       api('lessonsWrite',{body:body}).then(function(j){
-        setDraft(dkey,null);
+        setDraft(dkey,null);l.written=true;l.hw=chosen.length>0||!!hIn.value.trim()||kind.value==='late';
         var r=j.result,t=r.created?'Saved: new row in Progress.':'Saved: Progress row updated.';
         if(r.addedToLesson)t+=' '+r.addedToLesson+' assignment(s) added to the lesson.';
         if(r.sentToQueue)t+=' '+r.sentToQueue+' set(s) put in To send.';
@@ -347,7 +392,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   var ZOOM_ICON='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="3" fill="currentColor"/><path d="M17 10l5-3v10l-5-3z" fill="currentColor"/></svg>';
 
   function card(l,data,forceOpen){
-    var c=el('div','card'+(l.office?' office':' online'));
+    var c=el('div','card'+(l.office?' office':' online'));l._el=c;
     var dk=l.desk||{errors:[]};
     if(forceOpen)setOpen(l.id,true);
     var head=el('div','lhead'),left=el('div');
@@ -356,7 +401,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     left.appendChild(el('span','t',l.time||'+'));left.appendChild(el('span','n',l.student));
     head.appendChild(left);
     var pills=el('div','row');
-    var stc=el('span','st');pills.appendChild(stc);
+    var stc=el('span','st');pills.appendChild(stc);var hwc=el('span','st hw','No homework yet');hwc.hidden=true;pills.appendChild(hwc);
     pills.appendChild(el('span','pill',l.office?'office':'online'));if(l.level)pills.appendChild(el('span','pill',l.level));
     var zl=l.zoom||dk.zoomLink; // the link already sent with this calendar event wins; the student's own link otherwise
     if(zl&&!l.office){var zb=el('a','b p join');zb.innerHTML=ZOOM_ICON+'<span>Join</span>';zb.href=zl;zb.target='_blank';zb.rel='noopener';zb.setAttribute('aria-label','Join Zoom with '+l.student);pills.appendChild(zb)}
@@ -373,6 +418,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       else if(written){stc.className='st ok';stc.textContent=SAVED[l.id]?'✓ Saved '+SAVED[l.id]:'✓ Written'}
       else if(over||l.manual){stc.className='st no';stc.textContent='Not written'}
       stc.hidden=!stc.textContent;
+      hwc.hidden=!(written&&l.hw===false&&!draftOn);drawHwBar();
     }
     function show(on){c.classList.toggle('open',on);bd.hidden=!on;head.setAttribute('aria-expanded',on);setOpen(l.id,on)}
     head.onclick=function(e){if(e.target.closest('a'))return;show(bd.hidden)};
@@ -602,8 +648,10 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       var h=el('h2',null,dname(current,true));h.style.marginBottom='12px';list.appendChild(h);
       if(!data.lessons.length)list.appendChild(el('div','empty','No lessons found for this day.'));
       var wrap=el('div');wrap.style.cssText='display:flex;flex-direction:column;gap:14px';
-      var target=null;
-      data.lessons.forEach(function(l){if(JUMP&&l.studentId===JUMP)setOpen(l.id,true);var cc=card(l,data);if(JUMP&&l.studentId===JUMP)target=cc;wrap.appendChild(cc)});list.appendChild(wrap);
+      var target=null;CUR=data;if(window._fillStudents)window._fillStudents(data.students||[]);
+      var hb=el('div');hb.id='hwBar';hb.hidden=true;list.appendChild(hb);
+      list.appendChild(dayPlan(data));
+      data.lessons.forEach(function(l){if(JUMP&&l.studentId===JUMP)setOpen(l.id,true);var cc=card(l,data);if(JUMP&&l.studentId===JUMP)target=cc;wrap.appendChild(cc)});list.appendChild(wrap);drawHwBar();
       if(target)setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'start'})},50);JUMP=null;
       if(data.calWrite)list.appendChild(newLessonForm(data));
       drawUnknown(data);
