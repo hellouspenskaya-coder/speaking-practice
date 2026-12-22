@@ -210,7 +210,6 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   function block(label){var b=el('div','blk');b.appendChild(el('div','lb',label));return b}
   function list(items,fn){var ul=el('ul');items.forEach(function(x){var li=el('li');fn(li,x);ul.appendChild(li)});return ul}
 
-  var PAY=['Paid cash','Paid VL','Paid IV','Not Invoiced','Invoiced','not applied'];
   function draftKey(l,date){return 'deskDraft:'+date+':'+l.studentId}
   function getDraft(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
   function setDraft(k,v){try{if(v)localStorage.setItem(k,JSON.stringify(v));else localStorage.removeItem(k)}catch(e){}}
@@ -313,12 +312,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var kind=el('select');[['held','Held'],['late','Late cancel (counts)']].forEach(function(o){var op=el('option',null,o[1]);op.value=o[0];kind.appendChild(op)});kind.value=late?'late':'held';
     r1.appendChild(field('Lesson',kind));bt.appendChild(r1);
 
-    var r2=el('div','row');r2.style.alignItems='flex-end';
-    var pay=el('select');var op0=el('option',null,'—');op0.value='';pay.appendChild(op0);
-    var opts=PAY.slice();var cur=row&&row.payment?row.payment.trim():'';if(cur&&opts.indexOf(cur)<0)opts.push(cur);
-    opts.forEach(function(o){var op=el('option',null,o);op.value=o;pay.appendChild(op)});pay.value=cur;
-    r2.appendChild(field('Payment (in Progress)',pay));
-    var pd=el('input');pd.type='date';pd.value=row&&row.payDate||'';r2.appendChild(field('Payment date',pd));r2.hidden=true;bt.appendChild(r2);
+    var cur=row&&row.payment?row.payment.trim():'';
     // Progress Payment is filled from Money received; what is there already is only shown
     if(cur)bt.appendChild(el('div','sub','In Progress: '+cur+(row&&row.payDate?', '+row.payDate.split('-').reverse().join('.'):'')));
 
@@ -346,19 +340,18 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
     // drafts: everything typed is kept in this browser until it is saved
     var lessonDirty=false,ideaDirty=false;
-    function collect(){return {t:tIn.value,h:hIn.value,ch:chosen.filter(function(x){return !x.saved}),rm:removed,p:pIn.value,k:kind.value,pay:pay.value,pd:pd.value,a:amt.value,m:meth.value,md:md.value,idea:ta2.value,ld:lessonDirty,id:ideaDirty}}
+    function collect(){return {t:tIn.value,h:hIn.value,ch:chosen.filter(function(x){return !x.saved}),rm:removed,p:pIn.value,k:kind.value,a:amt.value,m:meth.value,md:md.value,idea:ta2.value,ld:lessonDirty,id:ideaDirty}}
     function dirty(which){if(which==='idea')ideaDirty=ta2.value!==ideaStart;else lessonDirty=true;setDraft(dkey,(lessonDirty||ideaDirty)?collect():null);if(onDirty)onDirty(lessonDirty||ideaDirty)}
     if(draft){
       tIn.value=draft.t;hIn.value=draft.h;(draft.ch||[]).forEach(function(x){if(!chosen.some(function(y){return y.id===x.id}))chosen.push(x)});
       removed=draft.rm||[];chosen=chosen.filter(function(x){return removed.indexOf(x.id)<0});
-      pIn.value=draft.p;kind.value=draft.k;if(draft.pay&&!Array.prototype.some.call(pay.options,function(o){return o.value===draft.pay})){var od=el('option',null,draft.pay);od.value=draft.pay;pay.appendChild(od)}pay.value=draft.pay;
-      pd.value=draft.pd;amt.value=draft.a;meth.value=draft.m;md.value=draft.md;ta2.value=draft.idea;lessonDirty=!!draft.ld;ideaDirty=!!draft.id;
+      pIn.value=draft.p;kind.value=draft.k;
+      amt.value=draft.a;meth.value=draft.m;md.value=draft.md;ta2.value=draft.idea;lessonDirty=!!draft.ld;ideaDirty=!!draft.id;
     }
     drawChips();drawNext();ta2.hidden=true;
-    [tIn,hIn,pIn,pd,amt,md].forEach(function(x){x.addEventListener('input',function(){dirty()})});
-    [kind,pay,meth].forEach(function(x){x.addEventListener('change',function(){dirty()})});
+    [tIn,hIn,pIn,amt,md].forEach(function(x){x.addEventListener('input',function(){dirty()})});
+    [kind,meth].forEach(function(x){x.addEventListener('change',function(){dirty()})});
     ta2.addEventListener('input',function(){dirty('idea')});
-    amt.addEventListener('input',function(){if(+amt.value>0&&!pay.value){pay.value=meth.value;if(!pd.value)pd.value=md.value}});
 
     var m=el('div','msg'),sv=el('button','b p',row?'Save changes':'Save');
     var cancel=el('button','b','Discard changes');cancel.hidden=!draft;
@@ -535,7 +528,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     if(l.manual){bd.appendChild(el('div','msg saved'));return c}
     var det=el('details','rem'),sum=el('summary');
     var when=dname(l.sendOn)+' '+(+l.sendOn.slice(8))+', about 9:00';
-    function sumText(){return l.status==='holiday'?'Reminder: off (on holiday)':l.status==='noEmail'?'Reminder: no email in Notion':l.skip?'Reminder: off for this lesson':'Reminder: on · '+when+(data.live?'':' · test mode')}
+    function sumText(){return l.status==='holiday'?'Reminder: off (on holiday)':l.status==='noEmail'?'Reminder: no email in Notion':l.skip?'Reminder: off for this lesson':'Reminder: on · '+when}
     sum.textContent=sumText();det.appendChild(sum);
     var ta=el('textarea');ta.value=l.text;ta.id='t-'+l.id;ta.setAttribute('aria-label','Reminder text for '+l.student);det.appendChild(ta);
     var msg=el('div','msg');
@@ -591,8 +584,6 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   }
   // Desk's suggestions under Next: the next sets of the student's tracks,
   // and Notion lessons of their level they have not had. Nothing that is already in Next or Earlier.
-  var LEVEL_RE=/\b(beg|beginner|el|elem|elementary|preint|pre-int|pre-intermediate|int|inter|intermediate|upint|up-int|upper|upper-int|adv|advanced)\b/i,UNIT_RE=/\b(\d{1,2}) ?([A-F])\b/;
-  function nextUnit(t){var best=null,re=/\b(\d{1,2}) ?([A-F])\b/g,m;while((m=re.exec(String(t||''))))if(!best||+m[1]>best[0]||(+m[1]===best[0]&&m[2]>best[1]))best=[+m[1],m[2].toUpperCase()];if(!best)return '';return best[1]<'D'?best[0]+String.fromCharCode(best[1].charCodeAt(0)+1):(best[0]+1)+'A'}
   function suggestBox(l,data,dk,ta2,addNext,addAssignment){
     var box=el('div');box.style.cssText='display:flex;flex-direction:column;gap:6px;margin-top:6px';
     box.appendChild(el('div','sub','Suggestions: reading…'));
