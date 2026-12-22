@@ -77,6 +77,7 @@ label.f input,label.f select{min-height:44px;font:inherit;font-size:16px;padding
 .plan .ln{position:absolute;left:0;right:0;border-top:1px dashed var(--line)}
 .plan .ev{position:absolute;left:6px;right:6px;border-radius:8px;padding:2px 8px;font-size:13px;overflow:hidden;cursor:pointer;border:1px solid var(--line);text-align:left;font-family:inherit}
 .plan .ev.office{background:var(--warm)}.plan .ev.online{background:#EAF1F8;border-color:#D3E0EC}
+.plans{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.plans>details{flex:1 1 180px;margin:0}.plans>details[open]{flex-basis:100%}
 .plan .ev.hwno{box-shadow:inset 4px 0 0 #E07A2E}
 .wk{display:grid;grid-template-columns:40px repeat(7,minmax(70px,1fr));margin-top:10px;overflow-x:auto}
 .wk .dh{font-size:12px;font-weight:600;text-align:center;padding:2px 0;color:var(--muted)}.wk .dh.cur{color:var(--accent-ink)}
@@ -230,7 +231,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   // the day as a calendar column: who is in the morning, who late
   function toMin(t){var m=String(t||'').match(/^(\d{1,2}):(\d{2})/);return m?+m[1]*60+ +m[2]:null}
   // the week around the chosen day, Monday to Sunday, like the calendar's week view
-  function weekPlan(ymd){var d=el('details');d.className='card';d.style.padding='10px 14px';d.style.marginTop='10px';var su=el('summary',null,'Week plan');su.style.cssText='cursor:pointer;font-weight:600';d.appendChild(su);
+  function weekPlan(ymd){var d=el('details');d.className='card';d.style.padding='10px 14px';var su=el('summary',null,'Week plan');su.style.cssText='cursor:pointer;font-weight:600';d.appendChild(su);
     var open=false;try{open=localStorage.getItem('deskWeek')==='1'}catch(e){}d.open=open;var box=el('div');d.appendChild(box);var loaded=false;
     function fill(){if(loaded)return;loaded=true;box.appendChild(el('div','sub','Reading the week…'));
       api('lessonsWeek',{q:'&date='+ymd}).then(function(j){box.textContent='';var ls=j.lessons.filter(function(l){return toMin(l.time)!=null});
@@ -692,7 +693,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       var target=null;CUR=data;if(window._fillStudents)window._fillStudents(data.students||[]);
       var tb0=el('div');tb0.id='todoBar';tb0.hidden=true;list.insertBefore(tb0,list.firstChild);loadTodos();
       var hb=el('div');hb.id='hwBar';hb.hidden=true;list.appendChild(hb);
-      list.appendChild(dayPlan(data));list.appendChild(weekPlan(current));
+      var pl=el('div','plans');pl.appendChild(dayPlan(data));pl.appendChild(weekPlan(current));list.appendChild(pl);
       data.lessons.forEach(function(l){if(JUMP&&l.studentId===JUMP)setOpen(l.id,true);var cc=card(l,data);if(JUMP&&l.studentId===JUMP)target=cc;wrap.appendChild(cc)});list.appendChild(wrap);drawHwBar();
       if(target)setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'start'})},50);JUMP=null;
       if(data.calWrite)list.appendChild(newLessonForm(data));
