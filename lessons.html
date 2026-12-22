@@ -242,7 +242,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     nw.appendChild(nv);nw.appendChild(ta2);bt.appendChild(nw);
     var ideaStart=ta2.value;
     function addNext(t){ta2.value=(ta2.value.trim()?ta2.value.replace(/\s+$/,'')+'\n':'')+t;dirty('idea');drawNext()}
-    nw.appendChild(suggestBox(l,data,dk,ta2,addNext,function(it){bt._add(it)}));
+    var addA=function(it){bt._add(it)};addA.has=function(id){return bt._has?bt._has(id):false};nw.appendChild(suggestBox(l,data,dk,ta2,addNext,addA));
 
     // drafts: everything typed is kept in this browser until it is saved
     var lessonDirty=false,ideaDirty=false;
@@ -290,6 +290,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var rr=el('div','row');rr.appendChild(sv);rr.appendChild(cancel);bt.appendChild(rr);bt.appendChild(m);
     var c0=null;bt._setCard=function(cc){c0=cc};
     bt._hasDraft=!!draft;
+    bt._has=function(id){return chosen.some(function(x){return x.id===id})};
     bt._add=function(it){if(!chosen.some(function(x){return x.id===it.id}))chosen.push({id:it.id,title:it.title,route:it.route||'lesson'});drawChips();dirty()};
     return bt;
   }
@@ -487,8 +488,14 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     api('lessonsIdeas',{q:'&studentId='+encodeURIComponent(l.studentId)+'&date='+data.date}).then(function(j){box.textContent='';
       var rows=[];
       function sug(label,btn,fn){var r=el('div','row sug');r.appendChild(el('span','sub',label));var b=el('button','b mini',btn);b.type='button';b.onclick=function(){fn();b.disabled=true;b.textContent='Added'};r.appendChild(b);box.appendChild(r);rows.push(r)}
-      (j.tracks||[]).forEach(function(t){var n=t.next[0];if(!n)return;if(known().indexOf(n.title.toLowerCase())>=0)return;
-        sug(t.name+' ('+t.sent+' of '+t.total+'): next '+n.title,'+ Send',function(){addAssignment({id:n.id,title:n.title,route:'send'})})});
+      // a track's row moves on to the following set after + Send, so small sets go one after another
+      (j.tracks||[]).forEach(function(t){
+        var given={};function nextOne(){var k=known();for(var i=0;i<t.next.length;i++)if(!given[t.next[i].id]&&!(addAssignment.has&&addAssignment.has(t.next[i].id))&&k.indexOf(t.next[i].title.toLowerCase())<0)return t.next[i];return null}
+        var n=nextOne();if(!n)return;
+        var r=el('div','row sug'),lab=el('span','sub'),b=el('button','b mini','+ Send');b.type='button';
+        function show(){lab.textContent=t.name+' ('+t.sent+' of '+t.total+'): next '+n.title}
+        show();b.onclick=function(){addAssignment({id:n.id,title:n.title,route:'send'});given[n.id]=1;n=nextOne();if(n){show();b.textContent='+ Send next'}else{b.disabled=true;b.textContent='Added'}};
+        r.appendChild(lab);r.appendChild(b);box.appendChild(r);rows.push(r)});
       var ng=(j.notGiven||[]).filter(function(x){return known().indexOf(x.title.toLowerCase())<0});
       if(ng.length){var d=el('details','rem'),sm=el('summary');sm.textContent='Notion lessons not given yet'+(j.level?' · '+j.level:'')+' · '+ng.length;d.appendChild(sm);
         var q=el('input');q.placeholder='Filter…';q.setAttribute('aria-label','Filter lessons');q.style.cssText='min-height:40px;font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin:6px 0';
