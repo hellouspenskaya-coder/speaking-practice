@@ -143,7 +143,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   function vilniusToday(){return new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Vilnius'}).format(new Date())}
   function addDays(ymd,n){var d=new Date(ymd+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
   function dname(ymd,long){var d=new Date(ymd+'T12:00:00Z');return long?d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}):DOW[d.getUTCDay()]}
-  var today=vilniusToday(),current=today;
+  var today=vilniusToday(),current=today;var JUMP=null; // a student whose card opens after a jump between their lessons
 
   function api(action,opts){
     opts=opts||{};
@@ -390,6 +390,11 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       return c;
     }
 
+    // jump to this student's lesson before or after this one
+    if(dk.nav&&(dk.nav.prev||dk.nav.next)){var nv=el('div','row');nv.style.justifyContent='space-between';
+      [['prev','← '],['next','']].forEach(function(x){var t=dk.nav[x[0]];var sp=el('span');if(t){var b=el('button','b mini',x[0]==='prev'?'← '+l.student.split(' ')[0]+' '+dname(t.date)+' '+(+t.date.slice(8))+'.'+t.date.slice(5,7)+' '+t.time:l.student.split(' ')[0]+' '+dname(t.date)+' '+(+t.date.slice(8))+'.'+t.date.slice(5,7)+' '+t.time+' →');b.type='button';
+        b.onclick=function(){JUMP=l.studentId;current=t.date;anchor=addDays(current,-3);drawDays();load();window.scrollTo({top:0,behavior:'smooth'})};sp.appendChild(b)}nv.appendChild(sp)});
+      bd.appendChild(nv)}
     var savedMsg=el('div','msg saved');bd.appendChild(savedMsg);
     var lf=lessonForm(l,data,dk,function(on){status(on);lf._setDirtyUI(on)});lf._setCard(c);bd.appendChild(lf);
     status(lf._hasDraft);
@@ -594,7 +599,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       var h=el('h2',null,dname(current,true));h.style.marginBottom='12px';list.appendChild(h);
       if(!data.lessons.length)list.appendChild(el('div','empty','No lessons found for this day.'));
       var wrap=el('div');wrap.style.cssText='display:flex;flex-direction:column;gap:14px';
-      data.lessons.forEach(function(l){wrap.appendChild(card(l,data))});list.appendChild(wrap);
+      var target=null;
+      data.lessons.forEach(function(l){if(JUMP&&l.studentId===JUMP)setOpen(l.id,true);var cc=card(l,data);if(JUMP&&l.studentId===JUMP)target=cc;wrap.appendChild(cc)});list.appendChild(wrap);
+      if(target)setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'start'})},50);JUMP=null;
       if(data.calWrite)list.appendChild(newLessonForm(data));
       drawUnknown(data);
     }).catch(function(e){if(my!==seq||e.message==='key')return;list.textContent='';var m=el('div','msg err',e.message);list.appendChild(m)});
