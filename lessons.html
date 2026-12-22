@@ -67,6 +67,9 @@ label.f input,label.f select{min-height:44px;font:inherit;font-size:16px;padding
 .st.dr{background:#fff3cd;color:#7a5b00}
 .card.unsaved{border:2px solid #E0A800}
 .st.hw{background:#FDE3CF;color:#8A3B00}
+.st.td{background:#E8E2F5;color:#4B3A80}
+#todoBar{background:#F3F0FA;border:1px solid #D6CCEE;border-radius:12px;padding:8px 12px;font-size:14px;color:#3B2D6B;margin-bottom:12px}
+#todoBar button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:0 4px}
 #hwBar{background:#FDF0E6;border:1px solid #F2C9A8;border-radius:12px;padding:8px 12px;font-size:14px;color:#6B3200;margin-bottom:12px}
 #hwBar button,.lk{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:0 4px}
 .plan{position:relative;margin:4px 0 0 44px;border-left:1px solid var(--line)}
@@ -209,6 +212,11 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   // cards with changes not yet saved: a bar at the bottom names them
   var SAVED={},UNSAVED={};
   var CUR=null;
+  // everything marked "To finish later", on any day
+  function loadTodos(){api('lessonsTodos',{}).then(function(j){var b=document.getElementById('todoBar');if(!b)return;b.textContent='';var ts=j.todos||[];b.hidden=!ts.length;if(!ts.length)return;
+    b.appendChild(document.createTextNode('To finish: '));
+    ts.forEach(function(t,i){var x=el('button',null,(t.student||'?')+' '+(+t.date.slice(8))+'.'+t.date.slice(5,7)+(t.note?' ('+t.note+')':''));x.type='button';
+      x.onclick=function(){JUMP=t.studentId;current=t.date;anchor=addDays(current,-3);drawDays();load()};b.appendChild(x);if(i<ts.length-1)b.appendChild(document.createTextNode(','))})}).catch(function(){})}
   function goCard(l){var e=l._el&&document.body.contains(l._el)?l._el:null;if(!e)return;e.scrollIntoView({behavior:'smooth',block:'start'})}
   // lessons written in Progress with no homework yet
   function drawHwBar(){var b=document.getElementById('hwBar');if(!b||!CUR)return;var ls=CUR.lessons.filter(function(l){return l.written&&l.hw===false});
@@ -262,6 +270,16 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var hf=field('HT',hIn);bt.appendChild(hf);
     var noHw=el('button','b mini','No homework this time');noHw.type='button';noHw.style.alignSelf='flex-start';
     noHw.onclick=function(){hIn.value='none';dirty();sv.click()};bt.appendChild(noHw);
+    // "To finish later": a reminder for homework still to prepare, even when some is already given
+    var tdw=el('div');tdw.style.cssText='display:flex;flex-direction:column;gap:6px';bt.appendChild(tdw);
+    function drawTodo(){tdw.textContent='';
+      if(l.todo){var r=el('div','row');r.appendChild(el('span','st td','To finish'+(l.todo.note?': '+l.todo.note:'')));var dn=el('button','b mini','Done ✓');dn.type='button';
+        dn.onclick=function(){busy(dn,true);api('lessonsTodo',{body:{done:true,pageId:l.todo.pageId}}).then(function(){l.todo=null;drawTodo();loadTodos()}).catch(function(e){busy(dn,false);alert(e.message)})};r.appendChild(dn);tdw.appendChild(r);return}
+      var tb=el('button','b mini','To finish later…');tb.type='button';tb.style.alignSelf='flex-start';tdw.appendChild(tb);
+      tb.onclick=function(){tb.remove();var r=el('div','row');var ni=el('input');ni.placeholder='What is left, e.g. Notion copy, one more set';ni.style.cssText='min-height:40px;font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:10px;flex:1;min-width:200px';
+        var ok=el('button','b mini p','Keep it');ok.type='button';ok.onclick=function(){busy(ok,true);api('lessonsTodo',{body:{studentId:l.studentId,date:data.date,note:ni.value.trim()}}).then(function(j){l.todo={pageId:j.pageId,note:ni.value.trim()};drawTodo();loadTodos()}).catch(function(e){busy(ok,false);alert(e.message)})};
+        r.appendChild(ni);r.appendChild(ok);tdw.appendChild(r);ni.focus()}}
+    drawTodo();
 
     // price, status, payment
     var r1=el('div','row');r1.style.alignItems='flex-end';
@@ -401,7 +419,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     left.appendChild(el('span','t',l.time||'+'));left.appendChild(el('span','n',l.student));
     head.appendChild(left);
     var pills=el('div','row');
-    var stc=el('span','st');pills.appendChild(stc);var hwc=el('span','st hw','No homework yet');hwc.hidden=true;pills.appendChild(hwc);
+    var stc=el('span','st');pills.appendChild(stc);var hwc=el('span','st hw','No homework yet');hwc.hidden=true;pills.appendChild(hwc);if(l.todo){var tdc=el('span','st td','To finish');tdc.title=l.todo.note||'';pills.appendChild(tdc)}
     pills.appendChild(el('span','pill',l.office?'office':'online'));if(l.level)pills.appendChild(el('span','pill',l.level));
     var zl=l.zoom||dk.zoomLink; // the link already sent with this calendar event wins; the student's own link otherwise
     if(zl&&!l.office){var zb=el('a','b p join');zb.innerHTML=ZOOM_ICON+'<span>Join</span>';zb.href=zl;zb.target='_blank';zb.rel='noopener';zb.setAttribute('aria-label','Join Zoom with '+l.student);pills.appendChild(zb)}
@@ -649,6 +667,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       if(!data.lessons.length)list.appendChild(el('div','empty','No lessons found for this day.'));
       var wrap=el('div');wrap.style.cssText='display:flex;flex-direction:column;gap:14px';
       var target=null;CUR=data;if(window._fillStudents)window._fillStudents(data.students||[]);
+      var tb0=el('div');tb0.id='todoBar';tb0.hidden=true;list.insertBefore(tb0,list.firstChild);loadTodos();
       var hb=el('div');hb.id='hwBar';hb.hidden=true;list.appendChild(hb);
       list.appendChild(dayPlan(data));
       data.lessons.forEach(function(l){if(JUMP&&l.studentId===JUMP)setOpen(l.id,true);var cc=card(l,data);if(JUMP&&l.studentId===JUMP)target=cc;wrap.appendChild(cc)});list.appendChild(wrap);drawHwBar();
