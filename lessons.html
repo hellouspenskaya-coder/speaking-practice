@@ -926,6 +926,11 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
   function drawCheck(){
     var box=$('paneCheck'),d=money;box.textContent='';
+    // students with no email who are not marked "No email": probably forgotten
+    var ne=(window._stu||[]).filter(function(x){return !x.email&&!x.noEmail&&!/^(anna torr|edmundas n)$/i.test(x.name)});
+    if(ne.length){var e0=el('div','card');e0.style.borderColor='var(--warn)';e0.appendChild(el('h2',null,'No email'));
+      e0.appendChild(el('p','meta','These students have no Email in Students, so they get no reminders and no sets. Add the email, or tick "No email" if they have none on purpose: then their sets go to their page only.'));
+      e0.appendChild(el('div',null,ne.map(function(x){return x.name}).join(', ')));box.appendChild(e0)}
     var c=el('div','card');box.appendChild(c);
     c.appendChild(el('h2',null,'Progress databases'));
     var needPrice=d.progress.filter(function(p){return p.problems&&p.problems.some(function(x){return /Lesson price/.test(x)})}).length;
