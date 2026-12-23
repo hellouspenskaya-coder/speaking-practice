@@ -113,6 +113,7 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
     var ticks=data.ticks||{};
     var tasks=(data.deliveries||[]).map(function(d){return {id:d.id,title:d.title,url:d.url,date:d.sent,meta:d.label,words:wordsHref(d.url)}})
       .concat((data.notionLessons||[]).map(function(n){return {id:n.id,title:n.title,url:n.url,date:n.date,meta:'Lesson'}}))
+      .concat((data.homework||[]).map(function(h){return {id:h.id,title:h.text,date:h.date,meta:'Homework from our lesson',hw:true}}))
       .sort(function(a,b){return (b.date||'').localeCompare(a.date||'')});
 
     // A good word for what is done: this month, week by week, and the whole way
@@ -147,11 +148,11 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
           tb.innerHTML=done?'<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>':'<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
           tb.onclick=function(){var on=!ticks[t.id];if(on)ticks[t.id]=todayY;else delete ticks[t.id];drawList();drawMot();
             fetch('/api/delivery?action=pageTick&s='+S+'&c='+C,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({item:t.id,title:t.title,on:on})}).then(function(r){if(!r.ok)throw 0}).catch(function(){if(on)delete ticks[t.id];else ticks[t.id]=todayY;drawList();drawMot()})};
-          var l=el('div');l.style.cssText='flex:1;min-width:0';l.appendChild(el('div','t',t.title));
+          var l=el('div');l.style.cssText='flex:1;min-width:0';var tt=el('div','t',t.title);if(t.hw)tt.style.whiteSpace='pre-line';l.appendChild(tt);
           var isNew=!done&&t.date&&(Date.parse(todayY)-Date.parse(t.date))<=3*86400000;
           l.appendChild(el('div','meta',t.meta+(t.date?' · '+fmt(t.date):'')+(done?' · marked as done':isNew?' · new':'')));
           var links=el('div');links.style.cssText='display:flex;flex-direction:column;align-items:flex-end';
-          var a=el('a',null,'Open');a.href=t.url;links.appendChild(a);
+          if(t.url){var a=el('a',null,'Open');a.href=t.url;links.appendChild(a);}
           if(t.words){var wl=el('a',null,'Words');wl.href=t.words;links.appendChild(wl);}
           it.appendChild(tb);it.appendChild(l);it.appendChild(links);listBox.appendChild(it);
         });
