@@ -582,7 +582,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     // The reminder goes the day before at about 9:00: after that the student knows the old time
     var now=new Date(),hr=+new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Vilnius',hour:'2-digit',hour12:false}).format(now);
     var told=today>l.sendOn||(today===l.sendOn&&hr>=9);
-    var nw=el('label','sw'),nb=el('input');nb.type='checkbox';nb.checked=told;nw.appendChild(nb);nw.appendChild(document.createTextNode('Desk emails the student the new time'+(l.office?'':' and the Zoom link')));box.appendChild(nw);
+    var nw=el('label','sw'),nb=el('input');nb.type='checkbox';nb.checked=told;nw.appendChild(nb);nw.appendChild(document.createTextNode('On Move, Desk emails the student the new time'+(l.office?'':' and the Zoom link')));box.appendChild(nw);
     box.appendChild(el('p','meta',told?'The reminder for this lesson has already gone, so the student knows the old time.':'The reminder has not gone yet: it will carry the new time, so no extra email is needed.'));
     var scope='this',sc=el('div','row');
     if(l.seriesId){[['this','Only this lesson'],['following','This and all following']].forEach(function(x,i){var lb=el('label','sw'),rb=el('input');rb.type='radio';rb.name='sc-'+l.id;rb.checked=!i;rb.onchange=function(){scope=x[0];cn.textContent=scope==='following'?'End the weekly lessons from here':'Cancel this lesson'};lb.appendChild(rb);lb.appendChild(document.createTextNode(x[1]));sc.appendChild(lb)});box.insertBefore(sc,r)}
@@ -591,7 +591,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       busy(mv,true);say(m,'Moving…');
       api('lessonsMove',{body:{eventId:l.eventId,seriesId:l.seriesId,scope:scope,origDate:data.date,studentId:l.studentId,date:dt.value,time:tm.value,minutes:+du.value,notify:nb.checked}}).then(function(j){
         say(m,'Moved.'+(j.mailed?' Email sent to '+j.mailed+'.':''));setTimeout(function(){current=dt.value;anchor=addDays(current,-3);drawDays();load()},1200)}).catch(function(e){say(m,e.message,1);busy(mv,false)})};
-    cn.onclick=function(){if(!confirm(scope==='following'?'End the weekly lessons with '+l.student+' from '+dname(data.date,true)+'? This one and all later ones are removed from the calendar; earlier ones stay.':'Cancel the lesson with '+l.student+' on '+dname(data.date,true)+' at '+l.time+'? It is removed from the calendar.'))return;
+    cn.onclick=function(){if(!confirm(scope==='following'?'End the weekly lessons with '+l.student+' from '+dname(data.date,true)+'? This one and all later ones are removed from the calendar; earlier ones stay. The student gets no email.':'Cancel the lesson with '+l.student+' on '+dname(data.date,true)+' at '+l.time+'? It is removed from the calendar. The student gets no email.'))return;
       busy(cn,true);say(m,'Cancelling…');
       api('lessonsCancel',{body:{eventId:l.eventId,seriesId:l.seriesId,scope:scope,origDate:data.date,studentId:l.studentId}}).then(function(){say(m,'Cancelled.');setTimeout(load,1000)}).catch(function(e){say(m,e.message,1);busy(cn,false)})};
     return d;
