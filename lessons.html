@@ -143,7 +143,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   </div>
   <section id="paneDays">
     <nav class="days" id="days" aria-label="Days"></nav>
-    <div class="row" style="margin-top:8px"><label for="pick" class="meta">Other date</label><input type="date" id="pick" style="min-height:44px;font:inherit;font-size:16px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)"><button class="b" id="goToday">Today</button></div>
+    <div class="row" style="margin-top:8px"><label for="pick" class="meta">Other date</label><input type="date" id="pick" style="min-height:44px;font:inherit;font-size:16px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)"><button class="b" id="goToday">Today</button><button class="b p" id="newLesson" type="button" style="margin-left:auto">+ New lesson</button></div>
     <div id="missing" style="margin-top:14px"></div>
     <div id="list" style="margin-top:14px"></div>
     <div id="unknown" style="margin-top:14px"></div>
@@ -185,6 +185,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   }
   $('pick').onchange=function(){if(!$('pick').value)return;current=$('pick').value;anchor=addDays(current,-3);drawDays();load()};
   $('goToday').onclick=function(){current=today;anchor=null;drawDays();load()};
+  $('newLesson').onclick=function(){var d=document.querySelector('#newSlot details');if(!d)return;d.open=!d.open;if(d.open)d.scrollIntoView({behavior:'smooth',block:'nearest'})};
   // one student's lessons: pick a name, see their lessons, jump to one
   (function(){var row=el('div','row');row.style.marginTop='8px';var lab=el('label','meta','Student');lab.htmlFor='stuPick';
     var inp=el('input');inp.id='stuPick';inp.setAttribute('list','stuList');inp.placeholder='Name…';inp.autocomplete='off';inp.style.cssText='min-height:44px;font:inherit;font-size:16px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-width:200px';
@@ -687,7 +688,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       var pl=el('div','plans');pl.appendChild(dayPlan(data));pl.appendChild(weekPlan(current));list.appendChild(pl);
       data.lessons.forEach(function(l){if(JUMP&&l.studentId===JUMP)setOpen(l.id,true);var cc=card(l,data);if(JUMP&&l.studentId===JUMP)target=cc;wrap.appendChild(cc)});list.appendChild(wrap);drawHwBar();
       if(target)setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'start'})},50);JUMP=null;
-      if(data.calWrite)list.appendChild(newLessonForm(data));
+      // the new-lesson form waits under the top row; the "+ New lesson" button opens it
+      var slot=document.getElementById('newSlot');if(!slot){slot=el('div');slot.id='newSlot';var sr=document.getElementById('stuPanel')||$('pick').parentNode;sr.parentNode.insertBefore(slot,sr.nextSibling)}
+      slot.textContent='';$('newLesson').hidden=!data.calWrite;if(data.calWrite){var nf=newLessonForm(data);nf.style.marginTop='0';nf.style.marginBottom='12px';slot.appendChild(nf)}
       drawUnknown(data);
     }).catch(function(e){if(my!==seq||e.message==='key')return;list.textContent='';var m=el('div','msg err',e.message);list.appendChild(m)});
   }
