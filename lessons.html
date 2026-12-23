@@ -314,6 +314,11 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         var ok=el('button','b mini p','Keep it');ok.type='button';ok.onclick=function(){busy(ok,true);api('lessonsTodo',{body:{studentId:l.studentId,date:data.date,note:ni.value.trim()}}).then(function(j){l.todo={pageId:j.pageId,note:ni.value.trim()};drawTodo();loadTodos()}).catch(function(e){busy(ok,false);alert(e.message)})};
         r.appendChild(ni);r.appendChild(ok);tdw.appendChild(r);ni.focus()}}
     drawTodo();
+    // a note for the student: on their page (up to two weeks) and in the next email (morning or Send now)
+    var nIn=el('textarea');nIn.rows=2;nIn.value=l.note?l.note.text:'';nIn.placeholder='Homework, a word about the lesson, a greeting. '+l.student.split(' ')[0]+' sees it on their page and gets it in the next email';
+    nIn.style.cssText='font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box';
+    var nf=field('Note for '+l.student.split(' ')[0],nIn);bt.appendChild(nf);
+    if(l.note)nf.appendChild(el('div','sub',l.note.sent?'Emailed. Still on their page for two weeks or until a newer note.':'Goes with the next email (tomorrow morning or Send now).'));
 
     // price, status, payment
     var r1=el('div','row');r1.style.alignItems='flex-end';
@@ -351,16 +356,16 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
     // drafts: everything typed is kept in this browser until it is saved
     var lessonDirty=false,ideaDirty=false;
-    function collect(){return {t:tIn.value,h:hIn.value,ch:chosen.filter(function(x){return !x.saved}),rm:removed,p:pIn.value,k:kind.value,a:amt.value,m:meth.value,md:md.value,idea:ta2.value,ld:lessonDirty,id:ideaDirty}}
+    function collect(){return {t:tIn.value,h:hIn.value,nt:nIn.value,ch:chosen.filter(function(x){return !x.saved}),rm:removed,p:pIn.value,k:kind.value,a:amt.value,m:meth.value,md:md.value,idea:ta2.value,ld:lessonDirty,id:ideaDirty}}
     function dirty(which){if(which==='idea')ideaDirty=ta2.value!==ideaStart;else lessonDirty=true;setDraft(dkey,(lessonDirty||ideaDirty)?collect():null);if(onDirty)onDirty(lessonDirty||ideaDirty)}
     if(draft){
       tIn.value=draft.t;hIn.value=draft.h;(draft.ch||[]).forEach(function(x){if(!chosen.some(function(y){return y.id===x.id}))chosen.push(x)});
       removed=draft.rm||[];chosen=chosen.filter(function(x){return removed.indexOf(x.id)<0});
       pIn.value=draft.p;kind.value=draft.k;
-      amt.value=draft.a;meth.value=draft.m;md.value=draft.md;ta2.value=draft.idea;lessonDirty=!!draft.ld;ideaDirty=!!draft.id;
+      if(draft.nt!=null)nIn.value=draft.nt;amt.value=draft.a;meth.value=draft.m;md.value=draft.md;ta2.value=draft.idea;lessonDirty=!!draft.ld;ideaDirty=!!draft.id;
     }
     drawChips();drawNext();ta2.hidden=true;
-    [tIn,hIn,pIn,amt,md].forEach(function(x){x.addEventListener('input',function(){dirty()})});
+    [tIn,hIn,pIn,amt,md,nIn].forEach(function(x){x.addEventListener('input',function(){dirty()})});
     [kind,meth].forEach(function(x){x.addEventListener('change',function(){dirty()})});
     ta2.addEventListener('input',function(){dirty('idea')});
 
@@ -379,12 +384,12 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       }
       if(!lessonDirty&&!row&&!ideaDirty){say(m,'Nothing to save yet.',1);return}
       busy(sv,true);say(m,'Saving to Notion…');
-      var body={studentId:l.studentId,studentName:l.student,date:data.date,rowId:row?row.id:null,manual:!!l.manual,title:tIn.value.trim(),ht:hIn.value.trim(),
+      var body={studentId:l.studentId,studentName:l.student,date:data.date,rowId:row?row.id:null,manual:!!l.manual,title:tIn.value.trim(),ht:hIn.value.trim(),note:nIn.value.trim(),
         lateCancel:kind.value==='late',addAssignments:chosen.filter(function(x){return !x.saved}).map(function(x){return x.id}),removeAssignments:removed,
         price:pIn.value===''?null:+pIn.value,payment:+amt.value>0?meth.value:undefined,payDate:+amt.value>0?md.value:undefined,received:+amt.value>0?{amount:+amt.value,method:meth.value,date:md.value}:null,
         idea:ideaDirty?ta2.value.trim():null};
       api('lessonsWrite',{body:body}).then(function(j){
-        setDraft(dkey,null);l.written=true;l.hw=chosen.length>0||!!hIn.value.trim()||kind.value==='late';
+        setDraft(dkey,null);var nt0=nIn.value.trim();l.note=nt0?{text:nt0,sent:!!(l.note&&l.note.sent&&l.note.text===nt0)}:null;l.written=true;l.hw=chosen.length>0||!!hIn.value.trim()||kind.value==='late';
         var r=j.result,t=r.created?'Saved: new row in Progress.':'Saved: Progress row updated.';
         if(r.addedToLesson)t+=' '+r.addedToLesson+' assignment(s) added to the lesson.';
         if(r.sentToQueue)t+=' '+r.sentToQueue+' set(s) put in To send.';
