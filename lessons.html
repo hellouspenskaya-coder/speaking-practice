@@ -55,6 +55,7 @@ label.f input,label.f select{min-height:44px;font:inherit;font-size:16px;padding
 .res button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:15px;padding:10px 12px;cursor:pointer}
 .chips{display:flex;flex-direction:column;gap:6px}
 .chip{display:flex;gap:8px;align-items:center;justify-content:space-between;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 6px 6px 12px;font-size:15px}
+.cp{margin-left:6px;font:inherit;font-size:12px;padding:1px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--muted);cursor:pointer;vertical-align:1px}.cp:hover{color:var(--ink)}
 .lnk{color:inherit;text-decoration:underline;text-decoration-color:rgba(0,0,0,.25);text-underline-offset:2px}.lnk:hover{text-decoration-color:currentColor}
 .chip .rt{font-size:12px;color:var(--muted);white-space:nowrap}
 .chip button{border:0;background:none;color:var(--muted);font-size:20px;min-width:36px;min-height:36px;cursor:pointer}
@@ -210,7 +211,12 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   function items(t){return String(t||'').split(/\s*(?:[,;\n]|\u00b7)\s*/).map(function(x){return x.trim()}).filter(Boolean)}
   function ul(arr){var u=el('ul');arr.forEach(function(x){u.appendChild(el('li',null,x))});return u}
   // a title that opens its set or lesson in a new tab
-  function link(title,url){if(!url)return document.createTextNode(title);var a=el('a','lnk',title+' ↗');a.href=url;a.target='_blank';a.rel='noopener';return a}
+  function link(title,url){if(!url)return document.createTextNode(title);var w=el('span');var a=el('a','lnk',title+' ↗');a.href=url;a.target='_blank';a.rel='noopener';w.appendChild(a);w.appendChild(copyBtn(url));return w}
+  // copies a link, e.g. to paste it into the Zoom chat
+  function copyBtn(url){var b=el('button','cp','Copy');b.type='button';b.title='Copy the link';b.onclick=function(e){e.preventDefault();e.stopPropagation();
+    function ok(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)}
+    try{navigator.clipboard.writeText(url).then(ok,fb)}catch(x){fb()}
+    function fb(){var t=el('textarea');t.value=url;t.style.cssText='position:fixed;left:-9999px';document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(y){}t.remove();ok()}};return b}
   function block(label){var b=el('div','blk');b.appendChild(el('div','lb',label));return b}
   function list(items,fn){var ul=el('ul');items.forEach(function(x){var li=el('li');fn(li,x);ul.appendChild(li)});return ul}
 
@@ -289,7 +295,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         if(!j.items.length)res.appendChild(el('div','empty','Nothing found.'));
         j.items.forEach(function(it){var bb=el('button');var kind=(it.types&&it.types.length?it.types:(it.skills||[])).join(', ');bb.textContent=it.title+(kind?'  ·  '+kind:'')+(it.platform?'  ·  '+it.platform:'')+(it.route==='send'?'  → emailed':'  → lesson');var picked=function(){return chosen.some(function(x){return x.id===it.id})};if(picked()){bb.disabled=true;bb.textContent='✓ '+bb.textContent}
           // the list stays open, so several sets can be picked one after another
-          bb.onclick=function(){if(!picked())chosen.push({id:it.id,title:it.title,url:it.url,route:it.route});drawChips();bb.disabled=true;if(bb.textContent.indexOf('✓ ')!==0)bb.textContent='✓ '+bb.textContent;dirty()};if(it.url){var w=el('div');w.style.cssText='display:flex;align-items:stretch';bb.style.flex='1';w.appendChild(bb);var op=el('a','lnk','Open ↗');op.href=it.url;op.target='_blank';op.rel='noopener';op.style.cssText='align-self:center;padding:0 10px;font-size:13px;white-space:nowrap';w.appendChild(op);res.appendChild(w)}else res.appendChild(bb)});
+          bb.onclick=function(){if(!picked())chosen.push({id:it.id,title:it.title,url:it.url,route:it.route});drawChips();bb.disabled=true;if(bb.textContent.indexOf('✓ ')!==0)bb.textContent='✓ '+bb.textContent;dirty()};if(it.url){var w=el('div');w.style.cssText='display:flex;align-items:stretch';bb.style.flex='1';w.appendChild(bb);var op=el('a','lnk','Open ↗');op.href=it.url;op.target='_blank';op.rel='noopener';op.style.cssText='align-self:center;padding:0 10px;font-size:13px;white-space:nowrap';w.appendChild(op);var cpb=copyBtn(it.url);cpb.style.alignSelf='center';w.appendChild(cpb);res.appendChild(w)}else res.appendChild(bb)});
         var dn=el('button',null,'Done');dn.style.fontWeight='600';dn.onclick=function(){res.hidden=true;sIn.value=''};res.appendChild(dn)}).catch(function(e){res.hidden=false;res.textContent=e.message})},300)};
     aw.appendChild(sIn);aw.appendChild(res);bt.appendChild(aw);
 
@@ -447,6 +453,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     // the student's page link is known without opening the card
     var nu=dk.notionUrl||(l.studentId?'https://www.notion.so/'+String(l.studentId).replace(/-/g,''):'');
     if(nu){var a=el('a','nl','Open in Notion');a.href=nu;a.target='_blank';a.rel='noopener';pills.appendChild(a)}
+    var stp=(data.students||[]).find(function(x){return x.id===l.studentId});if(stp&&stp.page){var pa=el('a','nl','Student page');pa.href=stp.page;pa.target='_blank';pa.rel='noopener';pills.appendChild(pa)}
     head.appendChild(pills);c.appendChild(head);
     var bd=el('div','bd');c.appendChild(bd);
     function status(draftOn){
@@ -501,17 +508,19 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       g.appendChild(b);be.appendChild(g)});bd.appendChild(be)}
 
 
-    // Sets: what waits to be emailed; and what went by email outside these lessons (track sets), the last few
-    var other=(dk.sent||[]).filter(function(x){return !usedSent[x.id||x.title]}).slice(0,4);
-    if(other.length||(dk.toSend&&dk.toSend.length)||(dk.sent||[]).some(function(x){return x.setId})){
+    // Sets: automatic sending (track subscriptions), what waits to be emailed, sending a set again
+    {
       var bs=block('Sets');
-      if(other.length)bs.appendChild(list(other,function(li,x){li.appendChild(el('span','d','emailed '+dmy(x.sent)));li.appendChild(document.createTextNode(x.title+(x.done?'  ✓ done':'')))}));
-      if(dk.toSend&&dk.toSend.length)bs.appendChild(list(dk.toSend,function(li,x){li.appendChild(el('span','d','waiting'));li.appendChild(document.createTextNode(x.title))}));
+      if(dk.subs&&dk.subs.length)dk.subs.forEach(function(sb){var how=sb.days&&sb.days.length?sb.days.join(', '):(sb.rhythm===1?'every day':'every '+sb.rhythm+' days');
+        var st=sb.pause?'paused':sb.status&&!/active/i.test(sb.status)?sb.status.toLowerCase():('next '+(sb.next?dmy(sb.next):'soon'));
+        bs.appendChild(el('div','sub','Automatic: '+sb.track+' · '+how+' · '+st+(sb.left!=null?' · '+sb.left+' left':'')))});
+      else if(dk.subs)bs.appendChild(el('div','sub','Automatic: none. Sets go only when you add them.'));
+      if(dk.toSend&&dk.toSend.length)bs.appendChild(list(dk.toSend,function(li,x){li.appendChild(el('span','d','waiting'));li.appendChild(link(x.title,x.url))}));
       // Send again: any set emailed in the last 90 days goes back to "To send"
       var again=(dk.sent||[]).filter(function(x){return x.setId}),seen={};again=again.filter(function(x){if(seen[x.setId])return false;seen[x.setId]=1;return true});
       if(again.length){var ag=el('details');var su=el('summary',null,'Send a set again…');su.style.cssText='cursor:pointer;color:var(--muted);margin:6px 0';ag.appendChild(su);
         again.forEach(function(x){var r=el('div');r.style.cssText='display:flex;gap:8px;align-items:center;padding:3px 0';var bt=el('button','b mini','Send again');bt.type='button';
-          r.appendChild(bt);r.appendChild(document.createTextNode(x.title+'  ·  emailed '+dmy(x.sent)));
+          r.appendChild(bt);var tl=el('span');tl.appendChild(link(x.title,x.url));tl.appendChild(document.createTextNode('  ·  emailed '+dmy(x.sent)+(x.done?' ✓ done':'')));r.appendChild(tl);
           bt.onclick=function(){busy(bt,true);api('lessonsSendAgain',{body:{studentId:l.studentId,setId:x.setId}}).then(function(){bt.textContent='In To send ✓';r.appendChild(el('span','meta','  goes tomorrow morning; to send it now, open the card again and press Send now'))}).catch(function(e){busy(bt,false);alert(e.message)})};
           ag.appendChild(r)});bs.appendChild(ag)}
       if(dk.toSend&&dk.toSend.length){
