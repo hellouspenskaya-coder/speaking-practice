@@ -604,14 +604,17 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     api('lessonsIdeas',{q:'&studentId='+encodeURIComponent(l.studentId)+'&date='+data.date}).then(function(j){box.textContent='';
       var rows=[];
       function sug(label,btn,fn){var r=el('div','row sug');r.appendChild(el('span','sub',label));var b=el('button','b mini',btn);b.type='button';b.onclick=function(){fn();b.disabled=true;b.textContent='Added'};r.appendChild(b);box.appendChild(r);rows.push(r)}
-      // a track's row moves on to the following set after + Send, so small sets go one after another
+      // each track: its next three sets, each with its own + Send (a game may come before the next reading set)
       (j.tracks||[]).forEach(function(t){
-        var given={};function nextOne(){var k=known();for(var i=0;i<t.next.length;i++)if(!given[t.next[i].id]&&!(addAssignment.has&&addAssignment.has(t.next[i].id))&&k.indexOf(t.next[i].title.toLowerCase())<0)return t.next[i];return null}
-        var n=nextOne();if(!n)return;
-        var r=el('div','row sug'),lab=el('span','sub'),b=el('button','b mini','+ Send');b.type='button';
-        function show(){lab.textContent=t.name+' ('+t.sent+' of '+t.total+'): next ';lab.appendChild(link(n.title,n.url))}
-        show();b.onclick=function(){addAssignment({id:n.id,title:n.title,url:n.url,route:'send'});given[n.id]=1;n=nextOne();if(n){show();b.textContent='+ Send next'}else{b.disabled=true;b.textContent='Added'}};
-        r.appendChild(lab);r.appendChild(b);box.appendChild(r);rows.push(r)});
+        var k=known(),todo=t.next.filter(function(n){return k.indexOf(n.title.toLowerCase())<0&&!(addAssignment.has&&addAssignment.has(n.id))});
+        if(!todo.length)return;
+        var r=el('div','sug');r.style.cssText='display:flex;flex-direction:column;gap:4px;padding:4px 0';rows.push(r);
+        r.appendChild(el('div','sub',t.name+' ('+t.sent+' of '+t.total+' sent), next:'));
+        var shown=0;function more(){while(shown<todo.length&&shown<3)addRow(todo[shown++])}
+        function addRow(n){var line=el('div');line.style.cssText='display:flex;gap:8px;align-items:center;flex-wrap:wrap';
+          var b=el('button','b mini','+ Send');b.type='button';b.onclick=function(){addAssignment({id:n.id,title:n.title,url:n.url,route:'send'});b.disabled=true;b.textContent='Added';if(shown<todo.length){addRow(todo[shown++])}};
+          line.appendChild(b);var tl=el('span','sub');tl.appendChild(link(n.title,n.url));line.appendChild(tl);r.appendChild(line)}
+        more();box.appendChild(r)});
       var ng=(j.notGiven||[]).filter(function(x){return known().indexOf(x.title.toLowerCase())<0});
       if(ng.length){var d=el('details','rem'),sm=el('summary');sm.textContent='Notion lessons not given yet'+(j.level?' · '+j.level:'')+' · '+ng.length;d.appendChild(sm);
         var q=el('input');q.placeholder='Filter…';q.setAttribute('aria-label','Filter lessons');q.style.cssText='min-height:40px;font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin:6px 0';
