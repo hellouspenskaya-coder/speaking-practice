@@ -300,7 +300,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         var dn=el('button',null,'Done');dn.style.fontWeight='600';dn.onclick=function(){res.hidden=true;sIn.value=''};res.appendChild(dn)}).catch(function(e){res.hidden=false;res.textContent=e.message})},300)};
     aw.appendChild(sIn);aw.appendChild(res);bt.appendChild(aw);
 
-    var hIn=el('input');hIn.value=row?row.ht||'':'';hIn.placeholder='Homework in your words, e.g. SB p. 87, read the text. The student sees it on their page';
+    var hIn=el('input');hIn.value=row?row.ht||'':'';hIn.placeholder='Paper homework, in your words';
     var hf=field('HT',hIn);bt.appendChild(hf);
     var noHw=el('button','b mini','No homework this time');noHw.type='button';noHw.style.alignSelf='flex-start';
     noHw.onclick=function(){hIn.value='none';dirty();sv.click()};bt.appendChild(noHw);
