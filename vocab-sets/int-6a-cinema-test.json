@@ -1,0 +1,192 @@
+{
+  "kind": "grammarTest",
+  "topic": "Int 6A Cinema",
+  "level": "B1",
+  "intro": "Vocabulary from the three Cinema sets (kinds of film, people and things, verb phrases). 20 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word or phrase.",
+      "max": 7,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "I wanted to laugh after a hard week, so I chose a ___.",
+          "options": [
+            "comedy",
+            "thriller",
+            "war film"
+          ],
+          "answer": 0,
+          "why": "comedy = a funny film that makes you laugh"
+        },
+        {
+          "q": "The film is about cowboys and a sheriff, so it is a ___.",
+          "options": [
+            "musical",
+            "western",
+            "drama"
+          ],
+          "answer": 1,
+          "why": "western = a film about cowboys in the American West"
+        },
+        {
+          "q": "I couldn't sleep after that ___. It was so frightening.",
+          "options": [
+            "rom-com",
+            "musical",
+            "horror film"
+          ],
+          "answer": 2,
+          "why": "horror film = a film that is made to frighten you"
+        },
+        {
+          "q": "The ___ was so complicated that I had to watch the film twice to understand it.",
+          "options": [
+            "plot",
+            "soundtrack",
+            "trailer"
+          ],
+          "answer": 0,
+          "why": "plot = the story of a film"
+        },
+        {
+          "q": "A ___ writes about new films in a newspaper and gives his or her opinion.",
+          "options": [
+            "extra",
+            "critic",
+            "star"
+          ],
+          "answer": 1,
+          "why": "critic = a professional writer who gives opinions about new films"
+        },
+        {
+          "q": "I don't speak Korean, so I watched the film with English ___.",
+          "options": [
+            "special effects",
+            "scenes",
+            "subtitles"
+          ],
+          "answer": 2,
+          "why": "subtitles = the words at the bottom of the screen"
+        },
+        {
+          "q": "The film was ___ a true story about a nurse.",
+          "options": [
+            "based on",
+            "set in",
+            "dubbed into"
+          ],
+          "answer": 0,
+          "why": "be based on = to use a true story or a book as the starting point"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word or words. The first letters help you.",
+      "max": 8,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "The first film was so successful that they made a",
+          "hint": "s…",
+          "post": "two years later.",
+          "answer": "sequel",
+          "why": "sequel = a film that continues the story of an earlier film"
+        },
+        {
+          "pre": "The whole town was not real. It was just a",
+          "hint": "s…",
+          "post": "built in a studio.",
+          "answer": "set",
+          "why": "set = the place built for filming, with all the scenery"
+        },
+        {
+          "pre": "The",
+          "hint": "c…",
+          "post": "of the film includes three famous actors.",
+          "answer": "cast",
+          "why": "cast = all the actors who appear in a film"
+        },
+        {
+          "pre": "The",
+          "hint": "t…",
+          "post": "made the film look exciting, but the real film was boring.",
+          "answer": "trailer",
+          "why": "trailer = a series of short scenes shown in advance to advertise a film"
+        },
+        {
+          "pre": "I downloaded the",
+          "hint": "s…",
+          "post": "because I loved the songs from the film.",
+          "answer": "soundtrack",
+          "why": "soundtrack = the music of a film"
+        },
+        {
+          "pre": "The",
+          "hint": "a…",
+          "post": "laughed so loudly that I couldn't hear the next line.",
+          "answer": "audience",
+          "why": "audience = the people who are watching a film"
+        },
+        {
+          "pre": "The film was",
+          "hint": "s… i…",
+          "post": "London during the 1960s.",
+          "answer": "set in",
+          "why": "be set in = to take place in a particular place and time"
+        },
+        {
+          "pre": "The film was",
+          "hint": "d… i…",
+          "post": "Lithuanian, so my grandmother could follow it.",
+          "answer": "dubbed into",
+          "why": "be dubbed into = to have the spoken words changed into another language"
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "The film was directed from a young woman from Poland.",
+          "corrected": "The film was directed by a young woman from Poland.",
+          "why": "be directed by: the director is the person who made the film."
+        },
+        {
+          "sentence": "She played the part from a nervous police officer.",
+          "corrected": "She played the part of a nervous police officer.",
+          "why": "play the part of + a character."
+        },
+        {
+          "sentence": "Most of the film was shot in location in Norway.",
+          "corrected": "Most of the film was shot on location in Norway.",
+          "why": "be shot on location = filmed in a real place."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct grammar, 1 for meaning and use",
+      "prompt": "Write two sentences:",
+      "items": [
+        {
+          "prompt": "Write one sentence about a film you like. Say what kind of film it is (comedy, thriller, western...).",
+          "criteria": "Use a kind of film correctly. 1 point for grammar, 1 for meaning.",
+          "example": "My favourite film is a thriller about a bank robbery."
+        },
+        {
+          "prompt": "Write one sentence about a film. Use be based on, be set in or be directed by.",
+          "criteria": "Use one of the three phrases correctly. 1 point for grammar, 1 for meaning.",
+          "example": "The film is set in Paris and was directed by a famous Italian."
+        }
+      ]
+    }
+  ]
+}
