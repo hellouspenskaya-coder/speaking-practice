@@ -82,7 +82,7 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
     app.appendChild(head);
 
     // A note from Anna (from a lesson, up to two weeks old)
-    if(data.note&&data.note.text){var nc=el('div','card');nc.style.cssText='background:#F6F2EA;gap:6px';
+    if(data.note&&data.note.text){var nc=el('div','card');nc.style.cssText='background:var(--accent-soft);gap:6px';
       nc.appendChild(el('div','sub','A note from Anna · '+(+data.note.date.slice(8))+'.'+data.note.date.slice(5,7)));
       var nt=el('div');nt.style.cssText='white-space:pre-wrap;font-size:17px;line-height:1.55';nt.textContent=data.note.text;nc.appendChild(nt);app.appendChild(nc)}
 
