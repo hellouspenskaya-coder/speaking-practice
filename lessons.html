@@ -125,6 +125,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 .sub{font-size:13px;color:var(--muted)}
 .ok{color:var(--accent-ink)}
 .bad{color:var(--warn)}
+.tbl{border-collapse:collapse;font-size:14px;min-width:220px}.tbl td{padding:3px 10px 3px 0;border-bottom:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -423,7 +424,16 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       if(mo.unpriced)t+=' '+mo.unpriced+' lesson'+(mo.unpriced>1?'s':'')+' without a price.';
     }
     b.appendChild(el('div','prog'+(mo.balance<0?' no':''),who+t));
-    if(mo.lastPay)b.appendChild(el('div','sub','Last payment: '+eur(mo.lastPay.amount)+', '+(+mo.lastPay.date.slice(8))+'.'+mo.lastPay.date.slice(5,7)+'.'+mo.lastPay.date.slice(0,4)));
+    // what the debt is made of: lesson by lesson, with prices, for the invoice or for telling the sum
+    if(mo.owedLessons&&mo.owedLessons.length){var ow=el('table','tbl');ow.style.marginTop='6px';var tb=el('tbody');
+      mo.owedLessons.forEach(function(x){var tr=el('tr');tr.appendChild(el('td',null,x.before?'Owed before '+dmy(x.date):(+x.date.slice(8))+'.'+x.date.slice(5,7)+(mo.firm&&x.student?' · '+x.student:'')));
+        var pc=el('td',null,x.part!=null?eur(x.part)+' of '+eur(x.price):eur(x.price));pc.style.textAlign='right';tr.appendChild(pc);tb.appendChild(tr)});
+      var tt=el('tr');tt.style.fontWeight='600';var nL=mo.owedLessons.filter(function(x){return !x.before}).length;tt.appendChild(el('td',null,'Total'+(nL?' · '+nL+' lesson'+(nL>1?'s':''):'')));var ts=el('td',null,eur(-mo.balance));ts.style.textAlign='right';tt.appendChild(ts);tb.appendChild(tt);
+      ow.appendChild(tb);b.appendChild(ow);
+      var line=mo.owedLessons.map(function(x){return x.before?'before '+dmy(x.date)+' – '+eur(x.price):(+x.date.slice(8))+'.'+x.date.slice(5,7)+' – '+eur(x.part!=null?x.part:x.price)}).join(', ')+'. Total: '+eur(-mo.balance);
+      var cr=el('div','row');cr.appendChild(el('span','sub','Copy the list for a message or an invoice'));cr.appendChild(copyBtn(line));b.appendChild(cr)}
+    if(mo.lastPay)b.appendChild(el('div','sub','Last payment: '+eur(mo.lastPay.amount)+', '+(+mo.lastPay.date.slice(8))+'.'+mo.lastPay.date.slice(5,7)+'.'+mo.lastPay.date.slice(0,4)+(mo.lastPay.method?' · '+mo.lastPay.method:'')));
+    else b.appendChild(el('div','sub','No payment since '+dmy(mo.since)+'.'));
     if(l&&mo.payer){
       var r=el('div','row'),sel=el('select'),m=el('div','msg');sel.setAttribute('aria-label','Who pays for '+l.student);
       var opts=['self'].concat((dk.firms||[]).filter(function(f){return f!=='self'}));if(mo.payer!=='self'&&opts.indexOf(mo.payer)<0)opts.push(mo.payer);
