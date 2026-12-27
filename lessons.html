@@ -439,7 +439,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       var same=ls.length&&ls.every(function(x){return x.part==null&&x.price===ls[0].price});
       var msg='Hi'+(fn?' '+fn:'')+'!\n';
       // one lesson per line, so a long month stays readable
-      if(ls.length)msg+=(ls.length===1?'Our lesson:':'Our lessons:')+'\n'+ls.map(function(x){return dd(x)+' – '+eur(x.part!=null?x.part:x.price)}).join('\n')+'\n'+(ls.length>1&&same?ls.length+' × '+eur(ls[0].price)+'\n':'');
+      if(ls.length)msg+=(ls.length===1?'Our lesson:':'Our lessons:')+'\n'+ls.map(function(x){return same?dd(x):dd(x)+' – '+eur(x.part!=null?x.part:x.price)}).join('\n')+'\n'+(same?(ls.length>1?ls.length+' × ':'')+eur(ls[0].price)+'\n':'');
       if(bf)msg+=(ls.length?'Plus ':'')+eur(bf.price)+' from before '+dd(bf)+'.\n';
       msg+='To pay: '+eur(-mo.balance)+'.\nThank you!\nAnna';
       var cm=el('div','row');cm.appendChild(el('span','sub','Message for '+(fn||'the student')+':'));cm.appendChild(copyBtn(msg));var pv=el('div','sub');pv.style.cssText='white-space:pre-wrap;background:var(--bg);border-radius:8px;padding:6px 8px;width:100%';pv.textContent=msg;b.appendChild(cm);b.appendChild(pv)}
