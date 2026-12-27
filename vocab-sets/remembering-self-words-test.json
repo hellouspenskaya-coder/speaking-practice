@@ -1,0 +1,167 @@
+{
+ "kind": "grammarTest",
+ "topic": "Remembering Self Words",
+ "level": "B2",
+ "intro": "Words from the video: undergo, critical, distinctly, extend, dominate, at its peak. 16 points.",
+ "parts": [
+  {
+   "type": "choice",
+   "title": "Choose the correct option.",
+   "max": 6,
+   "pointsLabel": "1 point each",
+   "items": [
+    {
+     "q": "All new drivers must ___ a medical check before they get a licence.",
+     "options": [
+      "undergo",
+      "extend",
+      "dominate"
+     ],
+     "answer": 0,
+     "why": "undergo = go through something, often unpleasant or official."
+    },
+    {
+     "q": "The patient is ___ better than he was last week. Everyone can see it.",
+     "options": [
+      "distinctly",
+      "critical",
+      "extend"
+     ],
+     "answer": 0,
+     "why": "distinctly = clearly, so that it is easy to notice."
+    },
+    {
+     "q": "The first ten minutes of an interview are ___: you only get one chance to make an impression.",
+     "options": [
+      "critical",
+      "extend",
+      "peak"
+     ],
+     "answer": 0,
+     "why": "critical = extremely important, because the result depends on it."
+    },
+    {
+     "q": "Their company has started to ___ the local market. Nobody else can compete.",
+     "options": [
+      "dominate",
+      "undergo",
+      "extend"
+     ],
+     "answer": 0,
+     "why": "dominate = be the strongest part, so that you control it."
+    },
+    {
+     "q": "We have to ___ the deadline by a week, because half of the team is ill.",
+     "options": [
+      "extend",
+      "dominate",
+      "undergo"
+     ],
+     "answer": 0,
+     "why": "extend = make something last longer."
+    },
+    {
+     "q": "The festival is ___ on Saturday night, when more than 50,000 people come.",
+     "options": [
+      "at its peak",
+      "in its peak",
+      "on its peak"
+     ],
+     "answer": 0,
+     "why": "We say at its peak, with at."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Write the missing word or phrase. The first letter helps you.",
+   "max": 6,
+   "pointsLabel": "1 point each",
+   "items": [
+    {
+     "pre": "The old bridge has to",
+     "hint": "u…",
+     "post": "major repairs next year.",
+     "answer": "undergo",
+     "why": "has to + the base form: undergo."
+    },
+    {
+     "pre": "Flats in the city centre are",
+     "hint": "d…",
+     "post": "more expensive than flats in the suburbs.",
+     "answer": "distinctly",
+     "why": "An adverb before more expensive: distinctly."
+    },
+    {
+     "pre": "It is",
+     "hint": "c…",
+     "post": "that you keep all your receipts when you travel for work.",
+     "answer": "critical",
+     "why": "It is critical that… = it is extremely important that…"
+    },
+    {
+     "pre": "The museum will",
+     "hint": "e…",
+     "post": "its opening hours during the summer holidays.",
+     "answer": "extend",
+     "why": "will + the base form: extend."
+    },
+    {
+     "pre": "In many countries, one or two companies tend to",
+     "hint": "d…",
+     "post": "the news and the internet.",
+     "answer": "dominate",
+     "why": "tend to + the base form: dominate."
+    },
+    {
+     "pre": "The traffic in the centre is",
+     "hint": "at its p…",
+     "post": "around five o’clock.",
+     "answer": "at its peak",
+     "why": "at its peak = at the highest point."
+    }
+   ]
+  },
+  {
+   "type": "fix",
+   "title": "Find and correct the mistake in each sentence.",
+   "max": 2,
+   "pointsLabel": "1 point each",
+   "items": [
+    {
+     "sentence": "The second film was distinct better than the first one.",
+     "corrected": "The second film was distinctly better than the first one.",
+     "why": "Before an adjective (better) we need the adverb: distinctly."
+    },
+    {
+     "sentence": "She has to undergoing an operation next month.",
+     "corrected": "She has to undergo an operation next month.",
+     "why": "has to + the base form: undergo.",
+     "alt": [
+      "She will undergo an operation next month.",
+      "She has to undergo an operation next month"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Write your own sentences.",
+   "max": 2,
+   "pointsLabel": "2 points: 1 for correct form, 1 for meaning and use",
+   "prompt": "Write two sentences.",
+   "items": [
+    {
+     "prompt": "Write a sentence with dominate about a company, a sport or a person.",
+     "criteria": "Accept any correct sentence where dominate means to be the strongest or most important. 1 point for the form (dominate, dominates, dominated), 1 for meaning.",
+     "example": "For years one team has dominated this league."
+    },
+    {
+     "prompt": "Write a sentence with at its peak about a place, a season or a time of day.",
+     "criteria": "Accept any correct sentence with at its / their peak. 1 point for the form, 1 for meaning.",
+     "example": "The city is at its peak in October, when the trees are red."
+    }
+   ]
+  }
+ ]
+}
