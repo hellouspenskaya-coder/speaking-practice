@@ -15,9 +15,12 @@ const mkBody = () => ({
 async function one() {
   const body = mkBody();
   for (let attempt = 0; attempt < 3; attempt++) for (const m of models) {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
-      method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': process.env.GEMINI_API_KEY }, body: JSON.stringify(body) });
-    const j = await r.json();
+    let r, j;
+    try {
+      r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
+        method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': process.env.GEMINI_API_KEY }, body: JSON.stringify(body), signal: AbortSignal.timeout(100000) });
+      j = await r.json();
+    } catch (e) { console.log(m, 'fetch', e.message, e.cause && e.cause.message); continue; }
     try {
       const lines = JSON.parse(j.candidates[0].content.parts.filter(p => p.text && !p.thought).map(p => p.text).join(''));
       const sec = v => String(v).split(':').reduce((a, x) => a * 60 + parseFloat(x), 0);
