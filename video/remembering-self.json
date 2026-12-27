@@ -13,7 +13,7 @@
    "The storyteller"
   ],
   [
-   258,
+   255,
    "Two patients"
   ],
   [
@@ -21,15 +21,15 @@
    "The surprise"
   ],
   [
-   329,
+   324,
    "Pain at the end"
   ],
   [
-   354,
+   350,
    "A better story"
   ],
   [
-   400,
+   396,
    "What makes a story"
   ],
   [
@@ -37,11 +37,11 @@
    "Lost moments"
   ],
   [
-   483,
+   484,
    "Time and memory"
   ],
   [
-   530,
+   527,
    "Who decides"
   ]
  ],
@@ -82,7 +82,7 @@
    ],
    "answer": 2,
    "why": "A little less pain at the end gives him a better ending. His memory improves, although he suffers a bit longer.",
-   "from": 354,
+   "from": 350,
    "to": 384
   }
  ],
@@ -115,8 +115,8 @@
    "why": "Our memory tells us stories all the time. It starts immediately, and what we keep is a story."
   },
   {
-   "from": 262,
-   "turn": 262,
+   "from": 255,
+   "turn": 255,
    "at": 263,
    "to": 264,
    "q": "An old study, with real patients. How often were they asked to report their pain?",
@@ -160,8 +160,8 @@
    "why": "Patient A had a much worse memory of the colonoscopy than patient B."
   },
   {
-   "from": 309,
-   "turn": 309,
+   "from": 305,
+   "turn": 305,
    "at": 310,
    "to": 311,
    "q": "Why was A’s memory so much worse?",
@@ -175,8 +175,8 @@
    "why": "A very critical part of a story is how it ends. For A, the pain was strongest at the end: a bad story."
   },
   {
-   "from": 354,
-   "turn": 354,
+   "from": 350,
+   "turn": 350,
    "at": 355,
    "to": 356,
    "q": "What could the doctors do to improve patient A’s memory?",
@@ -190,8 +190,8 @@
    "why": "A little less pain at the end. His experiencing self is slightly worse off, but his remembering self is much better off."
   },
   {
-   "from": 400,
-   "turn": 400,
+   "from": 396,
+   "turn": 396,
    "at": 401,
    "to": 402,
    "q": "What defines a story? Tap the three things he names.",
@@ -227,8 +227,8 @@
    "why": "Most of them don’t leave a trace. The remembering self ignores them, and yet they are the finite resource that our life is made of."
   },
   {
-   "from": 488,
-   "turn": 488,
+   "from": 484,
+   "turn": 484,
    "at": 489,
    "to": 490,
    "q": "How does the remembering self see a two-week vacation, compared with a one-week vacation?",
@@ -242,8 +242,8 @@
    "why": "Time has very little impact on the story. For the experiencing self, two good weeks are twice as good as one."
   },
   {
-   "from": 530,
-   "turn": 530,
+   "from": 527,
+   "turn": 527,
    "at": 531,
    "to": 532,
    "q": "Which self makes our decisions, and what do we really choose between?",
@@ -264,7 +264,7 @@
    "answers": [
     "undergoing"
    ],
-   "from": 258,
+   "from": 255,
    "to": 262
   },
   {
@@ -282,7 +282,7 @@
    "answers": [
     "distinctly"
    ],
-   "from": 324,
+   "from": 320,
    "to": 329
   },
   {
@@ -291,7 +291,7 @@
    "answers": [
     "peak"
    ],
-   "from": 329,
+   "from": 324,
    "to": 337
   },
   {
@@ -300,7 +300,7 @@
    "answers": [
     "endowed"
    ],
-   "from": 388,
+   "from": 389,
    "to": 400
   },
   {

@@ -174,7 +174,7 @@ function show(n) {
   $('stage').hidden = n === 0 || n === 4;
   if (ready) captions();
   const m = $('main'); m.replaceChildren();
-  const where = (q, pre = 1) => el('div', { className: 'row' }, btn('▶ Play from here', () => go(q.from - pre), 'ghost'));
+  const where = (q, pre = 2) => el('div', { className: 'row' }, btn('▶ Play from here', () => go(q.from - pre), 'ghost'));
   if (n === 0) {
     const t = el('textarea');
     try { t.value = localStorage.getItem(KEY) || ''; } catch (e) {}
@@ -201,7 +201,7 @@ function show(n) {
       inp.onkeydown = e => { if (e.key === 'Enter') check(); };
       m.append(el('div', { className: 'q' },
         el('div', {}, (i + 1) + '. ' + g.before + ' ', inp, ' ' + g.after),
-        el('div', { className: 'row' }, btn('▶ Listen', () => go(g.from - 1)), btn('Check', check, 'ghost'),
+        el('div', { className: 'row' }, btn('▶ Listen', () => go(g.from - 2)), btn('Check', check, 'ghost'),
           btn('Show the answer', () => { inp.value = g.answers[0]; inp.className = ''; fb.hidden = true; }, 'ghost')), fb));
     });
     m.append(btn('Finish →', () => show(4)));
