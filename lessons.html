@@ -722,7 +722,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       if(target)setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'start'})},50);JUMP=null;
       // the new-lesson form waits under the top row; the "+ New lesson" button opens it
       var slot=document.getElementById('newSlot');if(!slot){slot=el('div');slot.id='newSlot';var sr=document.getElementById('stuPanel')||$('pick').parentNode;sr.parentNode.insertBefore(slot,sr.nextSibling)}
-      slot.textContent='';$('newLesson').hidden=!data.calWrite;if(data.calWrite){var nf=newLessonForm(data);nf.style.marginTop='0';nf.style.marginBottom='12px';slot.appendChild(nf)}
+      slot.textContent='';$('newLesson').hidden=!data.calWrite;if(data.calWrite){var nf=newLessonForm(data);nf.style.marginTop='0';nf.style.marginBottom='12px';var sm0=nf.querySelector('summary');if(sm0)sm0.style.display='none';slot.appendChild(nf)}
       drawUnknown(data);
     }).catch(function(e){if(my!==seq||e.message==='key')return;list.textContent='';var m=el('div','msg err',e.message);list.appendChild(m)});
   }
