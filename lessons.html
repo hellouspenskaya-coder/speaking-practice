@@ -431,7 +431,20 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       var tt=el('tr');tt.style.fontWeight='600';var nL=mo.owedLessons.filter(function(x){return !x.before}).length;tt.appendChild(el('td',null,'Total'+(nL?' · '+nL+' lesson'+(nL>1?'s':''):'')));var ts=el('td',null,eur(-mo.balance));ts.style.textAlign='right';tt.appendChild(ts);tb.appendChild(tt);
       ow.appendChild(tb);b.appendChild(ow);
       var line=mo.owedLessons.map(function(x){return x.before?'before '+dmy(x.date)+' – '+eur(x.price):(+x.date.slice(8))+'.'+x.date.slice(5,7)+' – '+eur(x.part!=null?x.part:x.price)}).join(', ')+'. Total: '+eur(-mo.balance);
-      var cr=el('div','row');cr.appendChild(el('span','sub','Copy the list for a message or an invoice'));cr.appendChild(copyBtn(line));b.appendChild(cr)}
+      var cr=el('div','row');cr.appendChild(el('span','sub','Copy the list for a message or an invoice'));cr.appendChild(copyBtn(line));b.appendChild(cr);
+      // a ready message for the student, in English
+      var fn=l&&l.student?l.student.split(' ')[0]:'',ls=mo.owedLessons.filter(function(x){return !x.before}),bf=mo.owedLessons.filter(function(x){return x.before})[0];
+      var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+      function dd(x){return (+x.date.slice(8))+' '+MON[+x.date.slice(5,7)-1]}
+      var same=ls.length&&ls.every(function(x){return x.part==null&&x.price===ls[0].price});
+      var msg='Hi'+(fn?' '+fn:'')+'!\n';
+      if(ls.length)msg+=(ls.length===1?'Our lesson on '+dd(ls[0]):'Our lessons on '+ls.map(dd).join(', ').replace(/, ([^,]*)$/,' and $1'))+(same?' ('+(ls.length>1?ls.length+' × ':'')+eur(ls[0].price)+')':': '+ls.map(function(x){return dd(x)+' – '+eur(x.part!=null?x.part:x.price)}).join(', '))+'.\n';
+      if(bf)msg+=(ls.length?'Plus ':'')+eur(bf.price)+' from before '+dd(bf)+'.\n';
+      msg+='To pay: '+eur(-mo.balance)+'.\nThank you!\nAnna';
+      var cm=el('div','row');cm.appendChild(el('span','sub','Message for '+(fn||'the student')+':'));cm.appendChild(copyBtn(msg));var pv=el('div','sub');pv.style.cssText='white-space:pre-wrap;background:var(--bg);border-radius:8px;padding:6px 8px;width:100%';pv.textContent=msg;b.appendChild(cm);b.appendChild(pv)}
+    else if(mo.balance>0.01&&mo.price){var fn2=l&&l.student?l.student.split(' ')[0]:'',nn=Math.floor(mo.balance/mo.price+0.001);
+      var m2='Hi'+(fn2?' '+fn2:'')+'!\nYou have '+(nn>=1?nn+' prepaid lesson'+(nn>1?'s':'')+' left':eur(mo.balance)+' paid ahead')+'.\nSee you soon!\nAnna';
+      var cm2=el('div','row');cm2.appendChild(el('span','sub','Message for '+(fn2||'the student')+':'));cm2.appendChild(copyBtn(m2));b.appendChild(cm2)}
     // all recent lessons, paid or not, and the payments that paid them
     if(mo.history&&mo.history.length){var hd=el('details');hd.style.marginTop='6px';var hs=el('summary','sub','Lessons and payments since '+dmy(mo.since));hs.style.cursor='pointer';hd.appendChild(hs);
       var ht=el('table','tbl'),hb=el('tbody');
