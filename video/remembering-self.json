@@ -2,35 +2,47 @@
  "title": "The remembering self",
  "speaker": "Daniel Kahneman · TED · 6 min",
  "id": "XgRlrBl-7Yg",
- "start": 345,
- "end": 704,
+ "start": 229,
+ "end": 569,
  "words": "remembering-self-words",
  "guess": "Before you watch. Two people have the same unpleasant medical test. One test is short, the other is much longer. Which person will remember it as worse, and why? Write a sentence or two.",
  "bridge": "Now a question to bring to class. Think of a holiday, a party or a day that ended badly. Did the ending change how you remember the whole thing?",
  "chapters": [
   [
-   345,
+   229,
    "The storyteller"
   ],
   [
-   399,
+   258,
    "Two patients"
   ],
   [
-   472,
+   291,
    "The surprise"
   ],
   [
-   539,
+   329,
    "Pain at the end"
   ],
   [
-   591,
+   354,
    "A better story"
   ],
   [
-   663,
+   400,
    "What makes a story"
+  ],
+  [
+   419,
+   "Lost moments"
+  ],
+  [
+   483,
+   "Time and memory"
+  ],
+  [
+   530,
+   "Who decides"
   ]
  ],
  "gist": [
@@ -44,8 +56,8 @@
    ],
    "answer": 0,
    "why": "Memory doesn’t keep every moment. It keeps a story, and in the story the ending counts a lot.",
-   "from": 345,
-   "to": 395
+   "from": 229,
+   "to": 259
   },
   {
    "type": "mc",
@@ -57,8 +69,8 @@
    ],
    "answer": 1,
    "why": "Patient A had a shorter procedure, but his memory of it was much worse than patient B’s.",
-   "from": 472,
-   "to": 547
+   "from": 291,
+   "to": 321
   },
   {
    "type": "mc",
@@ -70,18 +82,18 @@
    ],
    "answer": 2,
    "why": "A little less pain at the end gives him a better ending. His memory improves, although he suffers a bit longer.",
-   "from": 591,
-   "to": 650
+   "from": 354,
+   "to": 384
   }
  ],
  "stops": [
   {
-   "at": 396,
-   "from": 345,
-   "to": 395.5,
-   "turn": 345,
+   "from": 229,
+   "turn": 229,
+   "at": 230,
+   "to": 231,
+   "q": "He says the remembering self is a storyteller. True or false?",
    "type": "tf",
-   "q": "He says the remembering self is a storyteller. Read the four sentences, then listen. True or false?",
    "items": [
     [
      "Memory only starts telling stories when we ask it to.",
@@ -103,12 +115,12 @@
    "why": "Our memory tells us stories all the time. It starts immediately, and what we keep is a story."
   },
   {
-   "at": 435,
-   "from": 399,
-   "to": 434.5,
-   "turn": 399,
-   "type": "mc",
+   "from": 262,
+   "turn": 262,
+   "at": 263,
+   "to": 264,
    "q": "An old study, with real patients. How often were they asked to report their pain?",
+   "type": "mc",
    "options": [
     "Every 60 seconds",
     "Every ten minutes",
@@ -118,12 +130,12 @@
    "why": "They reported their pain every 60 seconds, so we have a record of how they felt, minute by minute."
   },
   {
-   "at": 475,
-   "from": 432,
-   "to": 474.5,
-   "turn": 432,
+   "from": 272,
+   "turn": 272,
+   "at": 273,
+   "to": 274,
+   "q": "Two patients, A and B. Who suffered more during the procedure, and why?",
    "type": "mc",
-   "q": "Two patients, A and B. Look at the recordings and listen. Who suffered more, and why?",
    "options": [
     "A, because his pain was higher at the end",
     "B, because his procedure was longer, with at least as much pain every minute",
@@ -133,12 +145,12 @@
    "why": "His procedure was longer, and every minute of pain that A had, B had and more."
   },
   {
-   "at": 501,
-   "from": 472,
-   "to": 500.5,
-   "turn": 472,
+   "from": 291,
+   "turn": 291,
+   "at": 292,
+   "to": 293,
+   "q": "How much did the patients think they had suffered? What was the surprise?",
    "type": "mc",
-   "q": "Now the second question: how much did they think they suffered? Listen for the surprise.",
    "options": [
     "Patient B remembered it as much worse",
     "Patient A remembered it as much worse",
@@ -148,12 +160,12 @@
    "why": "Patient A had a much worse memory of the colonoscopy than patient B."
   },
   {
-   "at": 548,
-   "from": 498,
-   "to": 547.5,
-   "turn": 498,
-   "type": "mc",
+   "from": 309,
+   "turn": 309,
+   "at": 310,
+   "to": 311,
    "q": "Why was A’s memory so much worse?",
+   "type": "mc",
    "options": [
     "His procedure was longer",
     "His pain was at its peak at the very end",
@@ -163,12 +175,12 @@
    "why": "A very critical part of a story is how it ends. For A, the pain was strongest at the end: a bad story."
   },
   {
-   "at": 651,
-   "from": 591,
-   "to": 650.5,
-   "turn": 591,
+   "from": 354,
+   "turn": 354,
+   "at": 355,
+   "to": 356,
+   "q": "What could the doctors do to improve patient A’s memory?",
    "type": "mc",
-   "q": "What could the doctors do to improve patient A’s memory? Listen to the idea and to what it does to his two selves.",
    "options": [
     "End the procedure a few minutes earlier",
     "Add a few more minutes, with much milder pain at the end",
@@ -178,12 +190,12 @@
    "why": "A little less pain at the end. His experiencing self is slightly worse off, but his remembering self is much better off."
   },
   {
-   "at": 702,
-   "from": 663,
-   "to": 701.5,
-   "turn": 663,
+   "from": 400,
+   "turn": 400,
+   "at": 401,
+   "to": 402,
+   "q": "What defines a story? Tap the three things he names.",
    "type": "pick",
-   "q": "What defines a story? Listen, and tap the three things he names.",
    "options": [
     "changes",
     "facts",
@@ -198,6 +210,51 @@
     3
    ],
    "why": "Changes, significant moments and endings. And the ending is very, very important."
+  },
+  {
+   "from": 419,
+   "turn": 419,
+   "at": 420,
+   "to": 421,
+   "q": "What happens to most of the moments of our life?",
+   "type": "mc",
+   "options": [
+    "Most of them are lost and leave no trace",
+    "We keep them all, but we can’t find them",
+    "The remembering self keeps them in order"
+   ],
+   "answer": 0,
+   "why": "Most of them don’t leave a trace. The remembering self ignores them, and yet they are the finite resource that our life is made of."
+  },
+  {
+   "from": 488,
+   "turn": 488,
+   "at": 489,
+   "to": 490,
+   "q": "How does the remembering self see a two-week vacation, compared with a one-week vacation?",
+   "type": "mc",
+   "options": [
+    "It is twice as good",
+    "It is barely better, because no new memories are added",
+    "It is worse, because it is too long"
+   ],
+   "answer": 1,
+   "why": "Time has very little impact on the story. For the experiencing self, two good weeks are twice as good as one."
+  },
+  {
+   "from": 530,
+   "turn": 530,
+   "at": 531,
+   "to": 532,
+   "q": "Which self makes our decisions, and what do we really choose between?",
+   "type": "mc",
+   "options": [
+    "The experiencing self, between experiences",
+    "The remembering self, between memories of experiences",
+    "Both selves together, between plans"
+   ],
+   "answer": 1,
+   "why": "We don’t choose between experiences, we choose between memories of experiences. The experiencing self has no voice in this choice."
   }
  ],
  "listen": [
@@ -207,8 +264,8 @@
    "answers": [
     "undergoing"
    ],
-   "from": 399,
-   "to": 415
+   "from": 258,
+   "to": 262
   },
   {
    "before": "And because a very",
@@ -216,8 +273,8 @@
    "answers": [
     "critical"
    ],
-   "from": 506,
-   "to": 520
+   "from": 309,
+   "to": 315
   },
   {
    "before": "but one of them is",
@@ -225,8 +282,8 @@
    "answers": [
     "distinctly"
    ],
-   "from": 531,
-   "to": 541
+   "from": 324,
+   "to": 329
   },
   {
    "before": "And the one that is worse is the one where pain was at its",
@@ -234,8 +291,8 @@
    "answers": [
     "peak"
    ],
-   "from": 539,
-   "to": 547
+   "from": 329,
+   "to": 337
   },
   {
    "before": "Because now you have",
@@ -243,8 +300,8 @@
    "answers": [
     "endowed"
    ],
-   "from": 648,
-   "to": 665
+   "from": 388,
+   "to": 400
   },
   {
    "before": "And in this case, you know, the ending",
@@ -252,178 +309,294 @@
    "answers": [
     "dominated"
    ],
-   "from": 699,
-   "to": 704
+   "from": 413,
+   "to": 418
   }
  ],
  "transcript": [
   [
-   345,
+   229,
    "Now, the remembering self is a storyteller."
   ],
   [
-   357,
+   240,
    "And that really starts with the basic response of our memory."
   ],
   [
-   364,
+   246,
    "It starts immediately."
   ],
   [
-   373,
-   "We don't only tell stories when we set out to tell stories, our memory tells us stories."
+   247,
+   "We don't only tell stories when we set out to tell stories."
   ],
   [
-   384,
-   "That is, what we get to keep from our experience is a story."
+   250,
+   "is a story."
   ],
   [
-   393,
+   251,
    "And let me begin with one example."
   ],
   [
-   399,
-   "This is an old study, those are actual patients undergoing a painful procedure."
+   255,
+   "This is an old study."
   ],
   [
-   413,
-   "I won't go into detail."
+   258,
+   "Those are actual patients undergoing a painful procedure."
   ],
   [
-   418,
-   "It's no longer painful these days, but it was painful when this when this study was run in the 1990s."
+   262,
+   "I won't go into detail, it's no longer painful these days, but it was painful when this when this study was run in the 1990s."
   ],
   [
-   424,
-   "They asked to report on their pain every 60 seconds."
+   268,
+   "They are asked to report on their pain every 60 seconds."
   ],
   [
-   432,
+   272,
    "And here are two patients."
   ],
   [
-   439,
-   "Those are their their recordings."
+   274,
+   "Those are their recordings."
   ],
   [
-   443,
+   276,
    "And you are asked, who of them suffered more?"
   ],
   [
-   450,
-   "And it's a very easy question."
+   279,
+   "And it's a very easy question, I mean, clearly patient B suffered more."
   ],
   [
-   455,
-   "I mean, clearly, patient B suffered more."
-  ],
-  [
-   464,
+   283,
    "His colonoscopy was longer and every minute of pain that patient A had, patient B had and more."
   ],
   [
-   472,
+   291,
    "But now there is another question."
   ],
   [
-   477,
+   293,
    "How much did these patients think they suffered?"
   ],
   [
-   484,
-   "And here is a surprise."
-  ],
-  [
-   487,
-   "And the surprise is that patient A had a much worse memory of the colonoscopy than patient B."
-  ],
-  [
-   498,
+   295,
    "The stories of the colonoscopies were different."
   ],
   [
-   506,
+   297,
+   "And here is a surprise."
+  ],
+  [
+   298,
+   "And the surprise is that patient A had a much worse memory of the colonoscopy than patient B."
+  ],
+  [
+   309,
    "And because a very critical part of a story is how it ends."
   ],
   [
-   518,
-   "And neither of these stories is very inspiring or great,"
+   314,
+   "And neither of these stories is very inspiring or great."
   ],
   [
-   524,
-   "but but one of them is distinct,"
+   320,
+   "But but one of them is distinctly"
   ],
   [
-   531,
+   324,
    "but one of them is distinctly worse than the other."
   ],
   [
-   539,
-   "And the one that is worse is the one where pain was at its peak at the very end."
+   329,
+   "And the one that is worse"
   ],
   [
-   545,
+   331,
+   "is the one where pain was at its peak at the very end."
+  ],
+  [
+   337,
    "It's a bad story."
   ],
   [
-   548,
-   "How do we know that? Because we ask these people after their colonoscopy and much later, too."
+   338,
+   "How do we know that? Because we ask these people after their colonoscopy, and much later, too,"
   ],
   [
-   558,
-   "How bad was the whole thing in total? And it was much worse for A than for B in memory."
+   340,
+   "in total, and it was much worse for A than for B in memory."
   ],
   [
-   570,
+   344,
    "Now, this is a direct conflict between the experiencing self and the remembering self."
   ],
   [
-   578,
+   349,
    "From the point of view of the experiencing self, clearly B had a worse time."
   ],
   [
-   591,
+   354,
    "Now, what you could do with patient A, and we actually ran clinical experiments and it has been done and it does work,"
   ],
   [
-   604,
-   "you could actually extend the colonoscopy of patient A by just keeping the tube in without jiggling it too much."
+   362,
+   "you could actually extend the colonoscopy of patient A, by just keeping the tube in without jiggling it too much."
   ],
   [
-   617,
-   "That will that will cause the patient to suffer but just a little and much less than before."
+   375,
+   "That will that will cause the patient to suffer by just a little"
   ],
   [
-   629,
-   "And if you do that for a couple of minutes, you have made the experiencing self of patient A worse off"
+   380,
+   "and much less than before, and if you do that for a couple of minutes, you have made the experiencing self of patient A worse off"
   ],
   [
-   639,
-   "and you have made the remembering self of patient A a lot better off."
+   388,
+   "and you have made the remembering self of patient A a lot better off, because now you have endowed patient A"
   ],
   [
-   648,
-   "Because now you have endowed patient A with a better story about his experience."
+   396,
+   "with a better story about his experience."
   ],
   [
-   663,
-   "What defines a story,"
+   400,
+   "And that is true of the stories that memory delivers for us."
   ],
   [
-   669,
-   "and that is true of the stories that memory delivers for us and it's also true of the stories that we make up."
+   403,
+   "And it's also true of the stories that we make up."
   ],
   [
-   683,
+   406,
    "What defines a story are changes, significant moments and endings."
   ],
   [
-   694,
+   413,
    "Endings are very, very important."
   ],
   [
-   699,
+   416,
    "And in this case, you know, the ending dominated."
+  ],
+  [
+   419,
+   "Now, the experiencing self lives its life continuously."
+  ],
+  [
+   424,
+   "It has moments of experience, one after the other."
+  ],
+  [
+   427,
+   "And you can ask what happens to these moments."
+  ],
+  [
+   431,
+   "And the answer is really straightforward, they're lost forever."
+  ],
+  [
+   434,
+   "I mean most of the moments of our life, and I calculated, you know, the psychological present is said to be about 3 seconds long."
+  ],
+  [
+   441,
+   "That means that, you know, in in a life there are about 600 million of them, in a month there are about 600,000."
+  ],
+  [
+   449,
+   "Most of them don't leave a trace."
+  ],
+  [
+   452,
+   "Most of them are completely ignored by the remembering self."
+  ],
+  [
+   456,
+   "And yet, somehow you get the sense that they should count."
+  ],
+  [
+   460,
+   "that what happens during these moments of experience is our life."
+  ],
+  [
+   464,
+   "It's the finite resource that we're spending while we're on this earth."
+  ],
+  [
+   470,
+   "And how to spend it would seem to be relevant, but that is not the story that our remembering self keeps for us."
+  ],
+  [
+   477,
+   "So we have the remembering self and the experiencing self and they're really quite distinct."
+  ],
+  [
+   483,
+   "The biggest difference between them is in the handling of time."
+  ],
+  [
+   488,
+   "From the point of view of the experiencing self, if you have a vacation and the second week is just as good as the first,"
+  ],
+  [
+   497,
+   "then the two-week vacation is twice as good as the one-week vacation."
+  ],
+  [
+   505,
+   "That's not the way it works at all for the remembering self, for the remembering self, the two-week vacation is barely better than the one-week vacation, because there are no new memories added."
+  ],
+  [
+   515,
+   "You have not changed the story."
+  ],
+  [
+   515,
+   "And in this way, time is actually the critical variable that distinguishes"
+  ],
+  [
+   522,
+   "a remembering self from an experiencing self."
+  ],
+  [
+   525,
+   "Time has very little impact on the story."
+  ],
+  [
+   530,
+   "Now, the remembering self does more than remember and tell stories."
+  ],
+  [
+   534,
+   "It is actually the one that makes decisions."
+  ],
+  [
+   538,
+   "Because if you have a patient who has had say two colonoscopies with two different surgeons,"
+  ],
+  [
+   545,
+   "and is deciding which of them to choose, then the one that chooses is the one that has, you know, the memory that is less bad."
+  ],
+  [
+   556,
+   "And that's the surgeon that will be chosen."
+  ],
+  [
+   560,
+   "The experiencing self has no voice in this choice."
+  ],
+  [
+   563,
+   "We actually don't choose between experiences."
+  ],
+  [
+   566,
+   "We choose between memories of experiences."
   ]
  ]
 }
