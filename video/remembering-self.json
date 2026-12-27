@@ -1,0 +1,429 @@
+{
+ "title": "The remembering self",
+ "speaker": "Daniel Kahneman · TED · 6 min",
+ "id": "XgRlrBl-7Yg",
+ "start": 345,
+ "end": 704,
+ "words": "remembering-self-words",
+ "guess": "Before you watch. Two people have the same unpleasant medical test. One test is short, the other is much longer. Which person will remember it as worse, and why? Write a sentence or two.",
+ "bridge": "Now a question to bring to class. Think of a holiday, a party or a day that ended badly. Did the ending change how you remember the whole thing?",
+ "chapters": [
+  [
+   345,
+   "The storyteller"
+  ],
+  [
+   399,
+   "Two patients"
+  ],
+  [
+   472,
+   "The surprise"
+  ],
+  [
+   539,
+   "Pain at the end"
+  ],
+  [
+   591,
+   "A better story"
+  ],
+  [
+   663,
+   "What makes a story"
+  ]
+ ],
+ "gist": [
+  {
+   "type": "mc",
+   "q": "What is the main idea of this part of the talk?",
+   "options": [
+    "We remember experiences as a story, and the ending of the story matters most",
+    "The longer an experience is, the worse we remember it",
+    "Doctors should make every medical procedure shorter"
+   ],
+   "answer": 0,
+   "why": "Memory doesn’t keep every moment. It keeps a story, and in the story the ending counts a lot.",
+   "from": 345,
+   "to": 393
+  },
+  {
+   "type": "mc",
+   "q": "What was the surprise in the study?",
+   "options": [
+    "Patient B, who suffered more, remembered it as worse",
+    "Patient A, who suffered less, remembered it as worse",
+    "Both patients remembered it in the same way"
+   ],
+   "answer": 1,
+   "why": "Patient A had a shorter procedure, but his memory of it was much worse than patient B’s.",
+   "from": 472,
+   "to": 545
+  },
+  {
+   "type": "mc",
+   "q": "Why would it help patient A to keep the tube in for a few more minutes?",
+   "options": [
+    "The doctors could finish the examination",
+    "He would suffer less in total",
+    "He would end with a milder pain, and so get a better story"
+   ],
+   "answer": 2,
+   "why": "A little less pain at the end gives him a better ending. His memory improves, although he suffers a bit longer.",
+   "from": 591,
+   "to": 648
+  }
+ ],
+ "stops": [
+  {
+   "at": 393,
+   "from": 345,
+   "to": 392.5,
+   "turn": 345,
+   "type": "tf",
+   "q": "He says the remembering self is a storyteller. Read the four sentences, then listen. True or false?",
+   "items": [
+    [
+     "Memory only starts telling stories when we ask it to.",
+     false
+    ],
+    [
+     "What we get to keep from an experience is a story.",
+     true
+    ],
+    [
+     "The storytelling of our memory starts immediately.",
+     true
+    ],
+    [
+     "We only tell stories when we decide to.",
+     false
+    ]
+   ],
+   "why": "Our memory tells us stories all the time. It starts immediately, and what we keep is a story."
+  },
+  {
+   "at": 432,
+   "from": 399,
+   "to": 431.5,
+   "turn": 399,
+   "type": "mc",
+   "q": "An old study, with real patients. How often were they asked to report their pain?",
+   "options": [
+    "Every 60 seconds",
+    "Every ten minutes",
+    "Only at the end"
+   ],
+   "answer": 0,
+   "why": "They reported their pain every 60 seconds, so we have a record of how they felt, minute by minute."
+  },
+  {
+   "at": 472,
+   "from": 432,
+   "to": 471.5,
+   "turn": 432,
+   "type": "mc",
+   "q": "Two patients, A and B. Look at the recordings and listen. Who suffered more, and why?",
+   "options": [
+    "A, because his pain was higher at the end",
+    "B, because his procedure was longer, with at least as much pain every minute",
+    "Both suffered the same"
+   ],
+   "answer": 1,
+   "why": "His colonoscopy was longer, and every minute of pain that A had, B had and more."
+  },
+  {
+   "at": 498,
+   "from": 472,
+   "to": 497.5,
+   "turn": 472,
+   "type": "mc",
+   "q": "Now the second question: how much did they think they suffered? Listen for the surprise.",
+   "options": [
+    "Patient B remembered it as much worse",
+    "Patient A remembered it as much worse",
+    "They remembered it in the same way"
+   ],
+   "answer": 1,
+   "why": "Patient A had a much worse memory of the colonoscopy than patient B."
+  },
+  {
+   "at": 545,
+   "from": 498,
+   "to": 544.5,
+   "turn": 498,
+   "type": "mc",
+   "q": "Why was A’s memory so much worse?",
+   "options": [
+    "His procedure was longer",
+    "His pain was at its peak at the very end",
+    "His doctor was less friendly"
+   ],
+   "answer": 1,
+   "why": "A very critical part of a story is how it ends. For A, the pain was strongest at the end: a bad story."
+  },
+  {
+   "at": 648,
+   "from": 591,
+   "to": 647.5,
+   "turn": 591,
+   "type": "mc",
+   "q": "What could you do for patient A? Listen to the idea and to what it does to his two selves.",
+   "options": [
+    "End the procedure a few minutes earlier",
+    "Extend it with a few more minutes of mild pain",
+    "Give him a stronger painkiller at the beginning"
+   ],
+   "answer": 1,
+   "why": "Keep the tube in without jiggling it too much. His experiencing self is a little worse off, but his remembering self is much better off."
+  },
+  {
+   "at": 699,
+   "from": 663,
+   "to": 698.5,
+   "turn": 663,
+   "type": "pick",
+   "q": "What defines a story? Listen, and tap the three things he names.",
+   "options": [
+    "changes",
+    "facts",
+    "significant moments",
+    "endings",
+    "characters",
+    "length"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "why": "Changes, significant moments and endings. And the ending is very, very important."
+  }
+ ],
+ "listen": [
+  {
+   "before": "This is an old study, those are actual patients",
+   "after": "a painful procedure.",
+   "answers": [
+    "undergoing"
+   ],
+   "from": 399,
+   "to": 413
+  },
+  {
+   "before": "And because a very",
+   "after": "part of a story is how it ends.",
+   "answers": [
+    "critical"
+   ],
+   "from": 506,
+   "to": 518
+  },
+  {
+   "before": "but one of them is",
+   "after": "worse than the other.",
+   "answers": [
+    "distinctly"
+   ],
+   "from": 531,
+   "to": 539
+  },
+  {
+   "before": "And the one that is worse is the one where pain was at its",
+   "after": "at the very end.",
+   "answers": [
+    "peak"
+   ],
+   "from": 539,
+   "to": 545
+  },
+  {
+   "before": "you could actually",
+   "after": "the colonoscopy of patient A by just keeping the tube in",
+   "answers": [
+    "extend"
+   ],
+   "from": 604,
+   "to": 617
+  },
+  {
+   "before": "And in this case, you know, the ending",
+   "after": ".",
+   "answers": [
+    "dominated"
+   ],
+   "from": 699,
+   "to": 704
+  }
+ ],
+ "transcript": [
+  [
+   345,
+   "Now, the remembering self is a storyteller."
+  ],
+  [
+   357,
+   "And that really starts with the basic response of our memory."
+  ],
+  [
+   364,
+   "It starts immediately."
+  ],
+  [
+   373,
+   "We don't only tell stories when we set out to tell stories, our memory tells us stories."
+  ],
+  [
+   384,
+   "That is, what we get to keep from our experience is a story."
+  ],
+  [
+   393,
+   "And let me begin with one example."
+  ],
+  [
+   399,
+   "This is an old study, those are actual patients undergoing a painful procedure."
+  ],
+  [
+   413,
+   "I won't go into detail."
+  ],
+  [
+   418,
+   "It's no longer painful these days, but it was painful when this when this study was run in the 1990s."
+  ],
+  [
+   424,
+   "They asked to report on their pain every 60 seconds."
+  ],
+  [
+   432,
+   "And here are two patients."
+  ],
+  [
+   439,
+   "Those are their their recordings."
+  ],
+  [
+   443,
+   "And you are asked, who of them suffered more?"
+  ],
+  [
+   450,
+   "And it's a very easy question."
+  ],
+  [
+   455,
+   "I mean, clearly, patient B suffered more."
+  ],
+  [
+   464,
+   "His colonoscopy was longer and every minute of pain that patient A had, patient B had and more."
+  ],
+  [
+   472,
+   "But now there is another question."
+  ],
+  [
+   477,
+   "How much did these patients think they suffered?"
+  ],
+  [
+   484,
+   "And here is a surprise."
+  ],
+  [
+   487,
+   "And the surprise is that patient A had a much worse memory of the colonoscopy than patient B."
+  ],
+  [
+   498,
+   "The stories of the colonoscopies were different."
+  ],
+  [
+   506,
+   "And because a very critical part of a story is how it ends."
+  ],
+  [
+   518,
+   "And neither of these stories is very inspiring or great,"
+  ],
+  [
+   524,
+   "but but one of them is distinct,"
+  ],
+  [
+   531,
+   "but one of them is distinctly worse than the other."
+  ],
+  [
+   539,
+   "And the one that is worse is the one where pain was at its peak at the very end."
+  ],
+  [
+   545,
+   "It's a bad story."
+  ],
+  [
+   548,
+   "How do we know that? Because we ask these people after their colonoscopy and much later, too."
+  ],
+  [
+   558,
+   "How bad was the whole thing in total? And it was much worse for A than for B in memory."
+  ],
+  [
+   570,
+   "Now, this is a direct conflict between the experiencing self and the remembering self."
+  ],
+  [
+   578,
+   "From the point of view of the experiencing self, clearly B had a worse time."
+  ],
+  [
+   591,
+   "Now, what you could do with patient A, and we actually ran clinical experiments and it has been done and it does work,"
+  ],
+  [
+   604,
+   "you could actually extend the colonoscopy of patient A by just keeping the tube in without jiggling it too much."
+  ],
+  [
+   617,
+   "That will that will cause the patient to suffer but just a little and much less than before."
+  ],
+  [
+   629,
+   "And if you do that for a couple of minutes, you have made the experiencing self of patient A worse off"
+  ],
+  [
+   639,
+   "and you have made the remembering self of patient A a lot better off."
+  ],
+  [
+   648,
+   "Because now you have endowed patient A with a better story about his experience."
+  ],
+  [
+   663,
+   "What defines a story,"
+  ],
+  [
+   669,
+   "and that is true of the stories that memory delivers for us and it's also true of the stories that we make up."
+  ],
+  [
+   683,
+   "What defines a story are changes, significant moments and endings."
+  ],
+  [
+   694,
+   "Endings are very, very important."
+  ],
+  [
+   699,
+   "And in this case, you know, the ending dominated."
+  ]
+ ]
+}
