@@ -45,7 +45,7 @@
    "answer": 0,
    "why": "Memory doesn’t keep every moment. It keeps a story, and in the story the ending counts a lot.",
    "from": 345,
-   "to": 393
+   "to": 395
   },
   {
    "type": "mc",
@@ -58,27 +58,27 @@
    "answer": 1,
    "why": "Patient A had a shorter procedure, but his memory of it was much worse than patient B’s.",
    "from": 472,
-   "to": 545
+   "to": 547
   },
   {
    "type": "mc",
-   "q": "Why would it help patient A to keep the tube in for a few more minutes?",
+   "q": "Why would a few extra minutes help patient A?",
    "options": [
-    "The doctors could finish the examination",
+    "The doctors could finish their work",
     "He would suffer less in total",
-    "He would end with a milder pain, and so get a better story"
+    "He would end with milder pain, and so get a better story"
    ],
    "answer": 2,
    "why": "A little less pain at the end gives him a better ending. His memory improves, although he suffers a bit longer.",
    "from": 591,
-   "to": 648
+   "to": 650
   }
  ],
  "stops": [
   {
-   "at": 393,
+   "at": 396,
    "from": 345,
-   "to": 392.5,
+   "to": 395.5,
    "turn": 345,
    "type": "tf",
    "q": "He says the remembering self is a storyteller. Read the four sentences, then listen. True or false?",
@@ -103,9 +103,9 @@
    "why": "Our memory tells us stories all the time. It starts immediately, and what we keep is a story."
   },
   {
-   "at": 432,
+   "at": 435,
    "from": 399,
-   "to": 431.5,
+   "to": 434.5,
    "turn": 399,
    "type": "mc",
    "q": "An old study, with real patients. How often were they asked to report their pain?",
@@ -118,9 +118,9 @@
    "why": "They reported their pain every 60 seconds, so we have a record of how they felt, minute by minute."
   },
   {
-   "at": 472,
+   "at": 475,
    "from": 432,
-   "to": 471.5,
+   "to": 474.5,
    "turn": 432,
    "type": "mc",
    "q": "Two patients, A and B. Look at the recordings and listen. Who suffered more, and why?",
@@ -130,12 +130,12 @@
     "Both suffered the same"
    ],
    "answer": 1,
-   "why": "His colonoscopy was longer, and every minute of pain that A had, B had and more."
+   "why": "His procedure was longer, and every minute of pain that A had, B had and more."
   },
   {
-   "at": 498,
+   "at": 501,
    "from": 472,
-   "to": 497.5,
+   "to": 500.5,
    "turn": 472,
    "type": "mc",
    "q": "Now the second question: how much did they think they suffered? Listen for the surprise.",
@@ -148,9 +148,9 @@
    "why": "Patient A had a much worse memory of the colonoscopy than patient B."
   },
   {
-   "at": 545,
+   "at": 548,
    "from": 498,
-   "to": 544.5,
+   "to": 547.5,
    "turn": 498,
    "type": "mc",
    "q": "Why was A’s memory so much worse?",
@@ -163,24 +163,24 @@
    "why": "A very critical part of a story is how it ends. For A, the pain was strongest at the end: a bad story."
   },
   {
-   "at": 648,
+   "at": 651,
    "from": 591,
-   "to": 647.5,
+   "to": 650.5,
    "turn": 591,
    "type": "mc",
-   "q": "What could you do for patient A? Listen to the idea and to what it does to his two selves.",
+   "q": "What could the doctors do to improve patient A’s memory? Listen to the idea and to what it does to his two selves.",
    "options": [
     "End the procedure a few minutes earlier",
-    "Extend it with a few more minutes of mild pain",
-    "Give him a stronger painkiller at the beginning"
+    "Add a few more minutes, with much milder pain at the end",
+    "Give him a stronger painkiller at the start"
    ],
    "answer": 1,
-   "why": "Keep the tube in without jiggling it too much. His experiencing self is a little worse off, but his remembering self is much better off."
+   "why": "A little less pain at the end. His experiencing self is slightly worse off, but his remembering self is much better off."
   },
   {
-   "at": 699,
+   "at": 702,
    "from": 663,
-   "to": 698.5,
+   "to": 701.5,
    "turn": 663,
    "type": "pick",
    "q": "What defines a story? Listen, and tap the three things he names.",
@@ -208,7 +208,7 @@
     "undergoing"
    ],
    "from": 399,
-   "to": 413
+   "to": 415
   },
   {
    "before": "And because a very",
@@ -217,7 +217,7 @@
     "critical"
    ],
    "from": 506,
-   "to": 518
+   "to": 520
   },
   {
    "before": "but one of them is",
@@ -226,7 +226,7 @@
     "distinctly"
    ],
    "from": 531,
-   "to": 539
+   "to": 541
   },
   {
    "before": "And the one that is worse is the one where pain was at its",
@@ -235,16 +235,16 @@
     "peak"
    ],
    "from": 539,
-   "to": 545
+   "to": 547
   },
   {
-   "before": "you could actually",
-   "after": "the colonoscopy of patient A by just keeping the tube in",
+   "before": "Because now you have",
+   "after": "patient A with a better story about his experience.",
    "answers": [
-    "extend"
+    "endowed"
    ],
-   "from": 604,
-   "to": 617
+   "from": 648,
+   "to": 665
   },
   {
    "before": "And in this case, you know, the ending",
