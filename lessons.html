@@ -680,7 +680,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     bt.onclick=function(){if(!dt.value||!tm.value){say(m,'Choose the date and the time.',1);return}
       busy(bt,true);say(m,'Writing to the calendar…');
       api('lessonsCreate',{body:{studentId:ss.value,date:dt.value,time:tm.value,minutes:+du.value,place:pl.value,weekly:wk.checked,until:un.value,days:dayBoxes.filter(function(x){return x.b.checked}).map(function(x){return x.c})}}).then(function(j){
-        say(m,'Added.'+(j.mailed?' Less than a day ahead: the time'+(pl.value==='online'?' and Zoom link':'')+' went to '+j.mailed+'.':''));current=dt.value;anchor=addDays(current,-3);drawDays();load()}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
+        say(m,'Added.'+(j.mailed?' Less than a day ahead: the time'+(pl.value==='online'?' and Zoom link':'')+' went to '+j.mailed+'.':''));current=dt.value;anchor=addDays(current,-3);drawDays();load();loadMissing()}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
     return d;
   }
   function busy(b,on){b.disabled=on}
@@ -986,7 +986,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       j.missing.forEach(function(x){var b=el('button','b');b.style.textAlign='left';b.textContent=dname(x.date)+' '+(+x.date.slice(8))+'.'+x.date.slice(5,7)+'  ·  '+x.time+'  ·  '+x.student;
         b.onclick=function(){current=x.date;anchor=addDays(current,-3);drawDays();load();window.scrollTo(0,$('list').offsetTop-10)};ul.appendChild(b)});
       c.appendChild(ul);box.appendChild(c);
-    }).catch(function(){});
+    }).catch(function(e){var box=$('missing');box.textContent='';box.appendChild(el('div','msg err','Could not check for lessons not written yet: '+e.message))});
   }
   drawDays();load();loadMissing();
   try{var lastTab=localStorage.getItem('deskTab');if(lastTab&&lastTab!=='Days'&&tabs[lastTab])$('tab'+lastTab).click()}catch(e){}
