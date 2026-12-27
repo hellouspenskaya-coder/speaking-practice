@@ -432,6 +432,14 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       ow.appendChild(tb);b.appendChild(ow);
       var line=mo.owedLessons.map(function(x){return x.before?'before '+dmy(x.date)+' – '+eur(x.price):(+x.date.slice(8))+'.'+x.date.slice(5,7)+' – '+eur(x.part!=null?x.part:x.price)}).join(', ')+'. Total: '+eur(-mo.balance);
       var cr=el('div','row');cr.appendChild(el('span','sub','Copy the list for a message or an invoice'));cr.appendChild(copyBtn(line));b.appendChild(cr)}
+    // all recent lessons, paid or not, and the payments that paid them
+    if(mo.history&&mo.history.length){var hd=el('details');hd.style.marginTop='6px';var hs=el('summary','sub','Lessons and payments since '+dmy(mo.since));hs.style.cursor='pointer';hd.appendChild(hs);
+      var ht=el('table','tbl'),hb=el('tbody');
+      mo.history.forEach(function(x){var tr=el('tr');tr.appendChild(el('td',null,(+x.date.slice(8))+'.'+x.date.slice(5,7)+(mo.firm&&x.student?' · '+x.student:'')));var p0=el('td',null,eur(x.price));p0.style.textAlign='right';tr.appendChild(p0);
+        var st=el('td',null,x.status==='paid'?'paid ✓':x.status==='part'?'part paid ('+eur(x.covered)+')':'not paid');st.style.color=x.status==='paid'?'var(--ok,#1F6F5B)':'var(--warn-ink,#8A3B00)';tr.appendChild(st);hb.appendChild(tr)});
+      ht.appendChild(hb);hd.appendChild(ht);
+      var pl=el('div','sub');pl.style.marginTop='6px';pl.textContent='Payments: '+((mo.pays||[]).length?mo.pays.map(function(p){return (+p.date.slice(8))+'.'+p.date.slice(5,7)+' '+eur(p.amount)+(p.method?' '+p.method:'')}).join(', '):'none')+(mo.startBalance?' · at the start ('+dmy(mo.since)+'): '+(mo.startBalance>0?'ahead '+eur(mo.startBalance):'owed '+eur(-mo.startBalance)):'');hd.appendChild(pl);
+      b.appendChild(hd)}
     if(mo.lastPay)b.appendChild(el('div','sub','Last payment: '+eur(mo.lastPay.amount)+', '+(+mo.lastPay.date.slice(8))+'.'+mo.lastPay.date.slice(5,7)+'.'+mo.lastPay.date.slice(0,4)+(mo.lastPay.method?' · '+mo.lastPay.method:'')));
     else b.appendChild(el('div','sub','No payment since '+dmy(mo.since)+'.'));
     if(l&&mo.payer){
