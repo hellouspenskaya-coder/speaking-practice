@@ -22,7 +22,7 @@ jobs:
         run: |
           git config user.name "video-transcript"
           git config user.email "actions@users.noreply.github.com"
-          git add video/*.transcript.json
+          git add video/*.transcript.json video/*.windows.json
           git diff --cached --quiet && exit 0
           git commit -qm "Video transcript from video/job.json"
           git pull -q --rebase origin main
