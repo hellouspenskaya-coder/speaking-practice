@@ -305,9 +305,11 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var hIn=el('input');hIn.value=row?row.ht||'':'';hIn.placeholder='Paper homework, in your words';
     var hf=field('HT',hIn);bt.appendChild(hf);
     var noHw=el('button','b mini','No homework this time');noHw.type='button';noHw.style.alignSelf='flex-start';
-    noHw.onclick=function(){hIn.value='none';dirty();sv.click()};bt.appendChild(noHw);
+    noHw.onclick=function(){hIn.value='none';dirty();sv.click()};
+    // three small actions in one row
+    var acts=el('div','row');acts.style.cssText='gap:8px;flex-wrap:wrap;align-items:center';bt.appendChild(acts);acts.appendChild(noHw);noHw.style.alignSelf='';
     // "To finish later": a reminder for homework still to prepare, even when some is already given
-    var tdw=el('div');tdw.style.cssText='display:flex;flex-direction:column;gap:6px';bt.appendChild(tdw);
+    var tdw=el('div');tdw.style.cssText='display:flex;flex-direction:column;gap:6px';acts.appendChild(tdw);
     function drawTodo(){tdw.textContent='';
       if(l.todo){var r=el('div','row');r.appendChild(el('span','st td','To finish'+(l.todo.note?': '+l.todo.note:'')));var dn=el('button','b mini','Done ✓');dn.type='button';
         dn.onclick=function(){busy(dn,true);api('lessonsTodo',{body:{done:true,pageId:l.todo.pageId}}).then(function(){l.todo=null;drawTodo();loadTodos()}).catch(function(e){busy(dn,false);alert(e.message)})};r.appendChild(dn);tdw.appendChild(r);return}
@@ -321,7 +323,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     nIn.style.cssText='font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box';
     var nf=field('Note for '+l.student.split(' ')[0],nIn);nIn.rows=2;nIn.style.minHeight='0';
     // folded behind a small button: needed rarely
-    var nb=el('button','b mini','Note for '+l.student.split(' ')[0]+'…');nb.type='button';nb.style.alignSelf='flex-start';nb.onclick=function(){nb.hidden=true;nf.hidden=false;nIn.focus()};nf.hidden=!l.note;nb.hidden=!!l.note;bt.appendChild(nb);bt.appendChild(nf);
+    var nb=el('button','b mini','Note for '+l.student.split(' ')[0]+'…');nb.type='button';nb.style.alignSelf='flex-start';nb.onclick=function(){nb.hidden=true;nf.hidden=false;nIn.focus()};nf.hidden=!l.note;nb.hidden=!!l.note;acts.appendChild(nb);bt.appendChild(nf);
     if(l.note)nf.appendChild(el('div','sub',l.note.sent?'Emailed. Still on their page for two weeks or until a newer note.':'Goes with the next email (tomorrow morning or Send now).'));
 
     // price, status, payment
