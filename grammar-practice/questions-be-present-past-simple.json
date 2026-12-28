@@ -1,0 +1,448 @@
+{
+ "title": "Questions: be, Present Simple, Past Simple",
+ "noRuleFirst": true,
+ "rule": [
+  {
+   "id": "ben",
+   "h": "Be: now",
+   "t": "Am / Are / Is + subject.",
+   "ex": "**Are** you happy? **Is** he happy?"
+  },
+  {
+   "id": "bep",
+   "h": "Be: past",
+   "t": "Was / Were + subject.",
+   "ex": "**Were** you at home? **Was** she at home?"
+  },
+  {
+   "id": "pas",
+   "h": "Past Simple",
+   "t": "Did + subject + verb (no -ed).",
+   "ex": "**Did** you **sleep** well? **Did** she **cook** dinner?"
+  },
+  {
+   "id": "pre",
+   "h": "Present Simple",
+   "t": "Do (I, you, we, they) / Does (he, she, it) + verb (no -s).",
+   "ex": "**Do** you **live** in Vilnius? **Does** she **live** in Vilnius?"
+  },
+  {
+   "id": "hto",
+   "h": "Have to",
+   "t": "Do / Does (now) or Did (past) + subject + have to.",
+   "ex": "**Do** you **have to** work? **Did** you **have to** wait?"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Choose",
+   "how": "Tap the one that fits.",
+   "items": [
+    {
+     "type": "choose",
+     "text": "___ you at home last night?",
+     "options": [
+      "Were",
+      "Did"
+     ],
+     "answer": 0,
+     "rule": "bep",
+     "why": "Be in the past: Was / Were.",
+     "again": {
+      "type": "choose",
+      "text": "___ your parents at the party on Saturday?",
+      "options": [
+       "Were",
+       "Did"
+      ],
+      "answer": 0,
+      "rule": "bep",
+      "why": "Be in the past: Was / Were."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "___ she happy today?",
+     "options": [
+      "Is",
+      "Does"
+     ],
+     "answer": 0,
+     "rule": "ben",
+     "why": "Be now: Is / Are.",
+     "again": {
+      "type": "choose",
+      "text": "___ they ready now?",
+      "options": [
+       "Are",
+       "Do"
+      ],
+      "answer": 0,
+      "rule": "ben",
+      "why": "Be now: Is / Are."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "___ you sleep well last night?",
+     "options": [
+      "Did",
+      "Were"
+     ],
+     "answer": 0,
+     "rule": "pas",
+     "why": "Last night: Did + verb.",
+     "again": {
+      "type": "choose",
+      "text": "___ he call you yesterday?",
+      "options": [
+       "Did",
+       "Was"
+      ],
+      "answer": 0,
+      "rule": "pas",
+      "why": "Yesterday: Did + verb."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "___ your brother live in Vilnius?",
+     "options": [
+      "Does",
+      "Is"
+     ],
+     "answer": 0,
+     "rule": "pre",
+     "why": "Does + verb (live), not Is.",
+     "again": {
+      "type": "choose",
+      "text": "___ you live near the centre?",
+      "options": [
+       "Do",
+       "Are"
+      ],
+      "answer": 0,
+      "rule": "pre",
+      "why": "Do + verb (live), not Are."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "___ she cook dinner every day?",
+     "options": [
+      "Does",
+      "Did"
+     ],
+     "answer": 0,
+     "rule": "pre",
+     "why": "Every day: Present Simple, Does.",
+     "again": {
+      "type": "choose",
+      "text": "___ they play football every weekend?",
+      "options": [
+       "Do",
+       "Did"
+      ],
+      "answer": 0,
+      "rule": "pre",
+      "why": "Every weekend: Present Simple, Do."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "___ you have to work last Saturday?",
+     "options": [
+      "Did",
+      "Do"
+     ],
+     "answer": 0,
+     "rule": "hto",
+     "why": "Last Saturday: Did.",
+     "again": {
+      "type": "choose",
+      "text": "___ she have to wake up early yesterday?",
+      "options": [
+       "Did",
+       "Does"
+      ],
+      "answer": 0,
+      "rule": "hto",
+      "why": "Yesterday: Did."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "___ you have to get up early every day?",
+     "options": [
+      "Do",
+      "Did"
+     ],
+     "answer": 0,
+     "rule": "hto",
+     "why": "Every day: Do.",
+     "again": {
+      "type": "choose",
+      "text": "___ he have to cook every evening?",
+      "options": [
+       "Does",
+       "Did"
+      ],
+      "answer": 0,
+      "rule": "hto",
+      "why": "Every evening: Does (he)."
+     }
+    },
+    {
+     "type": "choose",
+     "text": "___ he tired yesterday?",
+     "options": [
+      "Was",
+      "Did"
+     ],
+     "answer": 0,
+     "rule": "bep",
+     "why": "Be in the past: Was.",
+     "again": {
+      "type": "choose",
+      "text": "___ the shop open last Sunday?",
+      "options": [
+       "Was",
+       "Did"
+      ],
+      "answer": 0,
+      "rule": "bep",
+      "why": "Be in the past: Was."
+     }
+    }
+   ]
+  },
+  {
+   "name": "Write",
+   "how": "Fill the gap.",
+   "items": [
+    {
+     "type": "write",
+     "text": "___ (you / be) at the cinema last night?",
+     "answers": [
+      "Were you"
+     ],
+     "rule": "bep",
+     "why": "Past of be: Were you.",
+     "again": {
+      "type": "write",
+      "text": "___ (they / be) at school yesterday?",
+      "answers": [
+       "Were they"
+      ],
+      "rule": "bep",
+      "why": "Past of be: Were they."
+     }
+    },
+    {
+     "type": "write",
+     "text": "___ (he / be) happy now?",
+     "answers": [
+      "Is he"
+     ],
+     "rule": "ben",
+     "why": "Now: Is he.",
+     "again": {
+      "type": "write",
+      "text": "___ (we / be) late now?",
+      "answers": [
+       "Are we"
+      ],
+      "rule": "ben",
+      "why": "Now: Are we."
+     }
+    },
+    {
+     "type": "write",
+     "text": "___ (she / cook) dinner yesterday?",
+     "answers": [
+      "Did she cook"
+     ],
+     "rule": "pas",
+     "why": "Yesterday: Did + verb.",
+     "again": {
+      "type": "write",
+      "text": "___ (you / sleep) well last night?",
+      "answers": [
+       "Did you sleep"
+      ],
+      "rule": "pas",
+      "why": "Last night: Did + verb."
+     }
+    },
+    {
+     "type": "write",
+     "text": "___ (your brother / live) in Vilnius?",
+     "answers": [
+      "Does your brother live"
+     ],
+     "rule": "pre",
+     "why": "He → Does + verb.",
+     "again": {
+      "type": "write",
+      "text": "___ (your sister / work) in a bank?",
+      "answers": [
+       "Does your sister work"
+      ],
+      "rule": "pre",
+      "why": "She → Does + verb."
+     }
+    },
+    {
+     "type": "write",
+     "text": "___ (you / have to) work last Saturday?",
+     "answers": [
+      "Did you have to"
+     ],
+     "rule": "hto",
+     "why": "Last Saturday: Did you have to.",
+     "again": {
+      "type": "write",
+      "text": "___ (they / have to) wait yesterday?",
+      "answers": [
+       "Did they have to"
+      ],
+      "rule": "hto",
+      "why": "Yesterday: Did they have to."
+     }
+    },
+    {
+     "type": "write",
+     "text": "___ (they / live) near the school?",
+     "answers": [
+      "Do they live"
+     ],
+     "rule": "pre",
+     "why": "They → Do + verb.",
+     "again": {
+      "type": "write",
+      "text": "___ (you / work) on Saturdays?",
+      "answers": [
+       "Do you work"
+      ],
+      "rule": "pre",
+      "why": "You → Do + verb."
+     }
+    }
+   ]
+  },
+  {
+   "name": "Find the mistake",
+   "how": "There is one mistake in each question. Correct it right in the box.",
+   "items": [
+    {
+     "type": "fix",
+     "text": "Did you at home last night?",
+     "answers": [
+      "Were you at home last night?"
+     ],
+     "rule": "bep",
+     "why": "Be in the past: Were you…?",
+     "again": {
+      "type": "fix",
+      "text": "Did they at school yesterday?",
+      "answers": [
+       "Were they at school yesterday?"
+      ],
+      "rule": "bep",
+      "why": "Be in the past: Were they…?"
+     }
+    },
+    {
+     "type": "fix",
+     "text": "Do she live in Vilnius?",
+     "answers": [
+      "Does she live in Vilnius?"
+     ],
+     "rule": "pre",
+     "why": "She → Does.",
+     "again": {
+      "type": "fix",
+      "text": "Do he work in a bank?",
+      "answers": [
+       "Does he work in a bank?"
+      ],
+      "rule": "pre",
+      "why": "He → Does."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "Does he lives near here?",
+     "answers": [
+      "Does he live near here?"
+     ],
+     "rule": "pre",
+     "why": "After Does: live, no -s.",
+     "again": {
+      "type": "fix",
+      "text": "Does she works on Sundays?",
+      "answers": [
+       "Does she work on Sundays?"
+      ],
+      "rule": "pre",
+      "why": "After Does: work, no -s."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "Did she cooked dinner last night?",
+     "answers": [
+      "Did she cook dinner last night?"
+     ],
+     "rule": "pas",
+     "why": "After Did: cook, no -ed.",
+     "again": {
+      "type": "fix",
+      "text": "Did you slept well?",
+      "answers": [
+       "Did you sleep well?"
+      ],
+      "rule": "pas",
+      "why": "After Did: sleep."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "Is he happy yesterday?",
+     "answers": [
+      "Was he happy yesterday?"
+     ],
+     "rule": "bep",
+     "why": "Yesterday: Was.",
+     "again": {
+      "type": "fix",
+      "text": "Are you tired last night?",
+      "answers": [
+       "Were you tired last night?"
+      ],
+      "rule": "bep",
+      "why": "Last night: Were."
+     }
+    },
+    {
+     "type": "fix",
+     "text": "Do you have to wait yesterday?",
+     "answers": [
+      "Did you have to wait yesterday?"
+     ],
+     "rule": "hto",
+     "why": "Yesterday: Did.",
+     "again": {
+      "type": "fix",
+      "text": "Do they have to work last Sunday?",
+      "answers": [
+       "Did they have to work last Sunday?"
+      ],
+      "rule": "hto",
+      "why": "Last Sunday: Did."
+     }
+    }
+   ]
+  }
+ ]
+}

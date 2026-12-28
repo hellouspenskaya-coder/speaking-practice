@@ -1,0 +1,158 @@
+{
+  "kind": "grammarTest",
+  "topic": "Questions: be, Present Simple, Past Simple",
+  "level": "A2",
+  "intro": "Questions with be, Do / Does, Did and have to. 16 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "Choose the correct word.",
+      "max": 5,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "___ your sister at home last night?",
+          "options": [
+            "Was",
+            "Is",
+            "Did"
+          ],
+          "answer": 0,
+          "why": "Be in the past: Was."
+        },
+        {
+          "q": "___ you live in Vilnius now?",
+          "options": [
+            "Are",
+            "Do",
+            "Did"
+          ],
+          "answer": 1,
+          "why": "Present Simple: Do + verb."
+        },
+        {
+          "q": "___ he cook dinner yesterday?",
+          "options": [
+            "Does",
+            "Was",
+            "Did"
+          ],
+          "answer": 2,
+          "why": "Yesterday: Did + verb."
+        },
+        {
+          "q": "___ they happy at the party last week?",
+          "options": [
+            "Were",
+            "Did",
+            "Are"
+          ],
+          "answer": 0,
+          "why": "Be in the past: Were."
+        },
+        {
+          "q": "___ she have to work tomorrow?",
+          "options": [
+            "Did",
+            "Does",
+            "Is"
+          ],
+          "answer": 1,
+          "why": "Tomorrow: Does + have to."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write the missing word.",
+      "max": 6,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "",
+          "hint": "Was / Were / Is / Are",
+          "post": "you at the cinema last night?",
+          "answer": "Were",
+          "why": "Be in the past: Were you."
+        },
+        {
+          "pre": "",
+          "hint": "Was / Were / Is / Are",
+          "post": "he tired today?",
+          "answer": "Is",
+          "why": "Be now: Is he."
+        },
+        {
+          "pre": "",
+          "hint": "Do / Does / Did",
+          "post": "you sleep well last night?",
+          "answer": "Did",
+          "why": "Last night: Did."
+        },
+        {
+          "pre": "",
+          "hint": "Do / Does / Did",
+          "post": "your brother live in Kaunas now?",
+          "answer": "Does",
+          "why": "He: Does."
+        },
+        {
+          "pre": "",
+          "hint": "Do / Does / Did",
+          "post": "she cook dinner every evening?",
+          "answer": "Does",
+          "why": "Every evening, she: Does."
+        },
+        {
+          "pre": "",
+          "hint": "Do / Does / Did",
+          "post": "you have to wait for a long time yesterday?",
+          "answer": "Did",
+          "why": "Yesterday: Did."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each question.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "Does he lives in Vilnius?",
+          "corrected": "Does he live in Vilnius?",
+          "why": "After Does: live, no -s."
+        },
+        {
+          "sentence": "Were she at home yesterday?",
+          "corrected": "Was she at home yesterday?",
+          "why": "She: Was."
+        },
+        {
+          "sentence": "Do you have to worked yesterday?",
+          "corrected": "Did you have to work yesterday?",
+          "why": "Yesterday: Did you have to + work."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own questions.",
+      "max": 2,
+      "pointsLabel": "2 points: 1 for correct form, 1 for meaning",
+      "prompt": "Write two questions for a friend:",
+      "items": [
+        {
+          "prompt": "Ask about yesterday (use Did or Were / Was).",
+          "criteria": "Accept any correct question about the past: Did + subject + verb, or Was / Were + subject.",
+          "example": "Did you watch TV yesterday?"
+        },
+        {
+          "prompt": "Ask about every day (use Do or Does).",
+          "criteria": "Accept any correct Present Simple question: Do / Does + subject + verb.",
+          "example": "Does your brother live in Vilnius?"
+        }
+      ]
+    }
+  ]
+}
