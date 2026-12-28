@@ -1,80 +1,22 @@
 {
- "part-1-q1": {
+ "part-3-s4": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 22.2,
-  "wpm": 230,
-  "checkError": "fetch failed"
- },
- "part-1-q2": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 29.1,
-  "wpm": 196,
-  "checkError": "fetch failed"
- },
- "part-1-q3": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 22.4,
-  "wpm": 228,
+  "seconds": 18.46,
+  "wpm": 244,
   "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
  },
- "part-1-q4": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 23.94,
-  "wpm": 233,
-  "match": 0.957,
-  "extra": 2,
-  "heard": "I'd like to tell you it was for my health, but honestly I'd never given that a thought. And the money was a bonus rather than the reason, although the monthly parking fee at our building is shocking. No, it was one morning in March, when I sat in the same queue on the ring road for 50 minutes and watched a man on a bicycle go past me whistling. I went home that evening and dug mine out the garage. It's taken me 25 minutes ever since, whatever the weather."
- },
- "part-1-q5": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 32.59,
-  "wpm": 158,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "part-1-q6": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 28.61,
-  "wpm": 187,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "part-1-q7": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 17.97,
-  "wpm": 214,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "part-1-q8": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 23.75,
-  "wpm": 192,
-  "match": 0.987,
-  "extra": 1,
-  "heard": "I've been at it for two years, and the odd thing is that I can follow most of a film now, even without subtitles. Put me in a cafe though, and ask me to order coffee, and I go red and point at things. My teacher says it's perfectly normal, and that speaking comes later, which I hope is true, because I haven't actually got any worse. I'd just like to be able to answer back."
- },
- "part-2": {
+ "part-3-s5": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 122.1,
-  "wpm": 186,
-  "match": 0.981,
-  "extra": 8,
-  "heard": "Good evening. I'm going to talk about the summer I spent working in a mountain hut. I should say at once that I'm no climber. For nine years, I was a primary school teacher, and the highest thing I'd ever climbed was the stairs at school. I found the job by luck. I'd gone into a climbing shop to buy a pair of socks, and there was a poster on the wall asking for an assistant for the summer season. I took a photo of it on my phone and applied the same night. People always ask if I walked up with a heavy rucksack. In fact, there's no road and no cable car, and I did walk the last 3 hours, but the food, gas, and everything else heavy comes up by helicopter, twice a month, weather permitting. The hut was simple. There were bunk beds for 60 people, and we had no electricity at all, so after dark, we used gas lamps and candles. I got used to it quickly, and I've never seen so many stars. The hardest part of the job wasn't the altitude, as I'd expected, but the cooking. Imagine making soup for 40 hungry walkers on a small gas stove, three times a day, with the same two pans. We had visitors who weren't guests. I'd hoped for deer or eagles, but the animals that turned up most often were goats, which seem to know exactly when I put washing out. When it rained for days, which it did, people were stuck inside. Some read, some slept, but mostly they played cards, and I was taught three games I'd never heard of. Everyone asks about my favorite moment. It wasn't a view from a summit. It was the sunrise from the terrace at about 5:00 with a cup of tea before anybody else was up. In the village at the bottom, a farmer's wife taught me to make cheese, which sounds romantic, but mostly involves standing by a pot for hours. I'll never buy it in a shop again without thinking about it. I'm back at school now, but I've promised the children a book about it. I've got a title and about four pages, so there's a long way to go."
+  "seconds": 25.72,
+  "wpm": 194,
+  "match": 1,
+  "extra": 0,
+  "heard": "Everybody warned me that going round Europe by train would cost a fortune. I bought a pass for a month, and when I added it up afterwards, I'd spent less than on a single return flight to Rome. And the pass meant I could jump on any train I liked, so I rarely planned anything. I slept well and saw some wonderful scenery, though the weather was grey for most of it. Mainly, I keep telling my friends how little it came to."
  },
- "part-3-s1": {
+ "part-4": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 27.36,
-  "wpm": 206,
+  "seconds": 168.21,
+  "wpm": 194,
   "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "part-3-s2": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 23.85,
-  "wpm": 204,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "part-3-s3": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 23.82,
-  "wpm": 191,
-  "checkError": "fetch failed"
  }
 }
