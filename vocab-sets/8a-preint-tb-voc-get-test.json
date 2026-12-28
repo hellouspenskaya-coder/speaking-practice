@@ -1,0 +1,227 @@
+{
+  "kind": "grammarTest",
+  "topic": "8A PreInt TB voc get",
+  "level": "A2",
+  "intro": "The verb get: its different meanings and common phrases with get. 25 points.",
+  "parts": [
+    {
+      "type": "choice",
+      "title": "What does get mean in each sentence?",
+      "max": 8,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "q": "Jack had an interview and he got the job.",
+          "options": [
+            "buy / obtain",
+            "receive",
+            "become",
+            "arrive"
+          ],
+          "answer": 0,
+          "why": "get a job = obtain, find a job."
+        },
+        {
+          "q": "It's going to get colder next week.",
+          "options": [
+            "buy / obtain",
+            "receive",
+            "become",
+            "arrive"
+          ],
+          "answer": 2,
+          "why": "get + adjective = become."
+        },
+        {
+          "q": "I got an email from an old school friend.",
+          "options": [
+            "buy / obtain",
+            "receive",
+            "become",
+            "arrive"
+          ],
+          "answer": 1,
+          "why": "get an email = receive."
+        },
+        {
+          "q": "We got home at three in the morning.",
+          "options": [
+            "buy / obtain",
+            "receive",
+            "become",
+            "arrive"
+          ],
+          "answer": 3,
+          "why": "get home = arrive."
+        },
+        {
+          "q": "Could you get a newspaper at the shop?",
+          "options": [
+            "buy / obtain",
+            "receive",
+            "become",
+            "arrive"
+          ],
+          "answer": 0,
+          "why": "get a newspaper = buy."
+        },
+        {
+          "q": "I get very nervous when I speak in front of people.",
+          "options": [
+            "buy / obtain",
+            "receive",
+            "become",
+            "arrive"
+          ],
+          "answer": 2,
+          "why": "get nervous = become nervous."
+        },
+        {
+          "q": "Diana got a present from her sister.",
+          "options": [
+            "buy / obtain",
+            "receive",
+            "become",
+            "arrive"
+          ],
+          "answer": 1,
+          "why": "get a present = receive."
+        },
+        {
+          "q": "Do you think we'll get to the airport on time?",
+          "options": [
+            "buy / obtain",
+            "receive",
+            "become",
+            "arrive"
+          ],
+          "answer": 3,
+          "why": "get to a place = arrive."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Write get in the correct form and the word in brackets. Then ask and answer the questions with your teacher.",
+      "max": 10,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "pre": "What's the best way to",
+          "hint": "get + fit",
+          "post": "? Yoga or running?",
+          "answer": "get fit",
+          "why": "to + get: the base form."
+        },
+        {
+          "pre": "When did your parents",
+          "hint": "get + married",
+          "post": "?",
+          "answer": "get married",
+          "why": "did + get: the base form."
+        },
+        {
+          "pre": "What time do you usually",
+          "hint": "get + up",
+          "post": "on Sundays?",
+          "answer": "get up",
+          "why": "do + get: the base form."
+        },
+        {
+          "pre": "Do you",
+          "hint": "get + on",
+          "post": "well with your neighbours?",
+          "answer": "get on",
+          "why": "get on well with someone."
+        },
+        {
+          "pre": "What do you do when you",
+          "hint": "get + nervous",
+          "post": "?",
+          "answer": "get nervous",
+          "why": "when you + get."
+        },
+        {
+          "pre": "How long does it take you to",
+          "hint": "get + home",
+          "post": "after work?",
+          "answer": "get home",
+          "why": "to + get: the base form."
+        },
+        {
+          "pre": "Where do you usually",
+          "hint": "get + tickets",
+          "post": "for concerts?",
+          "answer": "get tickets",
+          "why": "do + get: the base form."
+        },
+        {
+          "pre": "Have you ever",
+          "hint": "get + lost",
+          "post": "in a new city?",
+          "answer": "got lost",
+          "alt": [
+            "gotten lost"
+          ],
+          "why": "have you ever + past participle: got (or gotten in American English)."
+        },
+        {
+          "pre": "Is the weather",
+          "hint": "get + colder",
+          "post": "where you live?",
+          "answer": "getting colder",
+          "why": "is + -ing: the weather is getting colder."
+        },
+        {
+          "pre": "Did you",
+          "hint": "get + a present",
+          "post": "for your last birthday?",
+          "answer": "get a present",
+          "why": "did + get: the base form."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Find and correct the mistake in each sentence.",
+      "max": 3,
+      "pointsLabel": "1 point each",
+      "items": [
+        {
+          "sentence": "We get married in 2019.",
+          "corrected": "We got married in 2019.",
+          "why": "2019 is the past, so got."
+        },
+        {
+          "sentence": "Do you get on well to your brother?",
+          "corrected": "Do you get on well with your brother?",
+          "why": "get on with someone."
+        },
+        {
+          "sentence": "It's going to get more cold tomorrow.",
+          "corrected": "It's going to get colder tomorrow.",
+          "why": "cold + -er = colder."
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Write your own sentences with get.",
+      "max": 4,
+      "pointsLabel": "2 points each: 1 for correct form, 1 for meaning and use",
+      "prompt": "Write:",
+      "items": [
+        {
+          "prompt": "One question for your partner with get up, get on or get home.",
+          "criteria": "Accept any correct question with the right form of get.",
+          "example": "What time do you get home on Fridays?"
+        },
+        {
+          "prompt": "One sentence about what makes you get angry or nervous.",
+          "criteria": "Accept any correct sentence with get + angry / nervous / stressed.",
+          "example": "I get nervous when I speak English on the phone."
+        }
+      ]
+    }
+  ]
+}

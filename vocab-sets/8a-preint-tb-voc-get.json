@@ -1,0 +1,1130 @@
+{
+  "topic": "8A PreInt TB voc get",
+  "level": "A2",
+  "mixModes": true,
+  "rounds": 2,
+  "modes": [
+    "multipleChoice",
+    "multipleChoiceReverse",
+    "matchingDef",
+    "listening",
+    "contextGap",
+    "fillLetters",
+    "letterScramble",
+    "phraseBuilder",
+    "dictationNoImage"
+  ],
+  "antonymPairs": [
+    [
+      "get married",
+      "get divorced"
+    ],
+    [
+      "get better",
+      "get worse"
+    ]
+  ],
+  "items": [
+    {
+      "id": "item_1",
+      "type": "phrase",
+      "text": "get married",
+      "definition": "to become husband and wife",
+      "example": "They got married in 2019.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "married"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "They have a wedding in June. They want to get married.",
+      "gapForm": "married",
+      "gapRivals": [],
+      "gapDistractors": [
+        "lost",
+        "tired",
+        "divorced"
+      ],
+      "gapExtras": [
+        {
+          "s": "Last year my sister got married.",
+          "f": "got",
+          "d": [
+            "get",
+            "gets",
+            "getting"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_2",
+      "type": "phrase",
+      "text": "get divorced",
+      "definition": "to end a marriage",
+      "example": "Her parents got divorced.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "divorced"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "They didn't love each other, so they got divorced.",
+      "gapForm": "divorced",
+      "gapRivals": [],
+      "gapDistractors": [
+        "married",
+        "lost",
+        "fit"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_3",
+      "type": "phrase",
+      "text": "get fit",
+      "definition": "to become strong and healthy",
+      "example": "I want to get fit.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "fit"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I run every day because I want to get fit.",
+      "gapForm": "fit",
+      "gapRivals": [],
+      "gapDistractors": [
+        "lost",
+        "angry",
+        "divorced"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_4",
+      "type": "phrase",
+      "text": "get better",
+      "definition": "to become well again after being ill",
+      "example": "I hope you get better soon.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "better"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I'm ill today, but I hope to get better soon.",
+      "gapForm": "better",
+      "gapRivals": [],
+      "gapDistractors": [
+        "worse",
+        "lost",
+        "married"
+      ],
+      "gapExtras": [
+        {
+          "s": "My cold is getting better now.",
+          "f": "getting",
+          "d": [
+            "get",
+            "got",
+            "gets"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_5",
+      "type": "phrase",
+      "text": "get worse",
+      "definition": "to become more ill or more bad",
+      "example": "The weather is getting worse.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "worse"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The weather is bad now, and the news says it will get worse.",
+      "gapForm": "worse",
+      "gapRivals": [],
+      "gapDistractors": [
+        "fit",
+        "lost",
+        "ready"
+      ],
+      "gapExtras": [
+        {
+          "s": "Look! The rain is getting worse.",
+          "f": "getting",
+          "d": [
+            "get",
+            "got",
+            "gets"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_6",
+      "type": "phrase",
+      "text": "get lost",
+      "definition": "to not know where you are",
+      "example": "I got lost on the way.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "lost"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I don't know this city. I'm afraid I will get lost.",
+      "gapForm": "lost",
+      "gapRivals": [],
+      "gapDistractors": [
+        "married",
+        "fit",
+        "ready"
+      ],
+      "gapExtras": [
+        {
+          "s": "Have you ever got lost in a big city?",
+          "f": "got",
+          "d": [
+            "get",
+            "gets",
+            "getting"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_7",
+      "type": "phrase",
+      "text": "get angry",
+      "definition": "to become angry",
+      "example": "Don't get angry!",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "angry"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "He shouted at the waiter because he got angry.",
+      "gapForm": "angry",
+      "gapRivals": [],
+      "gapDistractors": [
+        "fit",
+        "ready",
+        "divorced"
+      ],
+      "gapExtras": [
+        {
+          "s": "Whenever Tom is late, my dad gets angry.",
+          "f": "gets",
+          "d": [
+            "get",
+            "got",
+            "getting"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_8",
+      "type": "phrase",
+      "text": "get nervous",
+      "definition": "to become worried before something",
+      "example": "I get nervous before exams.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "nervous"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I always get nervous before an exam.",
+      "gapForm": "nervous",
+      "gapRivals": [],
+      "gapDistractors": [
+        "married",
+        "lost",
+        "divorced"
+      ],
+      "gapExtras": [
+        {
+          "s": "Yesterday I got very nervous before my test.",
+          "f": "got",
+          "d": [
+            "get",
+            "gets",
+            "getting"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_9",
+      "type": "phrase",
+      "text": "get stressed",
+      "definition": "to feel too much pressure",
+      "example": "I get stressed at work.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "stressed"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "When I have too much work, I get stressed.",
+      "gapForm": "stressed",
+      "gapRivals": [],
+      "gapDistractors": [
+        "married",
+        "fit",
+        "divorced"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_10",
+      "type": "phrase",
+      "text": "get tired",
+      "definition": "to need to rest",
+      "example": "I get tired after work.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "tired"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I run ten kilometres and I get tired.",
+      "gapForm": "tired",
+      "gapRivals": [],
+      "gapDistractors": [
+        "married",
+        "divorced",
+        "lost"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_11",
+      "type": "phrase",
+      "text": "get ready",
+      "definition": "to prepare",
+      "example": "I must get ready now.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "ready"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "The party is at eight, so I must get ready now.",
+      "gapForm": "ready",
+      "gapRivals": [],
+      "gapDistractors": [
+        "lost",
+        "divorced",
+        "angry"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_12",
+      "type": "phrase",
+      "text": "get home",
+      "definition": "to arrive at your home",
+      "example": "We got home late.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "home"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I work late, so I don't get home until nine.",
+      "gapForm": "home",
+      "gapRivals": [],
+      "gapDistractors": [
+        "married",
+        "lost",
+        "divorced"
+      ],
+      "gapExtras": [
+        {
+          "s": "We got home late last night.",
+          "f": "got",
+          "d": [
+            "get",
+            "gets",
+            "getting"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_13",
+      "type": "phrase",
+      "text": "get to work",
+      "definition": "to arrive at your job",
+      "example": "I get to work at nine.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "to",
+        "work"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I take the bus, so I get to work at nine.",
+      "gapForm": "work",
+      "gapRivals": [],
+      "gapDistractors": [
+        "tired",
+        "fit",
+        "angry"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_14",
+      "type": "phrase",
+      "text": "get up",
+      "definition": "to leave your bed",
+      "example": "I get up at six.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "up"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I get up at six every morning.",
+      "gapForm": "up",
+      "gapRivals": [],
+      "gapDistractors": [
+        "fit",
+        "lost",
+        "angry"
+      ],
+      "gapExtras": [
+        {
+          "s": "Yesterday I got up at five.",
+          "f": "got",
+          "d": [
+            "get",
+            "gets",
+            "getting"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_15",
+      "type": "phrase",
+      "text": "get on with",
+      "definition": "to have a good relationship with someone",
+      "example": "I get on well with my sister.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "on",
+        "with"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I get on well with my sister. We never argue.",
+      "gapForm": "on",
+      "gapRivals": [],
+      "gapDistractors": [
+        "up",
+        "in",
+        "out"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_16",
+      "type": "phrase",
+      "text": "get a present",
+      "definition": "to receive a gift",
+      "example": "I got a present from Anna.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "a",
+        "present"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "It's her birthday. I want to get her a present.",
+      "gapForm": "present",
+      "gapRivals": [],
+      "gapDistractors": [
+        "tired",
+        "lost",
+        "ready"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_17",
+      "type": "phrase",
+      "text": "get a text message",
+      "definition": "to receive a message on your phone",
+      "example": "I got a text message from Pete.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "a",
+        "text",
+        "message"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I didn't answer because I didn't get your text message.",
+      "gapForm": "message",
+      "gapRivals": [],
+      "gapDistractors": [
+        "tired",
+        "lost",
+        "ready"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_18",
+      "type": "phrase",
+      "text": "get an email",
+      "definition": "to receive a message on your computer",
+      "example": "I got an email from an old friend.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "an",
+        "email"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I got an email from my old friend yesterday.",
+      "gapForm": "email",
+      "gapRivals": [],
+      "gapDistractors": [
+        "tired",
+        "lost",
+        "ready"
+      ],
+      "gapExtras": [
+        {
+          "s": "Does she get many emails?",
+          "f": "get",
+          "d": [
+            "gets",
+            "got",
+            "getting"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_19",
+      "type": "phrase",
+      "text": "get a job",
+      "definition": "to find work",
+      "example": "He wants to get a job in a shop.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "a",
+        "job"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "He is twenty and he wants to get a job in a shop.",
+      "gapForm": "job",
+      "gapRivals": [],
+      "gapDistractors": [
+        "tired",
+        "lost",
+        "ready"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_20",
+      "type": "phrase",
+      "text": "get tickets",
+      "definition": "to buy tickets",
+      "example": "We got tickets for the concert.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "tickets"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "We want to see the concert, so we must get tickets.",
+      "gapForm": "tickets",
+      "gapRivals": [],
+      "gapDistractors": [
+        "lost",
+        "tired",
+        "angry"
+      ],
+      "gapExtras": [
+        {
+          "s": "We got tickets for the concert yesterday.",
+          "f": "got",
+          "d": [
+            "get",
+            "gets",
+            "getting"
+          ]
+        }
+      ],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_21",
+      "type": "phrase",
+      "text": "get a newspaper",
+      "definition": "to buy a newspaper",
+      "example": "Can you get a newspaper?",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "a",
+        "newspaper"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "I'm going to the shop. Do you want me to get a newspaper?",
+      "gapForm": "newspaper",
+      "gapRivals": [],
+      "gapDistractors": [
+        "tired",
+        "lost",
+        "ready"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    },
+    {
+      "id": "item_22",
+      "type": "phrase",
+      "text": "get the bus",
+      "definition": "to travel by bus",
+      "example": "I get the bus to work.",
+      "phonetic": "",
+      "chunks": [
+        "get",
+        "the",
+        "bus"
+      ],
+      "phraseSplitIndex": 1,
+      "image": null,
+      "audio": null,
+      "imageHint": "",
+      "imageQuery": "",
+      "illustrable": false,
+      "wantsImage": false,
+      "gapSentence": "My car is broken, so I get the bus to work.",
+      "gapForm": "bus",
+      "gapRivals": [],
+      "gapDistractors": [
+        "lost",
+        "tired",
+        "fit"
+      ],
+      "gapExtras": [],
+      "requiresPreposition": false,
+      "correctPreposition": "",
+      "prepositionSentence": "",
+      "wordFamily": [],
+      "wordFormationSentence": "",
+      "wordFormationAnswer": "",
+      "isCollocation": false,
+      "collocationSentence": "",
+      "collocationAnswer": "",
+      "collocationDistractors": [],
+      "isVerb": false,
+      "pastSimple": "",
+      "pastParticiple": "",
+      "verbSentence": "",
+      "verbAnswer": ""
+    }
+  ],
+  "stories": [
+    {
+      "stories": [
+        {
+          "src": "claude",
+          "label": "The wedding",
+          "strip": [],
+          "text": "Sam and Kate want to {1} in June. First, they want to {2}, so they run every day. Sam has to {3} at six o'clock. Kate doesn't want to {4} before the wedding. Sam's friend Tom is late. He doesn't know the town and he is afraid to {5}. Tom is going to {6} to the church. After the party, Sam and Kate hope to {7} from everyone, and they want to {8} before midnight.",
+          "gaps": [
+            {
+              "a": "get married",
+              "b": "get married"
+            },
+            {
+              "a": "get fit",
+              "b": "get fit"
+            },
+            {
+              "a": "get up",
+              "b": "get up"
+            },
+            {
+              "a": "get nervous",
+              "b": "get nervous"
+            },
+            {
+              "a": "get lost",
+              "b": "get lost"
+            },
+            {
+              "a": "get the bus",
+              "b": "get the bus"
+            },
+            {
+              "a": "get a present",
+              "b": "get a present"
+            },
+            {
+              "a": "get home",
+              "b": "get home"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
