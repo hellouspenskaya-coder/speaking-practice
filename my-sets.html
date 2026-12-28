@@ -118,7 +118,6 @@ details.home{font-size:14px;color:var(--muted)}details.home summary{cursor:point
     var ticks=data.ticks||{};
     var tasks=(data.deliveries||[]).map(function(d){return {id:d.id,title:d.title,url:d.url,date:d.sent,meta:d.label,words:wordsHref(d.url)}})
       .concat((data.notionLessons||[]).map(function(n){return {id:n.id,title:n.title,url:n.url,date:n.date,meta:'Lesson'}}))
-      .concat((data.homework||[]).map(function(h){return {id:h.id,title:h.text,date:h.date,meta:'Homework from our lesson',hw:true}}))
       .sort(function(a,b){return (b.date||'').localeCompare(a.date||'')});
 
     // A good word for what is done: this month, week by week, and the whole way
