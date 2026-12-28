@@ -1,122 +1,80 @@
 {
- "teens-a2/part-27": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 18.48,
-  "wpm": 166,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "teens-a2/part-28": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 25.7,
-  "wpm": 159,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "teens-a2/part-29": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 24.14,
-  "wpm": 164,
-  "match": 0.939,
-  "extra": 5,
-  "heard": "Good morning, everybody. Sports Day is on Friday, the 9th of June. We start at 9:30 on the school field. There are races, a long jump, and a football match. Every class has a different colour. Class 7B is yellow. Please bring a hat and a bottle of water. Parents can come at 11:00. After the games, we have a picnic lunch in the yard."
- },
- "teens-a2/part-30": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 22.17,
-  "wpm": 179,
-  "match": 0.924,
-  "extra": 5,
-  "heard": "Good afternoon, can I help you? Yes, we have a booking under the name Brown for four people. Yes, a family room for three nights. It's room 214 on the second floor. What time is breakfast? From 7:00 to 10:00 in the restaurant. Is there a pool? Yes, on the roof, and the wi-fi is free. The password is on your key card."
- },
- "teens-a2/part-31": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 16.71,
-  "wpm": 165,
-  "match": 0.804,
-  "extra": 5,
-  "heard": "Attention please, flight BA452 to London is now boarding at gate 12. Passengers must have their passports and boarding passes ready. The flight leaves at 10:45. Passengers for the flight to Rome, your flight is delayed by 1 hour. Thank you."
- },
- "teens-a2/part-32": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 19.83,
-  "wpm": 179,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "farm-a2/part-1": {
+ "part-1-q1": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 40.07,
-  "wpm": 208,
-  "match": 0.964,
-  "extra": 6,
-  "heard": "Mr. Lucas, you started your farm two years ago. How big is it? It's small. I have 40 hectares and a herd of 50 cows. That sounds like a lot of work. What does a normal day look like? I get up at 5:00. First, I feed the cows, then I milk them. We milk them twice a day, so I do it again in the evening. Do you work alone? No, my brother helps me. He drives the tractor and he looks after the calves. We also have a big barn for the animals in winter. And where does the milk go? A truck collects it every second day and takes it to a dairy in Kanas. Is it a happy job? Yes, but it's hard. I never have a holiday. Maybe next year I'll take one week."
+  "seconds": 22.2,
+  "wpm": 230,
+  "checkError": "fetch failed"
  },
- "farm-a2/part-2": {
+ "part-1-q2": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 29.1,
+  "wpm": 196,
+  "checkError": "fetch failed"
+ },
+ "part-1-q3": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 22.4,
+  "wpm": 228,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "part-1-q4": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 23.94,
+  "wpm": 233,
+  "match": 0.957,
+  "extra": 2,
+  "heard": "I'd like to tell you it was for my health, but honestly I'd never given that a thought. And the money was a bonus rather than the reason, although the monthly parking fee at our building is shocking. No, it was one morning in March, when I sat in the same queue on the ring road for 50 minutes and watched a man on a bicycle go past me whistling. I went home that evening and dug mine out the garage. It's taken me 25 minutes ever since, whatever the weather."
+ },
+ "part-1-q5": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 32.59,
+  "wpm": 158,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "part-1-q6": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 28.61,
+  "wpm": 187,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "part-1-q7": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 17.97,
+  "wpm": 214,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "part-1-q8": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "seconds": 23.75,
+  "wpm": 192,
+  "match": 0.987,
+  "extra": 1,
+  "heard": "I've been at it for two years, and the odd thing is that I can follow most of a film now, even without subtitles. Put me in a cafe though, and ask me to order coffee, and I go red and point at things. My teacher says it's perfectly normal, and that speaking comes later, which I hope is true, because I haven't actually got any worse. I'd just like to be able to answer back."
+ },
+ "part-2": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 50.67,
-  "wpm": 162,
-  "match": 0.92,
+  "seconds": 122.1,
+  "wpm": 186,
+  "match": 0.981,
   "extra": 8,
-  "heard": "Good morning. I'm worried about my costs. Everything is more expensive this year. Let's look at your bills. What is the biggest problem? Fuel. I now pay €1.80 for a liter. Last year it was €1.40. And electricity? The bill for the milking machines is twice as high as before. Can you afford a new machine? A modern one uses less electricity. Not now. But my old machine needs a repair every month. A new spare part cost €90. Then I suggest this. First, repair the old machine one more time. Second, cut costs on fuel. Use the tractor only when you really need it. And third, save some money every month for a new machine. That makes sense. Thank you. Come back in 3 months and we'll check the bills again."
+  "heard": "Good evening. I'm going to talk about the summer I spent working in a mountain hut. I should say at once that I'm no climber. For nine years, I was a primary school teacher, and the highest thing I'd ever climbed was the stairs at school. I found the job by luck. I'd gone into a climbing shop to buy a pair of socks, and there was a poster on the wall asking for an assistant for the summer season. I took a photo of it on my phone and applied the same night. People always ask if I walked up with a heavy rucksack. In fact, there's no road and no cable car, and I did walk the last 3 hours, but the food, gas, and everything else heavy comes up by helicopter, twice a month, weather permitting. The hut was simple. There were bunk beds for 60 people, and we had no electricity at all, so after dark, we used gas lamps and candles. I got used to it quickly, and I've never seen so many stars. The hardest part of the job wasn't the altitude, as I'd expected, but the cooking. Imagine making soup for 40 hungry walkers on a small gas stove, three times a day, with the same two pans. We had visitors who weren't guests. I'd hoped for deer or eagles, but the animals that turned up most often were goats, which seem to know exactly when I put washing out. When it rained for days, which it did, people were stuck inside. Some read, some slept, but mostly they played cards, and I was taught three games I'd never heard of. Everyone asks about my favorite moment. It wasn't a view from a summit. It was the sunrise from the terrace at about 5:00 with a cup of tea before anybody else was up. In the village at the bottom, a farmer's wife taught me to make cheese, which sounds romantic, but mostly involves standing by a pot for hours. I'll never buy it in a shop again without thinking about it. I'm back at school now, but I've promised the children a book about it. I've got a title and about four pages, so there's a long way to go."
  },
- "farm-a2/part-3": {
+ "part-3-s1": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 38.18,
-  "wpm": 176,
+  "seconds": 27.36,
+  "wpm": 206,
   "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
  },
- "farm-a2/part-4": {
+ "part-3-s2": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 36.099958,
-  "wpm": 171,
-  "match": 1,
-  "extra": 0,
-  "heard": "Peter, did you see the forecast? There will be frost tonight. Yes, it's terrible. My apple trees have flowers now. How cold will it be? Minus four. If it's colder than minus two, the flowers die and we have no apples in autumn. Can you do something? I'll light small fires between the trees and my son will cover the youngest trees with plastic. Last year the storm broke our greenhouse, and then the flood in June spoiled all the strawberries. I remember. Spring is always a worry. Let's check the trees together tomorrow morning. I'll call you. Good. Call me at seven."
+  "seconds": 23.85,
+  "wpm": 204,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
  },
- "farm-a2/part-5": {
+ "part-3-s3": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 36.78,
-  "wpm": 189,
-  "match": 0.922,
-  "extra": 10,
-  "heard": "Fresh Foods warehouse. Good morning. Hello. This is Martin from Green Valley Farm. I have an order for tomorrow. 200 crates of tomatoes. Yes, I see it. What time will your lorry arrive? At 6:00 in the morning. Sorry, 6:00 is too early. Our warehouse opens at 7:00. Can you come at 7:30? Okay. And do you need labels on the crates? Yes. Please put a label with the date and the name of your farm on every crate. The supermarket checks the quality of the tomatoes. If they are not fresh, they send them back. Don't worry, we pick them this afternoon. Perfect. Two workers will help you to unload the lorry."
- },
- "farm-a2/part-6": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 39.88,
-  "wpm": 179,
-  "match": 0.924,
-  "extra": 6,
-  "heard": "Hello, Mr. Petros. We want to buy your honey for our shops in Germany. That's great news. How much do you need? 500 jars every month. Can you do this? Yes, I can. My bees make enough honey. But I need to know the price. We pay €4 for one jar. You pack the jars in boxes of 12. Okay. What about the paperwork? I've never exported anything before. Don't worry, we have a transport company. They will do the customs forms. You only sign the order and give them the shipment on Friday. When do you need the first delivery? The deadline is the end of the month. That's fine. I'll start to pack tomorrow."
- },
- "farm-a2/part-7": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 41.79,
-  "wpm": 152,
-  "match": 0.896,
-  "extra": 9,
-  "heard": "Good evening , everybody. Welcome to our meeting. This is the agenda. First, the new storage building. Second, a shared tractor. Third, our Christmas party. Can I suggest something about the tractor? Many of us only need one for 2 months. Why don't we buy one and share it? Good idea. How much does a used tractor cost? About €20,000. 10 members can pay €2,000 each. I agree. But who will drive it and who will repair it? My neighbor, Alges, is a mechanic. He can look after it. Wonderful. Let's discuss the building after the break. We meet again in 15 minutes."
- },
- "farm-a2/part-8": {
-  "model": "gemini-3.8-flash-tts",
-  "seconds": 41.28,
-  "wpm": 166,
-  "match": 0.842,
-  "extra": 10,
-  "heard": "Good morning. How can I help? I'd like to borrow money for a new greenhouse. It costs €30,000. How much savings do you have? I have €5,000 in my account. Then you need €25,000. Our loan is for 10 years. The monthly payment is about €250. That's okay. What about the rate? At the moment, it is 4% a year. Do I have to bring any documents? Yes. Please bring your business plan and your tax papers from last year. You can apply online, too. When we have everything, you will sign the contract here. How long will it take? About two weeks."
- },
- "farm-a2/part-9": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 46.74,
-  "wpm": 167,
-  "match": 0.938,
-  "extra": 8,
-  "heard": "Look at this house, Pous. It's in a village, 40 kilometers from the city. It's beautiful, and it has a big garden. But I'm worried about the commute. I drive to work every day. 40 minutes in the morning and 40 in the evening. It's not too bad, and we can listen to music. True, what else? Is there a shop? There's a small village shop, but the supermarket is 10 kilometers away. The school bus stops near the house. Nice, the children can go to school by bus. What about the neighbors? There are only two houses nearby. It's very quiet and the air is so fresh. And we'll have more space for the dog. So, shall we call the owner? Yes, let's go and see it on Saturday."
- },
- "farm-a2/part-10": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 33.33,
-  "wpm": 221,
-  "match": 0.959,
-  "extra": 6,
-  "heard": "Chamber of Agriculture helpline, how can I help? Hello. I want to ask about a grant. I'd like to buy solar panels for my farm. Yes, we have a grant for that. The state pays 40%. Great. How do I get it? First, you need to fill in a form and send three documents. Your land papers, an offer from the company, and your bank details. Can I send them by email? Yes, but you also need to come to our office for an appointment. We have time on Tuesday at 10:00 or on Thursday at 2:00. Thursday, please. Okay, I'm writing it down. I'll also send you a leaflet about a free training course for young farmers. Thank you very much."
+  "seconds": 23.82,
+  "wpm": 191,
+  "checkError": "fetch failed"
  }
 }
