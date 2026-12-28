@@ -319,7 +319,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     // a note for the student: on their page (up to two weeks) and in the next email (morning or Send now)
     var nIn=el('textarea');nIn.rows=2;nIn.value=l.note?l.note.text:'';nIn.placeholder='Homework, a word about the lesson, a greeting. '+l.student.split(' ')[0]+' sees it on their page and gets it in the next email';
     nIn.style.cssText='font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box';
-    var nf=field('Note for '+l.student.split(' ')[0],nIn);bt.appendChild(nf);
+    var nf=field('Note for '+l.student.split(' ')[0],nIn);nIn.rows=2;nIn.style.minHeight='0';
+    // folded behind a small button: needed rarely
+    var nb=el('button','b mini','Note for '+l.student.split(' ')[0]+'…');nb.type='button';nb.style.alignSelf='flex-start';nb.onclick=function(){nb.hidden=true;nf.hidden=false;nIn.focus()};nf.hidden=!l.note;nb.hidden=!!l.note;bt.appendChild(nb);bt.appendChild(nf);
     if(l.note)nf.appendChild(el('div','sub',l.note.sent?'Emailed. Still on their page for two weeks or until a newer note.':'Goes with the next email (tomorrow morning or Send now).'));
 
     // price, status, payment
@@ -524,6 +526,13 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       return c;
     }
 
+    // About the student: the Notes toggle of their Notion page, and a line to add during the lesson
+    if(dk.about){var ab=el('details','rem');ab.open=true;var abs=el('summary',null,'About '+l.student.split(' ')[0]+(dk.about.lines.length?'':' (no notes yet)'));ab.appendChild(abs);
+      var abl=el('div');abl.style.cssText='display:flex;flex-direction:column;gap:2px;font-size:14px;white-space:pre-wrap';
+      function drawAb(lines){abl.textContent='';lines.forEach(function(t){abl.appendChild(el('div',null,t))})}drawAb(dk.about.lines);ab.appendChild(abl);
+      var ar=el('div','row');ar.style.marginTop='6px';var ai=el('input');ai.placeholder='Add a line (saved to Notes in Notion)';ai.style.cssText='flex:1;min-width:180px;min-height:38px;font:inherit;font-size:14px;padding:4px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)';
+      var ak=el('button','b mini','Add');ak.type='button';ak.onclick=function(){var t=ai.value.trim();if(!t)return;busy(ak,true);api('lessonsAbout',{body:{studentId:l.studentId,text:t}}).then(function(j){dk.about=j.about;drawAb(j.about.lines);ai.value='';abs.textContent='About '+l.student.split(' ')[0]}).catch(function(e){alert(e.message)}).then(function(){busy(ak,false)})};
+      ai.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();ak.click()}});ar.appendChild(ai);ar.appendChild(ak);ab.appendChild(ar);bd.appendChild(ab)}
     // jump to this student's lesson before or after this one
     if(dk.nav&&(dk.nav.prev||dk.nav.next)){var nv=el('div','row');nv.style.justifyContent='space-between';
       [['prev','← '],['next','']].forEach(function(x){var t=dk.nav[x[0]];var sp=el('span');if(t){var b=el('button','b mini',x[0]==='prev'?'← '+l.student.split(' ')[0]+' '+dname(t.date)+' '+(+t.date.slice(8))+'.'+t.date.slice(5,7)+' '+t.time:l.student.split(' ')[0]+' '+dname(t.date)+' '+(+t.date.slice(8))+'.'+t.date.slice(5,7)+' '+t.time+' →');b.type='button';
