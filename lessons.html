@@ -398,13 +398,13 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         price:pIn.value===''?null:+pIn.value,payment:+amt.value>0?meth.value:undefined,payDate:+amt.value>0?md.value:undefined,received:+amt.value>0?{amount:+amt.value,method:meth.value,date:md.value}:null,
         idea:ideaDirty?ta2.value.trim():null};
       api('lessonsWrite',{body:body}).then(function(j){
-        setDraft(dkey,null);if(+amt.value>0)dk.paidOn=(dk.paidOn||[]).concat([{amount:+amt.value,method:meth.value}]);var nt0=nIn.value.trim();l.note=nt0?{text:nt0,sent:!!(l.note&&l.note.sent&&l.note.text===nt0)}:null;l.written=true;l.hw=chosen.length>0||!!hIn.value.trim()||kind.value==='late';
+        setDraft(dkey,null);if(+amt.value>0&&md.value===data.date)dk.paidOn=(dk.paidOn||[]).concat([{amount:+amt.value,method:meth.value}]);var nt0=nIn.value.trim();l.note=nt0?{text:nt0,sent:!!(l.note&&l.note.sent&&l.note.text===nt0)}:null;l.written=true;l.hw=chosen.length>0||!!hIn.value.trim()||kind.value==='late';
         var r=j.result,t=r.created?'Saved: new row in Progress.':'Saved: Progress row updated.';
         if(r.addedToLesson)t+=' '+r.addedToLesson+' assignment(s) added to the lesson.';
         if(r.sentToQueue)t+=' '+r.sentToQueue+' set(s) put in To send.';
         if(r.moneyRow)t+=' Payment added to Money Flow.';
         if(ideaDirty)t+=' Next note saved.';
-        var keep=l.desk&&l.desk.money;l.desk=j.desk;if(!l.desk.money&&keep)l.desk.money=keep;
+        var keep=l.desk&&l.desk.money;l.desk=j.desk;if(!l.desk.money&&keep)l.desk.money=keep;if(!l.desk.paidOn)l.desk.paidOn=dk.paidOn;
         SAVED[l.id]=nowHM();loadMissing();var nc=card(l,data,true);c0.replaceWith(nc);nc.querySelector('.msg.saved').textContent=t;
       }).catch(function(e){say(m,e.message,1);busy(sv,false)});
     };
@@ -472,7 +472,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         if(v===mo.payer)return;
         if(!confirm('From '+dmy(data.date)+'.'+data.date.slice(0,4)+': '+(v==='self'?l.student+' pays for themselves':v+' pays for '+l.student)+'?')){sel.value=mo.payer;return}
         sel.disabled=true;say(m,'Saving…');
-        api('lessonsPayer',{body:{studentId:l.studentId,studentName:l.student,payer:v,from:data.date,date:data.date}}).then(function(j){l.desk=j.desk;var nc=card(l,data,true);c.replaceWith(nc)}).catch(function(e){say(m,e.message,1);sel.disabled=false;sel.value=mo.payer})};
+        api('lessonsPayer',{body:{studentId:l.studentId,studentName:l.student,payer:v,from:data.date,date:data.date}}).then(function(j){if(!j.desk.paidOn)j.desk.paidOn=dk.paidOn;l.desk=j.desk;var nc=card(l,data,true);c.replaceWith(nc)}).catch(function(e){say(m,e.message,1);sel.disabled=false;sel.value=mo.payer})};
       r.appendChild(sel);r.appendChild(m);b.appendChild(r);
     }
     return b;
@@ -581,7 +581,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         sn.onclick=function(){busy(sn,true);say(sm,'Sending…');api('lessonsSendNow',{body:{studentId:l.studentId,studentName:l.student,date:data.date}}).then(function(j){
           var d=j.delivery||{};
           if(d.mode&&d.mode.indexOf('dry')===0){say(sm,'Delivery is in dry-run mode: nothing was sent.',1);busy(sn,false);return}
-          if(j.desk){var keep=l.desk.money;l.desk=j.desk;if(!l.desk.money)l.desk.money=keep}
+          if(j.desk){var keep=l.desk.money;if(!j.desk.paidOn)j.desk.paidOn=dk.paidOn;l.desk=j.desk;if(!l.desk.money)l.desk.money=keep}
           var nc=card(l,data,true);c.replaceWith(nc);
           nc.querySelector('.msg.saved').textContent=(d.sent&&d.sent.length?'Sent: '+d.sent.length+' email'+(d.sent.length>1?'s':'')+' went out.':'Nothing went out.')+(d.failed&&d.failed.length?' Failed: '+d.failed.map(function(f){return f.to}).join(', '):'')+(d.pageOnly&&d.pageOnly.length?' On their page only (no email): '+d.pageOnly.join('; ')+'.':'')+(d.notSent&&d.notSent.length?' Not sent: '+d.notSent.join('; ')+'.':'')+(d.alreadyAssigned&&d.alreadyAssigned.length?' Skipped, given before: '+d.alreadyAssigned.join('; ')+'.':'');
         }).catch(function(e){say(sm,e.message,1);busy(sn,false)})};
