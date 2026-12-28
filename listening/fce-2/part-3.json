@@ -1,0 +1,79 @@
+{
+ "title": "FCE Listening Test 2 Part 3",
+ "name": "Long Journeys",
+ "intro": "You will hear five people talking about long journeys they have made. For questions 19–23, choose from the list (A–H) what each speaker enjoyed most about their journey. There are three extra letters which you do not need to use. Listen to each speaker twice.",
+ "words": "fce-listening-test-2-part-3-words",
+ "type": "match",
+ "options": [
+  "meeting people from different countries",
+  "having time to think",
+  "seeing places I would never otherwise visit",
+  "eating local food",
+  "being able to work on the way",
+  "spending less money than expected",
+  "not having to hurry",
+  "watching the weather change"
+ ],
+ "questions": [
+  {
+   "n": 19,
+   "label": "Speaker 1",
+   "key": 1,
+   "audio": "part-3-s1.mp3",
+   "script": [
+    [
+     "Speaker 1",
+     "I took the train across Canada, four days, because I'd just left a job and had no idea what to do next. I'd packed a pile of books, and I read about one and a half of them. Mostly I sat by the window, watching the lakes go by, and my head slowly emptied out. I did chat to a retired couple from Osaka over dinner, which was fun. But what I remember is that by the third day I knew exactly what I wanted to do, and I've been doing it ever since."
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "label": "Speaker 2",
+   "key": 2,
+   "audio": "part-3-s2.mp3",
+   "script": [
+    [
+     "Speaker 2",
+     "Our coach broke down outside a town I'd never heard of, and we had to wait five hours for another one. I wasn't pleased, until I walked into the centre and found a market, a monastery and a man selling the best cherries I've ever eaten. It's not on any list of places you must see. Looking back, the whole trip was like that: little places that nobody has told you to visit. I've stopped planning my trips so carefully since."
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "label": "Speaker 3",
+   "key": 0,
+   "audio": "part-3-s3.mp3",
+   "script": [
+    [
+     "Speaker 3",
+     "I travelled home on a cargo ship that took twelve passengers. There was no cinema, no pool, nothing much to do, so we all ate together and talked, in about five languages, mostly badly. A Chilean engineer taught me a card game, and I still send emails to a Norwegian woman I met on deck. The food was ordinary, and it was a lot slower than a plane, but I wouldn't change a minute of it."
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "label": "Speaker 4",
+   "key": 4,
+   "audio": "part-3-s4.mp3",
+   "script": [
+    [
+     "Speaker 4",
+     "I never used to get anything done at my desk, with all the phones and people. On the train from Madrid to Paris, nine hours, I had a table, a plug, a good signal, and nobody knew where I was. I wrote more in that one day than in the previous two weeks. It wasn't cheap, and I did have to change twice, but I'd do it again just for the work I got done."
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "label": "Speaker 5",
+   "key": 5,
+   "audio": "part-3-s5.mp3",
+   "script": [
+    [
+     "Speaker 5",
+     "Everybody warned me that going round Europe by train would cost a fortune. I bought a pass for a month, and when I added it up afterwards, I'd spent less than on a single return flight to Rome. And the pass meant I could jump on any train I liked, so I rarely planned anything. I slept well and saw some wonderful scenery, though the weather was grey for most of it. Mainly, I keep telling my friends how little it came to."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "title": "FCE Listening Test 2 Part 2",
+ "name": "A Summer in the Mountains",
+ "intro": "You will hear a woman called Clara talking about working in a mountain hut. For questions 9–18, complete the sentences with a word or short phrase. Read the sentences first, then listen twice: when the recording ends, press play again.",
+ "words": "fce-listening-test-2-part-2-words",
+ "type": "gaps",
+ "audio": "part-2.mp3",
+ "questions": [
+  {
+   "n": 9,
+   "before": "Before working at the hut, Clara was a",
+   "after": "",
+   "keys": [
+    "primary school teacher",
+    "teacher"
+   ]
+  },
+  {
+   "n": 10,
+   "before": "She heard about the job from a",
+   "after": "",
+   "keys": [
+    "poster"
+   ]
+  },
+  {
+   "n": 11,
+   "before": "Heavy supplies were brought to the hut by",
+   "after": "",
+   "keys": [
+    "helicopter"
+   ]
+  },
+  {
+   "n": 12,
+   "before": "The hut had no",
+   "after": "",
+   "keys": [
+    "electricity"
+   ]
+  },
+  {
+   "n": 13,
+   "before": "The most difficult part of the job for Clara was",
+   "after": "",
+   "keys": [
+    "cooking",
+    "the cooking",
+    "cook"
+   ]
+  },
+  {
+   "n": 14,
+   "before": "The animals that visited most often were",
+   "after": "",
+   "keys": [
+    "goats"
+   ]
+  },
+  {
+   "n": 15,
+   "before": "When it rained, the guests mostly played",
+   "after": "",
+   "keys": [
+    "cards"
+   ]
+  },
+  {
+   "n": 16,
+   "before": "Clara's favourite moment each day was the",
+   "after": "",
+   "keys": [
+    "sunrise"
+   ]
+  },
+  {
+   "n": 17,
+   "before": "In the village, she learned how to make",
+   "after": "",
+   "keys": [
+    "cheese"
+   ]
+  },
+  {
+   "n": 18,
+   "before": "Clara has promised the children she will write a",
+   "after": "",
+   "keys": [
+    "book"
+   ]
+  }
+ ],
+ "script": [
+  [
+   "Clara",
+   "Good evening. I'm going to talk about the summer I spent working in a mountain hut. I should say at once that I'm no climber. For nine years I was a primary school teacher, and the highest thing I'd ever climbed was the stairs at school."
+  ],
+  [
+   "Clara",
+   "I found the job by luck. I'd gone into a climbing shop to buy a pair of socks, and there was a poster on the wall asking for an assistant for the summer season. I took a photo of it on my phone and applied the same night."
+  ],
+  [
+   "Clara",
+   "People always ask if I walked up with a heavy rucksack. In fact there's no road and no cable car, and I did walk the last three hours, but the food, gas and everything else heavy comes up by helicopter, twice a month, weather permitting."
+  ],
+  [
+   "Clara",
+   "The hut was simple. There were bunk beds for sixty people, and we had no electricity at all, so after dark we used gas lamps and candles. I got used to it quickly, and I've never seen so many stars."
+  ],
+  [
+   "Clara",
+   "The hardest part of the job wasn't the altitude, as I'd expected, but the cooking. Imagine making soup for forty hungry walkers on a small gas stove, three times a day, with the same two pans."
+  ],
+  [
+   "Clara",
+   "We had visitors who weren't guests. I'd hoped for deer or eagles, but the animals that turned up most often were goats, which seemed to know exactly when I'd put washing out."
+  ],
+  [
+   "Clara",
+   "When it rained for days, which it did, people were stuck inside. Some read, some slept, but mostly they played cards, and I was taught three games I'd never heard of."
+  ],
+  [
+   "Clara",
+   "Everyone asks about my favourite moment. It wasn't a view from a summit. It was the sunrise from the terrace, at about five, with a cup of tea, before anybody else was up."
+  ],
+  [
+   "Clara",
+   "In the village at the bottom, a farmer's wife taught me to make cheese, which sounds romantic but mostly involves standing by a pot for hours. I'll never buy it in a shop again without thinking about it."
+  ],
+  [
+   "Clara",
+   "I'm back at school now, but I've promised the children a book about it. I've got a title and about four pages, so there's a long way to go."
+  ]
+ ]
+}

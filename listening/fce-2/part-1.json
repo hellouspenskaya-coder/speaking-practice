@@ -1,0 +1,177 @@
+{
+ "title": "FCE Listening Test 2 Part 1",
+ "name": "Everyday Situations",
+ "intro": "You will hear people talking in eight different situations. For questions 1–8, choose the best answer (A, B or C). Listen to each recording twice: when it ends, press play again.",
+ "words": "fce-listening-test-2-part-1-words",
+ "type": "mc",
+ "questions": [
+  {
+   "n": 1,
+   "q": "You hear a man leaving a voicemail message for a colleague. Why is he calling?",
+   "options": [
+    "to ask for help with a report",
+    "to explain why he will be late",
+    "to change the time of a meeting"
+   ],
+   "key": 2,
+   "audio": "part-1-q1.mp3",
+   "script": [
+    [
+     "Man",
+     "Hi Joanna, it's Mark. I've just come out of the dentist's and, of course, they were running behind, so I won't make it back for the team meeting at two. I don't want to hold everybody up, so could we move it to half past three? I know you're free then, because I checked the calendar. Don't worry about the report, by the way. I finished it last night and I'll send it over before I leave. Anyway, call me back when you get this."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "You hear a woman talking about her first week in a new job. What is she finding difficult?",
+   "options": [
+    "getting to know her colleagues",
+    "remembering all the new information",
+    "understanding what her manager wants"
+   ],
+   "key": 1,
+   "audio": "part-1-q2.mp3",
+   "script": [
+    [
+     "Woman",
+     "Everybody says the first week is the worst, and I'd been dreading it for ages. In the end it was fine. People kept popping over to introduce themselves, and somebody had even left a plant on my desk. What I wasn't ready for was the amount of things to take in: systems, names, which door is the kitchen. I've got a notebook full of scribbles, and I'm not sure I'll make sense of half of them. But I'm told that's normal, and I did get the job over fifty other people, so I mustn't complain."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "q": "You hear two friends discussing a film. What do they agree about?",
+   "options": [
+    "The ending was disappointing.",
+    "The acting was excellent.",
+    "The story was hard to follow."
+   ],
+   "key": 2,
+   "audio": "part-1-q3.mp3",
+   "script": [
+    [
+     "Woman",
+     "So, what did you make of it?"
+    ],
+    [
+     "Man",
+     "The acting was brilliant, especially the girl who played the sister. I could've watched her all night."
+    ],
+    [
+     "Woman",
+     "She was good, but I thought the whole thing fell apart in the last twenty minutes."
+    ],
+    [
+     "Man",
+     "Hmm, I wasn't bothered by the ending. I was lost much earlier, to be honest, when they started jumping back to the nineties."
+    ],
+    [
+     "Woman",
+     "Oh, I was lost as well! I had to ask the person next to me."
+    ],
+    [
+     "Man",
+     "Maybe we should read the book first."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "q": "You hear a man talking about cycling to work. What made him start?",
+   "options": [
+    "the cost of parking",
+    "the traffic on his route",
+    "a wish to get fitter"
+   ],
+   "key": 1,
+   "audio": "part-1-q4.mp3",
+   "script": [
+    [
+     "Man",
+     "I'd like to tell you it was for my health, but honestly I'd never given that a thought. And the money was a bonus rather than the reason, although the monthly parking fee at our building is shocking. No, it was one morning in March, when I sat in the same queue on the ring road for fifty minutes and watched a man on a bicycle go past me, whistling. I went home that evening and dug mine out of the garage. It's taken me twenty-five minutes ever since, whatever the weather."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "q": "You hear a teacher speaking to her class before a school trip. What does she tell them they must do?",
+   "options": [
+    "be at the right place at the right time",
+    "take money for their lunch",
+    "leave their phones at home"
+   ],
+   "key": 0,
+   "audio": "part-1-q5.mp3",
+   "script": [
+    [
+     "Woman",
+     "Right, quiet, please. Just a few things about Friday. We're meeting at the school gate, not in the car park, at a quarter to eight, and the coach will leave at eight, with or without you. You don't need any money, because lunch is included, but do bring something warm, as the castle is very cold even in June. And I know some of you are planning to bring your phones. That's fine, but they stay in your bags in the exhibition rooms. Is that clear?"
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "q": "You hear a woman talking about moving to a smaller flat. How does she feel about it?",
+   "options": [
+    "glad to have less to look after",
+    "sorry to leave her neighbours",
+    "annoyed about getting rid of her belongings"
+   ],
+   "key": 0,
+   "audio": "part-1-q6.mp3",
+   "script": [
+    [
+     "Woman",
+     "Everyone assumes I'm heartbroken, but the old house was far too big for one person. I was forever cleaning rooms I never went into. The part I did find irritating was having to decide what to do with forty years of stuff; I must have sorted through the same box of photographs four times. And of course I'll miss Mrs Evans next door, we've been having tea on Tuesdays since before you were born, but she's only a bus ride away. I sleep better in the new place, truthfully."
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "q": "You hear two colleagues talking about a presentation. What does the man suggest?",
+   "options": [
+    "cutting some of the slides",
+    "trying it out on someone first",
+    "asking for more time"
+   ],
+   "key": 1,
+   "audio": "part-1-q7.mp3",
+   "script": [
+    [
+     "Woman",
+     "I've got thirty slides for a fifteen-minute slot, and I can't decide what to take out."
+    ],
+    [
+     "Man",
+     "I'd say don't touch them yet. Give it to me tomorrow, all of it, and I'll tell you where I start looking at my phone."
+    ],
+    [
+     "Woman",
+     "That's a horrible thought!"
+    ],
+    [
+     "Man",
+     "It's the quickest way. And it's better than asking Mr Hill for more time. He'll just say no."
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "q": "You hear a man talking about learning Italian. What does he say about his progress?",
+   "options": [
+    "He understands more than he can say.",
+    "He speaks well but can't follow fast speech.",
+    "He has stopped improving."
+   ],
+   "key": 0,
+   "audio": "part-1-q8.mp3",
+   "script": [
+    [
+     "Man",
+     "I've been at it for two years, and the odd thing is that I can follow most of a film now, even without subtitles. Put me in a café, though, and ask me to order coffee, and I go red and point at things. My teacher says it's perfectly normal and that speaking comes later, which I hope is true, because I haven't actually got any worse. I'd just like to be able to answer back."
+    ]
+   ]
+  }
+ ]
+}

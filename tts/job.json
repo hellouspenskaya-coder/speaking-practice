@@ -1,751 +1,320 @@
 {
- "out": "listening",
+ "out": "listening/fce-2",
  "model": "gemini-3.8-flash-tts",
- "checkModel": "gemini-flash-lite-latest",
+ "checkModel": "gemini-flash-latest",
  "items": [
   {
-   "name": "teens-a2/part-27",
-   "model": "gemini-3.8-flash-lite-tts",
+   "name": "part-1-q1",
+   "model": "gemini-3.8-flash-tts",
    "turns": [
     {
-     "speaker": "Teacher",
-     "voice": "en-gb-tutor-4",
-     "text": "Tom, you're late again."
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-ie-assistant-7",
-     "text": "Sorry. The bus didn't come."
-    },
-    {
-     "speaker": "Teacher",
-     "voice": "en-gb-tutor-4",
-     "text": "What time did you leave home?"
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-ie-assistant-7",
-     "text": "At a quarter to eight. I waited twenty minutes."
-    },
-    {
-     "speaker": "Teacher",
-     "voice": "en-gb-tutor-4",
-     "text": "And then?"
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-ie-assistant-7",
-     "text": "I walked, and it started to rain."
-    },
-    {
-     "speaker": "Teacher",
-     "voice": "en-gb-tutor-4",
-     "text": "Next time take the other bus, number twelve. Now sit down and open your book at page forty."
+     "speaker": "Man",
+     "voice": "en-au-advisor-1",
+     "text": "Hi Joanna, it's Mark. I've just come out of the dentist's and, of course, they were running behind, so I won't make it back for the team meeting at two. I don't want to hold everybody up, so could we move it to half past three? I know you're free then, because I checked the calendar. Don't worry about the report, by the way. I finished it last night and I'll send it over before I leave. Anyway, call me back when you get this."
     }
    ]
   },
   {
-   "name": "teens-a2/part-28",
+   "name": "part-1-q2",
    "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Waiter",
-     "voice": "en-ie-concierge-2",
-     "text": "Hi, are you ready to order?"
+     "speaker": "Woman",
+     "voice": "en-gb-assistant-12",
+     "text": "Everybody says the first week is the worst, and I'd been dreading it for ages. In the end it was fine. People kept popping over to introduce themselves, and somebody had even left a plant on my desk. What I wasn't ready for was the amount of things to take in: systems, names, which door is the kitchen. I've got a notebook full of scribbles, and I'm not sure I'll make sense of half of them. But I'm told that's normal, and I did get the job over fifty other people, so I mustn't complain."
+    }
+   ]
+  },
+  {
+   "name": "part-1-q3",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Woman",
+     "voice": "en-ie-advisor-4",
+     "text": "So, what did you make of it?"
     },
     {
-     "speaker": "Dan",
+     "speaker": "Man",
+     "voice": "en-za-advisor-2",
+     "text": "The acting was brilliant, especially the girl who played the sister. I could've watched her all night."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-ie-advisor-4",
+     "text": "She was good, but I thought the whole thing fell apart in the last twenty minutes."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-za-advisor-2",
+     "text": "Hmm, I wasn't bothered by the ending. I was lost much earlier, to be honest, when they started jumping back to the nineties."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-ie-advisor-4",
+     "text": "Oh, I was lost as well! I had to ask the person next to me."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-za-advisor-2",
+     "text": "Maybe we should read the book first."
+    }
+   ]
+  },
+  {
+   "name": "part-1-q4",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Man",
+     "voice": "en-gb-podcaster-5",
+     "text": "I'd like to tell you it was for my health, but honestly I'd never given that a thought. And the money was a bonus rather than the reason, although the monthly parking fee at our building is shocking. No, it was one morning in March, when I sat in the same queue on the ring road for fifty minutes and watched a man on a bicycle go past me, whistling. I went home that evening and dug mine out of the garage. It's taken me twenty-five minutes ever since, whatever the weather."
+    }
+   ]
+  },
+  {
+   "name": "part-1-q5",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Woman",
+     "voice": "en-nz-assistant-4",
+     "text": "Right, quiet, please. Just a few things about Friday. We're meeting at the school gate, not in the car park, at a quarter to eight, and the coach will leave at eight, with or without you. You don't need any money, because lunch is included, but do bring something warm, as the castle is very cold even in June. And I know some of you are planning to bring your phones. That's fine, but they stay in your bags in the exhibition rooms. Is that clear?"
+    }
+   ]
+  },
+  {
+   "name": "part-1-q6",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Woman",
+     "voice": "en-ca-advisor-5",
+     "text": "Everyone assumes I'm heartbroken, but the old house was far too big for one person. I was forever cleaning rooms I never went into. The part I did find irritating was having to decide what to do with forty years of stuff; I must have sorted through the same box of photographs four times. And of course I'll miss Mrs Evans next door, we've been having tea on Tuesdays since before you were born, but she's only a bus ride away. I sleep better in the new place, truthfully."
+    }
+   ]
+  },
+  {
+   "name": "part-1-q7",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
+    {
+     "speaker": "Woman",
+     "voice": "en-in-advisor-2",
+     "text": "I've got thirty slides for a fifteen-minute slot, and I can't decide what to take out."
+    },
+    {
+     "speaker": "Man",
      "voice": "en-gb-assistant-8",
-     "text": "Yes. A cheese sandwich and a hot chocolate, please."
+     "text": "I'd say don't touch them yet. Give it to me tomorrow, all of it, and I'll tell you where I start looking at my phone."
     },
     {
-     "speaker": "Waiter",
-     "voice": "en-ie-concierge-2",
-     "text": "Sorry, we have no cheese sandwiches today. Only ham or egg."
+     "speaker": "Woman",
+     "voice": "en-in-advisor-2",
+     "text": "That's a horrible thought!"
     },
     {
-     "speaker": "Dan",
+     "speaker": "Man",
      "voice": "en-gb-assistant-8",
-     "text": "Egg, then."
-    },
-    {
-     "speaker": "Waiter",
-     "voice": "en-ie-concierge-2",
-     "text": "With chips or with salad?"
-    },
-    {
-     "speaker": "Dan",
-     "voice": "en-gb-assistant-8",
-     "text": "Salad, please. And can I have the hot chocolate without cream?"
-    },
-    {
-     "speaker": "Waiter",
-     "voice": "en-ie-concierge-2",
-     "text": "Of course. Anything else?"
-    },
-    {
-     "speaker": "Dan",
-     "voice": "en-gb-assistant-8",
-     "text": "A piece of apple pie for my sister. She's at the table by the window."
-    },
-    {
-     "speaker": "Waiter",
-     "voice": "en-ie-concierge-2",
-     "text": "That's seven euro fifty altogether."
+     "text": "It's the quickest way. And it's better than asking Mr Hill for more time. He'll just say no."
     }
    ]
   },
   {
-   "name": "teens-a2/part-29",
+   "name": "part-1-q8",
    "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Teacher",
-     "voice": "en-gb-tutor-4",
-     "text": "Good morning, everybody. Sports Day is on Friday, the ninth of June. We start at nine thirty on the school field. There are races, a long jump and a football match. Every class has a different colour. Class 7B is yellow. Please bring a hat and a bottle of water. Parents can come at eleven. After the games we have a picnic lunch in the yard."
+     "speaker": "Man",
+     "voice": "de-de-advisor-2",
+     "text": "I've been at it for two years, and the odd thing is that I can follow most of a film now, even without subtitles. Put me in a café, though, and ask me to order coffee, and I go red and point at things. My teacher says it's perfectly normal and that speaking comes later, which I hope is true, because I haven't actually got any worse. I'd just like to be able to answer back."
     }
    ]
   },
   {
-   "name": "teens-a2/part-30",
-   "model": "gemini-3.8-flash-lite-tts",
+   "name": "part-2",
+   "model": "gemini-3.8-flash-tts",
    "turns": [
     {
-     "speaker": "Receptionist",
-     "voice": "en-gb-concierge-5",
-     "text": "Good afternoon. Can I help you?"
+     "speaker": "Clara",
+     "voice": "en-gb-podcaster-12",
+     "text": "Good evening. I'm going to talk about the summer I spent working in a mountain hut. I should say at once that I'm no climber. For nine years I was a primary school teacher, and the highest thing I'd ever climbed was the stairs at school."
     },
     {
-     "speaker": "Dad",
-     "voice": "en-gb-advisor-3",
-     "text": "Yes, we have a booking under the name Brown, for four people."
+     "speaker": "Clara",
+     "voice": "en-gb-podcaster-12",
+     "text": "I found the job by luck. I'd gone into a climbing shop to buy a pair of socks, and there was a poster on the wall asking for an assistant for the summer season. I took a photo of it on my phone and applied the same night."
     },
     {
-     "speaker": "Receptionist",
-     "voice": "en-gb-concierge-5",
-     "text": "Yes, a family room for three nights. It's room two one four, on the second floor."
+     "speaker": "Clara",
+     "voice": "en-gb-podcaster-12",
+     "text": "People always ask if I walked up with a heavy rucksack. In fact there's no road and no cable car, and I did walk the last three hours, but the food, gas and everything else heavy comes up by helicopter, twice a month, weather permitting."
     },
     {
-     "speaker": "Dad",
-     "voice": "en-gb-advisor-3",
-     "text": "What time is breakfast?"
+     "speaker": "Clara",
+     "voice": "en-gb-podcaster-12",
+     "text": "The hut was simple. There were bunk beds for sixty people, and we had no electricity at all, so after dark we used gas lamps and candles. I got used to it quickly, and I've never seen so many stars."
     },
     {
-     "speaker": "Receptionist",
-     "voice": "en-gb-concierge-5",
-     "text": "From seven to ten, in the restaurant."
+     "speaker": "Clara",
+     "voice": "en-gb-podcaster-12",
+     "text": "The hardest part of the job wasn't the altitude, as I'd expected, but the cooking. Imagine making soup for forty hungry walkers on a small gas stove, three times a day, with the same two pans."
     },
     {
-     "speaker": "Dad",
-     "voice": "en-gb-advisor-3",
-     "text": "Is there a pool?"
+     "speaker": "Clara",
+     "voice": "en-gb-podcaster-12",
+     "text": "We had visitors who weren't guests. I'd hoped for deer or eagles, but the animals that turned up most often were goats, which seemed to know exactly when I'd put washing out."
     },
     {
-     "speaker": "Receptionist",
-     "voice": "en-gb-concierge-5",
-     "text": "Yes, on the roof. And the Wi-Fi is free. The password is on your key card."
+     "speaker": "Clara",
+     "voice": "en-gb-podcaster-12",
+     "text": "When it rained for days, which it did, people were stuck inside. Some read, some slept, but mostly they played cards, and I was taught three games I'd never heard of."
+    },
+    {
+     "speaker": "Clara",
+     "voice": "en-gb-podcaster-12",
+     "text": "Everyone asks about my favourite moment. It wasn't a view from a summit. It was the sunrise from the terrace, at about five, with a cup of tea, before anybody else was up."
+    },
+    {
+     "speaker": "Clara",
+     "voice": "en-gb-podcaster-12",
+     "text": "In the village at the bottom, a farmer's wife taught me to make cheese, which sounds romantic but mostly involves standing by a pot for hours. I'll never buy it in a shop again without thinking about it."
+    },
+    {
+     "speaker": "Clara",
+     "voice": "en-gb-podcaster-12",
+     "text": "I'm back at school now, but I've promised the children a book about it. I've got a title and about four pages, so there's a long way to go."
     }
    ]
   },
   {
-   "name": "teens-a2/part-31",
-   "model": "gemini-3.8-flash-lite-tts",
+   "name": "part-3-s1",
+   "model": "gemini-3.8-flash-tts",
    "turns": [
     {
-     "speaker": "Announcer",
-     "voice": "en-nz-tutor-6",
-     "text": "Attention, please. Flight BA four five two to London is now boarding at gate twelve. Passengers must have their passports and boarding passes ready. The flight leaves at ten forty-five. Passengers for the flight to Rome: your flight is delayed by one hour. Thank you."
+     "speaker": "S",
+     "voice": "en-ke-podcaster-1",
+     "text": "I took the train across Canada, four days, because I'd just left a job and had no idea what to do next. I'd packed a pile of books, and I read about one and a half of them. Mostly I sat by the window, watching the lakes go by, and my head slowly emptied out. I did chat to a retired couple from Osaka over dinner, which was fun. But what I remember is that by the third day I knew exactly what I wanted to do, and I've been doing it ever since."
     }
    ]
   },
   {
-   "name": "teens-a2/part-32",
-   "model": "gemini-3.8-flash-lite-tts",
+   "name": "part-3-s2",
+   "model": "gemini-3.8-flash-tts",
    "turns": [
     {
-     "speaker": "Lena",
-     "voice": "en-gb-assistant-12",
-     "text": "Tom, are you going to the talent show?"
-    },
+     "speaker": "S",
+     "voice": "en-ca-advisor-7",
+     "text": "Our coach broke down outside a town I'd never heard of, and we had to wait five hours for another one. I wasn't pleased, until I walked into the centre and found a market, a monastery and a man selling the best cherries I've ever eaten. It's not on any list of places you must see. Looking back, the whole trip was like that: little places that nobody has told you to visit. I've stopped planning my trips so carefully since."
+    }
+   ]
+  },
+  {
+   "name": "part-3-s3",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
     {
-     "speaker": "Tom",
+     "speaker": "S",
+     "voice": "en-ie-advisor-5",
+     "text": "I travelled home on a cargo ship that took twelve passengers. There was no cinema, no pool, nothing much to do, so we all ate together and talked, in about five languages, mostly badly. A Chilean engineer taught me a card game, and I still send emails to a Norwegian woman I met on deck. The food was ordinary, and it was a lot slower than a plane, but I wouldn't change a minute of it."
+    }
+   ]
+  },
+  {
+   "name": "part-3-s4",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "S",
      "voice": "en-ie-assistant-7",
-     "text": "Maybe. Are you?"
-    },
-    {
-     "speaker": "Lena",
-     "voice": "en-gb-assistant-12",
-     "text": "Yes, I'll sing a pop song in English."
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-ie-assistant-7",
-     "text": "Nice. I can't sing, but I can do magic tricks."
-    },
-    {
-     "speaker": "Lena",
-     "voice": "en-gb-assistant-12",
-     "text": "Really? Show me!"
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-ie-assistant-7",
-     "text": "Not now. The show is on Thursday at seven, in the hall."
-    },
-    {
-     "speaker": "Lena",
-     "voice": "en-gb-assistant-12",
-     "text": "Tickets cost two euro."
-    },
-    {
-     "speaker": "Tom",
-     "voice": "en-ie-assistant-7",
-     "text": "I'll bring my little brother."
-    },
-    {
-     "speaker": "Lena",
-     "voice": "en-gb-assistant-12",
-     "text": "He can sit with my mum."
+     "text": "I never used to get anything done at my desk, with all the phones and people. On the train from Madrid to Paris, nine hours, I had a table, a plug, a good signal, and nobody knew where I was. I wrote more in that one day than in the previous two weeks. It wasn't cheap, and I did have to change twice, but I'd do it again just for the work I got done."
     }
    ]
   },
   {
-   "name": "farm-a2/part-1",
+   "name": "part-3-s5",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "S",
+     "voice": "en-gb-advisor-4",
+     "text": "Everybody warned me that going round Europe by train would cost a fortune. I bought a pass for a month, and when I added it up afterwards, I'd spent less than on a single return flight to Rome. And the pass meant I could jump on any train I liked, so I rarely planned anything. I slept well and saw some wonderful scenery, though the weather was grey for most of it. Mainly, I keep telling my friends how little it came to."
+    }
+   ]
+  },
+  {
+   "name": "part-4",
    "model": "gemini-3.8-flash-tts",
    "turns": [
     {
      "speaker": "Interviewer",
      "voice": "en-ca-advisor-2",
-     "text": "Mr Lukas, you started your farm two years ago. How big is it?"
+     "text": "Karen, ten years ago your town of nine thousand people had no theatre. Today it has a company with a waiting list for tickets. How did it start?"
     },
     {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "It's small. I have forty hectares and a herd of fifty cows."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-2",
-     "text": "That sounds like a lot of work. What does a normal day look like?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "I get up at five. First I feed the cows, then I milk them. We milk them twice a day, so I do it again in the evening."
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "I wish I could say I had a plan. I'd been asked to help with costumes for my daughter's school play, and when the teacher fell ill, I ended up directing it. At the end, several parents came up and asked what we were doing next. I said nothing, and they said, why not? That's really how it all began."
     },
     {
      "speaker": "Interviewer",
      "voice": "en-ca-advisor-2",
-     "text": "Do you work alone?"
+     "text": "Starting a company costs money. How did you manage the first production?"
     },
     {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "No, my brother helps me. He drives the tractor and he looks after the calves. We also have a big barn for the animals in winter."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ca-advisor-2",
-     "text": "And where does the milk go?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "A truck collects it every second day and takes it to a dairy in Kaunas."
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "I thought about the bank, but you can't really ask for a loan when you have no business and no income. So I walked down the main street with a biscuit tin. Eleven shops gave something, and the baker gave the most. The council helped later, but not at the beginning. We bought wood for the scenery with biscuit-tin money, and the fabric came out of people's attics."
     },
     {
      "speaker": "Interviewer",
      "voice": "en-ca-advisor-2",
-     "text": "Is it a happy job?"
+     "text": "Was it hard to find people to take part?"
     },
     {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Yes, but it's hard. I never have a holiday. Maybe next year I'll take one week."
-    }
-   ]
-  },
-  {
-   "name": "farm-a2/part-2",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Good morning. I'm worried about my costs. Everything is more expensive this year."
-    },
-    {
-     "speaker": "Adviser",
-     "voice": "en-ie-advisor-5",
-     "text": "Let's look at your bills. What is the biggest problem?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Fuel. I now pay one euro eighty for a litre. Last year it was one euro forty."
-    },
-    {
-     "speaker": "Adviser",
-     "voice": "en-ie-advisor-5",
-     "text": "And electricity?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "The bill for the milking machines is twice as high as before."
-    },
-    {
-     "speaker": "Adviser",
-     "voice": "en-ie-advisor-5",
-     "text": "Can you afford a new machine? A modern one uses less electricity."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Not now. But my old machine needs a repair every month. A new spare part costs ninety euro."
-    },
-    {
-     "speaker": "Adviser",
-     "voice": "en-ie-advisor-5",
-     "text": "Then I suggest this. First, repair the old machine one more time. Second, cut costs on fuel: use the tractor only when you really need it. And third, save some money every month for a new machine."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "That makes sense. Thank you."
-    },
-    {
-     "speaker": "Adviser",
-     "voice": "en-ie-advisor-5",
-     "text": "Come back in three months and we'll check the bills again."
-    }
-   ]
-  },
-  {
-   "name": "farm-a2/part-3",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Buyer",
-     "voice": "en-au-advisor-3",
-     "text": "Hello, Jonas. How much is a sack of potatoes today?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Today it's twelve euro for a sack of twenty-five kilos. Last month it was fifteen."
-    },
-    {
-     "speaker": "Buyer",
-     "voice": "en-au-advisor-3",
-     "text": "Why did the price go down?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "It's the season. Everyone has new potatoes now, and local farmers have a lot. Also, some shops buy cheap potatoes from other countries. Imported potatoes are very cheap this year."
-    },
-    {
-     "speaker": "Buyer",
-     "voice": "en-au-advisor-3",
-     "text": "So is it bad for you?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "A little. But in winter the price goes up again, because there are fewer potatoes."
-    },
-    {
-     "speaker": "Buyer",
-     "voice": "en-au-advisor-3",
-     "text": "Then I'll buy ten sacks now and keep them in my store room."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Good idea. If you take ten, I'll give you a bargain: eleven euro per sack."
-    },
-    {
-     "speaker": "Buyer",
-     "voice": "en-au-advisor-3",
-     "text": "Deal."
-    }
-   ]
-  },
-  {
-   "name": "farm-a2/part-4",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "Peter, did you see the forecast? There will be frost tonight."
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "Yes. It's terrible. My apple trees have flowers now."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "How cold will it be?"
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "Minus four. If it's colder than minus two, the flowers die and we have no apples in autumn."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "Can you do something?"
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "I'll light small fires between the trees, and my son will cover the youngest trees with plastic."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "Last year the storm broke our greenhouse. And then the flood in June spoiled all the strawberries."
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "I remember. Spring is always a worry."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "Let's check the trees together tomorrow morning. I'll call you."
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "Good. Call me at seven."
-    }
-   ]
-  },
-  {
-   "name": "farm-a2/part-5",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Dispatcher",
-     "voice": "en-gb-concierge-5",
-     "text": "Fresh Foods warehouse, good morning."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Hello, this is Martin from Green Valley Farm. I have an order for tomorrow: two hundred crates of tomatoes."
-    },
-    {
-     "speaker": "Dispatcher",
-     "voice": "en-gb-concierge-5",
-     "text": "Yes, I see it. What time will your lorry arrive?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "At six in the morning."
-    },
-    {
-     "speaker": "Dispatcher",
-     "voice": "en-gb-concierge-5",
-     "text": "Sorry, six is too early. Our warehouse opens at seven. Can you come at half past seven?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "OK. And do you need labels on the crates?"
-    },
-    {
-     "speaker": "Dispatcher",
-     "voice": "en-gb-concierge-5",
-     "text": "Yes. Please put a label with the date and the name of your farm on every crate. The supermarket checks the quality of the tomatoes. If they are not fresh, they send them back."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Don't worry. We pick them this afternoon."
-    },
-    {
-     "speaker": "Dispatcher",
-     "voice": "en-gb-concierge-5",
-     "text": "Perfect. Two workers will help you to unload the lorry."
-    }
-   ]
-  },
-  {
-   "name": "farm-a2/part-6",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Buyer",
-     "voice": "en-au-advisor-3",
-     "text": "Hello, Mr Petras. We want to buy your honey for our shops in Germany."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "That's great news. How much do you need?"
-    },
-    {
-     "speaker": "Buyer",
-     "voice": "en-au-advisor-3",
-     "text": "Five hundred jars every month. Can you do this?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Yes, I can. My bees make enough honey. But I need to know the price."
-    },
-    {
-     "speaker": "Buyer",
-     "voice": "en-au-advisor-3",
-     "text": "We pay four euro for one jar. You pack the jars in boxes of twelve."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "OK. What about the paperwork? I have never exported anything before."
-    },
-    {
-     "speaker": "Buyer",
-     "voice": "en-au-advisor-3",
-     "text": "Don't worry. We have a transport company. They will do the customs forms. You only sign the order and give them the shipment on Friday."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "When do you need the first delivery?"
-    },
-    {
-     "speaker": "Buyer",
-     "voice": "en-au-advisor-3",
-     "text": "The deadline is the end of the month."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "That's fine. I'll start to pack tomorrow."
-    }
-   ]
-  },
-  {
-   "name": "farm-a2/part-7",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Organiser",
-     "voice": "en-au-advisor-6",
-     "text": "Good evening, everybody. Welcome to our meeting. This is the agenda: first, the new storage building. Second, a shared tractor. Third, our Christmas party."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Can I suggest something about the tractor? Many of us only need one for two months. Why don't we buy one and share it?"
-    },
-    {
-     "speaker": "Organiser",
-     "voice": "en-au-advisor-6",
-     "text": "Good idea. How much does a used tractor cost?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "About twenty thousand euro. Ten members can pay two thousand euro each."
-    },
-    {
-     "speaker": "Organiser",
-     "voice": "en-au-advisor-6",
-     "text": "I agree. But who will drive it, and who will repair it?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "My neighbour Algis is a mechanic. He can look after it."
-    },
-    {
-     "speaker": "Organiser",
-     "voice": "en-au-advisor-6",
-     "text": "Wonderful. Let's discuss the building after the break. We meet again in fifteen minutes."
-    }
-   ]
-  },
-  {
-   "name": "farm-a2/part-8",
-   "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Clerk",
-     "voice": "en-ca-advisor-3",
-     "text": "Good morning. How can I help?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "I'd like to borrow money for a new greenhouse. It costs thirty thousand euro."
-    },
-    {
-     "speaker": "Clerk",
-     "voice": "en-ca-advisor-3",
-     "text": "How much savings do you have?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "I have five thousand euro in my account."
-    },
-    {
-     "speaker": "Clerk",
-     "voice": "en-ca-advisor-3",
-     "text": "Then you need twenty-five thousand. Our loan is for ten years. The monthly payment is about two hundred and fifty euro."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "That's OK. What about the rate?"
-    },
-    {
-     "speaker": "Clerk",
-     "voice": "en-ca-advisor-3",
-     "text": "At the moment it is four percent a year."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Do I have to bring any documents?"
-    },
-    {
-     "speaker": "Clerk",
-     "voice": "en-ca-advisor-3",
-     "text": "Yes. Please bring your business plan and your tax papers from last year. You can apply online, too. When we have everything, you will sign the contract here."
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "How long will it take?"
-    },
-    {
-     "speaker": "Clerk",
-     "voice": "en-ca-advisor-3",
-     "text": "About two weeks."
-    }
-   ]
-  },
-  {
-   "name": "farm-a2/part-9",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "Look at this house, Paulius. It's in a village, forty kilometres from the city."
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "It's beautiful, and it has a big garden. But I'm worried about the commute. I drive to work every day."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "Forty minutes in the morning and forty in the evening. It's not too bad. And we can listen to music."
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "True. What else? Is there a shop?"
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "There's a small village shop, but the supermarket is ten kilometres away. The school bus stops near the house."
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "Nice. The children can go to school by bus. What about the neighbours?"
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "There are only two houses nearby. It's very quiet, and the air is so fresh."
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "And we'll have more space for the dog."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-gb-advisor-4",
-     "text": "So? Shall we call the owner?"
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-ca-advisor-7",
-     "text": "Yes, let's go and see it on Saturday."
-    }
-   ]
-  },
-  {
-   "name": "farm-a2/part-10",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Adviser",
-     "voice": "en-ie-advisor-5",
-     "text": "Chamber of Agriculture helpline, how can I help?"
-    },
-    {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Hello. I want to ask about a grant. I'd like to buy solar panels for my farm."
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "Strangely, no. I'd expected to beg for actors, and we had forty people at the first meeting. We rehearsed in the church hall, which cost almost nothing. The real struggle was the audience. People here said theatre wasn't for them, that it was something for the city, and the older ones worried it would be boring. We had to knock on doors."
     },
     {
-     "speaker": "Adviser",
-     "voice": "en-ie-advisor-5",
-     "text": "Yes, we have a grant for that. The state pays forty percent."
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "And the first night?"
     },
     {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Great. How do I get it?"
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "I don't remember most of it, which is probably a mercy. An actor lost his place once, but he covered nicely. And the half-empty hall I'd feared turned out to be full, because the baker brought his whole family. What I do recall is the door. Part of the set was a door, and in the second scene the handle came off in somebody's hand. The audience roared. It wasn't meant to be funny, but it was the biggest laugh of the night, and we kept it."
     },
     {
-     "speaker": "Adviser",
-     "voice": "en-ie-advisor-5",
-     "text": "First you need to fill in a form and send three documents: your land papers, an offer from the company, and your bank details."
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "The local paper reviews every show. Do you read the reviews?"
     },
     {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Can I send them by email?"
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "Every word, and I used to dread it. The critic is my old geography teacher, which doesn't help. But she wrote once that the second act dragged, and she was right, so we cut twenty minutes. I don't agree with all of it, naturally, but I'd rather be told. Not reading them would be a bit childish."
     },
     {
-     "speaker": "Adviser",
-     "voice": "en-ie-advisor-5",
-     "text": "Yes, but you also need to come to our office for an appointment. We have time on Tuesday at ten or on Thursday at two."
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What's the biggest change since then?"
     },
     {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Thursday, please."
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "On paper, we have more of everything: a small budget, a part-time manager, better lights. But what I'm proudest of is who comes. At the start it was parents and grandparents. Now we get teenagers, and I think they come because their friends are on the stage. The plays are no more serious than before, perhaps a bit sillier."
     },
     {
-     "speaker": "Adviser",
-     "voice": "en-ie-advisor-5",
-     "text": "OK. I'm writing it down. I'll also send you a leaflet about a free training course for young farmers."
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What's next?"
     },
     {
-     "speaker": "Farmer",
-     "voice": "en-gb-advisor-3",
-     "text": "Thank you very much."
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "The council has offered us the old cinema, which has been empty for years. It needs a new roof, new seats and probably a miracle. But if we can raise the money, we'd have a home of our own, with a real stage, instead of borrowing the church hall. We've no plans to take shows round other towns; I don't think it would feel right. And I'm not retiring. I'd like to see it finished first."
     }
    ]
   }

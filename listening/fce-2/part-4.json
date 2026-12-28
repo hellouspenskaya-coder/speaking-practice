@@ -1,0 +1,138 @@
+{
+ "title": "FCE Listening Test 2 Part 4",
+ "name": "A Theatre for the Town",
+ "intro": "You will hear an interview with Karen Doyle, who started a community theatre company in her home town. For questions 24–30, choose the best answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "fce-listening-test-2-part-4-words",
+ "type": "mc",
+ "audio": "part-4.mp3",
+ "questions": [
+  {
+   "n": 24,
+   "q": "What led Karen to start the company?",
+   "options": [
+    "the closure of a local theatre",
+    "a question from some parents",
+    "her decision to leave her job"
+   ],
+   "key": 1
+  },
+  {
+   "n": 25,
+   "q": "How was the first production paid for?",
+   "options": [
+    "with gifts from local shops",
+    "with a bank loan",
+    "with money from the town council"
+   ],
+   "key": 0
+  },
+  {
+   "n": 26,
+   "q": "What did Karen find hardest at the beginning?",
+   "options": [
+    "finding enough actors",
+    "finding somewhere to rehearse",
+    "persuading people to come"
+   ],
+   "key": 2
+  },
+  {
+   "n": 27,
+   "q": "What does she remember about the first night?",
+   "options": [
+    "An actor forgot his lines.",
+    "The hall was half empty.",
+    "The audience laughed at something that wasn't meant to be funny."
+   ],
+   "key": 2
+  },
+  {
+   "n": 28,
+   "q": "How does Karen feel about reviews in the local paper?",
+   "options": [
+    "She prefers not to read them.",
+    "She finds them useful.",
+    "She is upset by them."
+   ],
+   "key": 1
+  },
+  {
+   "n": 29,
+   "q": "What is she proudest of?",
+   "options": [
+    "the number of young people who come",
+    "the fact that the company has paid staff",
+    "the more serious plays they now perform"
+   ],
+   "key": 0
+  },
+  {
+   "n": 30,
+   "q": "What are the company's plans for the future?",
+   "options": [
+    "to take shows to other towns",
+    "to open a theatre of their own",
+    "to ask Karen to retire"
+   ],
+   "key": 1
+  }
+ ],
+ "script": [
+  [
+   "Interviewer",
+   "Karen, ten years ago your town of nine thousand people had no theatre. Today it has a company with a waiting list for tickets. How did it start?"
+  ],
+  [
+   "Karen",
+   "I wish I could say I had a plan. I'd been asked to help with costumes for my daughter's school play, and when the teacher fell ill, I ended up directing it. At the end, several parents came up and asked what we were doing next. I said nothing, and they said, why not? That's really how it all began."
+  ],
+  [
+   "Interviewer",
+   "Starting a company costs money. How did you manage the first production?"
+  ],
+  [
+   "Karen",
+   "I thought about the bank, but you can't really ask for a loan when you have no business and no income. So I walked down the main street with a biscuit tin. Eleven shops gave something, and the baker gave the most. The council helped later, but not at the beginning. We bought wood for the scenery with biscuit-tin money, and the fabric came out of people's attics."
+  ],
+  [
+   "Interviewer",
+   "Was it hard to find people to take part?"
+  ],
+  [
+   "Karen",
+   "Strangely, no. I'd expected to beg for actors, and we had forty people at the first meeting. We rehearsed in the church hall, which cost almost nothing. The real struggle was the audience. People here said theatre wasn't for them, that it was something for the city, and the older ones worried it would be boring. We had to knock on doors."
+  ],
+  [
+   "Interviewer",
+   "And the first night?"
+  ],
+  [
+   "Karen",
+   "I don't remember most of it, which is probably a mercy. An actor lost his place once, but he covered nicely. And the half-empty hall I'd feared turned out to be full, because the baker brought his whole family. What I do recall is the door. Part of the set was a door, and in the second scene the handle came off in somebody's hand. The audience roared. It wasn't meant to be funny, but it was the biggest laugh of the night, and we kept it."
+  ],
+  [
+   "Interviewer",
+   "The local paper reviews every show. Do you read the reviews?"
+  ],
+  [
+   "Karen",
+   "Every word, and I used to dread it. The critic is my old geography teacher, which doesn't help. But she wrote once that the second act dragged, and she was right, so we cut twenty minutes. I don't agree with all of it, naturally, but I'd rather be told. Not reading them would be a bit childish."
+  ],
+  [
+   "Interviewer",
+   "What's the biggest change since then?"
+  ],
+  [
+   "Karen",
+   "On paper, we have more of everything: a small budget, a part-time manager, better lights. But what I'm proudest of is who comes. At the start it was parents and grandparents. Now we get teenagers, and I think they come because their friends are on the stage. The plays are no more serious than before, perhaps a bit sillier."
+  ],
+  [
+   "Interviewer",
+   "What's next?"
+  ],
+  [
+   "Karen",
+   "The council has offered us the old cinema, which has been empty for years. It needs a new roof, new seats and probably a miracle. But if we can raise the money, we'd have a home of our own, with a real stage, instead of borrowing the church hall. We've no plans to take shows round other towns; I don't think it would feel right. And I'm not retiring. I'd like to see it finished first."
+  ]
+ ]
+}
