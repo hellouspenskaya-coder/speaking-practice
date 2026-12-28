@@ -1,0 +1,105 @@
+{
+ "out": "listening/fce-2",
+ "model": "gemini-3.8-flash-tts",
+ "checkModel": "gemini-flash-latest",
+ "items": [
+  {
+   "name": "part-3-s4",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "S",
+     "voice": "en-ie-assistant-7",
+     "text": "I never used to get anything done at my desk, with all the phones and people. On the train from Madrid to Paris, nine hours, I had a table, a plug, a good signal, and nobody knew where I was. I wrote more in that one day than in the previous two weeks. It wasn't cheap, and I did have to change twice, but I'd do it again just for the work I got done."
+    }
+   ]
+  },
+  {
+   "name": "part-3-s5",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "S",
+     "voice": "en-gb-advisor-4",
+     "text": "Everybody warned me that going round Europe by train would cost a fortune. I bought a pass for a month, and when I added it up afterwards, I'd spent less than on a single return flight to Rome. And the pass meant I could jump on any train I liked, so I rarely planned anything. I slept well and saw some wonderful scenery, though the weather was grey for most of it. Mainly, I keep telling my friends how little it came to."
+    }
+   ]
+  },
+  {
+   "name": "part-4",
+   "model": "gemini-3.8-flash-tts",
+   "turns": [
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Karen, ten years ago your town of nine thousand people had no theatre. Today it has a company with a waiting list for tickets. How did it start?"
+    },
+    {
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "I wish I could say I had a plan. I'd been asked to help with costumes for my daughter's school play, and when the teacher fell ill, I ended up directing it. At the end, several parents came up and asked what we were doing next. I said nothing, and they said, why not? That's really how it all began."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Starting a company costs money. How did you manage the first production?"
+    },
+    {
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "I thought about the bank, but you can't really ask for a loan when you have no business and no income. So I walked down the main street with a biscuit tin. Eleven shops gave something, and the baker gave the most. The council helped later, but not at the beginning. We bought wood for the scenery with biscuit-tin money, and the fabric came out of people's attics."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "Was it hard to find people to take part?"
+    },
+    {
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "Strangely, no. I'd expected to beg for actors, and we had forty people at the first meeting. We rehearsed in the church hall, which cost almost nothing. The real struggle was the audience. People here said theatre wasn't for them, that it was something for the city, and the older ones worried it would be boring. We had to knock on doors."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "And the first night?"
+    },
+    {
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "I don't remember most of it, which is probably a mercy. An actor lost his place once, but he covered nicely. And the half-empty hall I'd feared turned out to be full, because the baker brought his whole family. What I do recall is the door. Part of the set was a door, and in the second scene the handle came off in somebody's hand. The audience roared. It wasn't meant to be funny, but it was the biggest laugh of the night, and we kept it."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "The local paper reviews every show. Do you read the reviews?"
+    },
+    {
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "Every word, and I used to dread it. The critic is my old geography teacher, which doesn't help. But she wrote once that the second act dragged, and she was right, so we cut twenty minutes. I don't agree with all of it, naturally, but I'd rather be told. Not reading them would be a bit childish."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What's the biggest change since then?"
+    },
+    {
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "On paper, we have more of everything: a small budget, a part-time manager, better lights. But what I'm proudest of is who comes. At the start it was parents and grandparents. Now we get teenagers, and I think they come because their friends are on the stage. The plays are no more serious than before, perhaps a bit sillier."
+    },
+    {
+     "speaker": "Interviewer",
+     "voice": "en-ca-advisor-2",
+     "text": "What's next?"
+    },
+    {
+     "speaker": "Karen",
+     "voice": "en-gb-advisor-7",
+     "text": "The council has offered us the old cinema, which has been empty for years. It needs a new roof, new seats and probably a miracle. But if we can raise the money, we'd have a home of our own, with a real stage, instead of borrowing the church hall. We've no plans to take shows round other towns; I don't think it would feel right. And I'm not retiring. I'd like to see it finished first."
+    }
+   ]
+  }
+ ]
+}
