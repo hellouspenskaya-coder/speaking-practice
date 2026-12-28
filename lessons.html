@@ -336,6 +336,8 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
 
     var cur=row&&row.payment?row.payment.trim():'';
     // Progress Payment is filled from Money received; what is there already is only shown
+    var paidOn=(dk.paidOn||[]);
+    if(paidOn.length){var pdn=el('div','prog');pdn.textContent='Received on this day: '+paidOn.map(function(p){return eur(p.amount)+(p.method?' '+p.method:'')}).join(' + ')+' ✓ (in Money Flow)';bt.appendChild(pdn)}
     if(cur)bt.appendChild(el('div','sub','In Progress: '+cur+(row&&row.payDate?', '+row.payDate.split('-').reverse().join('.'):'')));
 
     var r3=el('div','row');r3.style.alignItems='flex-end';
@@ -383,6 +385,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     svState(!!draft);
     bt._setDirtyUI=function(on){cancel.hidden=!on;svState(on)};
     sv.onclick=function(){
+      if(+amt.value>0&&paidOn.length&&!confirm('On this day you already got '+paidOn.map(function(p){return eur(p.amount)}).join(' + ')+' from '+l.student+'. Add '+eur(+amt.value)+' more?'))return;
       if(!lessonDirty&&!row&&ideaDirty){ // only the Next note changed
         busy(sv,true);say(m,'Saving…');
         api('lessonsSave',{body:{type:'idea',studentId:l.studentId,idea:ta2.value.trim()}}).then(function(){setDraft(dkey,null);dk.idea=ta2.value.trim();var nc=card(l,data,true);c0.replaceWith(nc);nc.querySelector('.msg.saved').textContent='Saved: Next note.'}).catch(function(e){say(m,e.message,1);busy(sv,false)});
@@ -395,7 +398,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         price:pIn.value===''?null:+pIn.value,payment:+amt.value>0?meth.value:undefined,payDate:+amt.value>0?md.value:undefined,received:+amt.value>0?{amount:+amt.value,method:meth.value,date:md.value}:null,
         idea:ideaDirty?ta2.value.trim():null};
       api('lessonsWrite',{body:body}).then(function(j){
-        setDraft(dkey,null);var nt0=nIn.value.trim();l.note=nt0?{text:nt0,sent:!!(l.note&&l.note.sent&&l.note.text===nt0)}:null;l.written=true;l.hw=chosen.length>0||!!hIn.value.trim()||kind.value==='late';
+        setDraft(dkey,null);if(+amt.value>0)dk.paidOn=(dk.paidOn||[]).concat([{amount:+amt.value,method:meth.value}]);var nt0=nIn.value.trim();l.note=nt0?{text:nt0,sent:!!(l.note&&l.note.sent&&l.note.text===nt0)}:null;l.written=true;l.hw=chosen.length>0||!!hIn.value.trim()||kind.value==='late';
         var r=j.result,t=r.created?'Saved: new row in Progress.':'Saved: Progress row updated.';
         if(r.addedToLesson)t+=' '+r.addedToLesson+' assignment(s) added to the lesson.';
         if(r.sentToQueue)t+=' '+r.sentToQueue+' set(s) put in To send.';
