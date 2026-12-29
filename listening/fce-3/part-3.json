@@ -1,0 +1,79 @@
+{
+ "title": "FCE Listening Test 3 Part 3",
+ "name": "Learning an Instrument",
+ "intro": "You will hear five people talking about learning to play a musical instrument as an adult. For questions 19–23, choose from the list (A–H) what first made each speaker start. There are three extra letters which you do not need to use. Listen to each speaker twice.",
+ "words": "fce-listening-test-3-part-3-words",
+ "type": "match",
+ "options": [
+  "a present from someone",
+  "seeing a friend play",
+  "a television programme",
+  "needing to relax after work",
+  "a promise to a grandchild",
+  "a holiday abroad",
+  "advice from a doctor",
+  "a wish to play in a band"
+ ],
+ "questions": [
+  {
+   "n": 19,
+   "label": "Speaker 1",
+   "key": 2,
+   "audio": "part-3-s1.mp3",
+   "script": [
+    [
+     "Speaker 1",
+     "I'm sixty-one, and I'd never touched a piano. Then one Sunday I watched a programme in which a taxi driver learnt to play in six months, and I thought, if he can do it, why can't I? I bought a keyboard on the Monday. My husband thought it was a joke. My teacher says I've got the best left hand in the class, and I think of that taxi driver every time I practise."
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "label": "Speaker 2",
+   "key": 5,
+   "audio": "part-3-s2.mp3",
+   "script": [
+    [
+     "Speaker 2",
+     "We were on holiday in Portugal, and one night in a little square an old man was playing the guitar. Everybody had gone quiet, even the children. I watched his hands for an hour. When I got home, I found a teacher the very same week. My friends say it's a phase, and some of them still play better than I do, but it's been three years now."
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "label": "Speaker 3",
+   "key": 4,
+   "audio": "part-3-s3.mp3",
+   "script": [
+    [
+     "Speaker 3",
+     "My granddaughter plays the violin, and last year she asked me, 'Grandpa, will you play with me?' I said of course, without thinking. Then I had to find out how to hold one. I'm not good, but she's very patient with me. It's the only time she seems to listen to everything I say."
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "label": "Speaker 4",
+   "key": 0,
+   "audio": "part-3-s4.mp3",
+   "script": [
+    [
+     "Speaker 4",
+     "My sister gave me a ukulele for my fortieth birthday. I think it was a joke, because I'd never said anything about music. It sat in the corner for months, and I felt guilty every time I looked at it. Then one wet Sunday I picked it up. It's rather small, which helps in my flat, and I've never looked back."
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "label": "Speaker 5",
+   "key": 3,
+   "audio": "part-3-s5.mp3",
+   "script": [
+    [
+     "Speaker 5",
+     "I'm a nurse, and when I get home I can't just switch off. I tried baths and books. Then I started on the clarinet, which was my father's. When I'm counting beats I can't think about anything else, and that is exactly what I need. A doctor friend of mine says it's the best treatment she's ever heard of."
+    ]
+   ]
+  }
+ ]
+}

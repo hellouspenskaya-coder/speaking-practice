@@ -1,0 +1,138 @@
+{
+ "title": "FCE Listening Test 3 Part 4",
+ "name": "Drawing for Children",
+ "intro": "You will hear an interview with Anita Rao, who illustrates books for children. For questions 24–30, choose the best answer (A, B or C). Read the questions first, then listen twice: when the recording ends, press play again.",
+ "words": "fce-listening-test-3-part-4-words",
+ "type": "mc",
+ "audio": "part-4.mp3",
+ "questions": [
+  {
+   "n": 24,
+   "q": "What led Anita to start illustrating?",
+   "options": [
+    "a college course",
+    "a suggestion from a parent",
+    "a competition she entered"
+   ],
+   "key": 1
+  },
+  {
+   "n": 25,
+   "q": "What helped her second book to succeed?",
+   "options": [
+    "a review in a newspaper",
+    "winning a prize",
+    "a mention on television"
+   ],
+   "key": 2
+  },
+  {
+   "n": 26,
+   "q": "What does Anita say about the way she works?",
+   "options": [
+    "She plans the colours first.",
+    "She begins with drawings in black and white.",
+    "She prefers expensive paints."
+   ],
+   "key": 1
+  },
+  {
+   "n": 27,
+   "q": "Where does she get most of her ideas?",
+   "options": [
+    "from watching children",
+    "from her grandchildren",
+    "from books she read as a child"
+   ],
+   "key": 0
+  },
+  {
+   "n": 28,
+   "q": "What mistake did she once make in a book?",
+   "options": [
+    "She spelled a name wrongly.",
+    "She drew an animal incorrectly.",
+    "She gave a character too many fingers."
+   ],
+   "key": 2
+  },
+  {
+   "n": 29,
+   "q": "What does she say about digital drawing?",
+   "options": [
+    "She uses it only for making changes.",
+    "She hopes to use it more.",
+    "She thinks it is unsuitable for children."
+   ],
+   "key": 0
+  },
+  {
+   "n": 30,
+   "q": "What advice does she give to a new illustrator?",
+   "options": [
+    "Send a collection of your best pictures.",
+    "Show that you can tell a story.",
+    "Get a job in publishing first."
+   ],
+   "key": 1
+  }
+ ],
+ "script": [
+  [
+   "Interviewer",
+   "Anita, you've illustrated more than sixty children's books. Did you always want to draw for a living?"
+  ],
+  [
+   "Anita",
+   "Not at all. I trained as a nurse, and I worked on a children's ward, where my job was keeping frightened children calm. I drew on the backs of forms: dragons, ducks wearing hats. Then a mother, who happened to work for a publisher, said I should do more with it."
+  ],
+  [
+   "Interviewer",
+   "Was the first book a success?"
+  ],
+  [
+   "Anita",
+   "It sold eleven copies, nine of which my family bought. The publisher was kind, but I'm sure they regretted it. What saved me was the second book, about a fox who is afraid of the dark. A television presenter held it up on her programme, and that was that."
+  ],
+  [
+   "Interviewer",
+   "Your pictures are very colourful. How do you work?"
+  ],
+  [
+   "Anita",
+   "It surprises people that I begin with a pencil, in black and white, and I live with those drawings for weeks, rather like a rehearsal. Colour comes at the end, and I use cheap paints, the kind children have, because I find expensive ones make me nervous."
+  ],
+  [
+   "Interviewer",
+   "Where do your ideas come from?"
+  ],
+  [
+   "Anita",
+   "From children, always. I visit schools, and I never talk. I sit at the back and watch. Last year a six-year-old explained to me why the moon follows cars, and I put it in a book, with credit. But don't ask me about my own grandchildren. They're hopeless as critics. They like everything."
+  ],
+  [
+   "Interviewer",
+   "Have you ever got a book wrong?"
+  ],
+  [
+   "Anita",
+   "Once. A character in an early book had six fingers on one hand. A seven-year-old wrote to tell me, very politely. I've been checking hands ever since."
+  ],
+  [
+   "Interviewer",
+   "Digital drawing is everywhere now. Do you use it?"
+  ],
+  [
+   "Anita",
+   "I have a tablet, and I use it for corrections. It's wonderful for changing a colour. But I'd never do a whole book on it. For me the paper is a part of the story, and children can tell when something was made by hand."
+  ],
+  [
+   "Interviewer",
+   "What would you say to someone who'd like to illustrate children's books?"
+  ],
+  [
+   "Anita",
+   "Draw every day, even badly, and keep everything. And don't send publishers your best twenty pictures. Send one short story, with pictures that fit together. They want to know whether you can tell a story, not just whether you can draw a dog."
+  ]
+ ]
+}
