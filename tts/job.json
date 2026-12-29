@@ -4,189 +4,125 @@
  "checkModel": "gemini-flash-latest",
  "items": [
   {
-   "name": "part-2",
+   "name": "part-1-q1",
    "model": "gemini-3.8-flash-tts",
    "turns": [
     {
-     "speaker": "Daniel",
-     "voice": "en-ca-advisor-7",
-     "text": "Thanks for coming. I'd like to tell you what a picture restorer actually does, because most people imagine it's about painting. It isn't, at least not for me. I began as a carpenter, and I spent years mending furniture before anyone let me near a painting."
-    },
-    {
-     "speaker": "Daniel",
-     "voice": "en-ca-advisor-7",
-     "text": "What changed it was a skip. I was passing a house that was being cleared, and in the skip, between old doors and broken chairs, was a dirty painting of a woman in a blue dress. I took it home in the boot of my car, mostly because I liked the frame."
-    },
-    {
-     "speaker": "Daniel",
-     "voice": "en-ca-advisor-7",
-     "text": "A friend who knew about these things looked at it and went quiet. It was nearly three hundred years old and, as it turned out, quite valuable. I could have sold it, but I'd already started cleaning it, and I was hooked."
-    },
-    {
-     "speaker": "Daniel",
-     "voice": "en-ca-advisor-7",
-     "text": "So now I always start the same way. The first thing I do is photograph every centimetre of the picture. Then, if I make a mistake, and I'm afraid it can happen, I've got a record of what it looked like."
-    },
-    {
-     "speaker": "Daniel",
-     "voice": "en-ca-advisor-7",
-     "text": "People expect strong chemicals, but for most old paint the best cleaner is plain warm water, applied with a cotton bud, a tiny bit at a time. Anything stronger, and you can take the picture's colour away with the dirt."
-    },
-    {
-     "speaker": "Daniel",
-     "voice": "en-ca-advisor-7",
-     "text": "It's slow work. I spend hours bent over a table with a magnifying glass, and by the evening my neck is so stiff that I can hardly turn round to say good night. Don't ever become a restorer if you're easily bored."
-    },
-    {
-     "speaker": "Daniel",
-     "voice": "en-ca-advisor-7",
-     "text": "The workshop is in an old barn, and it's kept at exactly eighteen degrees all year round, because heat and damp are the worst enemies of paint. In winter that costs me a fortune, I won't deny it."
-    },
-    {
-     "speaker": "Daniel",
-     "voice": "en-ca-advisor-7",
-     "text": "The hardest job I ever had was a portrait that had spent twenty years in a flooded cellar. It arrived looking like a green rectangle. It took me fourteen months, and the owner cried when she saw it, which I take as a compliment."
-    },
-    {
-     "speaker": "Daniel",
-     "voice": "en-ca-advisor-7",
-     "text": "Most of my work doesn't come from museums, as you might think. It comes from small village churches, which have a painting nobody's looked at for a century, and a congregation that raises the money cake by cake."
-    },
-    {
-     "speaker": "Daniel",
-     "voice": "en-ca-advisor-7",
-     "text": "I've started training my daughter, who's fifteen. She says she's only doing it for the pocket money, but I notice she doesn't notice the time passing. Which is how I know."
+     "speaker": "Woman",
+     "voice": "en-ie-advisor-4",
+     "text": "Hi Tom, it's Elena. Sorry to bother you, I know you're busy this week. I'm flying out on Friday morning and the cattery has just rung to say it's full, which is a disaster. I did think of asking you to take the cat, but I remember you're allergic. So could you at least ask around? My neighbour has already said she can drop me at the airport, so don't worry about that. And I've got a suitcase, so no need to lend me one. Call me tonight."
     }
    ]
   },
   {
-   "name": "part-3-s1",
-   "model": "gemini-3.8-flash-tts",
+   "name": "part-1-q2",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "S",
-     "voice": "en-ie-advisor-5",
-     "text": "I'm sixty-one, and I'd never touched a piano. Then one Sunday I watched a programme in which a taxi driver learnt to play in six months, and I thought, if he can do it, why can't I? I bought a keyboard on the Monday. My husband thought it was a joke. My teacher says I've got the best left hand in the class, and I think of that taxi driver every time I practise."
+     "speaker": "Man",
+     "voice": "en-za-advisor-2",
+     "text": "Everyone told me to buy the one with the amazing camera, and it takes nice pictures, I suppose, but I'm not a photographer. The screen's huge, which my mother loves, though I find it a bit awkward in my pocket. What I hadn't realised is that I've charged it only twice this week. My old one needed a charger by lunchtime, so I was forever searching for a socket. That's what I'd tell anyone."
     }
    ]
   },
   {
-   "name": "part-3-s2",
-   "model": "gemini-3.8-flash-tts",
+   "name": "part-1-q3",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "S",
-     "voice": "en-gb-podcaster-12",
-     "text": "We were on holiday in Portugal, and one night in a little square an old man was playing the guitar. Everybody had gone quiet, even the children. I watched his hands for an hour. When I got home, I found a teacher the very same week. My friends say it's a phase, and some of them still play better than I do, but it's been three years now."
+     "speaker": "Man",
+     "voice": "en-gb-assistant-8",
+     "text": "Still the drumming every night?"
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-nz-assistant-4",
+     "text": "Until midnight. I thought about leaving a note, but notes make people defensive."
+    },
+    {
+     "speaker": "Man",
+     "voice": "en-gb-assistant-8",
+     "text": "You could ask your landlord to deal with it."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "en-nz-assistant-4",
+     "text": "He'd take weeks. No, I'm going to knock on their door tomorrow. They're young, and I'd rather they heard it from me, politely."
     }
    ]
   },
   {
-   "name": "part-3-s3",
-   "model": "gemini-3.8-flash-tts",
+   "name": "part-1-q4",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "S",
-     "voice": "en-gb-assistant-10",
-     "text": "My granddaughter plays the violin, and last year she asked me, 'Grandpa, will you play with me?' I said of course, without thinking. Then I had to find out how to hold one. I'm not good, but she's very patient with me. It's the only time she seems to listen to everything I say."
+     "speaker": "Woman",
+     "voice": "en-ke-podcaster-1",
+     "text": "People assume I do it to save money on vegetables, but by the time I've bought seeds and tools, I'm probably out of pocket. Nor is it the company, although the man at the next plot gives me free tomatoes. The truth is that with my job the phone never stops, and in the allotment there's no signal. Two hours of digging and weeding and my head is completely quiet."
     }
    ]
   },
   {
-   "name": "part-3-s4",
-   "model": "gemini-3.8-flash-tts",
+   "name": "part-1-q5",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "S",
-     "voice": "en-gb-advisor-4",
-     "text": "My sister gave me a ukulele for my fortieth birthday. I think it was a joke, because I'd never said anything about music. It sat in the corner for months, and I felt guilty every time I looked at it. Then one wet Sunday I picked it up. It's rather small, which helps in my flat, and I've never looked back."
+     "speaker": "Man",
+     "voice": "en-au-advisor-1",
+     "text": "Welcome aboard, everyone. In a few minutes we'll pass under the old iron bridge, and if you look carefully at the left-hand side, about halfway up, you'll see a small stone carving of a fish. Most visitors miss it, because they're all looking at the bridge. It's about three hundred years older than the bridge, apparently, and nobody knows who put it there. Right, cameras ready."
     }
    ]
   },
   {
-   "name": "part-3-s5",
-   "model": "gemini-3.8-flash-tts",
+   "name": "part-1-q6",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "S",
-     "voice": "en-gb-assistant-12",
-     "text": "I'm a nurse, and when I get home I can't just switch off. I tried baths and books. Then I started on the clarinet, which was my father's. When I'm counting beats I can't think about anything else, and that is exactly what I need. A doctor friend of mine says it's the best treatment she's ever heard of."
+     "speaker": "Man",
+     "voice": "en-gb-podcaster-5",
+     "text": "I'd practised everything. I knew all about the company, I was ten minutes early, and I'd even checked my train. The questions were fine too, until the last one, when they asked what I'd do with the job if I got it, and I just stared at the wall for what felt like a minute. In the end I said something about learning, which isn't an answer. I'm told they were impressed with my other replies, but I doubt it."
     }
    ]
   },
   {
-   "name": "part-4",
-   "model": "gemini-3.8-flash-tts",
+   "name": "part-1-q7",
+   "model": "gemini-3.8-flash-lite-tts",
    "turns": [
     {
-     "speaker": "Interviewer",
-     "voice": "en-ie-assistant-7",
-     "text": "Anita, you've illustrated more than sixty children's books. Did you always want to draw for a living?"
+     "speaker": "Woman",
+     "voice": "en-ca-advisor-5",
+     "text": "He's got more books than shelves."
     },
     {
-     "speaker": "Anita",
-     "voice": "en-za-advisor-1",
-     "text": "Not at all. I trained as a nurse, and I worked on a children's ward, where my job was keeping frightened children calm. I drew on the backs of forms: dragons, ducks wearing hats. Then a mother, who happened to work for a publisher, said I should do more with it."
+     "speaker": "Man",
+     "voice": "de-de-advisor-2",
+     "text": "A watch, then. He keeps looking at his phone to see the time."
     },
     {
-     "speaker": "Interviewer",
-     "voice": "en-ie-assistant-7",
-     "text": "Was the first book a success?"
+     "speaker": "Woman",
+     "voice": "en-ca-advisor-5",
+     "text": "He had one, and he lost it. I'd rather get him a camera. He keeps saying the photos from his phone are rubbish."
     },
     {
-     "speaker": "Anita",
-     "voice": "en-za-advisor-1",
-     "text": "It sold eleven copies, nine of which my family bought. The publisher was kind, but I'm sure they regretted it. What saved me was the second book, about a fox who is afraid of the dark. A television presenter held it up on her programme, and that was that."
+     "speaker": "Man",
+     "voice": "de-de-advisor-2",
+     "text": "He'd never learn how to use it."
     },
     {
-     "speaker": "Interviewer",
-     "voice": "en-ie-assistant-7",
-     "text": "Your pictures are very colourful. How do you work?"
-    },
+     "speaker": "Woman",
+     "voice": "en-ca-advisor-5",
+     "text": "Hmm. He might, but he'd get cross. All right, a watch, and one with a strap that's easy to open."
+    }
+   ]
+  },
+  {
+   "name": "part-1-q8",
+   "model": "gemini-3.8-flash-lite-tts",
+   "turns": [
     {
-     "speaker": "Anita",
-     "voice": "en-za-advisor-1",
-     "text": "It surprises people that I begin with a pencil, in black and white, and I live with those drawings for weeks, rather like a rehearsal. Colour comes at the end, and I use cheap paints, the kind children have, because I find expensive ones make me nervous."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ie-assistant-7",
-     "text": "Where do your ideas come from?"
-    },
-    {
-     "speaker": "Anita",
-     "voice": "en-za-advisor-1",
-     "text": "From children, always. I visit schools, and I never talk. I sit at the back and watch. Last year a six-year-old explained to me why the moon follows cars, and I put it in a book, with credit. But don't ask me about my own grandchildren. They're hopeless as critics. They like everything."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ie-assistant-7",
-     "text": "Have you ever got a book wrong?"
-    },
-    {
-     "speaker": "Anita",
-     "voice": "en-za-advisor-1",
-     "text": "Once. A character in an early book had six fingers on one hand. A seven-year-old wrote to tell me, very politely. I've been checking hands ever since."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ie-assistant-7",
-     "text": "Digital drawing is everywhere now. Do you use it?"
-    },
-    {
-     "speaker": "Anita",
-     "voice": "en-za-advisor-1",
-     "text": "I have a tablet, and I use it for corrections. It's wonderful for changing a colour. But I'd never do a whole book on it. For me the paper is a part of the story, and children can tell when something was made by hand."
-    },
-    {
-     "speaker": "Interviewer",
-     "voice": "en-ie-assistant-7",
-     "text": "What would you say to someone who'd like to illustrate children's books?"
-    },
-    {
-     "speaker": "Anita",
-     "voice": "en-za-advisor-1",
-     "text": "Draw every day, even badly, and keep everything. And don't send publishers your best twenty pictures. Send one short story, with pictures that fit together. They want to know whether you can tell a story, not just whether you can draw a dog."
+     "speaker": "Woman",
+     "voice": "en-in-advisor-2",
+     "text": "I used to read in bed, and I'd fall asleep after two pages. Then I got a long commute, forty minutes each way, and now I get through a book a week. The only difference is that I read on my phone, which my father finds scandalous. I tell him it's still a book, with the same words, and it doesn't weigh anything."
     }
    ]
   }
