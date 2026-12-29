@@ -1036,7 +1036,10 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     });
   }
 
-  function loadMissing(){
+  // the "not written" check reads many Notion tables, so it waits until the page has been quiet for a while
+  var missingT=null;
+  function loadMissing(){clearTimeout(missingT);missingT=setTimeout(readMissing,25000)}
+  function readMissing(){
     var box=$('missing');if(!KEY)return;
     api('lessonsMissing').then(function(j){box.textContent='';if(!j.missing.length)return;
       var c=el('div','card');c.style.borderColor='var(--warn)';
