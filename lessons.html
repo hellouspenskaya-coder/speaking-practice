@@ -288,7 +288,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     var aw=el('div','f');aw.style.cssText='display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted)';aw.appendChild(document.createTextNode('Assignments'));
     var chips=el('div','chips');aw.appendChild(chips);
     function drawChips(){chips.textContent='';chosen.forEach(function(x,i){var ch=el('div','chip');var t=el('span');t.appendChild(link(x.title,x.url));ch.appendChild(t);
-      ch.appendChild(el('span','rt',x.saved?(x.route==='send'?'emailed with the sets':'in the lesson'):x.route==='send'?'→ To send (emailed)':'→ this lesson + Assigned to'));
+      ch.appendChild(el('span','rt',x.saved?(x.route==='send'?'goes by email':'in the lesson'):x.route==='send'?'→ To send (will be emailed)':'→ this lesson + Assigned to'));
       var del=el('button',null,'×');del.setAttribute('aria-label','Remove '+x.title);del.onclick=function(){if(x.saved)removed.push(x.id);chosen.splice(i,1);drawChips();dirty()};ch.appendChild(del);chips.appendChild(ch)})}
     var sIn=el('input');sIn.placeholder='Search Assignments…';sIn.setAttribute('aria-label','Search Assignments for '+l.student);
     sIn.style.cssText='min-height:44px;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)';
@@ -296,7 +296,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     sIn.oninput=function(){clearTimeout(tmr);var q=sIn.value.trim();if(q.length<2){res.hidden=true;return}
       tmr=setTimeout(function(){var my=++sq;api('lessonsFind',{q:'&q='+encodeURIComponent(q)+'&studentId='+encodeURIComponent(l.studentId||'')}).then(function(j){if(my!==sq)return;res.textContent='';res.hidden=false;
         if(!j.items.length)res.appendChild(el('div','empty','Nothing found.'));
-        j.items.forEach(function(it){var bb=el('button');var kind=(it.types&&it.types.length?it.types:(it.skills||[])).join(', ');bb.textContent=it.title+(kind?'  ·  '+kind:'')+(it.platform?'  ·  '+it.platform:'')+(it.route==='send'?'  → emailed':'  → lesson')+(it.given?'  ·  given before':'');if(it.given)bb.style.color='var(--muted)';var picked=function(){return chosen.some(function(x){return x.id===it.id})};if(picked()){bb.disabled=true;bb.textContent='✓ '+bb.textContent}
+        j.items.forEach(function(it){var bb=el('button');var kind=(it.types&&it.types.length?it.types:(it.skills||[])).join(', ');bb.textContent=it.title+(kind?'  ·  '+kind:'')+(it.platform?'  ·  '+it.platform:'')+(it.route==='send'?'  → will be emailed':'  → lesson')+(it.given?'  ·  given before':'');if(it.given)bb.style.color='var(--muted)';var picked=function(){return chosen.some(function(x){return x.id===it.id})};if(picked()){bb.disabled=true;bb.textContent='✓ '+bb.textContent}
           // the list stays open, so several sets can be picked one after another
           bb.onclick=function(){if(!picked())chosen.push({id:it.id,title:it.title,url:it.url,route:it.route});drawChips();bb.disabled=true;if(bb.textContent.indexOf('✓ ')!==0)bb.textContent='✓ '+bb.textContent;dirty()};if(it.url){var w=el('div','rr');w.appendChild(bb);var op=el('a','lnk','Open ↗');op.href=it.url;op.target='_blank';op.rel='noopener';w.appendChild(op);var cpb=copyBtn(it.url);w.appendChild(cpb);res.appendChild(w)}else res.appendChild(bb)});
         var dn=el('button',null,'Done');dn.style.fontWeight='600';dn.onclick=function(){res.hidden=true;sIn.value=''};res.appendChild(dn)}).catch(function(e){res.hidden=false;res.textContent=e.message})},300)};
@@ -404,7 +404,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         if(r.sentToQueue)t+=' '+r.sentToQueue+' set(s) put in To send.';
         if(r.moneyRow)t+=' Payment added to Money Flow.';
         if(ideaDirty)t+=' Next note saved.';
-        var keep=l.desk&&l.desk.money;l.desk=j.desk;if(!l.desk.money&&keep)l.desk.money=keep;if(!l.desk.paidOn)l.desk.paidOn=dk.paidOn;
+        var keep=l.desk&&l.desk.money;l.desk=j.desk;if(!l.desk.money&&keep)l.desk.money=keep;if(!l.desk.paidOn)l.desk.paidOn=dk.paidOn;if(!l.desk.nav)l.desk.nav=dk.nav;
         SAVED[l.id]=nowHM();loadMissing();var nc=card(l,data,true);c0.replaceWith(nc);nc.querySelector('.msg.saved').textContent=t;
       }).catch(function(e){say(m,e.message,1);busy(sv,false)});
     };
@@ -472,7 +472,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         if(v===mo.payer)return;
         if(!confirm('From '+dmy(data.date)+'.'+data.date.slice(0,4)+': '+(v==='self'?l.student+' pays for themselves':v+' pays for '+l.student)+'?')){sel.value=mo.payer;return}
         sel.disabled=true;say(m,'Saving…');
-        api('lessonsPayer',{body:{studentId:l.studentId,studentName:l.student,payer:v,from:data.date,date:data.date}}).then(function(j){if(!j.desk.paidOn)j.desk.paidOn=dk.paidOn;l.desk=j.desk;var nc=card(l,data,true);c.replaceWith(nc)}).catch(function(e){say(m,e.message,1);sel.disabled=false;sel.value=mo.payer})};
+        api('lessonsPayer',{body:{studentId:l.studentId,studentName:l.student,payer:v,from:data.date,date:data.date}}).then(function(j){if(!j.desk.paidOn)j.desk.paidOn=dk.paidOn;if(!j.desk.nav)j.desk.nav=dk.nav;l.desk=j.desk;var nc=card(l,data,true);c.replaceWith(nc)}).catch(function(e){say(m,e.message,1);sel.disabled=false;sel.value=mo.payer})};
       r.appendChild(sel);r.appendChild(m);b.appendChild(r);
     }
     return b;
@@ -532,17 +532,20 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     }
 
     // About the student: the Notes toggle of their Notion page, and a line to add during the lesson
-    if(dk.about){var ab=el('details','rem');ab.open=true;var abs=el('summary',null,'About '+l.student.split(' ')[0]+(dk.about.lines.length?'':' (no notes yet)'));ab.appendChild(abs);
+    if(dk.about){var ab=el('details','rem');var abs=el('summary',null,'About '+l.student.split(' ')[0]+(dk.about.lines.length?'':' (no notes yet)'));ab.appendChild(abs);
       var abl=el('div');abl.style.cssText='display:flex;flex-direction:column;gap:2px;font-size:14px;white-space:pre-wrap';
       function drawAb(lines){abl.textContent='';lines.forEach(function(t){abl.appendChild(el('div',null,t))})}drawAb(dk.about.lines);ab.appendChild(abl);
       var ar=el('div','row');ar.style.marginTop='6px';var ai=el('input');ai.placeholder='Add a line (saved to Notes in Notion)';ai.style.cssText='flex:1;min-width:180px;min-height:38px;font:inherit;font-size:14px;padding:4px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)';
       var ak=el('button','b mini','Add');ak.type='button';ak.onclick=function(){var t=ai.value.trim();if(!t)return;busy(ak,true);api('lessonsAbout',{body:{studentId:l.studentId,text:t}}).then(function(j){dk.about=j.about;drawAb(j.about.lines);ai.value='';abs.textContent='About '+l.student.split(' ')[0]}).catch(function(e){alert(e.message)}).then(function(){busy(ak,false)})};
       ai.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();ak.click()}});ar.appendChild(ai);ar.appendChild(ak);ab.appendChild(ar);bd.appendChild(ab)}
     // jump to this student's lesson before or after this one
-    if(dk.nav&&(dk.nav.prev||dk.nav.next)){var nv=el('div','row');nv.style.justifyContent='space-between';
+    if(dk.nav&&(dk.nav.prev||dk.nav.next||data.calWrite)){var nv=el('div','row');nv.style.justifyContent='space-between';
       [['prev','← '],['next','']].forEach(function(x){var t=dk.nav[x[0]];var sp=el('span');if(t){var b=el('button','b mini',x[0]==='prev'?'← '+l.student.split(' ')[0]+' '+dname(t.date)+' '+(+t.date.slice(8))+'.'+t.date.slice(5,7)+' '+t.time:l.student.split(' ')[0]+' '+dname(t.date)+' '+(+t.date.slice(8))+'.'+t.date.slice(5,7)+' '+t.time+' →');b.type='button';
         b.onclick=function(){JUMP=l.studentId;current=t.date;anchor=addDays(current,-3);drawDays();load();window.scrollTo({top:0,behavior:'smooth'})};sp.appendChild(b)}nv.appendChild(sp)});
-      bd.appendChild(nv)}
+      bd.appendChild(nv);
+      if(!dk.nav.next&&data.calWrite){var nx=nextLessonForm(l,data,function(made){
+          dk.nav.next={date:made.date,time:made.time};var nc=card(l,data,true);c.replaceWith(nc);nc.querySelector('.msg.saved').textContent=made.text});
+        var nb2=el('button','b mini p','+ Next lesson');nb2.type='button';nb2.onclick=function(){nx.hidden=!nx.hidden};nv.lastChild.appendChild(nb2);bd.appendChild(nx)}}
     var savedMsg=el('div','msg saved');bd.appendChild(savedMsg);
     var lf=lessonForm(l,data,dk,function(on){status(on);lf._setDirtyUI(on)});lf._setCard(c);bd.appendChild(lf);
     status(lf._hasDraft);
@@ -581,7 +584,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         sn.onclick=function(){busy(sn,true);say(sm,'Sending…');api('lessonsSendNow',{body:{studentId:l.studentId,studentName:l.student,date:data.date}}).then(function(j){
           var d=j.delivery||{};
           if(d.mode&&d.mode.indexOf('dry')===0){say(sm,'Delivery is in dry-run mode: nothing was sent.',1);busy(sn,false);return}
-          if(j.desk){var keep=l.desk.money;if(!j.desk.paidOn)j.desk.paidOn=dk.paidOn;l.desk=j.desk;if(!l.desk.money)l.desk.money=keep}
+          if(j.desk){var keep=l.desk.money;if(!j.desk.paidOn)j.desk.paidOn=dk.paidOn;if(!j.desk.nav)j.desk.nav=dk.nav;l.desk=j.desk;if(!l.desk.money)l.desk.money=keep}
           var nc=card(l,data,true);c.replaceWith(nc);
           nc.querySelector('.msg.saved').textContent=(d.sent&&d.sent.length?'Sent: '+d.sent.length+' email'+(d.sent.length>1?'s':'')+' went out.':'Nothing went out.')+(d.failed&&d.failed.length?' Failed: '+d.failed.map(function(f){return f.to}).join(', '):'')+(d.pageOnly&&d.pageOnly.length?' On their page only (no email): '+d.pageOnly.join('; ')+'.':'')+(d.notSent&&d.notSent.length?' Not sent: '+d.notSent.join('; ')+'.':'')+(d.alreadyAssigned&&d.alreadyAssigned.length?' Skipped, given before: '+d.alreadyAssigned.join('; ')+'.':'');
         }).catch(function(e){say(sm,e.message,1);busy(sn,false)})};
@@ -685,6 +688,27 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     return box;
   }
   function nowHM(){return new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Vilnius',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}
+  // the next lesson of this student, booked from their card (shown when none is booked)
+  function nextLessonForm(l,data,done){
+    var box=el('div');box.hidden=true;box.style.cssText='display:flex;flex-direction:column;gap:10px';
+    function fld(lbl,inp){var f=el('label','f');f.appendChild(document.createTextNode(lbl));f.appendChild(inp);return f}
+    var d0=addDays(data.date,7);while(d0<=today)d0=addDays(d0,7);
+    var dt=el('input');dt.type='date';dt.value=d0;
+    var tm=el('input');tm.type='time';tm.step='300';tm.value=l.time||'18:00';
+    var mins=l.minutes||60,du=el('select');[45,60,90].concat([45,60,90].indexOf(mins)<0?[mins]:[]).forEach(function(x){var o=el('option',null,x+' min');o.value=x;du.appendChild(o)});du.value=String(mins);
+    var pl=el('select');[['online','Zoom'],['office','Office']].forEach(function(x){var o=el('option',null,x[1]);o.value=x[0];pl.appendChild(o)});pl.value=l.office?'office':'online';
+    var r1=el('div','row');r1.style.alignItems='flex-end';r1.appendChild(fld('Date',dt));r1.appendChild(fld('Time',tm));r1.appendChild(fld('Length',du));r1.appendChild(fld('Where',pl));box.appendChild(r1);
+    var wk=el('input');wk.type='checkbox';var wl=el('label','sw');wl.appendChild(wk);wl.appendChild(document.createTextNode('Every week'));
+    var un=el('input');un.type='date';var uf=fld('Until',un);uf.hidden=true;
+    wk.onchange=function(){uf.hidden=!wk.checked;if(wk.checked&&!un.value)un.value=addDays(dt.value,28)};
+    var r2=el('div','row');r2.style.alignItems='flex-end';r2.appendChild(wl);r2.appendChild(uf);box.appendChild(r2);
+    var bt=el('button','b p','Add to calendar'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);box.appendChild(rr);
+    bt.onclick=function(){if(!dt.value||!tm.value){say(m,'Choose the date and the time.',1);return}
+      busy(bt,true);say(m,'Writing to the calendar…');
+      api('lessonsCreate',{body:{studentId:l.studentId,date:dt.value,time:tm.value,minutes:+du.value,place:pl.value,weekly:wk.checked,until:un.value,days:[]}}).then(function(j){
+        done({date:dt.value,time:tm.value,text:'Next lesson added: '+dt.value.split('-').reverse().join('.')+' '+tm.value+(wk.checked?', every week':'')+'.'+(j.mailed?' Email sent to '+j.mailed+'.':'')});loadMissing()}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
+    return box;
+  }
   // ---- new lesson in Google Calendar ----
   function newLessonForm(data){
     var d=el('details','rem'),sm=el('summary');sm.textContent='New lesson';d.appendChild(sm);d.style.marginTop='14px';
@@ -712,7 +736,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     wk.onchange=function(){uf.hidden=dr.hidden=!wk.checked;if(wk.checked){if(!un.value)un.value=addDays(dt.value||current,28);markDay()}};
     r2.appendChild(wl);r2.appendChild(uf);box.appendChild(r2);box.appendChild(dr);
     var bt=el('button','b p','Add to calendar'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);box.appendChild(rr);
-    box.appendChild(el('p','meta','A lesson that already happened goes into the calendar too, without any email; its card is there for writing. A lesson less than a day ahead: the student gets the time at once (no morning reminder will come). Every week: tick the days (for example Tue and Thu). The first lesson is on the date above. While Setmore still runs, this works only for the test student (Anna Torr).'));
+    box.appendChild(el('p','meta','A lesson that already happened goes into the calendar too, without any email; its card is there for writing. A lesson less than a day ahead: the student gets the time at once (no morning reminder will come). Every week: tick the days (for example Tue and Thu). The first lesson is on the date above.'));
     bt.onclick=function(){if(!dt.value||!tm.value){say(m,'Choose the date and the time.',1);return}
       busy(bt,true);say(m,'Writing to the calendar…');
       api('lessonsCreate',{body:{studentId:ss.value,date:dt.value,time:tm.value,minutes:+du.value,place:pl.value,weekly:wk.checked,until:un.value,days:dayBoxes.filter(function(x){return x.b.checked}).map(function(x){return x.c})}}).then(function(j){
