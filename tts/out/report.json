@@ -1,22 +1,44 @@
 {
+ "part-2": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 121.77,
+  "wpm": 204,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "part-3-s1": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 20.84,
+  "wpm": 216,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "part-3-s2": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 21.59,
+  "wpm": 189,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
+ "part-3-s3": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 16.74,
+  "wpm": 194,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+ },
  "part-3-s4": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 18.46,
-  "wpm": 244,
+  "seconds": 18.57,
+  "wpm": 197,
   "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
  },
  "part-3-s5": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 25.72,
-  "wpm": 194,
-  "match": 1,
-  "extra": 0,
-  "heard": "Everybody warned me that going round Europe by train would cost a fortune. I bought a pass for a month, and when I added it up afterwards, I'd spent less than on a single return flight to Rome. And the pass meant I could jump on any train I liked, so I rarely planned anything. I slept well and saw some wonderful scenery, though the weather was grey for most of it. Mainly, I keep telling my friends how little it came to."
+  "seconds": 19.4,
+  "wpm": 182,
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
  },
  "part-4": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 168.21,
-  "wpm": 194,
+  "seconds": 118.19,
+  "wpm": 195,
   "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
  }
 }
