@@ -296,7 +296,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     sIn.oninput=function(){clearTimeout(tmr);var q=sIn.value.trim();if(q.length<2){res.hidden=true;return}
       tmr=setTimeout(function(){var my=++sq;api('lessonsFind',{q:'&q='+encodeURIComponent(q)+'&studentId='+encodeURIComponent(l.studentId||'')}).then(function(j){if(my!==sq)return;res.textContent='';res.hidden=false;
         if(!j.items.length)res.appendChild(el('div','empty','Nothing found.'));
-        j.items.forEach(function(it){var bb=el('button');var kind=(it.types&&it.types.length?it.types:(it.skills||[])).join(', ');bb.textContent=it.title+(kind?'  ·  '+kind:'')+(it.platform?'  ·  '+it.platform:'')+(it.route==='send'?'  → will be emailed':'  → lesson')+(it.given?'  ·  given before':'');if(it.given)bb.style.color='var(--muted)';var picked=function(){return chosen.some(function(x){return x.id===it.id})};if(picked()){bb.disabled=true;bb.textContent='✓ '+bb.textContent}
+        j.items.forEach(function(it){var bb=el('button');var kind=kindOf(it);bb.textContent=it.title+(kind?'  ·  '+kind:'')+(it.platform?'  ·  '+it.platform:'')+(it.route==='send'?'  → will be emailed':'  → lesson')+(it.given?'  ·  given before':'');if(it.given)bb.style.color='var(--muted)';var picked=function(){return chosen.some(function(x){return x.id===it.id})};if(picked()){bb.disabled=true;bb.textContent='✓ '+bb.textContent}
           // the list stays open, so several sets can be picked one after another
           bb.onclick=function(){if(!picked())chosen.push({id:it.id,title:it.title,url:it.url,route:it.route});drawChips();bb.disabled=true;if(bb.textContent.indexOf('✓ ')!==0)bb.textContent='✓ '+bb.textContent;dirty()};if(it.url){var w=el('div','rr');w.appendChild(bb);var op=el('a','lnk','Open ↗');op.href=it.url;op.target='_blank';op.rel='noopener';w.appendChild(op);var cpb=copyBtn(it.url);w.appendChild(cpb);res.appendChild(w)}else res.appendChild(bb)});
         var dn=el('button',null,'Done');dn.style.fontWeight='600';dn.onclick=function(){res.hidden=true;sIn.value=''};res.appendChild(dn)}).catch(function(e){res.hidden=false;res.textContent=e.message})},300)};
@@ -430,6 +430,40 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     return bt;
   }
 
+  // what a search result is: a listening set and its word test are both tagged "test" in Notion
+  function kindOf(it){var t=it.types||[],k=it.skills||[];
+    if(t.indexOf('test')>=0){if(it.route==='send'&&k.indexOf('listening')>=0)return 'listening';if(k.indexOf('vocabulary')>=0)return 'word test'}
+    return (t.length?t:k).join(', ')}
+  // the text to copy for what is owed: a list for a firm's invoice, a short message for people who pay themselves
+  function owedText(mo,fn){
+    var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+    function money(n){return (Math.round(n*100)/100)+' €'}
+    var all=mo.owedLessons||[],ls=all.filter(function(x){return !x.before}),bf=all.filter(function(x){return x.before})[0];
+    function dates(list){var g=[];list.forEach(function(x){var m=+x.date.slice(5,7)-1,last=g[g.length-1];if(!last||last.m!==m)g.push(last={m:m,d:[]});last.d.push(+x.date.slice(8))});
+      return g.map(function(x){return x.d.join(', ')+' '+MON[x.m]}).join('; ')}
+    function partial(list){return list.some(function(x){return x.part!=null})}
+    function total(list){return list.reduce(function(a,x){return a+(x.part!=null?x.part:x.price)},0)}
+    function sum(list){
+      if(partial(list))return money(total(list))+' (part already paid)';
+      var by=[];list.forEach(function(x){var g=by.filter(function(y){return y.p===x.price})[0];if(g)g.n++;else by.push({p:x.price,n:1})});
+      if(list.length===1)return money(list[0].price);
+      return by.map(function(y){return y.n+' × '+money(y.p)}).join(' + ')+' = '+money(total(list))}
+    var before=bf?money(bf.price)+' from before '+(+bf.date.slice(8))+' '+MON[+bf.date.slice(5,7)-1]:'';
+    var names=[];ls.forEach(function(x){if(names.indexOf(x.student)<0)names.push(x.student)});
+    var people=names.map(function(n){var mine=ls.filter(function(x){return x.student===n});return n+': '+dates(mine)+', '+sum(mine)});
+    var owed=money(-mo.balance);
+    if(mo.invoice){if(bf)people.unshift(before.charAt(0).toUpperCase()+before.slice(1));
+      return people.concat('Total: '+(ls.length?ls.length+' lesson'+(ls.length>1?'s':'')+', ':'')+owed).join('\n')}
+    var out=['Hi'+(fn?' '+fn:'')+'!'];
+    var many=names.length>1||(mo.firm&&mo.members>1);
+    if(many){out=['Hi!'].concat(people);if(bf)out.push('Plus '+before+'.');out.push('Total: '+owed+'.')}
+    else if(ls.length){var oneMonth=ls.every(function(x){return x.date.slice(0,7)===ls[0].date.slice(0,7)});
+      out.push('Our '+(oneMonth?MON[+ls[0].date.slice(5,7)-1]+' ':'')+(ls.length>1?'lessons':'lesson')+': '+(oneMonth?ls.map(function(x){return +x.date.slice(8)}).join(', '):dates(ls))+'.');
+      if(bf){out.push(sum(ls)+'.');out.push('Plus '+before+'.');out.push('To pay: '+owed+'.')}
+      else out.push((partial(ls)?'To pay: ':'')+sum(ls)+'.')}
+    else out.push('To pay: '+before+'.');
+    return out.concat('Thank you!','Anna').join('\n')}
+
   function moneyLine(mo,l,data,dk,c){
     var b=block('Money');
     if(!mo){b.appendChild(el('div','sub','—'));return b}
@@ -451,19 +485,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
         var pc=el('td',null,x.part!=null?eur(x.part)+' of '+eur(x.price):eur(x.price));pc.style.textAlign='right';tr.appendChild(pc);tb.appendChild(tr)});
       var tt=el('tr');tt.style.fontWeight='600';var nL=mo.owedLessons.filter(function(x){return !x.before}).length;tt.appendChild(el('td',null,'Total'+(nL?' · '+nL+' lesson'+(nL>1?'s':''):'')));var ts=el('td',null,eur(-mo.balance));ts.style.textAlign='right';tt.appendChild(ts);tb.appendChild(tt);
       ow.appendChild(tb);b.appendChild(ow);
-      var line=mo.owedLessons.map(function(x){return x.before?'before '+dmy(x.date)+' – '+eur(x.price):(+x.date.slice(8))+'.'+x.date.slice(5,7)+' – '+eur(x.part!=null?x.part:x.price)}).join(', ')+'. Total: '+eur(-mo.balance);
-      var cr=el('div','row');cr.appendChild(el('span','sub','Copy the list for a message or an invoice'));cr.appendChild(copyBtn(line));b.appendChild(cr);
-      // a ready message for the student, in English
-      var fn=l&&l.student?l.student.split(' ')[0]:'',ls=mo.owedLessons.filter(function(x){return !x.before}),bf=mo.owedLessons.filter(function(x){return x.before})[0];
-      var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
-      function dd(x){return (+x.date.slice(8))+' '+MON[+x.date.slice(5,7)-1]}
-      var same=ls.length&&ls.every(function(x){return x.part==null&&x.price===ls[0].price});
-      var msg='Hi'+(fn?' '+fn:'')+'!\n';
-      // one lesson per line, so a long month stays readable
-      if(ls.length)msg+=(ls.length===1?'Our lesson:':'Our lessons:')+'\n'+ls.map(function(x){return same?dd(x):dd(x)+' – '+eur(x.part!=null?x.part:x.price)}).join('\n')+'\n'+(same?(ls.length>1?ls.length+' × ':'')+eur(ls[0].price)+'\n':'');
-      if(bf)msg+=(ls.length?'Plus ':'')+eur(bf.price)+' from before '+dd(bf)+'.\n';
-      msg+='To pay: '+eur(-mo.balance)+'.\nThank you!\nAnna';
-      var cm=el('div','row');cm.appendChild(el('span','sub','Message for '+(fn||'the student')+':'));cm.appendChild(copyBtn(msg));var pv=el('div','sub');pv.style.cssText='white-space:pre-wrap;background:var(--bg);border-radius:8px;padding:6px 8px;width:100%';pv.textContent=msg;b.appendChild(cm);b.appendChild(pv)}
+      var fn=l&&l.student?l.student.split(' ')[0]:'';
+      var msg=owedText(mo,fn);
+      var cm=el('div','row');cm.appendChild(el('span','sub',mo.invoice?'List for the invoice:':'Message for '+(fn||'the student')+':'));cm.appendChild(copyBtn(msg));var pv=el('div','sub');pv.style.cssText='white-space:pre-wrap;background:var(--bg);border-radius:8px;padding:6px 8px;width:100%';pv.textContent=msg;b.appendChild(cm);b.appendChild(pv)}
     else if(mo.balance>0.01&&mo.price){var fn2=l&&l.student?l.student.split(' ')[0]:'',nn=Math.floor(mo.balance/mo.price+0.001);
       var m2='Hi'+(fn2?' '+fn2:'')+'!\nYou have '+(nn>=1?nn+' prepaid lesson'+(nn>1?'s':'')+' left':eur(mo.balance)+' paid ahead')+'.\nSee you soon!\nAnna';
       var cm2=el('div','row');cm2.appendChild(el('span','sub','Message for '+(fn2||'the student')+':'));cm2.appendChild(copyBtn(m2));b.appendChild(cm2)}
@@ -471,7 +495,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     if(mo.waiting>0.01)b.appendChild(el('div','prog',(mo.invoice?'Invoice sent':'Told')+' ✓ Waiting for payment: '+eur(mo.waiting)));
     if(mo.due&&mo.due.length){var dr=el('div','row'),db=el('button','b p'),dm=el('span','msg');
       var sum=mo.due.reduce(function(a,x){return a+(x.price||0)},0),what=mo.due.length+' lesson'+(mo.due.length>1?'s':'')+', '+eur(sum);
-      db.textContent=(mo.invoice?'Invoice sent':'Told')+' · '+what;db.type='button';dr.appendChild(db);dr.appendChild(dm);b.appendChild(dr);
+      db.textContent=(mo.invoice?'Mark invoice as sent':'Mark as told')+' · '+what;db.type='button';dr.appendChild(db);dr.appendChild(dm);b.appendChild(dr);
       db.onclick=function(){busy(db,true);say(dm,'Writing to Progress…');api('lessonsInvoice',{body:{rows:mo.due}}).then(function(){mo.waiting=(mo.waiting||0)+Math.min(sum,-mo.balance-(mo.waiting||0));mo.due=[];money=null;dr.textContent='';dr.appendChild(el('div','prog',(mo.invoice?'Invoice sent':'Told')+' ✓ Waiting for payment: '+eur(mo.waiting)))}).catch(function(e){say(dm,e.message,1);busy(db,false)})}}
     if(mo.marked&&mo.marked.length)b.appendChild(el('div','sub','Marked paid in Progress just now: '+mo.marked.map(function(x){return dmy(x.date)}).join(', ')));
     // all recent lessons, paid or not, and the payments that paid them
@@ -929,7 +953,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     }
 
     // Invoices and balances, by pot (a student paying for themselves, or a firm)
-    var ci=el('div','card');ci.appendChild(el('h2',null,'To invoice or collect'));ci.appendChild(el('p','meta','Who owes now and for which lessons. Firms: Invoice sent marks the lessons Invoiced in Progress (with Number and Sum on the last one); Paid adds the payment to Money Flow. Students paying themselves: no invoice, the payment goes in Money received on the lesson card.'));
+    var ci=el('div','card');ci.appendChild(el('h2',null,'To invoice or collect'));ci.appendChild(el('p','meta','Who owes now and for which lessons. Firms: Mark invoice as sent marks the lessons Invoiced in Progress (with Number and Sum on the last one); Paid adds the payment to Money Flow. Students paying themselves: no invoice, the payment goes in Money received on the lesson card.'));
     var pots=d.pots||[],toInv=pots.filter(function(p){return p.unbilled.length&&!p.unpriced&&p.balance<-0.01}),open=pots.filter(function(p){return p.open.length&&p.balance<-0.01});
     if(!toInv.length&&!open.length)ci.appendChild(el('div','empty','Nothing to invoice and no invoices waiting.'));
     function rowLabel(x){return dmy(x.date)+'  ·  '+(x.student)+'  ·  '+(x.price!=null?eur(x.price):'no price')}
@@ -939,7 +963,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       // only the most recent lessons that the debt actually covers (older ones were paid)
       var due=[],left=-p.balance;p.unbilled.slice().sort(function(a,b){return b.date.localeCompare(a.date)}).forEach(function(x){if(left>0.01){due.unshift(x);left-=(x.price||0)}});
       // a family pays like a student (no invoice): Told and Write
-      if(!p.firm||/family/i.test(p.name)){var ln=el('div','sub');ln.style.cssText='border-top:1px solid var(--line);padding:8px 0';ln.innerHTML='';ln.appendChild(el('b',null,p.name));ln.appendChild(document.createTextNode('  ·  owes '+eur(-p.balance)+(due.length?'  ·  '+due.map(function(x){return dmy(x.date)}).join(', '):'')));var tb=el('button','b','Told'),tm=el('span','msg');tb.style.marginLeft='10px';tb.title='I told the student the sum: the lessons get Invoiced, and the student moves to Waiting for payment';ln.appendChild(tb);ln.appendChild(tm);
+      if(!p.firm||/family/i.test(p.name)){var ln=el('div','sub');ln.style.cssText='border-top:1px solid var(--line);padding:8px 0';ln.innerHTML='';ln.appendChild(el('b',null,p.name));ln.appendChild(document.createTextNode('  ·  owes '+eur(-p.balance)+(due.length?'  ·  '+due.map(function(x){return dmy(x.date)}).join(', '):'')));var tb=el('button','b','Mark as told'),tm=el('span','msg');tb.style.marginLeft='10px';tb.title='I told the student the sum: the lessons get Invoiced, and the student moves to Waiting for payment';ln.appendChild(tb);ln.appendChild(tm);
         tb.onclick=function(){busy(tb,true);say(tm,'Writing…');api('lessonsInvoice',{body:{rows:due}}).then(function(){money=null;loadMoney()}).catch(function(e){say(tm,e.message,1);busy(tb,false)})};
         var wb=el('button','b','Write');wb.style.marginLeft='6px';wb.title='Email the sum to the student, in your own words';ln.appendChild(wb);
         wb.onclick=function(){if(ln.querySelector('textarea'))return;var first=p.firm&&p.members&&p.members.length?p.members.map(function(n){return n.split(/\s+/)[0]}).join(' and '):p.name.split(/\s+/)[0],MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -954,14 +978,14 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       var boxes=[];due.forEach(function(x){var lb=el('label','sw'),cb=el('input');cb.type='checkbox';cb.checked=true;lb.appendChild(cb);lb.appendChild(document.createTextNode(rowLabel(x)));boxes.push({cb:cb,x:x});w.appendChild(lb)});
       var tot=el('div','sub');function upd(){var s=0,n=0;boxes.forEach(function(b){if(b.cb.checked){n++;s+=(b.x.price||0)}});tot.textContent=n+' lesson'+(n===1?'':'s')+', '+eur(s);return s}
       boxes.forEach(function(b){b.cb.onchange=upd});upd();w.appendChild(tot);
-      var bt=el('button','b p','Invoice sent'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);w.appendChild(rr);
+      var bt=el('button','b p','Mark invoice as sent'),m=el('div','msg'),rr=el('div','row');rr.appendChild(bt);rr.appendChild(m);w.appendChild(rr);
       bt.onclick=function(){var rows=boxes.filter(function(b){return b.cb.checked}).map(function(b){return b.x});if(!rows.length){say(m,'Choose lessons.',1);return}
         busy(bt,true);say(m,'Writing to Progress…');api('lessonsInvoice',{body:{rows:rows}}).then(function(){money=null;loadMoney()}).catch(function(e){say(m,e.message,1);busy(bt,false)})};
       firmBox.appendChild(dt0);
     });
     ci.appendChild(firmBox);
     var selfN=toInv.filter(function(p){return !p.firm||/family/i.test(p.name)});
-    if(selfN.length){selfSum.textContent='Students who owe: '+selfN.length+', '+eur(selfN.reduce(function(a,p){return a-p.balance},0))+'  (Told = you told them the sum; Write = Desk emails it in your words. Both move them to Waiting for payment)';ci.appendChild(selfBox)}
+    if(selfN.length){selfSum.textContent='Students who owe: '+selfN.length+', '+eur(selfN.reduce(function(a,p){return a-p.balance},0))+'  (Mark as told = you told them the sum yourself; Write = Desk emails it in your words. Both move them to Waiting for payment)';ci.appendChild(selfBox)}
     open.forEach(function(p){
       var w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:10px';
       var sum=p.open.reduce(function(a,x){return a+(x.price||0)},0);
