@@ -1,58 +1,32 @@
 {
- "part-1-q1": {
+ "p1-tom": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 23.3,
-  "wpm": 227,
-  "match": 1,
-  "extra": 0,
-  "heard": "Hi Tom it's Elena. Sorry to bother you, I know you're busy this week. I'm flying out on Friday morning and the cattery has just rung to say it's full which is a disaster. I did think of asking you to take the cat but I remember you're allergic. So could you at least ask around? My neighbour has already said she can drop me at the airport so don't worry about that and I've got a suitcase so no need to lend me one. Call me tonight."
- },
- "part-1-q2": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 22.25,
-  "wpm": 200,
-  "match": 0.986,
-  "extra": 1,
-  "heard": "Everyone told me to buy the one with the amazing camera, and it takes nice pictures, I suppose, but I'm not a photographer. The screen's huge, which my mother loves, though I find it a bit awkward in my pocket. What I hadn't realized is that I've charged it only twice this week. My old one needed a charger by lunchtime, so I was forever searching for a socket. That's what I'd tell anyone."
- },
- "part-1-q3": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 18.21,
-  "wpm": 165,
+  "seconds": 63.930917,
+  "wpm": 211,
   "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
  },
- "part-1-q4": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 22.85,
-  "wpm": 184,
+ "p2-elena-a": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 82.94,
+  "wpm": 174,
   "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
  },
- "part-1-q5": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 21.3,
-  "wpm": 189,
-  "match": 0.97,
-  "extra": 1,
-  "heard": "Welcome aboard everyone in a few minutes we'll pass under the old iron bridge and if you look carefully at the left hand side about halfway up you'll see a small stone carving of a fish. Most visitors miss it because they're all looking at the bridge. It's about 300 years older than the bridge apparently, and nobody knows who put it there. Right, cameras ready."
+ "p2-elena-b": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 88.572667,
+  "wpm": 163,
+  "checkError": "fetch failed"
  },
- "part-1-q6": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 24.19,
-  "wpm": 198,
+ "p3-priya": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 81.44,
+  "wpm": 173,
+  "checkError": "fetch failed"
+ },
+ "p4-grace": {
+  "model": "gemini-3.8-flash-tts",
+  "seconds": 67.73,
+  "wpm": 199,
   "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "part-1-q7": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 22.05,
-  "wpm": 188,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
- },
- "part-1-q8": {
-  "model": "gemini-3.8-flash-lite-tts",
-  "seconds": 19.42,
-  "wpm": 195,
-  "match": 0.984,
-  "extra": 1,
-  "heard": "I used to read in bed and I'd fall asleep after two pages. Then I got a long commute, 40 minutes each way, and now I get through a book a week. The only difference is that I read on my phone, which my father finds scandalous. I tell him it's still a book with the same words, and it doesn't weigh anything."
  }
 }
