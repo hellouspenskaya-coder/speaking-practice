@@ -1,9 +1,9 @@
 {
  "p1-tom": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 63.930917,
-  "wpm": 211,
-  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
+  "seconds": 77.942417,
+  "wpm": 173,
+  "checkError": "fetch failed"
  },
  "p2-elena-a": {
   "model": "gemini-3.8-flash-tts",
@@ -15,18 +15,18 @@
   "model": "gemini-3.8-flash-tts",
   "seconds": 88.572667,
   "wpm": 163,
-  "checkError": "fetch failed"
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
  },
  "p3-priya": {
   "model": "gemini-3.8-flash-tts",
   "seconds": 81.44,
   "wpm": 173,
-  "checkError": "fetch failed"
+  "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
  },
  "p4-grace": {
   "model": "gemini-3.8-flash-tts",
-  "seconds": 67.73,
-  "wpm": 199,
+  "seconds": 78.739042,
+  "wpm": 171,
   "checkError": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n"
  }
 }
