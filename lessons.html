@@ -360,7 +360,10 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
     nw.appendChild(nv);nw.appendChild(ta2);bt.appendChild(nw);
     var ideaStart=ta2.value;
     function addNext(t){ta2.value=(ta2.value.trim()?ta2.value.replace(/\s+$/,'')+'\n':'')+t;dirty('idea');drawNext()}
-    var addA=function(it){bt._add(it)};addA.has=function(id){return bt._has?bt._has(id):false};nw.appendChild(suggestBox(l,data,dk,ta2,addNext,addA));
+    var addA=function(it){bt._add(it)};addA.has=function(id){return bt._has?bt._has(id):false};
+    // Track: where the student is, what comes next, and everything about emailing sets, in one place
+    var tk=block('Track'),tkNext=el('div'),tkSets=el('div');tk.style.cssText='border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;color:var(--ink)';tkNext.style.cssText=tkSets.style.cssText='display:flex;flex-direction:column;gap:6px';tk.appendChild(tkNext);tk.appendChild(tkSets);
+    nw.appendChild(suggestBox(l,data,dk,ta2,addNext,addA,tkNext));bt.appendChild(tk);bt._sets=tkSets;
 
     // drafts: everything typed is kept in this browser until it is saved
     var lessonDirty=false,ideaDirty=false;
@@ -571,16 +574,15 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
       g.appendChild(b);be.appendChild(g)});bd.appendChild(be)}
 
 
-    // Sets: automatic sending (track subscriptions), what waits to be emailed, sending a set again
+    // Inside Track: how sets go (by hand or on a schedule), what waits to be emailed, sending a set again
     {
-      var waits=(dk.toSend&&dk.toSend.length)||0;
-      var bs=el('details','rem');bs.open=!!waits||!!l.sendReport;bs.appendChild(el('summary',null,'Sets'+(waits?' · '+waits+' waiting':'')));
+      var bs=lf._sets;
       if(l.sendReport){var rp=el('div','prog');rp.style.whiteSpace='pre-wrap';rp.textContent=l.sendReport;bs.appendChild(rp)}
       if(dk.subs&&dk.subs.length)dk.subs.forEach(function(sb){var how=sb.days&&sb.days.length?sb.days.join(', '):(sb.rhythm===1?'every day':'every '+sb.rhythm+' days');
         var st=sb.pause?'paused':sb.status&&!/active/i.test(sb.status)?sb.status.toLowerCase():('next '+(sb.next?dmy(sb.next):'soon'));
-        bs.appendChild(el('div','sub','Automatic: '+sb.track+' · '+how+' · '+st+(sb.left!=null?' · '+sb.left+' left':'')))});
-      else if(dk.subs)bs.appendChild(el('div','sub','Automatic: none. Sets go only when you add them.'));
-      if(dk.toSend&&dk.toSend.length)bs.appendChild(list(dk.toSend,function(li,x){li.appendChild(el('span','d','waiting'));li.appendChild(link(x.title,x.url))}));
+        bs.appendChild(el('div','sub',sb.pause?sb.track+': automatic sending paused, you send by hand.':'Automatic: '+sb.track+' · '+how+' · '+st+(sb.left!=null?' · '+sb.left+' left':'')))});
+      else if(dk.subs)bs.appendChild(el('div','sub','You send by hand: no schedule.'));
+      if(dk.toSend&&dk.toSend.length)bs.appendChild(list(dk.toSend,function(li,x){li.appendChild(el('span','d','waiting to be sent'));li.appendChild(link(x.title,x.url))}));
       // Send again: any set emailed in the last 90 days goes back to "To send"
       var again=(dk.sent||[]).filter(function(x){return x.setId}),seen={};again=again.filter(function(x){if(seen[x.setId])return false;seen[x.setId]=1;return true});
       if(again.length){var ag=el('details');var su=el('summary',null,'Send a set again…');su.style.cssText='cursor:pointer;color:var(--muted);margin:6px 0';ag.appendChild(su);
@@ -589,7 +591,7 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
           bt.onclick=function(){busy(bt,true);api('lessonsSendAgain',{body:{studentId:l.studentId,setId:x.setId}}).then(function(){bt.textContent='In To send ✓';r.appendChild(el('span','meta','  goes tomorrow morning; to send it now, open the card again and press Send now'))}).catch(function(e){busy(bt,false);alert(e.message)})};
           ag.appendChild(r)});bs.appendChild(ag)}
       if(dk.toSend&&dk.toSend.length){
-        var sn=el('button','b p','Send now'),sm=el('div','msg');var srow=el('div','row');srow.appendChild(sn);srow.appendChild(sm);bs.appendChild(srow);
+        var sn=el('button','b','Send now');sn.type='button';sn.title='Emails what is already saved, to everyone waiting';var sm=el('div','msg');var srow=el('div','row');srow.appendChild(sn);srow.appendChild(sm);bs.appendChild(srow);
         sn.onclick=function(){busy(sn,true);say(sm,'Sending…');api('lessonsSendNow',{body:{studentId:l.studentId,studentName:l.student,date:data.date}}).then(function(j){
           var d=j.delivery||{};
           if(d.mode&&d.mode.indexOf('dry')===0){say(sm,'Delivery is in dry-run mode: nothing was sent.',1);busy(sn,false);return}
@@ -599,7 +601,6 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
           var nc=card(l,data,true);c.replaceWith(nc);
         }).catch(function(e){say(sm,e.message,1);busy(sn,false)})};
       }
-      bd.appendChild(bs);
     }
     if(dk.errors&&dk.errors.length)bd.appendChild(el('div','msg err',dk.errors.join(' · ')));
 
@@ -670,24 +671,24 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
   }
   // Desk's suggestions under Next: the next sets of the student's tracks,
   // and Notion lessons of their level they have not had. Nothing that is already in Next or Earlier.
-  function suggestBox(l,data,dk,ta2,addNext,addAssignment){
+  function suggestBox(l,data,dk,ta2,addNext,addAssignment,trackBox){
     var box=el('div');box.style.cssText='display:flex;flex-direction:column;gap:6px;margin-top:6px';
-    box.appendChild(el('div','sub','Suggestions: reading…'));
+    box.appendChild(el('div','sub','Suggestions: reading…'));trackBox.appendChild(el('div','sub','Reading tracks…'));
     var known=function(){return (ta2.value+' '+(dk.recent||[]).map(function(r){return r.title+' '+(r.assignments||[]).join(' ')}).join(' ')).toLowerCase().replace(/(\d) ([a-f])\b/g,'$1$2')};
-    api('lessonsIdeas',{q:'&studentId='+encodeURIComponent(l.studentId)+'&date='+data.date}).then(function(j){box.textContent='';
+    api('lessonsIdeas',{q:'&studentId='+encodeURIComponent(l.studentId)+'&date='+data.date}).then(function(j){box.textContent='';trackBox.textContent='';
       var rows=[];
       function sug(label,btn,fn){var r=el('div','row sug');r.appendChild(el('span','sub',label));var b=el('button','b mini',btn);b.type='button';b.onclick=function(){fn();b.disabled=true;b.textContent='Added'};r.appendChild(b);box.appendChild(r);rows.push(r)}
       // each track: its next three sets, each with its own + Send (a game may come before the next reading set)
       (j.tracks||[]).forEach(function(t){
         var k=known(),todo=t.next.filter(function(n){return k.indexOf(n.title.toLowerCase())<0&&!(addAssignment.has&&addAssignment.has(n.id))});
-        if(!todo.length)return;
         var r=el('div','sug');r.style.cssText='display:flex;flex-direction:column;gap:4px;padding:4px 0';rows.push(r);
-        r.appendChild(el('div','sub',t.name+' ('+t.sent+' of '+t.total+' sent), next:'));
+        r.appendChild(el('div',null,t.name+' · '+t.sent+' of '+t.total+' sent'+(todo.length?', next:':t.sent>=t.total?' ✓':'')));
         var shown=0;function more(){while(shown<todo.length&&shown<3)addRow(todo[shown++])}
         function addRow(n){var line=el('div');line.style.cssText='display:flex;gap:8px;align-items:center;flex-wrap:wrap';
-          var b=el('button','b mini','+ Send');b.type='button';b.onclick=function(){addAssignment({id:n.id,title:n.title,url:n.url,route:'send'});b.disabled=true;b.textContent='Added';if(shown<todo.length){addRow(todo[shown++])}};
+          var b=el('button','b mini','+ Add');b.type='button';b.title='Add to this lesson: it is emailed after you press Save';b.onclick=function(){addAssignment({id:n.id,title:n.title,url:n.url,route:'send'});b.disabled=true;b.textContent='Added';if(shown<todo.length){addRow(todo[shown++])}};
           line.appendChild(b);var tl=el('span','sub');tl.appendChild(link(n.title,n.url));line.appendChild(tl);r.appendChild(line)}
-        more();box.appendChild(r)});
+        more();trackBox.appendChild(r)});
+      if(!(j.tracks||[]).length&&!(dk.subs&&dk.subs.length))trackBox.appendChild(el('div','sub','No track yet: nothing from a track has been sent.'));
       var ng=(j.notGiven||[]).filter(function(x){return known().indexOf(x.title.toLowerCase())<0});
       if(ng.length){var d=el('details','rem'),sm=el('summary');sm.textContent='Notion lessons not given yet'+(j.level?' · '+j.level:'')+' · '+ng.length;d.appendChild(sm);
         var q=el('input');q.placeholder='Filter…';q.setAttribute('aria-label','Filter lessons');q.style.cssText='min-height:40px;font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin:6px 0';
@@ -699,9 +700,9 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
           var ad=el('button','b mini','+ Lesson');ad.type='button';ad.onclick=function(){addAssignment({id:x.id,title:x.title,url:x.url,route:'lesson'});ad.disabled=true;ad.textContent='Added'};
           r.appendChild(l1);r.appendChild(ad);lst.appendChild(r)})}
         q.oninput=draw;draw();d.appendChild(q);d.appendChild(lst);box.appendChild(d)}
-      if(!box.childNodes.length)box.appendChild(el('div','sub','No suggestions.'));
+      if(!box.childNodes.length&&!(j.tracks||[]).length)box.appendChild(el('div','sub','No suggestions.'));
       if(j.errors&&j.errors.length)box.appendChild(el('div','msg err',j.errors.join(' · ')));
-    }).catch(function(e){box.textContent='';box.appendChild(el('div','sub','Suggestions could not be read: '+e.message))});
+    }).catch(function(e){box.textContent='';trackBox.textContent='';box.appendChild(el('div','sub','Suggestions could not be read: '+e.message));trackBox.appendChild(el('div','sub','Tracks could not be read.'))});
     return box;
   }
   function nowHM(){return new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Vilnius',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}
