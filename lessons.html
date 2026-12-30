@@ -301,6 +301,17 @@ table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
           bb.onclick=function(){if(!picked())chosen.push({id:it.id,title:it.title,url:it.url,route:it.route});drawChips();bb.disabled=true;if(bb.textContent.indexOf('✓ ')!==0)bb.textContent='✓ '+bb.textContent;dirty()};if(it.url){var w=el('div','rr');w.appendChild(bb);var op=el('a','lnk','Open ↗');op.href=it.url;op.target='_blank';op.rel='noopener';w.appendChild(op);var cpb=copyBtn(it.url);w.appendChild(cpb);res.appendChild(w)}else res.appendChild(bb)});
         var dn=el('button',null,'Done');dn.style.fontWeight='600';dn.onclick=function(){res.hidden=true;sIn.value=''};res.appendChild(dn)}).catch(function(e){res.hidden=false;res.textContent=e.message})},300)};
     aw.appendChild(sIn);aw.appendChild(res);bt.appendChild(aw);
+    // "Did we do this?": everything this student has had, by a word or a textbook unit
+    var qIn=el('input');qIn.placeholder='Did we do this? e.g. 5B';qIn.setAttribute('aria-label','Did we do this?');qIn.style.cssText=sIn.style.cssText;
+    var qRes=el('div');qRes.style.cssText='display:flex;flex-direction:column;gap:4px;font-size:14px;max-height:300px;overflow:auto';var qt=null,qq=0;
+    qIn.oninput=function(){clearTimeout(qt);var q=qIn.value.trim(),my=++qq;qRes.textContent='';if(q.length<2)return;
+      qt=setTimeout(function(){qRes.appendChild(el('div','sub','Looking…'));api('lessonsHistory',{q:'&studentId='+encodeURIComponent(l.studentId)+'&q='+encodeURIComponent(q)}).then(function(j){if(my!==qq)return;qRes.textContent='';
+        if(!j.rows.length&&!j.other.length){qRes.appendChild(el('div','sub','No, nothing with “'+q+'”.'));return}
+        j.rows.forEach(function(x){var r=el('div');r.style.cssText='border-bottom:1px solid var(--line);padding:3px 0';var d=x.date.split('-');r.appendChild(el('b',null,(+d[2])+'.'+d[1]+'.'+d[0].slice(2)));r.appendChild(document.createTextNode('  '+(x.title||'(nothing written)')));
+          if(x.ht)r.appendChild(el('div','sub','HT: '+x.ht));x.assignments.forEach(function(t){r.appendChild(el('div','sub',t))});qRes.appendChild(r)});
+        if(j.other.length){qRes.appendChild(el('div','sub','Also given (no lesson date):'));j.other.forEach(function(t){qRes.appendChild(el('div',null,t))})}
+      }).catch(function(e){if(my!==qq)return;qRes.textContent='';qRes.appendChild(el('div','msg err',e.message))})},500)};
+    bt.appendChild(qIn);bt.appendChild(qRes);
 
     var hIn=el('input');hIn.value=row?row.ht||'':'';hIn.placeholder='Paper homework, in your words';
     var hf=field('HT',hIn);bt.appendChild(hf);
