@@ -1,0 +1,473 @@
+{
+  "slug": "existential-practice-2",
+  "title": "Existential Practice II",
+  "shortTitle": "Existential Practice II",
+  "level": "B2",
+  "minutes": 15,
+  "lead": "Four more light cases, this time with sound. In each part you listen to a client speak for about two minutes, make your notes, give your first reply, and then discuss the session with your supervisor, Dr Lind.",
+  "how": [
+    "Each part takes about fifteen minutes. You are a trainee therapist: you listen to a client, write your notes, say your first reply, and then talk the case through with your supervisor, Dr Lind.",
+    "Press \"Play\" to hear the client. It is better to listen first without the text. You can listen again as many times as you like, and \"Show text\" is there if you need it.",
+    "Some choices are your own judgement, with no right or wrong. Some check how carefully you listen, read or write. A red ✕ shows a slip and a better sentence.",
+    "Tap an underlined word to see what it means. Open \"Sources\" at the end of each part to see where the ideas come from."
+  ],
+  "sayLabel": "Better",
+  "noteTitle": "Not quite",
+  "noStars": true,
+  "player": {
+    "noStars": true,
+    "choicePrompt": "Your move",
+    "totalParts": 4,
+    "endOfDayText": "Well done. The next part will arrive in your email."
+  },
+  "decisions": [
+    {
+      "q": "Which note is the most accurate?",
+      "good": [
+        "Callum cancelled by message at eleven, after Tom waited from eight. Callum laughed when Tom said he was upset."
+      ],
+      "wrong": [
+        "Tom is a jealous man who cannot forgive his friend, and he has stopped inviting Callum out because of it.",
+        "Tom wait from eight o'clock, and Callum have cancelled at eleven. Callum laugh when Tom was upset about it.",
+        "Tom has been angry for thirty years because Callum never helps him, and he has now stopped inviting him."
+      ],
+      "day": 1
+    },
+    {
+      "q": "What do you say?",
+      "good": [
+        "You said it is probably nothing, but you keep hearing that laugh. What is it like to hear it?",
+        "You waited from eight until eleven, and then came that message. It sounds as if it stayed with you."
+      ],
+      "wrong": [
+        "Do not worry about it, many friends cancel at the last minute, and it really is nothing to be upset about.",
+        "It sound like you was very angry, so you should end the friendship after all these years."
+      ],
+      "day": 1
+    },
+    {
+      "q": "Which sentence reports the text correctly?",
+      "good": [
+        "Greenberg and Safran (1989) suggest that anger can sometimes cover a more painful first feeling, such as hurt.",
+        "According to the text, a secondary emotion reacts to an earlier feeling, and therapy may need to reach that first one."
+      ],
+      "wrong": [
+        "Greenberg and Safran proved that anger is never a real emotion, and that clients should ignore it.",
+        "The text say that anger always hide hurt in every client, so therapists should look for it first."
+      ],
+      "day": 1
+    },
+    {
+      "q": "Which hypothesis is the most careful?",
+      "good": [
+        "Tom may be hurt as well as angry, perhaps angry at himself too. I will check this with him."
+      ],
+      "wrong": [
+        "Tom is clearly depressed after this one event, and the friendship has to end because he will never forgive Callum.",
+        "Tom is overreacting, as Callum said, and he needs to let it go and stop thinking about the sofa day."
+      ],
+      "day": 1
+    },
+    {
+      "q": "He laughed and said that Tom was being ___.",
+      "good": [
+        "dramatic"
+      ],
+      "wrong": [
+        "grudge",
+        "excuse",
+        "practical"
+      ],
+      "day": 1
+    },
+    {
+      "q": "A long silence can turn into a ___ that lasts for years.",
+      "good": [
+        "grudge"
+      ],
+      "wrong": [
+        "doubt",
+        "excuse",
+        "obligation"
+      ],
+      "day": 1
+    },
+    {
+      "q": "At eleven he sent a message, and it was not a real ___.",
+      "good": [
+        "excuse"
+      ],
+      "wrong": [
+        "grudge",
+        "doubt",
+        "opportunity"
+      ],
+      "day": 1
+    },
+    {
+      "q": "If nobody says thank you, you may start to ___ the people who always help.",
+      "good": [
+        "resent"
+      ],
+      "wrong": [
+        "brush off",
+        "compare",
+        "hesitate"
+      ],
+      "day": 1
+    },
+    {
+      "q": "Tom waited for three hours, and in the end he felt ___.",
+      "good": [
+        "let down"
+      ],
+      "wrong": [
+        "resent",
+        "compare",
+        "postpone"
+      ],
+      "day": 1
+    },
+    {
+      "q": "Which note is the most accurate?",
+      "good": [
+        "Elena said yes by phone but has not signed the contract, which is due on Friday. She says that nobody asks whether she wants to go."
+      ],
+      "wrong": [
+        "Elena is afraid of change and cannot make a decision, so every evening she avoids the contract by cleaning the kitchen.",
+        "Elena don't want the job and she have not sign the contract, which is why she is so tired.",
+        "Elena refused the job in Rotterdam and will stay in Munich, because she has lived there for eleven years."
+      ],
+      "day": 2
+    },
+    {
+      "q": "What do you say?",
+      "good": [
+        "You said everyone asks when you are leaving. May I ask something else: do you want to go?",
+        "You sat on the floor for twenty minutes. What was happening for you then?"
+      ],
+      "wrong": [
+        "It is a fantastic opportunity, so I think you should sign before Friday and stop worrying about it.",
+        "I think you doesn't want the job, and that's why you are cleaning."
+      ],
+      "day": 2
+    },
+    {
+      "q": "Which sentence reports the text correctly?",
+      "good": [
+        "Yalom (1980) argues that choosing one path means giving up others, which may be why some decisions feel hard.",
+        "Miller and Rollnick (2013) describe ambivalence as a normal part of change, and not as a personal failure."
+      ],
+      "wrong": [
+        "Yalom proved that people who hesitate are afraid of change, and that is why they never sign anything.",
+        "Miller and Rollnick says that being ambivalent is a problem of the client, which counsellors must fix."
+      ],
+      "day": 2
+    },
+    {
+      "q": "Which hypothesis is the most careful?",
+      "good": [
+        "Elena may feel two ways about going: she said yes, but may not know yet if she wants it. I will check this."
+      ],
+      "wrong": [
+        "Elena is afraid of change, and that is the whole problem, so she should be encouraged to sign the contract.",
+        "Elena has already decided, and she only needs to sign, because she said yes on the phone and nothing has changed since."
+      ],
+      "day": 2
+    },
+    {
+      "q": "Everyone says it is a great ___, but she has not signed yet.",
+      "good": [
+        "opportunity"
+      ],
+      "wrong": [
+        "doubt",
+        "achievement",
+        "excuse"
+      ],
+      "day": 2
+    },
+    {
+      "q": "She tries to ___ the decision by cleaning the kitchen.",
+      "good": [
+        "postpone"
+      ],
+      "wrong": [
+        "hesitate",
+        "compare",
+        "weigh"
+      ],
+      "day": 2
+    },
+    {
+      "q": "Before you decide, you ___ the good and the bad sides.",
+      "good": [
+        "weigh"
+      ],
+      "wrong": [
+        "hesitate",
+        "devote",
+        "postpone"
+      ],
+      "day": 2
+    },
+    {
+      "q": "She says yes and no at the same time. She feels ___ about going.",
+      "good": [
+        "ambivalent"
+      ],
+      "wrong": [
+        "dramatic",
+        "grateful",
+        "practical"
+      ],
+      "day": 2
+    },
+    {
+      "q": "A quiet ___ may sit beside a clear yes.",
+      "good": [
+        "doubt"
+      ],
+      "wrong": [
+        "excuse",
+        "achievement",
+        "opportunity"
+      ],
+      "day": 2
+    },
+    {
+      "q": "Which note is the most accurate?",
+      "good": [
+        "Priya was promoted last year. She compares herself with her sister and with Rahul, and counts other people's achievements each evening."
+      ],
+      "wrong": [
+        "Priya is jealous of her sister and unhappy with her promotion, and she does not want to be grateful to her parents.",
+        "Priya have been promote last year, and she hate her sister because of the holiday photos from Greece.",
+        "Priya lost the project because Rahul is younger than her, and she thinks that managers always prefer younger people."
+      ],
+      "day": 3
+    },
+    {
+      "q": "What do you say?",
+      "good": [
+        "You call it a small exam that you take every night. What would passing look like?",
+        "You said you are grateful, and that this is why you feel bad. Can we stay with that for a moment?"
+      ],
+      "wrong": [
+        "Do not compare yourself with others. Social media is not real life, and everybody only shows the good parts.",
+        "You promote last year, so you should to be happy with your life, your family and your work."
+      ],
+      "day": 3
+    },
+    {
+      "q": "Which sentence reports the text correctly?",
+      "good": [
+        "Festinger (1954) proposed that people judge themselves by comparing themselves with other people.",
+        "Vogel and colleagues (2014) found that frequent Facebook users had lower self-esteem, and comparison helped explain it."
+      ],
+      "wrong": [
+        "Vogel and colleagues proved that social media makes everyone unhappy, so people should delete their accounts.",
+        "Festinger say that compare with others are always bad for people, and that nobody should ever do it."
+      ],
+      "day": 3
+    },
+    {
+      "q": "Which hypothesis is the most careful?",
+      "good": [
+        "Priya may use comparison to measure herself, and her ready answers may keep the feeling away. I will check this."
+      ],
+      "wrong": [
+        "Priya has low self-esteem because of her family, and that is the real cause of everything she feels each evening.",
+        "Priya is simply jealous of other people's lives, and she should stop using social media and put her phone away at night."
+      ],
+      "day": 3
+    },
+    {
+      "q": "She looks at her sister's photos and starts to ___ her own life with them.",
+      "good": [
+        "compare"
+      ],
+      "wrong": [
+        "envy",
+        "recover",
+        "promote"
+      ],
+      "day": 3
+    },
+    {
+      "q": "She did not want to ___ her sister, but she did.",
+      "good": [
+        "envy"
+      ],
+      "wrong": [
+        "promote",
+        "hesitate",
+        "devote"
+      ],
+      "day": 3
+    },
+    {
+      "q": "The bank decided to ___ Priya because her work was excellent.",
+      "good": [
+        "promote"
+      ],
+      "wrong": [
+        "envy",
+        "compare",
+        "recover"
+      ],
+      "day": 3
+    },
+    {
+      "q": "She did everything right and still feels that she is not good enough: she feels ___.",
+      "good": [
+        "inadequate"
+      ],
+      "wrong": [
+        "sensitive",
+        "ahead",
+        "grateful"
+      ],
+      "day": 3
+    },
+    {
+      "q": "Her mother says that she is too ___ and that she should be grateful.",
+      "good": [
+        "sensitive"
+      ],
+      "wrong": [
+        "inadequate",
+        "practical",
+        "ahead"
+      ],
+      "day": 3
+    },
+    {
+      "q": "Which note is the most accurate?",
+      "good": [
+        "Grace has stayed at her mother's house since January. Her brother rings on Sundays and calls her a saint. She left her choir in February."
+      ],
+      "wrong": [
+        "Grace is a burned-out carer who needs to stop immediately, because she sat in the car for twenty minutes last Tuesday.",
+        "Grace's mother are ill, and Grace have not time for choir, so she left it in February and nobody called her about it.",
+        "Grace's brother lives in Cork and refuses to help, and she hates him for calling her a saint on the phone."
+      ],
+      "day": 4
+    },
+    {
+      "q": "What do you say?",
+      "good": [
+        "You sat in the car for twenty minutes, and then you felt guilty. I wonder what those twenty minutes gave you.",
+        "You said you are not tired, exactly. What is it, if not tiredness, that you feel?"
+      ],
+      "wrong": [
+        "You must ask your brother to take over for a month, because you cannot do everything alone.",
+        "You are very good daughter, so you should not to feel guilty about sitting in the car."
+      ],
+      "day": 4
+    },
+    {
+      "q": "Which sentence reports the text correctly?",
+      "good": [
+        "Zarit and colleagues (1980) found that carers of people with dementia reported less burden when other relatives visited more.",
+        "According to Zarit et al. (1980), a carer's burden may be linked to the support the carer receives."
+      ],
+      "wrong": [
+        "Zarit proved that every carer is exhausted, and that nobody should ever look after an older parent alone at home.",
+        "Zarit et al. found that carers feels less burden when family visit, and so brothers should visit more."
+      ],
+      "day": 4
+    },
+    {
+      "q": "Which hypothesis is the most careful?",
+      "good": [
+        "Grace may feel guilty about taking any time for herself, which may be why she cannot say she is tired. I will check this."
+      ],
+      "wrong": [
+        "Grace is burned out and must stop caring for her mother at once, because she is too tired to see it.",
+        "Grace is a selfless daughter, and the guilt will go away completely when her mother has recovered from the operation."
+      ],
+      "day": 4
+    },
+    {
+      "q": "Her mother will ___ slowly, and she is getting stronger every week.",
+      "good": [
+        "recover"
+      ],
+      "wrong": [
+        "stay behind",
+        "devote",
+        "postpone"
+      ],
+      "day": 4
+    },
+    {
+      "q": "Grace looks after her mother every day: she is a ___.",
+      "good": [
+        "carer"
+      ],
+      "wrong": [
+        "obligation",
+        "doubt",
+        "grudge"
+      ],
+      "day": 4
+    },
+    {
+      "q": "After the first month, she did not go home. She decided to ___ at her mother's house.",
+      "good": [
+        "stay behind"
+      ],
+      "wrong": [
+        "devote",
+        "recover",
+        "hesitate"
+      ],
+      "day": 4
+    },
+    {
+      "q": "She does not feel sleepy, but she feels ___, as if nothing is left.",
+      "good": [
+        "drained"
+      ],
+      "wrong": [
+        "practical",
+        "grateful",
+        "guilty"
+      ],
+      "day": 4
+    },
+    {
+      "q": "She sat in the car for twenty minutes, and then she felt ___.",
+      "good": [
+        "guilty"
+      ],
+      "wrong": [
+        "ahead",
+        "dramatic",
+        "practical"
+      ],
+      "day": 4
+    }
+  ],
+  "reviews": [
+    {
+      "afterDay": 4,
+      "days": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "label": "Four more cases · review"
+    }
+  ],
+  "preview": {
+    "noContinue": false,
+    "noNextText": "This is the end of the preview."
+  },
+  "real": {
+    "noContinue": true,
+    "noNextText": "The next part will arrive in your email."
+  }
+}

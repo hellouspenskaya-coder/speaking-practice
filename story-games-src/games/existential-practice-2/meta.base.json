@@ -1,0 +1,44 @@
+{
+  "slug": "existential-practice-2",
+  "title": "Existential Practice II",
+  "shortTitle": "Existential Practice II",
+  "level": "B2",
+  "minutes": 15,
+  "lead": "Four more light cases, this time with sound. In each part you listen to a client speak for about two minutes, make your notes, give your first reply, and then discuss the session with your supervisor, Dr Lind.",
+  "how": [
+    "Each part takes about fifteen minutes. You are a trainee therapist: you listen to a client, write your notes, say your first reply, and then talk the case through with your supervisor, Dr Lind.",
+    "Press \"Play\" to hear the client. It is better to listen first without the text. You can listen again as many times as you like, and \"Show text\" is there if you need it.",
+    "Some choices are your own judgement, with no right or wrong. Some check how carefully you listen, read or write. A red ✕ shows a slip and a better sentence.",
+    "Tap an underlined word to see what it means. Open \"Sources\" at the end of each part to see where the ideas come from."
+  ],
+  "sayLabel": "Better",
+  "noteTitle": "Not quite",
+  "noStars": true,
+  "player": {
+    "noStars": true,
+    "choicePrompt": "Your move",
+    "totalParts": 4,
+    "endOfDayText": "Well done. The next part will arrive in your email."
+  },
+  "decisions": [],
+  "reviews": [
+    {
+      "afterDay": 4,
+      "days": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "label": "Four more cases · review"
+    }
+  ],
+  "preview": {
+    "noContinue": false,
+    "noNextText": "This is the end of the preview."
+  },
+  "real": {
+    "noContinue": true,
+    "noNextText": "The next part will arrive in your email."
+  }
+}

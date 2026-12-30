@@ -28,5 +28,7 @@ const tpl=fs.readFileSync(path.join(__dirname,'player.template.html'),'utf8'), i
 const put=(t,ph,val)=>t.split(ph).join('@@X@@').replace('@@X@@',()=>val).split('@@X@@').join(ph);
 const player=put(tpl,'/*INK_JS*/',ink); fs.writeFileSync(path.join(out,'story-game.html'),player);
 const previewGame={...game,preview:true,freeNav:true,...(meta.preview||{})};
+// Optional 3rd argument: folder with <key>.mp3 files, embedded into the preview only (the live site serves /listening/<slug>/<key>.mp3).
+if(process.argv[4]&&fs.existsSync(process.argv[4])){previewGame.audioData={};fs.readdirSync(process.argv[4]).filter(f=>/\.mp3$/.test(f)).forEach(f=>{previewGame.audioData[f.replace(/\.mp3$/,'')]='data:audio/mpeg;base64,'+fs.readFileSync(path.join(process.argv[4],f)).toString('base64');});}
 fs.writeFileSync(path.join(out,'preview-'+SLUG+'.html'),put(player,'/*GAME_DATA*/null',JSON.stringify(previewGame).replace(/</g,'\\u003c')));
 console.log(SLUG,'scenes',scenes.length,'words',words.length,'practice sets',nSets,'player KB',(player.length/1024)|0,'game KB',(JSON.stringify(game).length/1024)|0);

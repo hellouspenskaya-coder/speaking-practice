@@ -44,6 +44,10 @@ KNOWN={
  "Dr Hale": dict(skin='a',hair='curly',hcol='#9AA0A6',shirt='md',extra=('glasses','beard','tie')),
  "Experimenter": dict(skin='a',hair='short',hcol='#3A3028',shirt='k',extra=('glasses','tie')),
  "Dr Lind": dict(skin='a',hair='bun',hcol='#8C8C94',shirt='md',extra=('glasses',)),
+ "Tom":    dict(skin='a',hair='short',hcol='#5A3825',shirt='o'),
+ "Elena":  dict(skin='a',hair='long',hcol='#C9A227',shirt='r'),
+ "Priya":  dict(skin='c',hair='long',hcol='#1F1A17',shirt='md'),
+ "Grace":  dict(skin='a',hair='bun',hcol='#8A4B1F',shirt='g'),
  "Daniel": dict(skin='a',hair='short',hcol='#4A3A2C',shirt='k',extra=()),
  "Learner": dict(skin='b',hair='short',hcol='#7A6A5A',shirt='o',extra=('mustache',)),
 }
