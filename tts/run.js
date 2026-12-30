@@ -63,7 +63,7 @@ function common(a, b) {
   for (const x of a) { let diag = 0; for (let j = 1; j <= b.length; j++) { const up = row[j]; row[j] = x === b[j - 1] ? diag + 1 : Math.max(up, row[j - 1]); diag = up; } }
   return row[b.length];
 }
-async function check(file, turns) {
+async function check(file, turns, describe) {
   const data = await call('models/' + job.checkModel + ':generateContent', { contents: [{ parts: [
     { text: 'Write down every word spoken in this recording, in order. Only the words, no labels or comments.' },
     { inline_data: { mime_type: 'audio/mp3', data: fs.readFileSync(file).toString('base64') } }] }] }, 1);
@@ -71,7 +71,14 @@ async function check(file, turns) {
   const script = words(turns.map(t => t.text).join(' '));
   const got = words(heard);
   const same = common(script, got);
-  return { match: +(same / script.length).toFixed(3), extra: got.length - same, heard };
+  let voice;
+  if (describe) try { // one line on who is speaking, so voices can be chosen without listening
+    const d = await call('models/' + job.checkModel + ':generateContent', { contents: [{ parts: [
+      { text: 'In one short line: is the speaker male or female, roughly what age, and what accent of English (or foreign accent)?' },
+      { inline_data: { mime_type: 'audio/mp3', data: fs.readFileSync(file).toString('base64') } }] }] }, 1);
+    voice = d.candidates[0].content.parts.map(p => p.text || '').join(' ').trim();
+  } catch (e) { voice = 'describe failed: ' + e.message.slice(0, 100); }
+  return { match: +(same / script.length).toFixed(3), extra: got.length - same, heard, ...(voice ? { voice } : {}) };
 }
 
 (async () => {
@@ -95,7 +102,7 @@ async function check(file, turns) {
       }
       entry.seconds = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp3]).toString().trim();
       entry.wpm = Math.round(words(item.turns.map(t => t.text).join(' ')).length * 60 / entry.seconds);
-      if (checking) try { Object.assign(entry, await check(mp3, item.turns)); } catch (e) { entry.checkError = e.message.slice(0, 200); if (e.daily) checking = false; }
+      if (checking) try { Object.assign(entry, await check(mp3, item.turns, item.describe)); } catch (e) { entry.checkError = e.message.slice(0, 200); if (e.daily) checking = false; }
     } catch (e) { entry.error = e.message; if (e.daily) spent.add(model); }
     console.log(item.name, JSON.stringify({ ...entry, heard: undefined }));
     save();

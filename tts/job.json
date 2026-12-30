@@ -1,128 +1,65 @@
 {
- "out": "listening/fce-3",
+ "out": "listening/existential-practice-2",
  "model": "gemini-3.8-flash-tts",
  "checkModel": "gemini-flash-latest",
  "items": [
   {
-   "name": "part-1-q1",
+   "name": "p1-tom",
    "model": "gemini-3.8-flash-tts",
-   "turns": [
-    {
-     "speaker": "Woman",
-     "voice": "en-ie-advisor-4",
-     "text": "Hi Tom, it's Elena. Sorry to bother you, I know you're busy this week. I'm flying out on Friday morning and the cattery has just rung to say it's full, which is a disaster. I did think of asking you to take the cat, but I remember you're allergic. So could you at least ask around? My neighbour has already said she can drop me at the airport, so don't worry about that. And I've got a suitcase, so no need to lend me one. Call me tonight."
-    }
-   ]
-  },
-  {
-   "name": "part-1-q2",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Man",
-     "voice": "en-za-advisor-2",
-     "text": "Everyone told me to buy the one with the amazing camera, and it takes nice pictures, I suppose, but I'm not a photographer. The screen's huge, which my mother loves, though I find it a bit awkward in my pocket. What I hadn't realised is that I've charged it only twice this week. My old one needed a charger by lunchtime, so I was forever searching for a socket. That's what I'd tell anyone."
-    }
-   ]
-  },
-  {
-   "name": "part-1-q3",
-   "model": "gemini-3.8-flash-lite-tts",
+   "describe": true,
    "turns": [
     {
      "speaker": "Man",
      "voice": "en-gb-assistant-8",
-     "text": "Still the drumming every night?"
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-nz-assistant-4",
-     "text": "Until midnight. I thought about leaving a note, but notes make people defensive."
-    },
-    {
-     "speaker": "Man",
-     "voice": "en-gb-assistant-8",
-     "text": "You could ask your landlord to deal with it."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-nz-assistant-4",
-     "text": "He'd take weeks. No, I'm going to knock on their door tomorrow. They're young, and I'd rather they heard it from me, politely."
+     "text": "Look, I'll say this first: I'm not really angry. It's a small thing, and I know it is. My friend Callum and I have known each other since school, almost thirty years. In October I moved flats. I asked him three weeks before, and he said, \"Of course, mate, count me in.\" On the day, I waited from eight o'clock. Nine, ten. Nothing. At eleven he sent a message: \"Sorry, something came up. You'll manage!\" And that was it. My sister and her husband came instead, and the three of us carried the sofa down four floors.\n\nThe thing is, when I told Callum afterwards that I was upset, he laughed. He said I was being dramatic, that I take everything too seriously. Maybe I do. But I keep going over it. Every time my phone rings, I wonder if it's him, and I think, what excuse will it be this time? I've stopped inviting him to things. I tell myself it's because I'm busy.\n\nI don't want a big fight. I just can't stop hearing that laugh. And the worst part is that I'd have helped him, without even thinking about it. I always have. So perhaps I'm angrier at myself, for never saying anything all these years. I don't know. Anyway, it's probably nothing. I don't want to waste your time with it."
     }
    ]
   },
   {
-   "name": "part-1-q4",
-   "model": "gemini-3.8-flash-lite-tts",
+   "name": "p2-elena-a",
+   "model": "gemini-3.8-flash-tts",
+   "describe": true,
    "turns": [
     {
      "speaker": "Woman",
-     "voice": "en-ke-podcaster-1",
-     "text": "People assume I do it to save money on vegetables, but by the time I've bought seeds and tools, I'm probably out of pocket. Nor is it the company, although the man at the next plot gives me free tomatoes. The truth is that with my job the phone never stops, and in the allotment there's no signal. Two hours of digging and weeding and my head is completely quiet."
+     "voice": "de-de-advisor-1",
+     "text": "Thank you for seeing me. I should say first that this is good news, really. In March, a company in Rotterdam offered me a job. A senior position, a better salary, a team of six. I've lived in Munich for eleven years. Everyone says, \"Elena, you have to go. It's a fantastic opportunity.\" My manager said it. My sister said it. Even my neighbour said it, and she doesn't know me well.\n\nSo I said yes. Well, I said yes on the phone. I haven't signed the contract yet. They need it by Friday. It's lying on my desk, and every evening I read the first page, and then I clean the kitchen. Yesterday I measured my bookshelf, to see how many boxes I need. Then I sat on the floor and I could not stand up for twenty minutes.\n\nI don't think I'm afraid. I'm a practical person. I looked at flats, I found a language school for the evenings, I even checked the train to Munich. Seven hours. That's fine. People do that.\n\nWhat I can't explain is this. When someone says, \"You are so lucky,\" I smile, and I say, \"I know.\" And inside I think: please, ask me if I want to go. Nobody asks that. They ask when I'm leaving. So, when am I leaving? I don't know. Maybe after Friday. Maybe I just need a good week of sleep. I'm sure I'll feel different soon."
     }
    ]
   },
   {
-   "name": "part-1-q5",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Man",
-     "voice": "en-au-advisor-1",
-     "text": "Welcome aboard, everyone. In a few minutes we'll pass under the old iron bridge, and if you look carefully at the left-hand side, about halfway up, you'll see a small stone carving of a fish. Most visitors miss it, because they're all looking at the bridge. It's about three hundred years older than the bridge, apparently, and nobody knows who put it there. Right, cameras ready."
-    }
-   ]
-  },
-  {
-   "name": "part-1-q6",
-   "model": "gemini-3.8-flash-lite-tts",
-   "turns": [
-    {
-     "speaker": "Man",
-     "voice": "en-gb-podcaster-5",
-     "text": "I'd practised everything. I knew all about the company, I was ten minutes early, and I'd even checked my train. The questions were fine too, until the last one, when they asked what I'd do with the job if I got it, and I just stared at the wall for what felt like a minute. In the end I said something about learning, which isn't an answer. I'm told they were impressed with my other replies, but I doubt it."
-    }
-   ]
-  },
-  {
-   "name": "part-1-q7",
-   "model": "gemini-3.8-flash-lite-tts",
+   "name": "p2-elena-b",
+   "model": "gemini-3.8-flash-tts",
+   "describe": true,
    "turns": [
     {
      "speaker": "Woman",
-     "voice": "en-ca-advisor-5",
-     "text": "He's got more books than shelves."
-    },
-    {
-     "speaker": "Man",
-     "voice": "de-de-advisor-2",
-     "text": "A watch, then. He keeps looking at his phone to see the time."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-ca-advisor-5",
-     "text": "He had one, and he lost it. I'd rather get him a camera. He keeps saying the photos from his phone are rubbish."
-    },
-    {
-     "speaker": "Man",
-     "voice": "de-de-advisor-2",
-     "text": "He'd never learn how to use it."
-    },
-    {
-     "speaker": "Woman",
-     "voice": "en-ca-advisor-5",
-     "text": "Hmm. He might, but he'd get cross. All right, a watch, and one with a strap that's easy to open."
+     "voice": "de-de-advisor-3",
+     "text": "Thank you for seeing me. I should say first that this is good news, really. In March, a company in Rotterdam offered me a job. A senior position, a better salary, a team of six. I've lived in Munich for eleven years. Everyone says, \"Elena, you have to go. It's a fantastic opportunity.\" My manager said it. My sister said it. Even my neighbour said it, and she doesn't know me well.\n\nSo I said yes. Well, I said yes on the phone. I haven't signed the contract yet. They need it by Friday. It's lying on my desk, and every evening I read the first page, and then I clean the kitchen. Yesterday I measured my bookshelf, to see how many boxes I need. Then I sat on the floor and I could not stand up for twenty minutes.\n\nI don't think I'm afraid. I'm a practical person. I looked at flats, I found a language school for the evenings, I even checked the train to Munich. Seven hours. That's fine. People do that.\n\nWhat I can't explain is this. When someone says, \"You are so lucky,\" I smile, and I say, \"I know.\" And inside I think: please, ask me if I want to go. Nobody asks that. They ask when I'm leaving. So, when am I leaving? I don't know. Maybe after Friday. Maybe I just need a good week of sleep. I'm sure I'll feel different soon."
     }
    ]
   },
   {
-   "name": "part-1-q8",
-   "model": "gemini-3.8-flash-lite-tts",
+   "name": "p3-priya",
+   "model": "gemini-3.8-flash-tts",
+   "describe": true,
    "turns": [
     {
      "speaker": "Woman",
      "voice": "en-in-advisor-2",
-     "text": "I used to read in bed, and I'd fall asleep after two pages. Then I got a long commute, forty minutes each way, and now I get through a book a week. The only difference is that I read on my phone, which my father finds scandalous. I tell him it's still a book, with the same words, and it doesn't weigh anything."
+     "text": "Hello. Thank you, I'm fine, really. I'm thirty-four, I work in a bank, in the risk department, and I was promoted last year. My parents are happy. So, there is no big problem. I just thought I should talk to somebody.\n\nIt's about small things. For example, last week my sister posted photos from her holiday in Greece. Beautiful photos. She has two children, a big house, and a husband who cooks. And I looked at them for one hour, and then I looked at my own flat, and it looked so small. Then at work, a colleague, Rahul, who is younger than me, got the project that I wanted. Everyone said, \"Priya, next time.\" But next time he will be ahead again.\n\nI know it is silly. I always have a good answer. I tell myself, my sister has her life, I have mine. But in the evening I open my phone and I start counting. Who bought a flat. Who is getting married. Who is running marathons. It is like a small exam that I take every night, and I never pass.\n\nMy mother says I am too sensitive. She says, \"Just be grateful for what you have.\" And I am grateful, I am! That is exactly why I feel bad, because I should be happy, and I am not. Maybe I want too much. Maybe it is only a bad month."
+    }
+   ]
+  },
+  {
+   "name": "p4-grace",
+   "model": "gemini-3.8-flash-tts",
+   "describe": true,
+   "turns": [
+    {
+     "speaker": "Woman",
+     "voice": "en-ie-advisor-4",
+     "text": "Hello, hello. Sorry, I'm a few minutes late. I had to wait for the neighbour to come and sit with Mam. Anyway. I'm grand, really. It's just that my doctor said I should talk to someone.\n\nSo, my mother had a hip operation in January. It went very well, thank God. She's eighty-one, and she's getting stronger every week. I moved into her house for the first month, and then I just stayed, more or less. I go back to my own place for a night, on a good week. I make her breakfast, I take her to the physio, I do the shopping, the tablets, the whole thing. My brother lives in Cork. He rings on Sundays and says, \"How's Mam?\" And I say, \"Grand.\" He says, \"You're a saint, Grace.\" I hate it when he says that.\n\nI used to sing in a choir, on Wednesdays. I stopped in February. I told them it was only for a few weeks. Nobody has called.\n\nThe odd thing is that I'm not tired, exactly. It's more that I can't remember when I last did something only because I wanted to. Last Tuesday she was asleep, the house was quiet, and I sat in the car outside for twenty minutes. Just sat there. And then I felt so guilty. What kind of daughter does that?"
     }
    ]
   }
